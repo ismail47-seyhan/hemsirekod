@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Güncel Haberler - Modern Tasarım</title>
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet" />
+<style>
+  body {
+    background: #f5f7fa;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    padding: 30px 15px;
+  }
+  h1 {
+    font-weight: 700;
+    margin-bottom: 40px;
+    color: #0d6efd;
+    text-align: center;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+  }
+  .haber-section {
+    background: white;
+    border-radius: 12px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.08);
+    padding: 25px 20px;
+    margin-bottom: 40px;
+  }
+  .haber-section h2 {
+    font-weight: 600;
+    margin-bottom: 25px;
+    border-bottom: 2px solid #0d6efd;
+    padding-bottom: 8px;
+    color: #212529;
+  }
+  .haber-card {
+    display: flex;
+    flex-direction: column;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 3px 8px rgba(0,0,0,0.1);
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+    background: #fff;
+    margin-bottom: 25px;
+    cursor: pointer;
+  }
+  .haber-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 30px rgba(0,0,0,0.15);
+  }
+  .haber-img {
+    width: 100%;
+    height: 160px;
+    object-fit: cover;
+  }
+  .haber-body {
+    padding: 15px 20px;
+  }
+  .haber-title {
+    font-weight: 700;
+    font-size: 1.15rem;
+    color: #0d6efd;
+    margin-bottom: 8px;
+    text-decoration: none;
+  }
+  .haber-title:hover {
+    text-decoration: underline;
+  }
+  .haber-date {
+    font-size: 0.85rem;
+    color: #6c757d;
+    margin-bottom: 12px;
+  }
+  .haber-desc {
+    color: #495057;
+    font-size: 0.95rem;
+    line-height: 1.4;
+    height: 60px;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+  .loading-text {
+    font-size: 1.2rem;
+    color: #6c757d;
+    text-align: center;
+    padding: 50px 0;
+  }
+  @media(min-width: 992px) {
+    #haberler-container {
+      display: flex;
+      gap: 30px;
+    }
+    #haberler-yabanci, #haberler-turkce {
+      flex: 1;
+      max-height: 80vh;
+      overflow-y: auto;
+      padding-right: 10px;
+    }
+  }
+</style>
+</head>
+<body>
+
+<div class="container">
+  <h1>Güncel Haberler</h1>
+  <div id="haberler-container">
+    <section id="haberler-yabanci" class="haber-section">
+      <h2>Yabancı Haberler</h2>
+      <div id="yabanci-list"></div>
+      <div id="loading-yabanci" class="loading-text">Yabancı haberler yükleniyor...</div>
+    </section>
+
+    <section id="haberler-turkce" class="haber-section">
+      <h2>Türkçe Haberler</h2>
+      <div id="turkce-list"></div>
+      <div id="loading-turkce" class="loading-text">Türkçe haberler yükleniyor...</div>
+    </section>
+  </div>
+</div>
+
+<script>
+  const yabanciFeeds = [
+    'https://rss.nytimes.com/services/xml/rss/nyt/Science.xml',
+    'https://www.npr.org/rss/rss.php?id=1007', 
+    'https://www.techradar.com/rss',
+    'https://www.sciencedaily.com/rss/top/health.xml',
+    'https://feeds.feedburner.com/TechCrunch/'
+  ];
+
+  const turkceFeeds = [
+    'https://www.hurriyet.com.tr/rss/saglik.xml',
+    'https://www.ntv.com.tr/saglik.rss',
+    'https://www.webtekno.com/feed',
+    'https://shiftdelete.net/feed',
+    'https://www.donanimhaber.com/rss/tumhaber.xml'
+  ];
+
+  const fiveYearsAgo = new Date();
+  fiveYearsAgo.setFullYear(fiveYearsAgo.getFullYear() - 5);
+
+  function fetchFeed(url) {
+    return fetch(`https://api.rss2json.com/v1/api.json?rss_url=${encodeURIComponent(url)}`)
+      .then(res => res.json())
+      .then(data => data.status === 'ok' ? data.items : [])
+      .catch(() => []);
+  }
+
+  function processFeeds(feeds, containerId, loadingId) {
+    const container = document.getElementById(containerId);
+    const loading = document.getElementById(loadingId);
+
+    Promise.all(feeds.map(feed => fetchFeed(feed))).then(results => {
+      let allNews = [];
+      results.forEach(list => { allNews = allNews.concat(list); });
+
+      // 5 yıl içindeki haberler
+      const filtered = allNews.filter(item => {
+        const pubDate = new Date(item.pubDate);
+        return pubDate >= fiveYearsAgo;
+      });
+
+      filtered.sort((a,b) => new Date(b.pubDate) - new Date(a.pubDate));
+
+      const toShow = filtered.slice(0, 20);
+
+      loading.style.display = 'none';
+
+      if (toShow.length === 0) {
+        container.innerHTML = '<p class="text-center text-muted">Son 5 yıl içinde gösterilecek haber bulunamadı.</p>';
+        return;
+      }
+
+      toShow.forEach(h => {
+        let imgSrc = (h.enclosure && h.enclosure.link && h.enclosure.link.startsWith('http')) 
+                      ? h.enclosure.link 
+                      : 'https://via.placeholder.com/400x160?text=Resim+Yok';
+
+        const card = document.createElement('div');
+        card.className = 'haber-card';
+
+        card.innerHTML = `
+          <img src="${imgSrc}" alt="Haber Görseli" class="haber-img"
+               onerror="if(this.src !== 'https://via.placeholder.com/400x160?text=Resim+Yok') this.src='https://via.placeholder.com/400x160?text=Resim+Yok';" />
+          <div class="haber-body">
+            <a href="${h.link}" target="_blank" rel="noopener noreferrer" class="haber-title">${h.title}</a>
+            <div class="haber-date">${new Date(h.pubDate).toLocaleDateString('tr-TR', {year:'numeric', month:'long', day:'numeric'})}</div>
+            <p class="haber-desc">${h.description ? h.description.replace(/(<([^>]+)>)/gi, "").substring(0,130) + '...' : ''}</p>
+          </div>
+        `;
+
+        container.appendChild(card);
+      });
+    }).catch(() => {
+      loading.innerText = 'Haberler yüklenirken hata oluştu. Lütfen tekrar deneyin.';
+    });
+  }
+
+  window.addEventListener('DOMContentLoaded', () => {
+    processFeeds(yabanciFeeds, 'yabanci-list', 'loading-yabanci');
+    processFeeds(turkceFeeds, 'turkce-list', 'loading-turkce');
+  });
+</script>
+
+</body>
+</html>

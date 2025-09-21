@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Sağlık Danışmanlığı</title>
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+        body {
+            font-family: 'Segoe UI', sans-serif;
+            background: linear-gradient(135deg, #00c6ff, #0072ff);
+            color: #fff;
+            min-height: 100vh;
+        }
+        header {
+            background: rgba(0,0,0,0.5);
+            padding: 20px;
+            text-align: center;
+            position: sticky;
+            top: 0;
+            z-index: 999;
+        }
+        nav a {
+            margin: 0 15px;
+            color: #fff;
+            text-decoration: none;
+            font-weight: bold;
+            transition: color 0.3s;
+        }
+        nav a:hover {
+            color: yellow;
+        }
+        .hero {
+            text-align: center;
+            padding: 100px 20px;
+        }
+        .hero h1 {
+            font-size: 48px;
+        }
+        .hero p {
+            font-size: 20px;
+            margin-top: 20px;
+        }
+        .section {
+            padding: 50px 20px;
+            background: #fff;
+            color: #333;
+        }
+        .section h2 {
+            text-align: center;
+            margin-bottom: 30px;
+            color: #0072ff;
+        }
+        .features {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 20px;
+        }
+        .feature {
+            background: #f0f0f0;
+            padding: 20px;
+            border-radius: 15px;
+            width: 300px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+            transition: transform 0.3s, box-shadow 0.3s;
+            text-align: center;
+        }
+        .feature:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+        }
+        footer {
+            background: rgba(0,0,0,0.7);
+            padding: 20px;
+            text-align: center;
+            margin-top: 50px;
+        }
+        .form-section {
+            background: #fff;
+            color: #333;
+            padding: 40px;
+            max-width: 600px;
+            margin: 0 auto;
+            border-radius: 15px;
+            box-shadow: 0 0 20px rgba(0,0,0,0.2);
+        }
+        input, select, button {
+            width: 100%;
+            padding: 12px;
+            margin: 10px 0;
+            border-radius: 8px;
+            border: 1px solid #ccc;
+        }
+        button {
+            background: #0072ff;
+            color: white;
+            font-weight: bold;
+            cursor: pointer;
+            transition: background 0.3s;
+        }
+        button:hover {
+            background: #005bb5;
+        }
+        .result {
+            margin-top: 20px;
+            font-size: 1.2em;
+            font-weight: bold;
+        }
+        .faq {
+            max-width: 800px;
+            margin: 20px auto;
+        }
+        .faq h3 {
+            margin: 15px 0 5px;
+            color: #0072ff;
+        }
+        .testimonial {
+            background: #f0f0f0;
+            color: #333;
+            padding: 20px;
+            border-radius: 15px;
+            max-width: 600px;
+            margin: 20px auto;
+            text-align: center;
+            box-shadow: 0 0 15px rgba(0,0,0,0.1);
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>AI Sağlık Danışmanlığı</h1>
+        <nav>
+            <a href="#hakkinda">Hakkında</a>
+            <a href="#risk">Risk Hesaplama</a>
+            <a href="#hizmet">Hizmetler</a>
+            <a href="#sss">SSS</a>
+            <a href="#iletisim">İletişim</a>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <h1>Yapay Zeka Destekli Sağlık Analizi</h1>
+        <p>Ön tanınızı öğrenin, sağlığınızı riske atmayın!</p>
+    </section>
+
+    <section class="section" id="hakkinda">
+        <h2>Hakkımızda</h2>
+        <p style="text-align: center; max-width: 800px; margin: 0 auto;">
+            AI Sağlık Danışmanlığı, yapay zeka teknolojisi ile sağlık risklerinizi önceden analiz eder. Hemşirelik tecrübesi ve makine öğrenmesi birleşimiyle size güvenilir bilgiler sunuyoruz.
+        </p>
+    </section>
+
+    <section class="section" id="risk">
+        <h2>Hızlı Risk Hesaplama</h2>
+        <div class="form-section">
+            <input type="number" id="age" placeholder="Yaşınız">
+            <input type="number" id="bmi" placeholder="Vücut Kitle İndeksi (BMI)">
+            <input type="number" id="glucose" placeholder="Kan Şekeri (mg/dL)">
+            <select id="gender">
+                <option value="">Cinsiyet Seçin</option>
+                <option value="male">Erkek</option>
+                <option value="female">Kadın</option>
+            </select>
+            <button onclick="calculateRisk()">Riski Göster</button>
+            <div class="result" id="result"></div>
+        </div>
+    </section>
+
+    <section class="section" id="hizmet">
+        <h2>Hizmetlerimiz</h2>
+        <div class="features">
+            <div class="feature">
+                <h3>Diyabet Riski Analizi</h3>
+                <p>Yapay zeka ile diyabet riskinizi değerlendirin.</p>
+            </div>
+            <div class="feature">
+                <h3>Hipertansiyon Tespiti</h3>
+                <p>Kan basıncı değerlerinize göre risk durumu öğrenin.</p>
+            </div>
+            <div class="feature">
+                <h3>Kalp Sağlığı Kontrolü</h3>
+                <p>Kalp hastalıklarına karşı ön bilgilendirme alın.</p>
+            </div>
+            <div class="feature">
+                <h3>Online Danışmanlık</h3>
+                <p>Uzman hemşirelerden online sağlık tavsiyesi alın.</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="section">
+        <h2>Kullanıcı Yorumları</h2>
+        <div class="testimonial">
+            "Platform sayesinde diyabet riskimi fark ettim, doktora başvurdum. Teşekkürler!"
+            <br><br>
+            - Ayşe K.
+        </div>
+        <div class="testimonial">
+            "Yapay zeka analizi çok başarılı, herkese tavsiye ediyorum."
+            <br><br>
+            - Mehmet Y.
+        </div>
+    </section>
+
+    <section class="section" id="sss">
+        <h2>Sık Sorulan Sorular</h2>
+        <div class="faq">
+            <h3>Yapay zeka sonuçları kesin midir?</h3>
+            <p>Hayır. Platformumuz ön bilgilendirme amaçlıdır, kesin tanı koymaz.</p>
+            <h3>Danışmanlık hizmeti ücretli mi?</h3>
+            <p>Temel analiz ücretsizdir. Uzman danışmanlık ücretlidir.</p>
+            <h3>Verilerim güvende mi?</h3>
+            <p>Evet, kişisel verileriniz gizlilik politikamız çerçevesinde korunur.</p>
+        </div>
+    </section>
+
+    <section class="section" id="iletisim">
+        <h2>İletişim</h2>
+        <p style="text-align: center;">Sorularınız için bize ulaşın: destek@aisaglik.com</p>
+    </section>
+
+    <footer>
+        &copy; 2025 AI Sağlık Danışmanlığı - Tüm Hakları Saklıdır.
+    </footer>
+
+    <script>
+        function calculateRisk() {
+            const age = document.getElementById('age').value;
+            const bmi = document.getElementById('bmi').value;
+            const glucose = document.getElementById('glucose').value;
+            const gender = document.getElementById('gender').value;
+            let risk = 0;
+
+            if (age > 45) risk += 25;
+            if (bmi > 25) risk += 25;
+            if (glucose > 126) risk += 30;
+            if (gender === "male") risk += 10;
+
+            let message = "";
+            const resultBox = document.getElementById('result');
+
+            if (risk < 30) {
+                message = "Düşük Risk";
+                resultBox.style.color = "green";
+            } else if (risk < 70) {
+                message = "Orta Risk";
+                resultBox.style.color = "orange";
+            } else {
+                message = "Yüksek Risk! Lütfen bir sağlık uzmanına başvurun.";
+                resultBox.style.color = "red";
+            }
+
+            resultBox.innerText = message;
+        }
+    </script>
+</body>
+</html>

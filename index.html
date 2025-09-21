@@ -1,0 +1,2307 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+
+    <title>HemşireKod - Hemşirelik </title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="icon" type="imagpng" href="iconanasayfa.jpg">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<nav class="navbar navbar-expand-lg navbar-dark sticky-top" style="background: linear-gradient(135deg, #1b1464, #2a2e8f); box-shadow: 0 4px 15px rgba(0,0,0,0.7);">
+  <div class="container">
+   <a class="navbar-brand d-flex align-items-center fw-bold" href="index.html" id="animated-logo">
+  <i class="fas fa-user-nurse me-2" style="font-size:1.8rem; 
+    color: white;
+    text-shadow:
+      2px 2px 3px rgba(0,0,0,0.6);
+    filter: none;
+    transform: translateZ(0);
+  "></i>
+  <span class="logo-text" style="
+    font-weight: 900;
+    font-size: 1.6rem;
+    color: white;
+    text-shadow:
+      2px 2px 3px rgba(0,0,0,0.6);
+    transform: translateZ(0);
+    ">
+    HEMŞİREKOD
+  </span>
+</a>
+
+
+    <button class="navbar-toggler border-0" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" 
+            aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation" 
+            style="filter: drop-shadow(0 0 3px rgba(255,255,255,0.9));">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarNav">
+      <ul class="navbar-nav ms-auto fw-semibold">
+        <li class="nav-item">
+          <a class="nav-link active" aria-current="page" href="index.html" style="color:#9bb2ff; transition: color 0.3s;">
+            ANASAYFA
+          </a>
+        </li>
+                <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle text-white"  id="nursingDropdown" role="button" 
+             data-bs-toggle="dropdown" aria-expanded="false"
+             style="transition: color 0.3s;">
+            HEMŞİRELİK
+          </a>
+          <ul class="dropdown-menu dropdown-menu-dark shadow-lg" aria-labelledby="nursingDropdown" 
+              style="background: linear-gradient(135deg, #342e88 0%, #20c997 100%); border-radius: 0.5rem;">
+            <li><a class="dropdown-item text-white" href="esaslar.html">Hemşirelik Esasları</a></li>
+            <li><a class="dropdown-item text-white" href="dahiliye.html">Dahiliye</a></li>
+            <li><a class="dropdown-item text-white" href="cerrahi.html">Cerrahi</a></li>
+            <li><a class="dropdown-item text-white" href="dogum.html">Doğum ve Kadın Sağlığı</a></li>
+            <li><a class="dropdown-item text-white" href="pediatri.html">Pediatri</a></li>
+            <li><a class="dropdown-item text-white" href="halk.html">Halk Sağlığı</a></li>
+            <li><a class="dropdown-item text-white" href="psikiyatri.html">Psikiyatri</a></li>
+            <li><a class="dropdown-item text-white" href="vakalar.html">Hemşirelik Vakaları</a></li>
+          </ul>
+        </li>
+
+        <!-- PYTHON Dropdown -->
+        <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle text-white"  id="pythonDropdown" role="button" 
+             data-bs-toggle="dropdown" aria-expanded="false" style="transition: color 0.3s;">
+            PYTHON
+          </a>
+          <ul class="dropdown-menu dropdown-menu-dark shadow-lg" aria-labelledby="pythonDropdown" 
+              style="background: linear-gradient(135deg, #306998 0%, #4B8BBE 100%); border-radius: 0.5rem;">
+            <li><a class="dropdown-item text-white" href="pythondersleri.html">Python Dersleri</a></li>
+            <li><a class="dropdown-item text-white" href="verianalizi.html">Veri Analizi</a></li>
+            <li><a class="dropdown-item text-white" href="python-vaka-analizi.html">Hemşirelik Vakalarını Pythonla Analiz Etme</a></li>
+          </ul>
+        </li>
+
+        <!-- SAĞLIKTA YAPAY ZEKA Dropdown -->
+        <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle text-white" id="healthAIDropdown" role="button" 
+             data-bs-toggle="dropdown" aria-expanded="false" style="transition: color 0.3s;">
+            SAĞLIKTA YAPAY ZEKA
+          </a>
+          <ul class="dropdown-menu dropdown-menu-dark shadow-lg" aria-labelledby="healthAIDropdown" 
+              style="background: linear-gradient(135deg, #6f42c1 0%, #b76eff 100%); border-radius: 0.5rem;">
+            <li><a class="dropdown-item text-white" href="sağlıktayzalanları.html">Sağlıkta Yapay Zeka Alanları</a></li>
+            <li><a class="dropdown-item text-white" href="uygulamalar.html">Uygulamalar</a></li>
+          </ul>
+        </li><br>
+
+        <!-- GİRİŞ Butonu -->
+        <li class="nav-item d-flex align-items-center ms-lg-3">
+          <a href="giriş.html" class="btn btn-light btn-sm shadow-sm fw-semibold" 
+             style="border-radius: 0.375rem; transition: background-color 0.3s;">
+            Giriş
+          </a>
+        </li><br>
+       <li class="nav-item d-flex align-items-center ms-lg-3">
+           <a href="https://instagram.com/syhnismail4774" target="_blank" class="text-light me-2"><i class="fab fa-instagram"></i></a>
+            <a href="https://x.com/smailSeyha28801?t=3aO3gjca2xuIje9OGS98Jw&s=09" target="_blank" class="text-light me-2"><i class="fab fa-twitter"></i></a>
+            <a href="https://youtube.com/" target="_blank" class="text-light me-2"><i class="fab fa-youtube"></i></a>
+            <a href="https://linkedin.com/" target="_blank" class="text-light"><i class="fab fa-linkedin"></i></a>
+        </li>
+                    
+            </ul>
+        </div>
+    </div>
+</nav>
+      
+<section class="hero-section py-5">
+  <div class="container text-center"> <!-- Sadece text-center ekledik -->
+    <h1 class="hero-title mb-4"><strong>H</strong>emşire<strong>K</strong>od: Hemşirelik, Python ve Sağlıkta Yapay Zeka ile Geleceğin Anahtarı.</h1>
+    <p class="hero-subtitle mb-5">Bilimsel hemşirelik yaklaşımlarını modern teknolojiyle harmanlayarak kariyerinizde bir adım öne geçin, sağlıkta dijital dönüşümün öncüsü olun.</p>
+
+    <div class="hero-buttons d-flex flex-wrap justify-content-center gap-3">
+      <a href="#featured-courses" class="btn btn-primary btn-lg hero-btn">Eğitimlere Göz Atın</a>
+      <a href="güncelhaberler.html" class="btn btn-primary btn-lg hero-btn">Güncel Haberler</a>
+      <a href="#assistant-apps-section" class="btn btn-primary btn-lg hero-btn">Hemşire Asistanı</a>
+      <a href="#featured-articles" class="btn btn-primary btn-lg hero-btn">Öne Çıkanlar</a>
+    </div>
+  </div>
+</section>
+
+    
+<section class="py-5" style="background: linear-gradient(135deg, #f0f4ff 0%, #d9e4ff 100%);">
+  <div class="container">
+    <div class="row align-items-center flex-column-reverse flex-lg-row gy-4">
+
+      <div class="col-lg-6 mb-4 mb-lg-0 text-center text-lg-start">
+        <img src="g1.jpg" alt="HemşireKod Hakkında" class="img-fluid rounded-4 shadow-lg" 
+             style="max-height: 400px; object-fit: cover; transition: transform 0.4s ease; filter: drop-shadow(0 4px 12px rgba(52,46,136,0.25));"
+             onmouseover="this.style.transform='scale(1.05)'" 
+             onmouseout="this.style.transform='scale(1)'">
+      </div>
+
+      <div class="col-lg-6">
+       <h2 class="section-title fw-bold mb-4" style="color: #1b2a4e; font-weight: 700; font-size: 2.5rem; cursor: default;">
+
+  <span id="hemk-header" style="
+    position: relative;
+    display: inline-block;
+    color: #342e88;
+    font-weight: 900;
+    transition: color 0.3s ease;
+  ">
+    HemşireKod
+  </span> Nedir?
+</h2>
+        <p id="colorful-text" style="
+            font-size: 1.15rem; 
+            line-height: 1.6; 
+            letter-spacing: 0.02em; 
+            font-weight: 500;
+            user-select: none;
+            max-width: 600px;
+            cursor: default;
+            color: black;
+          ">
+          </p>
+
+      </div>
+
+    </div>
+  </div>
+
+  <style>
+    /* Başlıktaki ışık efekti için */
+    #hemk-header {
+      overflow: visible;
+    }
+    #hemk-header .light-effect {
+      content: '';
+      position: absolute;
+      top: 0; left: -50%;
+      width: 200%;
+      height: 100%;
+      background: linear-gradient(120deg, rgba(255,255,255,0) 0%, rgba(255,255,255,0.5) 50%, rgba(255,255,255,0) 100%);
+      transform: skewX(-20deg);
+      animation: lightMove 3s linear infinite;
+      pointer-events: none;
+      filter: blur(8px);
+      border-radius: 6px;
+    }
+
+    @keyframes lightMove {
+      0% { left: -100%; }
+      100% { left: 100%; }
+    }
+
+    #hemk-header:hover {
+      transform: scale(1.1);
+      filter: drop-shadow(0 0 6px rgba(52,46,136,0.7));
+      z-index: 10;
+    }
+
+    /* Kelime grupları */
+    .color-block {
+      display: inline-block;
+      padding: 0 6px;
+      margin: 0 2px 6px 2px;
+      font-weight: 600;
+      border-radius: 4px;
+      cursor: pointer;
+      color: black;
+      transition: all 0.3s ease;
+      user-select: none;
+    }
+
+    .color-block:hover {
+      color: var(--hover-color);
+      transform: scale(1.1);
+      font-weight: 700;
+    }
+
+    /* Renkler */
+    .color1 { --hover-color: #1b2a4e; } /* lacivert */
+    .color2 { --hover-color: #6a54c1; } /* mor */
+    .color3 { --hover-color: #3478b6; } /* mavi */
+    .color4 { --hover-color: #2ca02c; } /* yeşil */
+  </style>
+
+  <script>
+    const text = `Hemşirelik mesleğini teknolojiyle buluşturan yenilikçi bir platformdur. Hemşirelik esaslarından ileri klinik uygulamalara kadar kapsamlı ders içerikleri sunarken, aynı zamanda Python programlama ile veri analizi ve sağlıkta yapay zeka uygulamalarına özel eğitimlerle hemşireleri geleceğin dijital sağlık ortamına hazırlıyor. Modern hemşirelik pratiğinin gerektirdiği tüm bu becerilere tek bir platformdan ulaşabilir, mesleki gelişiminizi HemşireKod ile güçlendirebilirsiniz.`;
+
+    const colors = ['color1', 'color2', 'color3', 'color4'];
+
+    function groupWords(text, groupSize = 6) {
+      const words = text.split(' ');
+      const groups = [];
+      for (let i = 0; i < words.length; i += groupSize) {
+        groups.push(words.slice(i, i + groupSize).join(' '));
+      }
+      return groups;
+    }
+
+    const container = document.getElementById('colorful-text');
+    const groups = groupWords(text, 6);
+
+    groups.forEach((group, index) => {
+      const span = document.createElement('span');
+      span.className = 'color-block ' + colors[index % colors.length];
+      span.textContent = group;
+      container.appendChild(span);
+      container.appendChild(document.createTextNode(' '));
+    });
+  </script>
+</section>
+
+
+
+
+<section class="py-5" id="featured-courses" style="
+  background: linear-gradient(to top, #cce4ff, #d6e5ff, #e6f0ff, #f9f9ff);
+  border-radius: 1.5rem;
+">
+  <div class="container">
+    <h2 class="section-title text-center mb-5 fw-bold" style="
+      font-size: 2.5rem;
+      background: linear-gradient(90deg, #007BFF, #00C9A7);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+      color: transparent;
+    ">
+      Eğitim Kategorileri
+    </h2>
+
+    <div class="row g-4 justify-content-center">
+
+      <!-- HEMŞİRELİK KARTI -->
+      <div class="col-md-6 col-lg-4">
+        <div class="card h-100 shadow-lg border-0" style="
+            border-radius: 1.5rem; 
+            transition: transform 0.3s, box-shadow 0.3s;
+            background: linear-gradient(135deg, #dcefff, #c4dbff, #d7ccff, #f0f5ff);
+          ">
+          <div class="card-header text-white fw-bold text-center" style="background: linear-gradient(135deg, #007BFF, #00C9A7); border-top-left-radius: 1.5rem; border-top-right-radius: 1.5rem;">
+            <i class="fas fa-user-nurse me-2"></i>HEMŞİRELİK
+          </div>
+          <div class="card-body">
+            <ul class="list-group list-group-flush">
+             <li class="list-group-item">
+    <a href="#" class="text-decoration-none text-dark" data-bs-toggle="modal" data-bs-target="#modal-hemsirelik-esaslari-konular">
+        <i class="fas fa-book-medical me-2 text-primary"></i>Hemşirelik Esasları Dersi
+    </a>
+</li>
+             <li class="list-group-item">
+    <a href="dahiliye.html" class="text-decoration-none text-dark">
+        <i class="fas fa-heartbeat me-2 text-danger"></i>Dahiliye Hemşireliği
+    </a>
+</li>
+              <li class="list-group-item"><a href="cerrahi.html" class="text-decoration-none text-dark"><i class="fas fa-user-doctor me-2 text-success"></i>Cerrahi Hemşireliği</a></li>
+              <li class="list-group-item"><a href="dogum.html" class="text-decoration-none text-dark"><i class="fas fa-baby me-2" style="color:#ff69b4;"></i>Doğum ve Kadın Sağlığı</a></li>
+              <li class="list-group-item"><a href="pediatri.html" class="text-decoration-none text-dark"><i class="fas fa-child me-2 text-warning"></i>Pediatri Hemşireliği</a></li>
+              <li class="list-group-item"><a href="halk.html" class="text-decoration-none text-dark"><i class="fas fa-users me-2 text-info"></i>Halk Sağlığı Hemşireliği</a></li>
+              <li class="list-group-item"><a href="psikiyatri.html" class="text-decoration-none text-dark"><i class="fas fa-brain me-2" style="color: rebeccapurple;"></i>Psikiyatri Hemşireliği</a></li>
+              <li class="list-group-item"><a href="vakalar.html" class="text-decoration-none text-dark"><i class="fas fa-notes-medical me-2" style="color:#6f42c1;"></i>Hemşirelik Vakaları</a></li>
+            </ul>
+            <a href="giriş.html" class="btn btn-gradient mt-4 w-100 fw-bold">Detaylı ders içeriklerine (PDF) ve videolara ulaşabilirsiniz<br><small>(Ücretli)</small></a>
+          </div>
+        </div>
+      </div>
+
+      <!-- PYTHON İLE VERİ ANALİZİ -->
+      <div class="col-md-6 col-lg-4">
+        <div class="card h-100 shadow-lg border-0" style="
+            border-radius: 1.5rem; 
+            transition: transform 0.3s, box-shadow 0.3s;
+            background: linear-gradient(135deg, #dcefff, #c4dbff, #d7ccff, #f0f5ff);
+          ">
+          <div class="card-header text-white fw-bold text-center" style="background: linear-gradient(135deg, #306998, #4B8BBE); border-top-left-radius: 1.5rem; border-top-right-radius: 1.5rem;">
+            <i class="fab fa-python me-2"></i>PYTHON İLE VERİ ANALİZİ
+          </div>
+          <div class="card-body">
+            <ul class="list-group list-group-flush mt-3">
+              <li class="list-group-item"><a href="pythondersleri.html" class="text-decoration-none text-dark"><i class="fas fa-laptop-code me-2 text-success"></i>Python Temel Dersleri</a></li>
+              <li class="list-group-item"><a href="verianalizi.html" class="text-decoration-none text-dark"><i class="fas fa-chart-bar me-2 text-primary"></i>Veri Analizi Dersleri</a></li>
+              <li class="list-group-item"><a href="python-vaka-analizi.html" class="text-decoration-none text-dark"><i class="fas fa-brain me-2" style="font-size:1.4rem; background: linear-gradient(45deg, #306998, #20c997, #4B8BBE); -webkit-background-clip: text; -webkit-text-fill-color: transparent; filter: drop-shadow(0 0 3px rgba(32,201,151,0.8)); transition: transform 0.3s ease;"></i>Hemşirelik Vakalarını Pythonla Analiz Etme</a></li>
+            </ul>
+            <a href="giriş.html" class="btn btn-gradient mt-4 w-100 fw-bold">Detaylı ders içeriklerine (PDF) ve videolara ulaşabilirsiniz<br><small>(Ücretli)</small></a>
+          </div>
+        </div>
+      </div>
+
+      <!-- SAĞLIKTA YAPAY ZEKA -->
+      <div class="col-md-6 col-lg-4">
+        <div class="card h-100 shadow-lg border-0" style="
+            border-radius: 1.5rem; 
+            transition: transform 0.3s, box-shadow 0.3s;
+            background: linear-gradient(135deg, #dcefff, #c4dbff, #d7ccff, #f0f5ff);
+          ">
+          <div class="card-header text-white fw-bold text-center" style="background: linear-gradient(135deg, #6f42c1, #b76eff); border-top-left-radius: 1.5rem; border-top-right-radius: 1.5rem;">
+            <i class="fas fa-robot me-2"></i>SAĞLIKTA YAPAY ZEKA
+          </div>
+          <div class="card-body">
+            <ul class="list-group list-group-flush mt-3">
+              <li class="list-group-item"><a href="sağlıktayzalanları.html" class="text-decoration-none text-dark"><i class="fas fa-robot me-2 text-warning"></i>Sağlıkta Yapay Zeka Alanları</a></li>
+              <li class="list-group-item"><a href="uygulamalar.html" class="text-decoration-none text-dark"><i class="fas fa-microscope me-2 text-danger"></i>Uygulamaları</a></li>
+            </ul>
+            <a href="giriş.html" class="btn btn-gradient mt-4 w-100 fw-bold">Detaylı ders içeriklerine (PDF) ve videolara ulaşabilirsiniz<br><small>(Ücretli)</small></a>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<div class="modal fade" id="modal-hemsirelik-esaslari-konular" tabindex="-1" aria-labelledby="label-hemsirelik-esaslari-konular" aria-hidden="true">
+    <div class="modal-dialog modal-lg modal-dialog-scrollable">
+        <div class="modal-content">
+            <div class="modal-header bg-primary text-white">
+                <h5 class="modal-title" id="label-hemsirelik-esaslari-konular">Hemşirelik Esasları Konuları</h5>
+                <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Kapat"></button>
+            </div>
+            <div class="modal-body">
+                <ul class="list-group">
+    <li class="list-group-item">
+        <a href="#" class="text-decoration-none text-dark" data-bs-toggle="modal" data-bs-target="#modal-hastane-ortami" data-bs-dismiss="modal">
+            <i class="fas fa-hospital me-2 text-primary"></i> Sağlıklı Hastane Ortamı
+        </a>
+    </li>
+    <li class="list-group-item">
+        <a href="#" class="text-decoration-none text-dark" data-bs-toggle="modal" data-bs-target="#modal-hasta-kabul-taburculuk" data-bs-dismiss="modal">
+            <i class="fas fa-sign-in-alt me-2 text-success"></i> Hasta Kabul ve Taburculuk
+        </a>
+    </li>
+    <li class="list-group-item">
+        <a href="#" class="text-decoration-none text-dark" data-bs-toggle="modal" data-bs-target="#modal-yasam-bulgulari" data-bs-dismiss="modal">
+            <i class="fas fa-heartbeat me-2 text-danger"></i> Yaşam Bulguları
+        </a>
+    </li>
+    <li class="list-group-item">
+        <a href="#" class="text-decoration-none text-dark" data-bs-toggle="modal" data-bs-target="#modal-ozbakim-uygulamalari" data-bs-dismiss="modal">
+            <i class="fas fa-bath me-2 text-info"></i> Özbakım Uygulamaları
+        </a>
+    </li>
+    <li class="list-group-item">
+        <a href="#" class="text-decoration-none text-dark" data-bs-toggle="modal" data-bs-target="#modal-enfeksiyon-kontrolu" data-bs-dismiss="modal">
+            <i class="fas fa-virus-slash me-2 text-warning"></i> Enfeksiyon Kontrolü
+        </a>
+    </li>
+    <li class="list-group-item">
+        <a href="#" class="text-decoration-none text-dark" data-bs-toggle="modal" data-bs-target="#modal-ilac-uygulama-yontemleri" data-bs-dismiss="modal">
+            <i class="fas fa-pills me-2 text-primary"></i> İlaç Uygulama Yöntemleri
+        </a>
+    </li>
+    <li class="list-group-item">
+        <a href="#" class="text-decoration-none text-dark" data-bs-toggle="modal" data-bs-target="#modal-parenteral-ilac-uygulamalari" data-bs-dismiss="modal">
+            <i class="fas fa-syringe me-2 text-danger"></i> Parenteral İlaç Uygulamaları
+        </a>
+    </li>
+    <li class="list-group-item">
+        <a href="#" class="text-decoration-none text-dark" data-bs-toggle="modal" data-bs-target="#modal-solunum-sistemi-uygulamalari" data-bs-dismiss="modal">
+            <i class="fas fa-lungs me-2 text-info"></i> Solunum Sistemi Uygulamaları
+        </a>
+    </li>
+    <li class="list-group-item">
+        <a href="#" class="text-decoration-none text-dark" data-bs-toggle="modal" data-bs-target="#modal-sindirim-sistemi-uygulamalari" data-bs-dismiss="modal">
+            <i class="fas fa-stomach me-2 text-success"></i> Sindirim Sistemi Uygulamaları
+        </a>
+    </li>
+    <li class="list-group-item">
+        <a href="#" class="text-decoration-none text-dark" data-bs-toggle="modal" data-bs-target="#modal-uriner-sistem-uygulamalari" data-bs-dismiss="modal">
+            <i class="fas fa-toilet me-2 text-secondary"></i> Üriner Sistem Uygulamaları
+        </a>
+    </li>
+    <li class="list-group-item">
+        <a href="#" class="text-decoration-none text-dark" data-bs-toggle="modal" data-bs-target="#modal-bosaltim-sistemi-uygulamalari" data-bs-dismiss="modal">
+            <i class="fas fa-recycle me-2 text-warning"></i> Boşaltım Sistemi Uygulamaları
+        </a>
+    </li>
+</ul>
+
+            </div>
+            <div class="modal-footer">
+                <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Kapat</button>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="modal fade" id="modal-hastane-ortami" tabindex="-1" aria-labelledby="label-hastane-ortami" aria-hidden="true">
+    <div class="modal-dialog modal-lg modal-dialog-scrollable">
+        <div class="modal-content">
+            <div class="modal-header bg-danger text-white">
+                <h5 class="modal-title" id="label-hastane-ortami">Sağlıklı Hastane Ortamı ve Hasta Güvenliği</h5>
+                <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Kapat"></button>
+            </div>
+            <div class="modal-body">
+                <p>Sağlıklı bir hastane ortamı oluşturmak ve hasta güvenliğini sağlamak, hemşirelik bakımının temelini oluşturur. Bu bölüm, hasta güvenliğini tehdit eden risklerden korunma yollarını ve güvenli bir çevre için dikkat edilmesi gereken kritik noktaları detaylıca açıklamaktadır.</p>
+                <h6>Temel İlkeler ve Detayları:</h6>
+                <ol>
+                    <li>
+                        <h6>Güvenli Çevre Oluşturma:</h6>
+                        <p>Hastanın fiziksel ve psikolojik olarak güvende hissettiği bir ortam sağlamak, iyileşme sürecini doğrudan etkiler. Bu, enfeksiyon riskini azaltmaktan, düşmeleri önlemeye kadar geniş bir yelpazeyi kapsar. Bu ilkenin ana başlıkları şunlardır:</p>
+                        <ul>
+                            <li><b>Hasta Odası Düzeni:</b> Hastanın kolayca erişebileceği, düzenli ve temiz bir oda sağlamak.</li>
+                            <li><b>Aydınlatma:</b> Yeterli ve uygun aydınlatma, hasta konforunu artırır ve düşme riskini azaltır.</li>
+                            <li><b>Gürültü Kontrolü:</b> Hastanelerdeki aşırı gürültü, hasta iyileşmesini olumsuz etkileyebilir. Gürültüyü minimize etmek, dinlenme ve uyku kalitesini artırır.</li>
+                            <li><b>Acil Çıkış Planları:</b> Acil durumlarda (yangın, deprem vb.) hastaların ve personelin güvenli tahliyesini sağlayacak açık ve erişilebilir planlar olmalıdır.</li>
+                            <li><b>Havalandırma ve Nem Kontrolü:</b> Temiz hava ve uygun nem seviyeleri, enfeksiyonların yayılmasını önler ve solunum yolu rahatsızlıklarını azaltır.</li>
+                            <li><b>Zemin Düzeni ve Mobilya Seçimi:</b> Kaymaz zeminler ve hastaya uygun, sabit mobilyalar düşmeleri önlemeye yardımcı olur.</li>
+                            <li><b>Hasta Tanımlama:</b> Her hastanın doğru şekilde tanımlanması (kimlik bilekliği gibi) ilaç hataları ve yanlış uygulamaları önler.</li>
+                        </ul>
+                    </li>
+                    <li>
+                        <h6>Hasta Düşmelerini Önleme:</h6>
+                        <p>Hastane ortamında düşmeler, yaralanmalara ve tedavi süreçlerinin uzamasına yol açan önemli bir güvenlik riskidir. Düşmeleri önlemek için aşağıdaki stratejiler uygulanır:</p>
+                        <ul>
+                            <li><b>Risk Değerlendirmesi:</b> Her hastanın düşme riski, kabulde ve düzenli aralıklarla değerlendirilmelidir (örneğin, Morse Düşme Ölçeği).</li>
+                            <li><b>Yatak Korkulukları:</b> Yüksek riskli hastaların yatak korkulukları daima yukarıda tutulmalı, ancak hastanın bağımsız hareketine engel olmayacak şekilde ayarlanmalıdır.</li>
+                            <li><b>Kaymaz Tabanlıklar ve Terlikler:</b> Hastaların kaymayı önleyici terlikler veya çoraplar giymeleri teşvik edilmelidir.</li>
+                            <li><b>Çevresel Düzenlemeler:</b> Zeminler kuru tutulmalı, engeller kaldırılmalı ve hasta eşyaları kolay erişilebilir olmalıdır.</li>
+                            <li><b>Hasta ve Aile Eğitimi:</b> Hastalar ve aileleri, düşme riskleri ve alınacak önlemler hakkında bilgilendirilmelidir.</li>
+                            <li><b>Sürekli İzlem ve Raporlama:</b> Düşme riski yüksek hastalar daha sık kontrol edilmeli ve her düşme olayı detaylıca raporlanarak analiz edilmelidir.</li>
+                        </ul>
+                    </li>
+                    <li>
+                        <h6>Enfeksiyon Kontrolü:</h6>
+                        <p>Hastane enfeksiyonları (HE), hasta morbidite ve mortalitesini artıran, hastanede kalış süresini uzatan önemli bir sorundur. Enfeksiyon kontrolü, hem hasta hem de sağlık personeli için güvenli bir ortam sağlar:</p>
+                        <ul>
+                            <li><b>El Hijyeni:</b> Sağlık hizmeti sunumunda en temel ve etkili enfeksiyon kontrol önlemidir. El yıkama veya el dezenfektanı kullanımı tüm uygulamalardan önce ve sonra yapılmalıdır.</li>
+                            <li><b>Kişisel Koruyucu Ekipman (KKE) Kullanımı:</b> Eldiven, maske, önlük ve gözlük gibi KKE, hastayla temasa veya vücut sıvılarına maruz kalma riskine göre uygun şekilde kullanılmalıdır.</li>
+                            <li><b>Sterilizasyon ve Dezenfeksiyon Prosedürleri:</b> Tıbbi aletler ve yüzeyler, enfeksiyonun yayılmasını önlemek için uygun şekilde sterilize edilmeli veya dezenfekte edilmelidir.</li>
+                            <li><b>Atık Yönetimi:</b> Tıbbi atıklar, enfeksiyon riskini en aza indirecek şekilde doğru ayrıştırılmalı ve bertaraf edilmelidir.</li>
+                            <li><b>Hasta İzolasyonu:</b> Bulaşıcı hastalığı olan hastalar, enfeksiyonun yayılmasını önlemek için uygun izolasyon önlemleriyle (hava, damlacık, temas izolasyonu) yerleştirilmelidir.</li>
+                            <li><b>Sağlık Personeli Eğitimi ve Sağlık Taramaları:</b> Personelin enfeksiyon kontrol uygulamaları konusunda düzenli olarak eğitilmesi ve aşılarının güncel tutulması önemlidir.</li>
+                        </ul>
+                    </li>
+                    <li>
+                        <h6>İlaç Güvenliği:</h6>
+                        <p>İlaç hataları, hastane ortamında en sık görülen tıbbi hatalardandır ve ciddi sonuçlara yol açabilir. İlaç güvenliğini sağlamak için titizlikle hareket etmek gerekir:</p>
+                        <ul>
+                            <li><b>5 Doğru Kuralı:</b> İlaç uygulamasında temel bir ilkedir: Doğru Hasta, Doğru İlaç, Doğru Doz, Doğru Yol ve Doğru Zaman.</li>
+                            <li><b>İlaç Hata Raporlama Sistemleri:</b> Hataların analiz edilmesi ve tekrarlanmaması için şeffaf raporlama sistemleri olmalıdır.</li>
+                            <li><b>İstemlerin Doğruluğu ve Anlaşılırlığı:</b> İlaç istemleri açık, okunaklı ve doğru olmalı, şüphe durumunda sorgulanmalıdır.</li>
+                            <li><b>Alerji ve Yan Etki Bilgisi:</b> Hastaların alerjileri ve ilaçların potansiyel yan etkileri hakkında bilgi sahibi olunmalıdır.</li>
+                            <li><b>İlaç Saklama Koşulları:</b> İlaçlar, etkinliklerini korumak ve kontaminasyonu önlemek için uygun koşullarda saklanmalıdır.</li>
+                        </ul>
+                    </li>
+                    <li>
+                        <h6>İletişim ve İşbirliği:</h6>
+                        <p>Etkili iletişim, hem hasta güvenliğini sağlamada hem de hemşirelik bakımının kalitesini artırmada kilit rol oynar:</p>
+                        <ul>
+                            <li><b>Etkili İletişim:</b> Hasta, ailesi ve sağlık ekibi üyeleri arasında açık ve anlaşılır iletişim hayati önem taşır.</li>
+                            <li><b>Terapötik İletişim:</b> Hastanın kaygılarını azaltmak, güven vermek ve tedaviye katılımını sağlamak için empatik bir yaklaşım sergilenmelidir.</li>
+                            <li><b>Ekip İçinde İşbirliği:</b> Doktorlar, diğer hemşireler, eczacılar ve diğer sağlık profesyonelleri arasında sorunsuz işbirliği, hasta bakımı hatalarını azaltır.</li>
+                            <li><b>Hasta Eğitimi ve Bilgilendirme:</b> Hastalar, hastalıkları, tedavileri ve kendi bakımları hakkında eksiksiz bilgiye sahip olmalıdır.</li>
+                        </ul>
+                    </li>
+                </ol>
+                <h6>Hemşirelik Yaklaşımları:</h6>
+                <p>Hasta güvenliği ve sağlıklı bir ortam sağlamada hemşirenin rolü kritik öneme sahiptir. Bu roller, sadece belirlenmiş protokolleri uygulamaktan öte, proaktif bir yaklaşım, sürekli gözlem ve eleştirel düşünme becerisi gerektirir:</p>
+                <ul>
+                    <li><b>Sürekli Değerlendirme ve İzlem:</b> Hastanın genel durumunu, risk faktörlerini ve çevresel koşulları düzenli olarak değerlendirme.</li>
+                    <li><b>Protokol ve Yönergelere Uyum:</b> Kurum politikalarına, ulusal ve uluslararası güvenlik standartlarına titizlikle uyma.</li>
+                    <li><b>Hasta ve Aile Eğitimi:</b> Güvenlik önlemleri, ilaç kullanımı, enfeksiyon kontrolü gibi konularda hastaları ve ailelerini bilinçlendirme.</li>
+                    <li><b>Olay Raporlama ve Analiz:</b> Her türlü güvenlik ihlalini veya hatayı raporlama ve bu olaylardan ders çıkararak iyileştirme süreçlerine katkıda bulunma.</li>
+                    <li><b>Ekip Çalışması ve İletişim:</b> Multidisipliner ekip üyeleriyle etkili iletişim kurma ve işbirliği yapma.</li>
+                    <li><b>Teknoloji ve Ekipman Kullanımı:</b> Tıbbi cihaz ve ekipmanları güvenli ve doğru bir şekilde kullanma konusunda yetkin olma.</li>
+                </ul>
+                <p>Hemşireler, hasta güvenliğinin ve sağlıklı bir hastane ortamının sağlanmasında temel taşlardan biridir. Bu sorumlulukları yerine getirirken, hasta odaklı bir yaklaşımla sürekli öğrenmeye ve gelişmeye açık olmalıdırlar.</p>
+            </div>
+            <div class="modal-footer">
+                <button type="button" class="btn btn-secondary" data-bs-dismiss="modal" data-bs-toggle="modal" data-bs-target="#modal-hemsirelik-esaslari-konular">Geri</button>
+                <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Kapat</button>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="modal fade" id="modal-hasta-kabul-taburculuk" tabindex="-1" aria-labelledby="label-hasta-kabul-taburculuk" aria-hidden="true">
+    <div class="modal-dialog modal-lg modal-dialog-scrollable">
+        <div class="modal-content">
+            <div class="modal-header bg-danger text-white">
+                <h5 class="modal-title" id="label-hasta-kabul-taburculuk">Hasta Kabul ve Taburculuk</h5>
+                <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Kapat"></button>
+            </div>
+            <div class="modal-body">
+                <p>Hasta kabul ve taburculuk süreçleri, hastanın hastaneye uyumunu ve taburculuk sonrası bakım kalitesini doğrudan etkileyen kritik hemşirelik uygulamalarıdır. Bu süreçlerin etkin yönetimi, hasta güvenliğini artırır, tedavi verimliliğini yükseltir ve hastanın genel deneyimini olumlu yönde etkiler.</p>
+
+                <h4>Hasta Kabul Süreci</h4>
+                <p>Hasta kabul, hastanın hastaneye yatırılmasıyla başlayan ve hastanın klinik durumu ile uyumunu içeren kompleks bir süreçtir. Hemşire, bu sürecin anahtar figürlerinden biridir.</p>
+                <h6>Amaç:</h6>
+                <ul>
+                    <li>Hastanın hastaneye güvenli, rahat ve psikolojik olarak uyumlu bir şekilde adaptasyonunu sağlamak.</li>
+                    <li>Kapsamlı sağlık durumu hakkında ilk bilgileri toplamak ve bakım planının temelini oluşturmak.</li>
+                    <li>Hasta ve ailesine hastane ortamı, işleyişi, hakları, sorumlulukları ve kuralları hakkında aydınlatıcı bilgi vermek.</li>
+                    <li>Hastanede kalış süresi boyunca potansiyel riskleri belirlemek ve erken müdahale için zemin hazırlamak.</li>
+                </ul>
+                <h6>Uygulama Basamakları:</h6>
+                <ol>
+                    <li><b>Hazırlık:</b>
+                        <ul>
+                            <li>Hastanın geleceği haber alındığında, oda temizlenmiş, dezenfekte edilmiş ve havalandırılmış olmalıdır.</li>
+                            <li>Yatak ve komodin gibi temel eşyalar hastanın ihtiyacına göre ayarlanmalı, kişisel bakım malzemeleri hazır bulundurulmalıdır.</li>
+                            <li>Gerekli formlar, tıbbi kayıtlar ve giriş için gereken evraklar hazır edilmelidir.</li>
+                        </ul>
+                    </li>
+                    <li><b>Karşılama ve Tanışma:</b>
+                        <ul>
+                            <li>Hasta ve ailesi sıcak bir şekilde karşılanmalı, kendinizi tanıtarak güven verici bir ortam oluşturulmalıdır.</li>
+                            <li>Hastanın ismi doğru bir şekilde öğrenilmeli ve nazik bir tonlama ile hitap edilmelidir.</li>
+                        </ul>
+                    </li>
+                    <li><b>Kimlik Doğrulama:</b>
+                        <ul>
+                            <li>Hasta bilekliği takılmalı ve üzerindeki bilgiler (ad-soyad, doğum tarihi, hastane numarası) teyit edilmelidir. Bu adım, hasta güvenliği için kritik öneme sahiptir.</li>
+                        </ul>
+                    </li>
+                    <li><b>Oda Yerleştirme:</b>
+                        <ul>
+                            <li>Hastaya odası gösterilmeli ve eşyalarını yerleştirmesi için yardımcı olunmalıdır.</li>
+                        </ul>
+                    </li>
+                    <li><b>Oryantasyon:</b>
+                        <ul>
+                            <li>Hastaya ve ailesine odanın fiziksel özellikleri (çağrı zili, yatak ayarları, tuvalet), hastanenin genel kuralları (ziyaret saatleri, yemek saatleri), hemşire çağırma sistemi ve acil durum prosedürleri hakkında bilgi verilmelidir.</li>
+                        </ul>
+                    </li>
+                    <li><b>Fiziksel Değerlendirme ve Yaşam Bulguları:</b>
+                        <ul>
+                            <li>Hastanın boyu, kilosu, vücut sıcaklığı, nabzı, solunum hızı ve kan basıncı ölçülerek kaydedilmelidir.</li>
+                            <li>Gerekirse kapsamlı fiziksel değerlendirme yapılmalı, cilt bütünlüğü, bilinç düzeyi gibi parametreler kontrol edilmelidir.</li>
+                        </ul>
+                    </li>
+                    <li><b>Anamnez Alma:</b>
+                        <ul>
+                            <li>Hastanın mevcut şikayetleri, tıbbi geçmişi, kullandığı ilaçlar, alerjileri, beslenme alışkanlıkları, uyku düzeni, sosyal durumu ve dini tercihleri hakkında detaylı bilgi alınmalıdır.</li>
+                            <li>Bu bilgiler, bireyselleştirilmiş bakım planının oluşturulması için temel oluşturur.</li>
+                        </ul>
+                    </li>
+                    <li><b>Bakım Planı Başlangıcı:</b>
+                        <ul>
+                            <li>Toplanan veriler ışığında, hastanın ihtiyaçlarına yönelik ilk bakım hedefleri belirlenmeli ve planlama yapılmalıdır.</li>
+                        </ul>
+                    </li>
+                    <li><b>Hasta ve Aile Eğitimi ve Psikolojik Destek:</b>
+                        <ul>
+                            <li>Hastaneye yatışın neden olabileceği kaygı ve korkular hakkında hastayla konuşulmalı, soruları yanıtlanmalı ve psikolojik destek sağlanmalıdır.</li>
+                        </ul>
+                    </li>
+                    <li><b>Kayıtlama:</b>
+                        <ul>
+                            <li>Tüm gözlemler, uygulamalar ve verilen bilgiler, hastanın dosyasında eksiksiz ve doğru bir şekilde kaydedilmelidir.</li>
+                        </ul>
+                    </li>
+                </ol>
+
+                <h4>Hasta Taburculuk Süreci</h4>
+                <p>Hasta taburculuk, hastanın hastaneden ayrılıp evine veya başka bir sağlık kuruluşuna geçiş yaptığı planlı bir süreçtir. Bu süreç, hastanın güvenli ve kesintisiz bir bakıma erişimini sağlamak için özenle yönetilmelidir.</p>
+                <h6>Amaç:</h6>
+                <ul>
+                    <li>Hastanın güvenli, eksiksiz ve planlı bir şekilde hastaneden ayrılmasını sağlamak.</li>
+                    <li>Taburculuk sonrası bakımın sürekliliğini ve kalitesini güvence altına almak.</li>
+                    <li>Hasta ve ailesinin evde bakımı, ilaç yönetimi, diyet ve aktivite kısıtlamaları hakkında yeterli bilgi ve beceriye sahip olmasını sağlamak.</li>
+                    <li>Gerekirse, hastayı toplum temelli sağlık hizmetlerine veya destek birimlerine doğru şekilde yönlendirmek.</li>
+                </ul>
+                <h6>Uygulama Basamakları:</h6>
+                <ol>
+                    <li><b>Karar ve Planlama:</b>
+                        <ul>
+                            <li>Taburculuk kararı doktor tarafından verildiğinde, hemşire taburculuk planını hasta ve ailesiyle birlikte oluşturmaya başlar.</li>
+                            <li>Ev ortamı, aile desteği ve hastanın taburculuk sonrası ihtiyaçları değerlendirilir.</li>
+                        </ul>
+                    </li>
+                    <li><b>Taburculuk Eğitimi:</b>
+                        <ul>
+                            <li><b>İlaçlar:</b> Kullanılacak ilaçların isimleri, dozları, uygulama yolları, saatleri, olası yan etkileri ve saklama koşulları hakkında detaylı bilgi verilir. Yazılı talimatlar sağlanmalıdır.</li>
+                            <li><b>Diyet ve Beslenme:</b> Hastalığın durumuna veya tedaviye özel diyet kısıtlamaları veya önerileri açıklanır.</li>
+                            <li><b>Aktivite ve Kısıtlamalar:</b> Fiziksel aktivite düzeyi, dinlenme gereksinimleri ve yapılması veya kaçınılması gereken hareketler belirtilir.</li>
+                            <li><b>Takip Randevuları:</b> Kontrol randevularının tarihleri, saatleri ve hangi bölümle ilgili olduğu net bir şekilde açıklanır.</li>
+                            <li><b>Olası Komplikasyonlar ve Alarm Belirtileri:</b> Hangi belirtilerde acil olarak sağlık kuruluşuna başvurulması gerektiği anlatılır.</li>
+                            <li><b>Acil Durum İletişimi:</b> Acil durumlarda kiminle ve nasıl iletişime geçileceği (hastane, doktor, acil servis) belirtilir.</li>
+                        </ul>
+                    </li>
+                    <li><b>Ekipman ve Malzeme Kontrolü:</b>
+                        <ul>
+                            <li>Hastanın kendi eşyaları toplanmasına yardımcı olunur.</li>
+                            <li>Hastaneye ait ekipmanların (örneğin, infüzyon pompası, havalı yatak) iadesi veya devri sağlanır.</li>
+                        </ul>
+                    </li>
+                    <li><b>Sevk ve Danışmanlık:</b>
+                        <ul>
+                            <li>Gerektiğinde, hastanın evde bakım hizmetleri, rehabilitasyon merkezleri veya diğer destek gruplarına yönlendirilmesi sağlanır.</li>
+                        </ul>
+                    </li>
+                    <li><b>Son Değerlendirme:</b>
+                        <ul>
+                            <li>Taburculuk öncesi son bir fiziksel değerlendirme yapılır ve hastanın durumu son kez kontrol edilir.</li>
+                        </ul>
+                    </li>
+                    <li><b>Kayıtlama:</b>
+                        <ul>
+                            <li>Taburculuk özeti, verilen eğitimler, hastanın durumu ve taburculuk sonrası planlar hasta dosyasına eksiksiz olarak kaydedilir.</li>
+                        </ul>
+                    </li>
+                    <li><b>Uğurlama:</b>
+                        <ul>
+                            <li>Hasta ve ailesi nazikçe uğurlanır, gelecekteki sağlık ihtiyaçları için destekleyici bir mesaj verilir.</li>
+                        </ul>
+                    </li>
+                </ol>
+                <p>Hemşireler, hasta kabul ve taburculuk süreçlerinde hastaların bütüncül ihtiyaçlarını göz önünde bulundurarak, güvenli, etkili ve şefkatli bakım sağlamakla yükümlüdürler.</p>
+            </div>
+            <div class="modal-footer">
+                <button type="button" class="btn btn-secondary" data-bs-dismiss="modal" data-bs-toggle="modal" data-bs-target="#modal-hemsirelik-esaslari-konular">Geri</button>
+                <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Kapat</button>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="modal fade" id="modal-yasam-bulgulari" tabindex="-1" aria-labelledby="label-yasam-bulgulari" aria-hidden="true">
+    <div class="modal-dialog modal-lg modal-dialog-scrollable">
+        <div class="modal-content">
+            <div class="modal-header bg-danger text-white">
+                <h5 class="modal-title" id="label-yasam-bulgulari">Yaşam Bulguları</h5>
+                <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Kapat"></button>
+            </div>
+            <div class="modal-body">
+                <p>Yaşam bulguları (vücut sıcaklığı, nabız, solunum, kan basıncı ve SpO2), hastanın fizyolojik durumu hakkında temel ve kritik bilgiler sağlayan göstergelerdir. Bu bulguların düzenli olarak ölçülmesi, kaydedilmesi ve yorumlanması, hemşirelik sürecinin ayrılmaz bir parçasıdır. Herhangi bir sapma, hastanın sağlık durumundaki değişikliklere işaret edebilir ve erken müdahale için önemli ipuçları sunar.</p>
+
+                <h4>1. Vücut Sıcaklığı (Ateş)</h4>
+                <p>Vücut sıcaklığı, vücudun ürettiği ve çevresine kaybettiği ısı arasındaki dengeyi yansıtan fizyolojik bir göstergedir. Bu denge, hipotalamus tarafından düzenlenir. Normal vücut sıcaklığı genellikle 36.5°C - 37.5°C (97.7°F - 99.5°F) arasında değişir, ancak yaş, aktivite düzeyi, günün saati ve ölçüm yerine göre farklılık gösterebilir.</p>
+                <h6>Ölçüm Yerleri ve Teknikleri:</h6>
+                <ul>
+                    <li><b>Oral (Ağız):</b> Genellikle en yaygın kullanılan yöntemdir. Termometre dilin altına yerleştirilir. Yemek, içmek veya sigara içmekten sonra en az 15-30 dakika beklenmelidir.</li>
+                    <li><b>Aksiller (Koltuk Altı):</b> Daha az invaziv ve güvenli bir yöntemdir. Termometre koltuk altına yerleştirilir ve kol gövdeye doğru bastırılır. Oral ölçümden yaklaşık 0.5°C daha düşüktür.</li>
+                    <li><b>Rektal (Makattan):</b> Vücut çekirdek sıcaklığını en doğru yansıtan yöntemlerden biridir, özellikle bebeklerde ve bilinci kapalı hastalarda tercih edilebilir. Hijyen kurallarına dikkat edilmelidir. Oral ölçümden yaklaşık 0.5°C daha yüksektir.</li>
+                    <li><b>Timpanik (Kulaktan):</b> Kulak zarı sıcaklığını ölçer, hızlı sonuç verir. Doğru teknik için kulak kanalının düzeltilmesi önemlidir (yetişkinde yukarı-geri, çocukta aşağı-geri).</li>
+                    <li><b>Temporal (Alından):</b> Temporal arter üzerindeki sıcaklığı ölçer. Temassız veya temaslı cihazlarla yapılır, hızlı ve invaziv olmayan bir yöntemdir.</li>
+                </ul>
+                <h6>Sapmalar ve Anlamları:</h6>
+                <ul>
+                    <li><b>Hipertermi (Ateş):</b> Vücut sıcaklığının normalin üzerine çıkmasıdır. Enfeksiyonlar, iltihaplanma, dehidrasyon, beyin hasarı veya bazı ilaçlar nedeniyle ortaya çıkabilir. Ateş, vücudun enfeksiyonla savaşma mekanizması olabilir.</li>
+                    <li><b>Hipotermi:</b> Vücut sıcaklığının normalin altına düşmesidir (genellikle 35°C altı). Uzun süre soğuğa maruz kalma, bazı ilaçlar, tiroid problemleri veya ciddi enfeksiyonlar neden olabilir.</li>
+                </ul>
+                <h6>Hemşirelik Yaklaşımı:</h6>
+                <ul>
+                    <li><b>Yüksek Sıcaklıkta:</b> Hastaya antipiretik (ateş düşürücü) ilaçlar, sıvı desteği, ılık kompresler ve ortamın serinletilmesi sağlanmalıdır. Hastanın giysileri inceltilebilir.</li>
+                    <li><b>Düşük Sıcaklıkta:</b> Hastanın battaniye veya ek giysilerle ısıtılması, sıcak içecekler verilmesi ve ortamın ısıtılması önemlidir. Titreme kontrolü sağlanmalıdır.</li>
+                    <li>Her iki durumda da, altta yatan nedeni belirlemek ve tedavi etmek için doktorla işbirliği yapılmalıdır.</li>
+                </ul>
+
+                <h4>2. Nabız (Kalp Hızı)</h4>
+                <p>Nabız, kalbin bir dakikadaki atım sayısı olup, kalbin pompaladığı kanın arter duvarlarında oluşturduğu ritmik titreşim dalgasıdır. Nabız, kalbin pompalama gücü, ritmi ve hızı hakkında bilgi verir.</p>
+                <h6>Normal Değer Aralığı:</h6>
+                <ul>
+                    <li>Yetişkinlerde istirahatte: 60-100 atım/dakika.</li>
+                    <li>Yaş, cinsiyet, aktivite düzeyi, stres ve bazı hastalıklar nabız hızını etkileyebilir.</li>
+                </ul>
+                <h6>Ölçüm Yerleri:</h6>
+                <ul>
+                    <li><b>Radial Arter (El Bileği):</b> En sık kullanılan yerdir. İki veya üç parmakla (işaret ve orta parmak) radial arter üzerine hafifçe bastırılarak hissedilir ve 30 veya 60 saniye boyunca sayılır.</li>
+                    <li><b>Apikal Nabız (Kalbin Üzeri):</b> Steteskop ile kalp apeksinden dinlenir. Özellikle bebeklerde, ritim bozukluğu olan hastalarda veya diğer bölgelerden nabız alınamayan durumlarda tercih edilir.</li>
+                    <li><b>Karotis Arter (Boyun):</b> Acil durumlarda veya bilinci kapalı hastalarda hızlı değerlendirme için kullanılır. Tek taraflı bası yapılmalıdır.</li>
+                    <li><b>Femoral Arter (Kasık):</b> Alt ekstremitelere kan akışını değerlendirmek için kullanılır.</li>
+                    <li><b>Popliteal, Dorsalis Pedis, Posterior Tibial Arterler (Bacak ve Ayak):</b> Periferik dolaşımın değerlendirilmesinde önemlidir.</li>
+                </ul>
+                <h6>Sapmalar ve Anlamları:</h6>
+                <ul>
+                    <li><b>Taşikardi:</b> Nabzın dakikada 100 atımın üzerinde olması (hızlı). Ateş, ağrı, dehidrasyon, anemi, egzersiz, stres veya bazı kalp hastalıkları neden olabilir.</li>
+                    <li><b>Bradikardi:</b> Nabzın dakikada 60 atımın altında olması (yavaş). Atletlerde normal olabilir, ancak bazı kalp rahatsızlıkları veya ilaçlar nedeniyle de görülebilir.</li>
+                    <li><b>Aritmi:</b> Nabız ritminin düzensiz olması.</li>
+                </ul>
+                <h6>Hemşirelik Yaklaşımı:</h6>
+                <ul>
+                    <li>Nabız hızı, ritmi ve dolgunluğu (kuvveti) değerlendirilmelidir.</li>
+                    <li>Hasta aktivite sonrası dinlenirken ölçüm yapılmalı.</li>
+                    <li>Herhangi bir anormallik durumunda doktor bilgilendirilmeli ve altta yatan neden araştırılmalıdır.</li>
+                </ul>
+
+                <h4>3. Solunum</h4>
+                <p>Solunum, akciğerlerin oksijen alıp karbondioksit verdiği gaz değişim sürecidir. Solunum hızı, ritmi, derinliği ve tipi değerlendirilir.</p>
+                <h6>Normal Değer Aralığı:</h6>
+                <ul>
+                    <li>Yetişkinlerde istirahatte: 12-20 nefes/dakika.</li>
+                    <li>Egzersiz, stres, ağrı veya bazı hastalıklar solunum hızını etkileyebilir.</li>
+                </ul>
+                <h6>Değerlendirme:</h6>
+                <ul>
+                    <li>Hasta fark etmeden ölçülmelidir (örneğin, nabız ölçümünden hemen sonra).</li>
+                    <li>Solunum hızı, ritmi (düzenli/düzensiz), derinliği (sığ/derin) ve tipi (kostal/diyafragmatik) gözlemlenmelidir.</li>
+                    <li>Dispne (nefes darlığı), ortopne (yatarken nefes darlığı) veya apne (solunum durması) gibi anormallikler not edilmelidir.</li>
+                </ul>
+                <h6>Sapmalar ve Anlamları:</h6>
+                <ul>
+                    <li><b>Takipne:</b> Solunum hızının normalin üzerine çıkması (hızlı ve sığ). Ateş, ağrı, anksiyete, akciğer hastalıkları neden olabilir.</li>
+                    <li><b>Bradipne:</b> Solunum hızının normalin altına düşmesi (yavaş). Bazı ilaçlar (opioidler), beyin hasarı veya hipotiroidi neden olabilir.</li>
+                    <li><b>Hiperventilasyon:</b> Hızlı ve derin solunum. Kan karbondioksit seviyesini düşürür.</li>
+                    <li><b>Hipoventilasyon:</b> Yavaş ve sığ solunum. Kan karbondioksit seviyesini yükseltir.</li>
+                </ul>
+                <h6>Hemşirelik Yaklaşımı:</h6>
+                <ul>
+                    <li>Solunum sıkıntısı olan hastalara uygun pozisyon verilmeli (yarı fowler), oksijen desteği sağlanabilir.</li>
+                    <li>Solunum paternindeki değişiklikler dikkatle izlenmeli ve doktor bilgilendirilmelidir.</li>
+                </ul>
+
+                <h4>4. Kan Basıncı</h4>
+                <p>Kan basıncı, kanın arter duvarlarına yaptığı basınçtır. Sistolik (kalp kasıldığında) ve Diyastolik (kalp gevşediğinde) olmak üzere iki değerden oluşur.</p>
+                <h6>Normal Değer Aralığı:</h6>
+                <ul>
+                    <li>Yetişkinlerde normal kan basıncı: Sistolik < 120 mmHg ve Diyastolik < 80 mmHg.</li>
+                </ul>
+                <h6>Ölçüm Yöntemleri ve Yerleri:</h6>
+                <ul>
+                    <li><b>Steteskop ve Manşon (Manuel):</b> Genellikle brakiyal arterden (kol) ölçülür. Manşonun doğru boyutta olması önemlidir.</li>
+                    <li><b>Otomatik Cihazlar:</b> Dijital tansiyon aletleri ile ölçülür.</li>
+                    <li>Ayakta, otururken ve yatarken ölçüm (ortostatik hipotansiyon değerlendirmesi için) yapılabilir.</li>
+                </ul>
+                <h6>Sapmalar ve Anlamları:</h6>
+                <ul>
+                    <li><b>Hipertansiyon (Yüksek Tansiyon):</b> Kan basıncının sürekli olarak normalin üzerinde olması (≥140/90 mmHg). Kalp hastalıkları, böbrek hastalıkları, obezite, stres veya genetik yatkınlık neden olabilir.</li>
+                    <li><b>Hipotansiyon (Düşük Tansiyon):</b> Kan basıncının normalin altında olması (<90/60 mmHg). Dehidrasyon, kan kaybı, enfeksiyon, kalp problemleri veya bazı ilaçlar neden olabilir.</li>
+                </ul>
+                <h6>Hemşirelik Yaklaşımı:</h6>
+                <ul>
+                    <li>Kan basıncı düzenli olarak izlenmeli ve trendler takip edilmelidir.</li>
+                    <li>Hipertansiyon için yaşam tarzı değişiklikleri (diyet, egzersiz), ilaç tedavisi ve hasta eğitimi önemlidir.</li>
+                    <li>Hipotansiyon durumunda hastanın pozisyonu ayarlanmalı, sıvı alımı artırılabilir ve altta yatan nedenler araştırılmalıdır.</li>
+                </ul>
+
+                <h4>5. SpO2 (Oksijen Satürasyonu)</h4>
+                <p>SpO2, kanda taşınan oksijen miktarının, hemoglobinin oksijenle doygunluk yüzdesi olarak ifade edilmesidir. Pulsooksimetre ile ölçülür.</p>
+                <h6>Normal Değer Aralığı:</h6>
+                <ul>
+                    <li>Normalde %95-100 arasında olmalıdır. KOAH gibi kronik akciğer hastalığı olanlarda bu değer biraz daha düşük olabilir (%88-92 kabul edilebilir).</li>
+                </ul>
+                <h6>Ölçüm Yeri:</h6>
+                <ul>
+                    <li>Genellikle parmak ucu, kulak memesi veya burun köprüsü kullanılır.</li>
+                </ul>
+                <h6>Sapmalar ve Anlamları:</h6>
+                <ul>
+                    <li><b>Hipoksemi:</b> SpO2 değerinin normalin altına düşmesi. Solunum yetmezliği, akciğer hastalıkları, anemi veya dolaşım problemleri neden olabilir.</li>
+                </ul>
+                <h6>Hemşirelik Yaklaşımı:</h6>
+                <ul>
+                    <li>Düşük SpO2 durumunda hastaya oksijen desteği sağlanmalı, solunum durumu değerlendirilmeli ve doktor bilgilendirilmelidir.</li>
+                    <li>Ölçümün doğruluğu için tırnak cilası, soğuk ekstremiteler veya hareket gibi faktörler kontrol edilmelidir.</li>
+                </ul>
+                <p>Yaşam bulgularının doğru ve düzenli takibi, hemşirelerin hastanın sağlık durumunu etkin bir şekilde değerlendirmesini, potansiyel sorunları erken fark etmesini ve gerekli müdahaleleri zamanında yapmasını sağlar.</p>
+            </div>
+            <div class="modal-footer">
+                <button type="button" class="btn btn-secondary" data-bs-dismiss="modal" data-bs-toggle="modal" data-bs-target="#modal-hemsirelik-esaslari-konular">Geri</button>
+                <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Kapat</button>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="modal fade" id="modal-ozbakim-uygulamalari" tabindex="-1" aria-labelledby="label-ozbakim-uygulamalari" aria-hidden="true">
+    <div class="modal-dialog modal-lg modal-dialog-scrollable">
+        <div class="modal-content">
+            <div class="modal-header bg-danger text-white">
+                <h5 class="modal-title" id="label-ozbakim-uygulamalari">Özbakım Uygulamaları</h5>
+                <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Kapat"></button>
+            </div>
+            <div class="modal-body">
+                <p>Özbakım, bireyin kendi sağlığını, hijyenini ve iyilik halini sürdürmek için gerçekleştirdiği bağımsız aktiviteler bütünüdür. Hastalık, yaşlılık veya engellilik gibi durumlarda bireylerin özbakım gereksinimleri artabilir ve hemşirelik desteği önemli hale gelir. Hemşireler, hastaların özbakım becerilerini değerlendirir, destekler ve mümkün olduğunca bağımsızlıklarını sürdürmelerine yardımcı olurlar.</p>
+
+                <h4>1. Hijyen ve Temizlik</h4>
+                <p>Kişisel hijyen, enfeksiyon kontrolü, cilt bütünlüğünün korunması ve hasta konforu açısından hayati öneme sahiptir.</p>
+                <h6>Uygulamalar:</h6>
+                <ul>
+                    <li><b>Vücut Temizliği (Banyo/Duş):</b> Yatağa bağımlı veya hareket kısıtlılığı olan hastalarda düzenli vücut temizliği (yatak banyosu, perine bakımı) enfeksiyon ve yatak yarası riskini azaltır. Hastanın durumuna göre duş veya banyo imkanı sağlanır.</li>
+                    <li><b>Ağız ve Diş Bakımı:</b> Ağız hijyeni, ağız enfeksiyonlarını önler, iştahı artırır ve genel sağlığı destekler. Özellikle bilinci kapalı, entübe veya ağızdan beslenemeyen hastalarda özel ağız bakımı önemlidir.</li>
+                    <li><b>Saç Bakımı:</b> Saçların temiz ve düzenli olması, hasta konforunu artırır ve kafa derisi sorunlarını önler.</li>
+                    <li><b>Tırnak Bakımı:</b> El ve ayak tırnaklarının düzenli kesimi ve bakımı, enfeksiyon riskini azaltır ve yaralanmaları önler. Diyabetli hastalarda tırnak bakımına özel dikkat gösterilmelidir.</li>
+                    <li><b>Göz ve Kulak Bakımı:</b> Gözlerin ve kulakların nazikçe temizlenmesi, enfeksiyonları önler ve duyu organlarının sağlığını korur.</li>
+                </ul>
+                <h6>Hemşirelik Yaklaşımı:</h6>
+                <ul>
+                    <li>Hasta gizliliğine ve mahremiyetine özen gösterilir.</li>
+                    <li>Hastanın konforu ve güvenliği sağlanır.</li>
+                    <li>Cilt bütünlüğü, kızarıklık, yara veya enfeksiyon belirtileri açısından değerlendirilir.</li>
+                    <li>Hastanın katılımı teşvik edilir ve yapabileceği ölçüde bağımsızlık desteklenir.</li>
+                </ul>
+
+                <h4>2. Giyinme ve Soyunma</h4>
+                <p>Hastaların giyinme ve soyunma becerileri, bağımsızlıklarının önemli bir göstergesidir. Hemşireler, bu süreçte hastalara destek olurken, onların kendi kendilerine yapabilecekleri kısımları teşvik eder.</p>
+                <h6>Uygulamalar:</h6>
+                <ul>
+                    <li>Hastanın rahat edebileceği, kolay giyilip çıkarılabilen kıyafetler seçilir.</li>
+                    <li>Kıyafet değişimi sırasında hastanın gizliliği korunur.</li>
+                    <li>Tek taraflı güçsüzlüğü olan hastalarda önce etkilenmiş taraftan giydirme, etkilenmemiş taraftan çıkarma prensibi uygulanır.</li>
+                </ul>
+                <h6>Hemşirelik Yaklaşımı:</h6>
+                <ul>
+                    <li>Hastanın fiziksel kısıtlılıkları ve tercihleri göz önünde bulundurulur.</li>
+                    <li>Giyinme ve soyunma sürecinde hastanın kendine güvenini artırmak için sabırlı ve destekleyici bir yaklaşım sergilenir.</li>
+                </ul>
+
+                <h4>3. Beslenme</h4>
+                <p>Yeterli ve dengeli beslenme, hastaların iyileşme süreçleri için temeldir. Bazı hastalar beslenme konusunda yardıma ihtiyaç duyabilir.</p>
+                <h6>Uygulamalar:</h6>
+                <ul>
+                    <li>Hastanın beslenme durumu değerlendirilir (iştah, yutma güçlüğü, diyet kısıtlamaları).</li>
+                    <li>Yatağa bağımlı hastalarda beslenme pozisyonu ayarlanır (yarı fowler).</li>
+                    <li>Yemeklerin ısısı ve kıvamı kontrol edilir.</li>
+                    <li>Hastanın yemek yemesine yardımcı olunur, ancak kendi kendine yiyebildiği ölçüde teşvik edilir.</li>
+                    <li>Gerekirse beslenme tüpü (nazogastrik, gastrostomi) veya parenteral beslenme uygulanır ve bakımı yapılır.</li>
+                </ul>
+                <h6>Hemşirelik Yaklaşımı:</h6>
+                <ul>
+                    <li>Hasta için uygun ve çekici bir yemek ortamı sağlanır.</li>
+                    <li>Besin alımı ve sıvı dengesi düzenli olarak takip edilir.</li>
+                    <li>Beslenme sırasında aspirasyon (yemek borusu yerine soluk borusuna kaçma) riskine karşı dikkatli olunur.</li>
+                </ul>
+
+                <h4>4. Eliminasyon (Boşaltım)</h4>
+                <p>Bağırsak ve mesane fonksiyonlarının düzenliliği, hasta konforu ve sağlığı için önemlidir. Eliminasyon sorunları yaşayan hastalara destek sağlanır.</p>
+                <h6>Uygulamalar:</h6>
+                <ul>
+                    <li>Hastanın tuvalet ihtiyaçları düzenli olarak karşılanır.</li>
+                    <li>Yatağa bağımlı hastalarda sürgü veya ördek kullanımı sağlanır.</li>
+                    <li>Üriner kateter bakımı ve idrar torbası takibi yapılır.</li>
+                    <li>Konstipasyon (kabızlık) veya diyare (ishal) gibi sorunlarda uygun hemşirelik girişimleri (diyet düzenlemesi, sıvı alımı, egzersiz teşviki) uygulanır.</li>
+                    <li>Ostomi (stoma) bakımı gerektiren hastalara stoma temizliği, torba değişimi ve cilt bakımı konusunda eğitim verilir.</li>
+                </ul>
+                <h6>Hemşirelik Yaklaşımı:</h6>
+                <ul>
+                    <li>Hastanın mahremiyeti korunur.</li>
+                    <li>Eliminasyon paternleri takip edilir ve anormal durumlar kaydedilir.</li>
+                    <li>İnkontinans (idrar/gaita kaçırma) durumunda cilt bütünlüğü korunmalı ve uygun hijyen sağlanmalıdır.</li>
+                </ul>
+
+                <h4>5. Hareket ve Pozisyon Değişikliği</h4>
+                <p>Hastaların düzenli olarak pozisyon değiştirmesi ve mobilize edilmesi, bası yaraları, derin ven trombozu (DVT) ve solunum komplikasyonlarını önlemek için kritik öneme sahiptir.</p>
+                <h6>Uygulamalar:</h6>
+                <ul>
+                    <li>Yatağa bağımlı hastaların pozisyonu her 2 saatte bir değiştirilir.</li>
+                    <li>Yatak yarası riski olan bölgeler (kemik çıkıntıları) desteklenir ve özel yataklar/yastıklar kullanılabilir.</li>
+                    <li>Mümkün olduğunca hastalar mobilize edilir (yatağın kenarında oturma, ayağa kaldırma, yürüteçle yürüme).</li>
+                    <li>Pasif veya aktif eklem hareket açıklığı egzersizleri yaptırılır.</li>
+                </ul>
+                <h6>Hemşirelik Yaklaşımı:</h6>
+                <ul>
+                    <li>Hasta güvenliği önceliklidir (düşme riskine karşı önlemler alınır).</li>
+                    <li>Hastanın ağrı düzeyi değerlendirilir ve pozisyon değişimi sırasında konforu sağlanır.</li>
+                    <li>Mobilizasyonun önemi hakkında hasta ve ailesi eğitilir.</li>
+                </ul>
+                <p>Özbakım uygulamaları, hastanın genel iyilik halini destekler, bağımsızlığını teşvik eder ve iyileşme sürecine olumlu katkıda bulunur. Hemşireler, bu uygulamaları hastanın bireysel ihtiyaçlarına göre uyarlayarak ve profesyonel bir yaklaşımla gerçekleştirerek bakım kalitesini artırır.</p>
+            </div>
+            <div class="modal-footer">
+                <button type="button" class="btn btn-secondary" data-bs-dismiss="modal" data-bs-toggle="modal" data-bs-target="#modal-hemsirelik-esaslari-konular">Geri</button>
+                <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Kapat</button>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="modal fade" id="modal-enfeksiyon-kontrolu" tabindex="-1" aria-labelledby="label-enfeksiyon-kontrolu" aria-hidden="true">
+    <div class="modal-dialog modal-lg modal-dialog-scrollable">
+        <div class="modal-content">
+            <div class="modal-header bg-danger text-white">
+                <h5 class="modal-title" id="label-enfeksiyon-kontrolu">Enfeksiyon Kontrolü</h5>
+                <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Kapat"></button>
+            </div>
+            <div class="modal-body">
+                <p>Enfeksiyon kontrolü, sağlık kuruluşlarında enfeksiyonların yayılmasını önlemek ve azaltmak için uygulanan yöntemler ve stratejiler bütünüdür. Bu, hasta, sağlık çalışanı ve ziyaretçi güvenliğini sağlamak, sağlık hizmeti kalitesini artırmak ve sağlık maliyetlerini düşürmek açısından kritik öneme sahiptir. Hemşireler, enfeksiyon kontrol programlarının uygulanmasında ve sürdürülmesinde merkezi bir role sahiptir.</p>
+
+                <h4>1. El Hijyeni</h4>
+                <p>El hijyeni, enfeksiyon kontrolünün en temel ve en etkili yöntemidir. Mikroorganizmaların yayılımını engellemenin anahtarıdır.</p>
+                <h6>Uygulama:</h6>
+                <ul>
+                    <li><b>Ellerin Yıkanması:</b> Sabun ve su ile en az 20 saniye boyunca ovalayarak yıkama. Gözle görülür kirli eller için tercih edilir.</li>
+                    <li><b>El Dezenfektanı Kullanımı:</b> Alkol bazlı el dezenfektanları, ellerde gözle görülür bir kirlilik yoksa hızlı ve etkili bir alternatiftir.</li>
+                </ul>
+                <h6>El Hijyeninin Uygulanması Gereken 5 An (WHO):</h6>
+                <ol>
+                    <li>Hasta ile temastan önce.</li>
+                    <li>Aseptik işlemden önce (örneğin, kateter takmadan önce).</li>
+                    <li>Vücut sıvılarıyla temas riskinden sonra.</li>
+                    <li>Hasta ile temastan sonra.</li>
+                    <li>Hasta çevresiyle temastan sonra.</li>
+                </ol>
+
+                <h4>2. Kişisel Koruyucu Ekipman (KKE) Kullanımı</h4>
+                <p>KKE, sağlık çalışanlarını potansiyel enfeksiyon ajanlarından korumak için tasarlanmış bariyerlerdir.</p>
+                <h6>KKE Türleri ve Kullanım Amaçları:</h6>
+                <ul>
+                    <li><b>Eldivenler:</b> Kan, vücut sıvıları, salgılar, ekskresyonlar ve kontamine eşyalarla temastan önce giyilir. İşlem sonrası hemen çıkarılır ve el hijyeni uygulanır.</li>
+                    <li><b>Maskeler:</b> Damlacık veya hava yoluyla bulaşan enfeksiyonlara karşı solunum sistemini korur. Hasta bakımı veya izolasyon odalarına girişte kullanılır. N95 maskeler, tüberküloz gibi hava yoluyla bulaşan patojenlere karşı özel koruma sağlar.</li>
+                    <li><b>Önlükler:</b> Giysileri ve cildi kan, vücut sıvıları ve diğer potansiyel olarak enfekte edici materyallerden korur.</li>
+                    <li><b>Göz Koruyucular (Siperlik/Gözlük):</b> Gözleri kan veya vücut sıvılarının sıçramasından korur.</li>
+                </ul>
+                <h6>KKE Giyme ve Çıkarma Sırası:</h6>
+                <ul>
+                    <li><b>Giyme:</b> Önlük &rarr; Maske &rarr; Göz Koruyucu &rarr; Eldiven.</li>
+                    <li><b>Çıkarma:</b> Eldiven &rarr; Göz Koruyucu &rarr; Önlük &rarr; Maske. (Her adımdan sonra el hijyeni!)</li>
+                </ul>
+
+                <h4>3. Aseptik Teknikler ve Sterilizasyon</h4>
+                <p>Enfeksiyon riskini azaltmak için kullanılan yöntemlerdir.</p>
+                <ul>
+                    <li><b>Aseptik Teknik:</b> Mikroorganizmaların girişini ve yayılmasını önlemeyi amaçlayan uygulamalar bütünüdür (örneğin, yara bakımı, kateter takılması).</li>
+                    <li><b>Sterilizasyon:</b> Tüm mikroorganizmaların (bakteri sporları dahil) tamamen yok edilmesidir (örneğin, cerrahi aletler).</li>
+                    <li><b>Dezenfeksiyon:</b> Yüzeylerdeki patojen mikroorganizmaların çoğunun yok edilmesidir.</li>
+                </ul>
+
+                <h4>4. İzolasyon Önlemleri</h4>
+                <p>Enfekte veya kolonize hastaların diğer hastalara, ziyaretçilere ve sağlık çalışanlarına enfeksiyon bulaşmasını önlemek için uygulanır.</p>
+                <h6>Temel İzolasyon Tipleri:</h6>
+                <ul>
+                    <li><b>Standart Önlemler:</b> Tüm hastalara, kan, vücut sıvıları, bütünlüğü bozulmuş cilt ve mukoz membranlara temasta uygulanır. El hijyeni ve KKE kullanımını içerir.</li>
+                    <li><b>Temas İzolasyonu:</b> Direk veya indirekt temasla bulaşan enfeksiyonlar için (MRSA, C. difficile). Özel önlük ve eldiven kullanılır.</li>
+                    <li><b>Damlacık İzolasyonu:</b> Büyük damlacıklarla (hapşırma, öksürme) bulaşan enfeksiyonlar için (influenza, boğmaca). Maske kullanılır.</li>
+                    <li><b>Hava Yolu İzolasyonu:</b> Hava yoluyla yayılan küçük partiküllerle bulaşan enfeksiyonlar için (tüberküloz, kızamık, suçiçeği). N95 maske ve negatif basınçlı oda gerektirir.</li>
+                </ul>
+
+                <h4>5. Atık Yönetimi</h4>
+                <p>Sağlık kuruluşlarında oluşan tıbbi atıkların güvenli bir şekilde toplanması, ayrıştırılması, depolanması ve bertaraf edilmesi enfeksiyon kontrolünün önemli bir parçasıdır.</p>
+                <ul>
+                    <li>Kesici-delici aletler özel, delinmeye dayanıklı kaplarda toplanır.</li>
+                    <li>Enfekte atıklar, sızdırmaz, kırmızı renkli tıbbi atık poşetlerinde toplanır.</li>
+                </ul>
+
+                <h4>6. Çevresel Temizlik ve Dezenfeksiyon</h4>
+                <p>Hasta odaları ve ortak alanlar dahil tüm yüzeylerin düzenli olarak temizlenmesi ve dezenfekte edilmesi önemlidir. Yüksek temaslı yüzeylere (kapı kolları, yatak korkulukları) daha fazla dikkat gösterilmelidir.</p>
+
+                <h4>Hemşirenin Rolü</h4>
+                <p>Hemşireler, enfeksiyon kontrol programlarının günlük uygulamasında ön saflarda yer alır. Rolleri şunları içerir:</p>
+                <ul>
+                    <li>Enfeksiyon kontrol politikalarına ve prosedürlerine uyum.</li>
+                    <li>Hastaların ve ailelerinin enfeksiyon kontrolü hakkında eğitimi.</li>
+                    <li>Enfeksiyon belirtileri ve semptomlarının izlenmesi ve raporlanması.</li>
+                    <li>Sürekli eğitim ve güncel bilgilere erişim.</li>
+                    <li>Ekip üyeleri arasında enfeksiyon kontrolü uygulamalarının teşvik edilmesi.</li>
+                </ul>
+                <p>Enfeksiyon kontrolü, sürekli dikkat ve uyum gerektiren bir disiplindir ve sağlık hizmetlerinde güvenliği sağlamanın temelidir.</p>
+            </div>
+            <div class="modal-footer">
+                <button type="button" class="btn btn-secondary" data-bs-dismiss="modal" data-bs-toggle="modal" data-bs-target="#modal-hemsirelik-esaslari-konular">Geri</button>
+                <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Kapat</button>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="modal fade" id="modal-ilac-uygulama-yontemleri" tabindex="-1" aria-labelledby="label-ilac-uygulama-yontemleri" aria-hidden="true">
+    <div class="modal-dialog modal-lg modal-dialog-scrollable">
+        <div class="modal-content">
+            <div class="modal-header bg-danger text-white">
+                <h5 class="modal-title" id="label-ilac-uygulama-yontemleri">İlaç Uygulama Yöntemleri</h5>
+                <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Kapat"></button>
+            </div>
+            <div class="modal-body">
+                <p>İlaç uygulama, hemşirelik bakımının en önemli ve sorumluluk gerektiren alanlarından biridir. Doğru ilaç uygulaması, hastanın tedavisinin etkinliğini sağlamak ve olası yan etkileri veya komplikasyonları önlemek için hayati öneme sahiptir. Tüm ilaç uygulamalarında, hasta güvenliğini sağlamak amacıyla "5 Doğru Kuralı"na sıkı sıkıya uyulması gerekir.</p>
+
+                <h4>5 Doğru Kuralı:</h4>
+                <ol>
+                    <li><b>Doğru Hasta:</b> İlacı uygulamadan önce, hastanın kimliği en az iki yöntemle (örn: hasta bilekliği, ad-soyad teyidi) doğrulanmalıdır.</li>
+                    <li><b>Doğru İlaç:</b> Uygulanacak ilacın doğru ilaç olduğu, ilaç etiketi dikkatlice okunarak doğrulanmalıdır.</li>
+                    <li><b>Doğru Doz:</b> İlacın doktor istemindeki dozuna tam olarak uyulmalı, hesaplamalar dikkatlice yapılmalıdır. Gerekirse ikinci bir hemşireye kontrol ettirilmelidir.</li>
+                    <li><b>Doğru Yol:</b> İlacın, istemde belirtilen uygulama yoluyla (oral, parenteral, topikal vb.) verildiğinden emin olunmalıdır.</li>
+                    <li><b>Doğru Zaman:</b> İlaç, belirtilen zamanda (örn: yemekten önce, yemekten sonra, her 8 saatte bir) uygulanmalıdır.</li>
+                </ol>
+                <p>Bu 5 kurala ek olarak, günümüzde <b>Doğru Yanıt/Değerlendirme</b> (ilacın etkinliği ve yan etkilerinin izlenmesi), <b>Doğru Eğitim</b> (hasta ve ailesine ilaç hakkında bilgi verilmesi) ve <b>Doğru Kayıt</b> (uygulamanın doğru ve eksiksiz kaydedilmesi) da önemli ek kurallar olarak kabul edilmektedir.</p>
+
+                <h4>İlaç Uygulama Yöntemleri:</h4>
+                <p>İlaçlar, vücuda farklı yollarla verilebilir. Yöntem seçimi, ilacın özelliklerine, hastanın durumuna ve tedavinin amacına göre yapılır.</p>
+
+                <h5>1. Oral Yolla İlaç Uygulama (Ağızdan)</h5>
+                <p>En yaygın, en kolay ve en ekonomik yöntemdir. Tablet, kapsül, şurup, süspansiyon gibi formlarda verilir.</p>
+                <h6>Avantajları:</h6>
+                <ul>
+                    <li>Kolay uygulanabilirlik, hasta konforu.</li>
+                    <li>Genellikle evde hasta tarafından kendi kendine uygulanabilir.</li>
+                </ul>
+                <h6>Dezavantajları:</h6>
+                <ul>
+                    <li>Etkinin başlangıcı yavaştır.</li>
+                    <li>Besinler veya diğer ilaçlarla etkileşebilir.</li>
+                    <li>Yutma güçlüğü olan hastalarda kullanılamaz.</li>
+                    <li>Mide-bağırsak sisteminde irritasyon veya inaktivasyon riski.</li>
+                </ul>
+                <h6>Hemşirelik Yaklaşımı:</h6>
+                <ul>
+                    <li>Hastanın yutma yeteneği değerlendirilir.</li>
+                    <li>İlaçlar ezilmeden veya bölünmeden önce kontrol edilir (bazı tabletler ezilmez).</li>
+                    <li>Yeterli su ile verilmelidir.</li>
+                    <li>Hasta ilaçları içtiğinden emin olunmalıdır.</li>
+                </ul>
+
+                <h5>2. Topikal Yolla İlaç Uygulama (Cilt/Mukoz Membranlar Üzerine)</h5>
+                <p>İlaçlar, lokal etki sağlamak amacıyla cilde, mukoz membranlara (göz, kulak, burun, vajen, rektum) uygulanır.</p>
+                <h6>a. Cilt Yoluyla (Dermal):</h6>
+                <ul>
+                    <li>Kremler, merhemler, losyonlar, transdermal bantlar (patch).</li>
+                    <li>Lokal enfeksiyonlar, iltihaplanmalar, ağrı veya sistemik etki için (örn: nitrat patch).</li>
+                </ul>
+                <h6>b. Göz Yoluyla (Oküler):</h6>
+                <ul>
+                    <li>Göz damlaları veya merhemleri. Konjonktiva kesesine uygulanır.</li>
+                </ul>
+                <h6>c. Kulak Yoluyla (Otik):</h6>
+                <ul>
+                    <li>Kulak damlaları. Kulak zarına zarar vermemek için dikkatli olunmalıdır.</li>
+                </ul>
+                <h6>d. Burun Yoluyla (Nazal):</h6>
+                <ul>
+                    <li>Burun damlaları veya spreyleri. Nazal mukozadan emilim sağlanır.</li>
+                </ul>
+                <h6>e. Vajinal Yolla:</h6>
+                <ul>
+                    <li>Fitiller, kremler, tabletler. Genellikle lokal enfeksiyon veya hormonal tedavi için.</li>
+                </ul>
+                <h6>f. Rektal Yolla:</h6>
+                <ul>
+                    <li>Supozituvarlar (fitiller) veya lavmanlar. Lokal etki (konstipasyon) veya sistemik etki (ateş düşürücü) için.</li>
+                </ul>
+                <h6>Hemşirelik Yaklaşımı:</h6>
+                <ul>
+                    <li>Uygulama öncesi ve sonrası hijyene dikkat edilir.</li>
+                    <li>Cilt uygulamasında, önceki bant veya kalıntıların temizlendiğinden emin olunur.</li>
+                    <li>Göz, kulak veya burun damlalarında kontaminasyonu önlemek için aplikatör ucu yüzeye değdirilmez.</li>
+                </ul>
+
+                <h5>3. İnhalasyon Yoluyla İlaç Uygulama (Solunum Yoluyla)</h5>
+                <p>İlaçlar, solunum sistemi hastalıklarında (astım, KOAH) doğrudan akciğerlere ulaştırılır. Aerosol, sprey veya buhar formunda olabilir.</p>
+                <h6>Avantajları:</h6>
+                <ul>
+                    <li>Hızlı lokal etki.</li>
+                    <li>Sistemik yan etkiler daha azdır.</li>
+                </ul>
+                <h6>Dezavantajları:</h6>
+                <ul>
+                    <li>Doğru teknik gerektirir.</li>
+                </ul>
+                <h6>Hemşirelik Yaklaşımı:</h6>
+                <ul>
+                    <li>Hastaya inhaler cihazın doğru kullanım tekniği (örneğin, spacer kullanımı) öğretilir.</li>
+                    <li>Uygulama sonrası ağız çalkalama önerilebilir (özellikle kortikosteroid inhalerlerde).</li>
+                </ul>
+
+                <h5>4. Parenteral Yolla İlaç Uygulama (Enjeksiyon Yöntemleri)</h5>
+                <p>İlaçların doğrudan dokulara veya damar içine enjekte edilmesidir. Oral yolla kullanılamayan veya hızlı etki istenen durumlarda tercih edilir. Steril teknik esastır.</p>
+                <ul>
+                    <li><b>Intradermal (ID):</b> Deri içine (örn: tüberkülin testi, alerji testleri).</li>
+                    <li><b>Subkutan (SC):</b> Deri altına (örn: insülin, heparin).</li>
+                    <li><b>Intramusküler (IM):</b> Kasa içine (örn: aşılar, bazı antibiyotikler).</li>
+                    <li><b>İntravenöz (IV):</b> Damar içine (örn: hızlı etki, büyük hacimli sıvılar, kemoterapi).</li>
+                </ul>
+                <p><i>Parenteral yolla ilaç uygulama yöntemleri daha detaylı olarak bir sonraki başlıkta ele alınacaktır.</i></p>
+
+                <h4>Hemşirenin Sorumlulukları:</h4>
+                <ul>
+                    <li>İlaçları hazırlamadan önce doktor istemini dikkatlice kontrol etmek.</li>
+                    <li>5 Doğru Kuralı'na uymak.</li>
+                    <li>İlaç etkileşimlerini, yan etkilerini ve kontrendikasyonlarını bilmek.</li>
+                    <li>Uygulama sonrası hastayı ilacın etkileri ve olası yan etkileri açısından izlemek.</li>
+                    <li>Hasta ve ailesine ilaçlar hakkında bilgi vermek ve sorularını yanıtlamak.</li>
+                    <li>Tüm ilaç uygulamalarını doğru ve eksiksiz bir şekilde kaydetmek.</li>
+                    <li>Herhangi bir ilaç hatasını veya istenmeyen etkiyi raporlamak.</li>
+                </ul>
+                <p>İlaç uygulaması, sürekli bilgi güncellemeyi, dikkatli olmayı ve profesyonel sorumluluğu gerektiren bir alandır.</p>
+            </div>
+            <div class="modal-footer">
+                <button type="button" class="btn btn-secondary" data-bs-dismiss="modal" data-bs-toggle="modal" data-bs-target="#modal-hemsirelik-esaslari-konular">Geri</button>
+                <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Kapat</button>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="modal fade" id="modal-parenteral-ilac-uygulamalari" tabindex="-1" aria-labelledby="label-parenteral-ilac-uygulamalari" aria-hidden="true">
+    <div class="modal-dialog modal-lg modal-dialog-scrollable">
+        <div class="modal-content">
+            <div class="modal-header bg-danger text-white">
+                <h5 class="modal-title" id="label-parenteral-ilac-uygulamalari">Parenteral İlaç Uygulamaları</h5>
+                <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Kapat"></button>
+            </div>
+            <div class="modal-body">
+                <p>Parenteral yolla ilaç uygulaması, ilacın gastrointestinal sistem dışından, enjeksiyon yoluyla vücuda verilmesidir. Bu yöntem, ilacın hızlı etki etmesi gerektiğinde, oral yolla emilemediğinde veya hasta oral yolla ilaç alamadığında tercih edilir. Parenteral uygulamalar sterilite, doğru bölge seçimi ve teknik bilgi gerektiren hassas uygulamalardır.</p>
+
+                <h4>Parenteral Uygulamalarda Genel İlkeler:</h4>
+                <ul>
+                    <li><b>5 Doğru Kuralı:</b> Her ilaç uygulamasında olduğu gibi, parenteral uygulamalarda da "Doğru Hasta, Doğru İlaç, Doğru Doz, Doğru Yol, Doğru Zaman" kurallarına mutlak uyulmalıdır.</li>
+                    <li><b>Steril Teknik:</b> Cilt bütünlüğü bozulduğu için enfeksiyon riskini en aza indirmek amacıyla steriliteye son derece dikkat edilmelidir. Eldiven giyilmeli, cilt antiseptik solüsyonla temizlenmelidir.</li>
+                    <li><b>Doğru Enjeksiyon Bölgesi Seçimi:</b> Her enjeksiyon yolu için uygun anatomik bölgeler seçilmeli, sinir, damar veya kemik hasarından kaçınılmalıdır.</li>
+                    <li><b>Uygun İğne Boyutu ve Uzunluğu:</b> İlacın viskozitesi, uygulama yolu ve hastanın yaşına/kilosuna göre iğne çapı (gauge) ve uzunluğu belirlenmelidir.</li>
+                    <li><b>İlaç Hazırlığı:</b> İlaçların sulandırılması, karıştırılması veya çekilmesi aşamalarında aseptik koşullara uyulmalıdır.</li>
+                    <li><b>Hasta Eğitimi ve Onayı:</b> İşlem öncesi hastaya bilgi verilmeli, ağrı veya rahatsızlık hissinin olabileceği açıklanmalı ve onayı alınmalıdır.</li>
+                </ul>
+
+                <h4>Parenteral Uygulama Yolları:</h4>
+
+                <h5>1. İntradermal (ID) Enjeksiyon</h5>
+                <p>İlacın dermis tabakasına (deri içine) çok küçük hacimlerde (genellikle 0.01-0.1 ml) uygulanmasıdır.</p>
+                <h6>Amaç:</h6>
+                <ul>
+                    <li>Duyarlılık testleri (alerji testleri, tüberkülin testi - PPD).</li>
+                    <li>Lokal anestezikler.</li>
+                </ul>
+                <h6>Bölgeler:</h6>
+                <ul>
+                    <li>Ön kolun iç yüzü, sırtın üst kısmı, skapula altı.</li>
+                </ul>
+                <h6>Teknik:</h6>
+                <ul>
+                    <li>İğne ucu 10-15 derecelik açıyla, deriye paralel olacak şekilde derinin hemen altına girilir.</li>
+                    <li>Enjeksiyon yapıldığında ciltte küçük bir kabarcık (papül/bleb) oluşmalıdır.</li>
+                    <li>Enjeksiyon sonrası masaj yapılmaz.</li>
+                </ul>
+
+                <h5>2. Subkutan (SC) Enjeksiyon</h5>
+                <p>İlacın deri altındaki yağ dokusuna uygulanmasıdır. Emilen kan akımına yavaş ve sürekli bir şekilde geçer.</p>
+                <h6>Amaç:</h6>
+                <ul>
+                    <li>İnsülin, heparin, bazı aşılar, bazı ağrı kesiciler.</li>
+                </ul>
+                <h6>Bölgeler:</h6>
+                <ul>
+                    <li>Üst kolun dış yüzü, karın (göbekten en az 5 cm uzakta), uyluğun ön dış kısmı, sırtın üst-orta kısmı.</li>
+                    <li>İnsülin için karın bölgesi tercih edilir (en hızlı emilim). Heparin için karın bölgesi (damarlanma az olduğu için hematom riski düşük).</li>
+                </ul>
+                <h6>Teknik:</h6>
+                <ul>
+                    <li>Cilt başparmak ve işaret parmağı arasında hafifçe sıkılır.</li>
+                    <li>İğne 45-90 derecelik açıyla (yağ dokusunun kalınlığına göre) cilt altına girilir.</li>
+                    <li>İlaç yavaşça verilir. Heparin gibi kan sulandırıcılar dışındaki ilaçlarda aspirasyon (kan gelip gelmediğini kontrol etme) yapılabilir.</li>
+                    <li>Enjeksiyon sonrası masaj yapılmaz (özellikle heparin).</li>
+                </ul>
+
+                <h5>3. İntramusküler (IM) Enjeksiyon</h5>
+                <p>İlacın kas dokusu içine uygulanmasıdır. Kan damarları bol olduğu için ilaç emilimi SC yola göre daha hızlıdır. Daha büyük hacimli (genellikle 0.5-5 ml) ilaçlar verilebilir.</p>
+                <h6>Amaç:</h6>
+                <ul>
+                    <li>Aşılar, bazı antibiyotikler, analjezikler, B vitamini preparatları.</li>
+                </ul>
+                <h6>Bölgeler:</h6>
+                <ul>
+                    <li><b>Deltasız Kası (Omuz):</b> Yetişkinler için aşılamada sık kullanılır. Maksimum 1 ml.</li>
+                    <li><b>Vastus Lateralis Kası (Uyluk Yan):</b> Bebekler, çocuklar ve yetişkinler için güvenli bir bölgedir. Geniş kas kitlesi nedeniyle tercih edilir.</li>
+                    <li><b>Ventroguluteal Kası (Kalça Yan):</b> Büyük kas kitlesi, önemli damar ve sinirlerden uzak olması nedeniyle en güvenli IM enjeksiyon bölgesidir. Özellikle çocuklar ve yetişkinler için tercih edilir.</li>
+                    <li><b>Dorsogluteal Kası (Kalça Arka):</b> Siyatik sinir hasarı riski nedeniyle kullanımı önerilmez veya çok dikkatli olunmalıdır.</li>
+                </ul>
+                <h6>Teknik:</h6>
+                <ul>
+                    <li>İğne 90 derecelik açıyla (Z-track tekniği uygulanabilir) kasa girilir.</li>
+                    <li>Enjeksiyon öncesi aspirasyon (kan gelip gelmediğini kontrol etme) mutlaka yapılmalıdır. Kan gelirse iğne çekilir ve yeni bir yerden denenir.</li>
+                    <li>İlaç yavaşça verilir.</li>
+                    <li>Enjeksiyon sonrası bölgeye hafifçe masaj yapılabilir (bazı aşılar hariç).</li>
+                </ul>
+
+                <h5>4. İntravenöz (IV) Enjeksiyon / İnfüzyon</h5>
+                <p>İlacın doğrudan damar içine uygulanmasıdır. En hızlı etki başlangıcı sağlar ve acil durumlarda hayat kurtarıcı olabilir. Büyük hacimli sıvıların, kan ürünlerinin veya hızlı etki istenen ilaçların verilmesinde kullanılır.</p>
+                <h6>Amaç:</h6>
+                <ul>
+                    <li>Sıvı-elektrolit dengesi sağlama, ilaç uygulama, kan transfüzyonu, beslenme desteği.</li>
+                </ul>
+                <h6>Bölgeler:</h6>
+                <ul>
+                    <li>Kolların ve ellerin periferik venleri (kubital fossa, ön kol venleri, el sırtı venleri).</li>
+                    <li>Santral venler (subklavian, juguler, femoral) uzun süreli tedaviler veya periferik erişimin zor olduğu durumlarda kullanılır.</li>
+                </ul>
+                <h6>Teknik:</h6>
+                <ul>
+                    <li>Ven seçimi, turnike uygulaması, cilt temizliği, vene giriş, kan akışının kontrolü ve sabitleme adımları titizlikle uygulanır.</li>
+                    <li>IV ilaçlar genellikle bolus (hızlı) veya infüzyon (damla damla) şeklinde verilir.</li>
+                </ul>
+                <h6>Komplikasyonlar:</h6>
+                <ul>
+                    <li>Enfeksiyon, flebit (damar iltihabı), infiltrasyon (ilacın damar dışına kaçması), hava embolisi.</li>
+                </ul>
+                <h6>Hemşirelik Yaklaşımı:</h6>
+                <ul>
+                    <li>İV uygulamanın her aşamasında aseptik tekniklere mutlak uyulmalıdır.</li>
+                    <li>Enjeksiyon bölgesi düzenli olarak enfeksiyon ve infiltrasyon belirtileri açısından kontrol edilmelidir.</li>
+                    <li>İlacın yan etkileri ve hastanın reaksiyonu yakından izlenmelidir.</li>
+                    <li>Sıvı ve ilaç akış hızı doğru bir şekilde ayarlanmalıdır.</li>
+                </ul>
+
+                <h4>Parenteral Uygulamalarda Hemşirenin Sorumlulukları:</h4>
+                <ul>
+                    <li>İlaç isteminin doğruluğunu kontrol etmek ve şüphe durumunda doktorla görüşmek.</li>
+                    <li>Hastanın ilaç alerjilerini kontrol etmek.</li>
+                    <li>Uygun uygulama yolunu, bölgeyi, iğne boyutunu ve enjeksiyon tekniğini seçmek.</li>
+                    <li>Aseptik tekniklere sıkı sıkıya uymak.</li>
+                    <li>İlaç hazırlığı sırasında doğru dozu ayarlamak ve havayı enjektörden çıkarmak.</li>
+                    <li>Uygulama sonrası enjeksiyon bölgesini değerlendirmek ve komplikasyonları izlemek.</li>
+                    <li>Hasta ve ailesine ilaç ve uygulama hakkında bilgi vermek.</li>
+                    <li>Tüm uygulamaları ve gözlemleri eksiksiz ve doğru bir şekilde kaydetmek.</li>
+                    <li>İlaç hatalarını ve istenmeyen etkileri raporlamak.</li>
+                </ul>
+                <p>Parenteral ilaç uygulamaları, hemşirelik mesleğinin temel yetkinliklerinden biridir ve sürekli pratik ve bilgi güncellemeyi gerektirir.</p>
+            </div>
+            <div class="modal-footer">
+                <button type="button" class="btn btn-secondary" data-bs-dismiss="modal" data-bs-toggle="modal" data-bs-target="#modal-hemsirelik-esaslari-konular">Geri</button>
+                <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Kapat</button>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="modal fade" id="modal-solunum-sistemi-uygulamalari" tabindex="-1" aria-labelledby="label-solunum-sistemi-uygulamalari" aria-hidden="true">
+    <div class="modal-dialog modal-lg modal-dialog-scrollable">
+        <div class="modal-content">
+            <div class="modal-header bg-danger text-white">
+                <h5 class="modal-title" id="label-solunum-sistemi-uygulamalari">Solunum Sistemi Uygulamaları</h5>
+                <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Kapat"></button>
+            </div>
+            <div class="modal-body">
+                <p>Solunum sistemi uygulamaları, hastaların solunum fonksiyonlarını sürdürmelerine, iyileştirmelerine veya desteklemelerine yönelik hemşirelik girişimlerini kapsar. Bu uygulamalar, solunum yolu tıkanıklıklarını açmaktan, oksijenlenmeyi artırmaya ve solunum yolu enfeksiyonlarını önlemeye kadar geniş bir yelpazede yer alır.</p>
+
+                <h4>1. Solunum Yolu Açıklığını Sağlama</h4>
+                <p>Hava yolunun açık olması, yeterli oksijen alımı için temeldir. Tıkanıklıklar yaşamı tehdit edici olabilir.</p>
+                <h6>Uygulamalar:</h6>
+                <ul>
+                    <li><b>Pozisyon Verme:</b> Bilinci açık hastalarda yarı fowler veya fowler pozisyonu (oturur pozisyon), solunum çabasını azaltır. Bilinci kapalı hastalarda yan yatış pozisyonu veya başın geriye ve çenenin yukarıya doğru kaldırılması (baş-geri çene-yukarı pozisyonu) dilin geriye düşmesini engeller.</li>
+                    <li><b>Oral/Nazal Airway:</b> Bilinci kapalı hastalarda dilin hava yolunu tıkamasını önlemek için kullanılan yardımcı araçlardır.</li>
+                    <li><b>Aspirasyon:</b> Solunum yollarında biriken sekresyonların (balgam, kusmuk vb.) emilerek çıkarılması işlemidir. Öksürme refleksi olmayan veya sekresyonları atamayan hastalarda uygulanır. Nazal, oral veya trakeal yolla yapılabilir.</li>
+                    <li><b>Göğüs Fizyoterapisi:</b> Solunum yolu sekresyonlarının gevşetilerek atılımını kolaylaştıran uygulamalardır (postüral drenaj, perküsyon, vibrasyon).</li>
+                    <li><b>Etkili Öksürme ve Derin Nefes Alma Egzersizleri:</b> Hastalara sekresyonları çıkarmaları ve akciğer kapasitesini artırmaları için öğretilir. İncentive spirometre gibi cihazlar kullanılabilir.</li>
+                </ul>
+                <h6>Hemşirelik Yaklaşımı:</h6>
+                <ul>
+                    <li>Solunum sesleri (ral, ronküs, wheezing) ve paterni (hızı, derinliği, ritmi) düzenli olarak değerlendirilir.</li>
+                    <li>Hastanın rengi (siyanoz), bilinç düzeyi ve oksijen satürasyonu izlenir.</li>
+                    <li>Aspirasyon sırasında steril teknik ve uygun kateter boyutu kullanılır.</li>
+                </ul>
+
+                <h4>2. Oksijen Tedavisi Uygulamaları</h4>
+                <p>Kan oksijen düzeyleri düşük olan hastalarda, dokuların yeterli oksijenlenmesini sağlamak amacıyla ek oksijen verilmesidir.</p>
+                <h6>Amaç:</h6>
+                <ul>
+                    <li>Hipoksemiyi düzeltmek.</li>
+                    <li>Solunum iş yükünü azaltmak.</li>
+                    <li>Kalbin iş yükünü azaltmak.</li>
+                </ul>
+                <h6>Oksijen Uygulama Yöntemleri:</h6>
+                <ul>
+                    <li><b>Nazal Kanül:</b> Düşük akışlı oksijen vermek için kullanılır (1-6 L/dk). Hasta konforludur, konuşma ve yemek yemeye izin verir.</li>
+                    <li><b>Basit Oksijen Maskesi:</b> Daha yüksek konsantrasyonlarda oksijen vermek için kullanılır (6-10 L/dk).</li>
+                    <li><b>Venturi Maske:</b> Belirli ve sabit oksijen konsantrasyonları sağlamak için kullanılır (örn: %24, %28, %35, %40). KOAH gibi hastalarda önemlidir.</li>
+                    <li><b>Geri Solumasız Maske (Non-rebreather mask):</b> Yüksek konsantrasyonlu oksijen (genellikle %80-100) vermek için kullanılır. Acil durumlarda tercih edilir.</li>
+                    <li><b>Yüksek Akışlı Nazal Kanül (HFNC):</b> Daha yüksek akış hızlarında (20-60 L/dk) ısıtılmış ve nemlendirilmiş oksijen sağlar.</li>
+                </ul>
+                <h6>Hemşirelik Yaklaşımı:</h6>
+                <ul>
+                    <li>Doktor istemine göre doğru akış hızı ve uygulama yöntemi seçilir.</li>
+                    <li>Oksijenin nemlendirilmesi, mukozaların kurumasını önler.</li>
+                    <li>Hastanın SpO2 (oksijen satürasyonu) ve solunum durumu düzenli olarak izlenir.</li>
+                    <li>Oksijenin yanıcı bir gaz olduğu unutulmamalı ve güvenlik önlemleri alınmalıdır (sigara içilmemesi, açık alevden uzak tutulması).</li>
+                </ul>
+
+                <h4>3. Nebülizasyon (İnhalasyon Tedavisi)</h4>
+                <p>İlaçların sıvı formda buharlaştırılıp solunum yoluyla doğrudan akciğerlere ulaştırılmasıdır. Genellikle bronkodilatörler (hava yolunu genişleten), mukolitikler (balgam söktürücü) veya kortikosteroidler verilir.</p>
+                <h6>Amaç:</h6>
+                <ul>
+                    <li>Bronkospazmı çözmek.</li>
+                    <li>Sekresyonları inceltmek.</li>
+                    <li>Akciğerlere ilaç vermek.</li>
+                </ul>
+                <h6>Hemşirelik Yaklaşımı:</h6>
+                <ul>
+                    <li>Doğru ilaç ve doz kullanılır.</li>
+                    <li>Nebülizatör cihazının doğru şekilde kurulması ve kullanılması sağlanır.</li>
+                    <li>Hastaya doğru solunum tekniği öğretilir (derin ve yavaş nefesler).</li>
+                    <li>Uygulama sırasında ve sonrasında hastanın solunum durumu ve ilaçların etkisi izlenir.</li>
+                </ul>
+
+                <h4>4. Trakeostomi Bakımı</h4>
+                <p>Trakeostomi, soluk borusuna cerrahi olarak açılan bir açıklık ve buraya yerleştirilen bir kanül aracılığıyla solunumun sağlanmasıdır. Uzun süreli solunum desteği veya üst hava yolu tıkanıklığı olan hastalarda kullanılır.</p>
+                <h6>Uygulamalar:</h6>
+                <ul>
+                    <li><b>Kanül İç Bakımı:</b> İç kanülün düzenli olarak çıkarılıp temizlenmesi veya değiştirilmesi (kurum protokollerine göre).</li>
+                    <li><b>Stoma Yeri Bakımı:</b> Trakeostomi çevresindeki cildin temizliği, enfeksiyon ve cilt iritasyonunu önlemek için önemlidir. Steril gazlı bez ve antiseptik solüsyonlarla yapılır.</li>
+                    <li><b>Sekresyon Aspirasyonu:</b> Trakeostomi kanülünden biriken sekresyonların düzenli olarak aspirasyonu.</li>
+                    <li><b>Kanül Bağlarının Değişimi:</b> Kanül bağları kirlendikçe veya gevşedikçe değiştirilmelidir.</li>
+                    <li><b>Nemlendirme:</b> Trakeostomi yoluyla solunan havanın nemlendirilmesi, sekresyonların kurumadan atılmasını kolaylaştırır.</li>
+                </ul>
+                <h6>Hemşirelik Yaklaşımı:</h6>
+                <ul>
+                    <li>Steril teknik ve aseptik prensiplere sıkı sıkıya uyulmalıdır.</li>
+                    <li>Hastanın hava yolu açıklığı her zaman sağlanmalıdır.</li>
+                    <li>Trakeostomi çevresindeki enfeksiyon belirtileri (kızarıklık, şişlik, akıntı) izlenir.</li>
+                    <li>Hasta ve ailesine trakeostomi bakımı ve acil durum prosedürleri hakkında kapsamlı eğitim verilir.</li>
+                </ul>
+                <p>Solunum sistemi uygulamaları, hastanın yaşam kalitesini ve konforunu artırırken, potansiyel olarak hayat kurtarıcı olabilir. Hemşireler, bu uygulamaları bilgi ve beceriyle, hastanın bireysel ihtiyaçlarına göre uyarlayarak gerçekleştirirler.</p>
+            </div>
+            <div class="modal-footer">
+                <button type="button" class="btn btn-secondary" data-bs-dismiss="modal" data-bs-toggle="modal" data-bs-target="#modal-hemsirelik-esaslari-konular">Geri</button>
+                <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Kapat</button>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="modal fade" id="modal-sindirim-sistemi-uygulamalari" tabindex="-1" aria-labelledby="label-sindirim-sistemi-uygulamalari" aria-hidden="true">
+    <div class="modal-dialog modal-lg modal-dialog-scrollable">
+        <div class="modal-content">
+            <div class="modal-header bg-danger text-white">
+                <h5 class="modal-title" id="label-sindirim-sistemi-uygulamalari">Sindirim Sistemi Uygulamaları</h5>
+                <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Kapat"></button>
+            </div>
+            <div class="modal-body">
+                <p>Sindirim sistemi uygulamaları, hastaların beslenme, sıvı-elektrolit dengesi ve gastrointestinal fonksiyonlarını sürdürmelerine veya iyileştirmelerine yönelik hemşirelik girişimlerini kapsar. Bu uygulamalar, beslenme desteğinden, mide dekompresyonuna ve enteral beslenmeye kadar geniş bir yelpazede yer alır.</p>
+
+                <h4>1. Nazogastrik Sonda Uygulamaları</h4>
+                <p>Nazogastrik (NG) sonda, burun deliğinden geçirilerek mideye ulaştırılan esnek bir tüptür. Hem tanısal hem de tedavi amaçlı kullanılır.</p>
+                <h6>Amaç:</h6>
+                <ul>
+                    <li><b>Beslenme (Enteral Beslenme):</b> Oral yolla beslenemeyen hastalara sıvı besin maddelerini vermek.</li>
+                    <li><b>İlaç Uygulama:</b> Oral yolla ilaç alamayan hastalara ilaç vermek.</li>
+                    <li><b>Mide Dekompresyonu:</b> Midedeki gaz ve sıvıyı boşaltarak bulantı, kusma ve karın şişkinliğini gidermek (örneğin, bağırsak tıkanıklıklarında).</li>
+                    <li><b>Gastrik Lavaj:</b> Zehirlenme durumlarında veya mide kanamalarında mideyi yıkamak.</li>
+                </ul>
+                <h6>Uygulama Basamakları ve Hemşirelik Yaklaşımı:</h6>
+                <ul>
+                    <li>Hastaya işlem hakkında bilgi verilir ve oturur pozisyon verilir.</li>
+                    <li>Sonda uzunluğu ölçülür (burun ucundan kulak memesine, oradan ksifoid çıkıntıya kadar).</li>
+                    <li>Sonda ucu kayganlaştırılır ve burun deliğinden ilerletilirken hastadan yutkunması istenir.</li>
+                    <li>Sondanın doğru yerde olduğu çeşitli yöntemlerle kontrol edilir (aspirasyonla mide içeriği gelmesi, havayı enjekte edip steteskopla dinleme, pH testi, en güvenilir: direkt grafi).</li>
+                    <li>Sonda sabitlenir ve beslenme/lavaj uygulaması başlatılır.</li>
+                    <li>Komplikasyonlar (aspirasyon, burun tahrişi, kusma) açısından hasta izlenir.</li>
+                    <li>NG sondanın düzenli bakımı (temizliği, açıklığının kontrolü) yapılmalıdır.</li>
+                </ul>
+
+                <h4>2. Enteral Beslenme Uygulamaları</h4>
+                <p>Enteral beslenme, gastrointestinal sistemi fonksiyonel olan ancak oral yolla yeterli besin alamayan hastalara, tüp aracılığıyla besin solüsyonlarının verilmesidir.</p>
+                <h6>Yöntemler:</h6>
+                <ul>
+                    <li><b>Nazogastrik/Nazojejunal Sonda:</b> Kısa süreli beslenmeler için.</li>
+                    <li><b>Gastrostomi (PEG) / Jejunostomi (PEJ) Tüpleri:</b> Uzun süreli beslenmeler için karın duvarından mideye veya jejunuma yerleştirilen tüpler.</li>
+                </ul>
+                <h6>Hemşirelik Yaklaşımı:</h6>
+                <ul>
+                    <li>Beslenme başlamadan önce tüpün doğru yerde olduğu mutlaka kontrol edilir (aspirasyon, pH testi, direkt grafi).</li>
+                    <li>Besin solüsyonunun doğru sıcaklıkta ve akış hızında verildiğinden emin olunur.</li>
+                    <li>Aspirasyon riskini azaltmak için hastaya yarı fowler pozisyonu verilir ve beslenme sırasında bu pozisyonda kalması sağlanır.</li>
+                    <li>Tüpün tıkanmasını önlemek için beslenmeler arası ve ilaçlardan sonra tüp bolus su ile yıkanır.</li>
+                    <li>Stoma yeri bakımı (enfeksiyon, cilt iritasyonu açısından kontrol ve temizlik) düzenli olarak yapılır.</li>
+                    <li>Karın şişkinliği, bulantı, kusma, diyare veya konstipasyon gibi yan etkiler izlenir.</li>
+                </ul>
+
+                <h4>3. Lavman Uygulamaları</h4>
+                <p>Lavman, kalın bağırsağı temizlemek veya ilaç uygulamak amacıyla rektum yoluyla sıvı verilmesidir.</p>
+                <h6>Amaç:</h6>
+                <ul>
+                    <li><b>Boşaltıcı Lavman:</b> Konstipasyonu gidermek, ameliyat veya tanısal işlemler öncesi bağırsakları temizlemek.</li>
+                    <li><b>İlaç Lavmanı:</b> Lokal veya sistemik etki için (örneğin, potasyum düşürücü lavmanlar).</li>
+                </ul>
+                <h6>Hemşirelik Yaklaşımı:</h6>
+                <ul>
+                    <li>Hastaya işlem hakkında bilgi verilir ve mahremiyeti korunur.</li>
+                    <li>Uygun pozisyon verilir (sol yan yatış - Sims pozisyonu).</li>
+                    <li>Lavman solüsyonunun sıcaklığı kontrol edilir.</li>
+                    <li>Lavman seti hazırlanır ve kateter ucu kayganlaştırılır.</li>
+                    <li>Kateter rektuma yavaşça ilerletilir ve solüsyon yavaşça verilir.</li>
+                    <li>Hastanın konforu ve rahatsızlığı izlenir.</li>
+                </ul>
+
+                <h4>4. Kolostomi/İleostomi Bakımı</h4>
+                <p>Kolostomi veya ileostomi, bağırsakların cerrahi olarak karın duvarına ağızlaştırılmasıyla oluşturulan yapay bir açıklıktır (stoma). Bu, gaita ve gazın vücut dışına atılmasını sağlar.</p>
+                <h6>Amaç:</h6>
+                <ul>
+                    <li>Stoma çevresi cilt bütünlüğünü korumak.</li>
+                    <li>Enfeksiyonu önlemek.</li>
+                    <li>Hastanın sosyal ve psikolojik uyumunu sağlamak.</li>
+                </ul>
+                <h6>Hemşirelik Yaklaşımı:</h6>
+                <ul>
+                    <li><b>Stoma ve Çevresi Bakımı:</b> Stoma ve çevresi düzenli olarak nazikçe temizlenir (sabunsuz su ile). Cilt iritasyonu, kızarıklık, şişlik veya kanama açısından değerlendirilir.</li>
+                    <li><b>Torba Değişimi:</b> Ostomi torbası düzenli olarak boşaltılır ve kirlendikçe veya sızdırma olduğunda değiştirilir. Torbanın doğru boyutta ve şekilde kesildiğinden emin olunur.</li>
+                    <li><b>Koku Kontrolü:</b> Kokuya neden olan yiyecekler hakkında hasta bilgilendirilir, torbanın iyi oturduğundan emin olunur.</li>
+                    <li><b>Hasta Eğitimi:</b> Hasta ve ailesine stoma bakımı, torba değişimi, diyet, aktivite ve olası komplikasyonlar hakkında kapsamlı eğitim verilir.</li>
+                    <li><b>Psikolojik Destek:</b> Hastanın yeni duruma uyum sağlamasına yardımcı olunur, duygusal destek sağlanır ve gerekirse destek gruplarına yönlendirilir.</li>
+                </ul>
+                <p>Sindirim sistemi uygulamaları, hastaların yaşam kalitesini doğrudan etkileyen ve hassasiyet gerektiren uygulamalardır. Hemşireler, bu uygulamaları profesyonel bilgi ve beceriyle, hastanın konforunu ve güvenliğini ön planda tutarak gerçekleştirir.</p>
+            </div>
+            <div class="modal-footer">
+                <button type="button" class="btn btn-secondary" data-bs-dismiss="modal" data-bs-toggle="modal" data-bs-target="#modal-hemsirelik-esaslari-konular">Geri</button>
+                <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Kapat</button>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="modal fade" id="modal-uriner-sistem-uygulamalari" tabindex="-1" aria-labelledby="label-uriner-sistem-uygulamalari" aria-hidden="true">
+    <div class="modal-dialog modal-lg modal-dialog-scrollable">
+        <div class="modal-content">
+            <div class="modal-header bg-danger text-white">
+                <h5 class="modal-title" id="label-uriner-sistem-uygulamalari">Üriner Sistem Uygulamaları</h5>
+                <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Kapat"></button>
+            </div>
+            <div class="modal-body">
+                <p>Üriner sistem uygulamaları, hastaların idrar boşaltım fonksiyonlarını değerlendirme, sürdürme veya yönetmeye yönelik hemşirelik girişimlerini kapsar. Bu uygulamalar, idrar retansiyonu, idrar inkontinansı, idrar yolu enfeksiyonları ve böbrek hastalıkları gibi durumlarla başa çıkmaya yardımcı olur.</p>
+
+                <h4>1. İdrar Eliminasyonunun Değerlendirilmesi</h4>
+                <p>İdrar çıkışının ve özelliklerinin takibi, böbrek fonksiyonları ve sıvı dengesi hakkında önemli bilgiler sağlar.</p>
+                <h6>Değerlendirme Parametreleri:</h6>
+                <ul>
+                    <li><b>Miktar:</b> Günlük idrar miktarı (erişkinde normali 1200-1500 ml/gün). Oligüri (az idrar), anüri (hiç idrar), poliüri (çok idrar).</li>
+                    <li><b>Sıklık:</b> İdrara çıkma sıklığı.</li>
+                    <li><b>Renk:</b> Normalde açık sarı. Koyu renk (dehidrasyon), pembe/kırmızı (hematüri), bulanık (enfeksiyon).</li>
+                    <li><b>Berraklık:</b> Normalde berrak. Bulanıklık, tortu.</li>
+                    <li><b>Koku:</b> Normalde hafif amonyak kokulu. Kötü koku (enfeksiyon).</li>
+                    <li><b>Ağrı/Yanma:</b> İdrar yaparken ağrı (dizüri) veya yanma.</li>
+                </ul>
+                <h6>Hemşirelik Yaklaşımı:</h6>
+                <ul>
+                    <li>İdrar miktarının doğru takibi için uygun ölçüm kapları kullanılır.</li>
+                    <li>İdrar örneği alma (temiz orta akım, steril örnek).</li>
+                    <li>Hasta eğitimi (sıvı alımı, idrar sıklığı takibi).</li>
+                </ul>
+
+                <h4>2. Üriner Kateter Uygulamaları (Sonda Takma)</h4>
+                <p>Üriner kateter, idrar kesesine yerleştirilen esnek bir tüp olup, idrarın dışarı akışını sağlamak veya mesaneyi boşaltmak amacıyla kullanılır.</p>
+                <h6>Amaç:</h6>
+                <ul>
+                    <li>İdrar retansiyonunu (idrar yapamama) gidermek.</li>
+                    <li>Cerrahi öncesi veya sonrası mesaneyi boşaltmak.</li>
+                    <li>Kritik hastalarda idrar çıkışını takip etmek.</li>
+                    <li>İnkontinans yönetimi (kalıcı kateterler).</li>
+                    <li>İdrar örneği almak.</li>
+                </ul>
+                <h6>Türleri:</h6>
+                <ul>
+                    <li><b>Foley Kateter (Kalıcı Kateter):</b> İçinde bir balon bulunan ve mesanede şişirilerek sabitlenen kateter. Uzun süreli kullanım için.</li>
+                    <li><b>Tek Kullanımlık (Aralıklı) Kateter:</b> Mesaneyi boşalttıktan hemen sonra çıkarılan kateter.</li>
+                </ul>
+                <h6>Hemşirelik Yaklaşımı:</h6>
+                <ul>
+                    <li><b>Steril Teknik:</b> İdrar yolu enfeksiyonu (İYE) riskini önlemek için kateterizasyon işlemi kesinlikle steril teknikle yapılmalıdır.</li>
+                    <li><b>Uygun Boyut Seçimi:</b> Hastanın yaşına ve durumuna göre kateterin uygun boyutu seçilir.</li>
+                    <li><b>İşlem Öncesi ve Sonrası Bakım:</b> Perine bölgesi temizliği yapılır. İşlem sonrası kateterin doğru yerde olduğu ve idrar geldiği kontrol edilir.</li>
+                    <li><b>Kateter Bakımı:</b> Kalıcı kateteri olan hastalarda düzenli perine ve kateter bakımını yapmak, idrar torbasını düzenli boşaltmak ve torbanın mesane seviyesinin altında kalmasını sağlamak.</li>
+                    <li><b>İYE Belirtileri İzlemi:</b> Ateş, dizüri, sık idrara çıkma, bulanık idrar gibi İYE belirtileri açısından hasta izlenir.</li>
+                </ul>
+
+                <h4>3. Mesane İrigasyonu (Mesane Yıkama)</h4>
+                <p>Mesanenin özel bir solüsyonla yıkanması işlemidir. Genellikle kateter yoluyla yapılır.</p>
+                <h6>Amaç:</h6>
+                <ul>
+                    <li>Pıhtı veya mukus tıkanıklıklarını gidermek.</li>
+                    <li>İYE'yi önlemek veya tedavi etmek.</li>
+                    <li>Bazı ilaçları mesane içine uygulamak.</li>
+                </ul>
+                <h6>Hemşirelik Yaklaşımı:</h6>
+                <ul>
+                    <li>Steril teknikle yapılır.</li>
+                    <li>Kullanılacak solüsyonun türü ve miktarı doktor istemine göre belirlenir.</li>
+                    <li>Yıkama sonrası drenajın miktarı ve özellikleri kaydedilir.</li>
+                </ul>
+
+                <h4>4. Üriner İnkontinans Yönetimi</h4>
+                <p>İdrar kaçırma (inkontinans), idrar kontrolünün kaybedilmesi durumudur. Hastanın yaşam kalitesini olumsuz etkiler.</p>
+                <h6>Yönetim Stratejileri:</h6>
+                <ul>
+                    <li><b>Mesane Eğitimi:</b> Düzenli aralıklarla tuvalete gitme, idrar erteleme teknikleri.</li>
+                    <li><b>Pelvik Taban Egzersizleri (Kegel Egzersizleri):</b> Mesane kontrolünü sağlamaya yardımcı olur.</li>
+                    <li><b>Sıvı Yönetimi:</b> Belirli içeceklerden kaçınma (kafein, alkol), yeterli sıvı alımı.</li>
+                    <li><b>Cilt Bakımı:</b> İdrar kaçağı nedeniyle cilt iritasyonunu önlemek için düzenli temizlik ve bariyer kremler.</li>
+                    <li><b>Yardımcı Cihazlar:</b> Erişkin bezleri, pedler, eksternal kateterler (kondom kateter).</li>
+                </ul>
+                <h6>Hemşirelik Yaklaşımı:</h6>
+                <ul>
+                    <li>İnkontinansın tipi ve şiddeti değerlendirilir.</li>
+                    <li>Hasta ve ailesine yönetim stratejileri hakkında eğitim verilir.</li>
+                    <li>Hastanın sosyal ve psikolojik desteği sağlanır.</li>
+                </ul>
+
+                <h4>5. Suprapubik Kateter Bakımı</h4>
+                <p>Suprapubik kateter, karın alt bölgesinden cerrahi olarak mesaneye yerleştirilen bir kateterdir. Üretradan kateterizasyonun mümkün olmadığı veya uzun süreli kateterizasyon gerektiren durumlarda kullanılır.</p>
+                <h6>Hemşirelik Yaklaşımı:</h6>
+                <ul>
+                    <li>Kateter giriş yerinin düzenli olarak steril teknikle temizliği ve pansuman değişimi yapılır.</li>
+                    <li>Enfeksiyon belirtileri (kızarıklık, şişlik, akıntı) ve sızıntı açısından izlenir.</li>
+                    <li>İdrar torbası düzenli boşaltılır ve temizliği sağlanır.</li>
+                </ul>
+                <p>Üriner sistem uygulamaları, hastaların idrar boşaltım sağlığını korumak ve ilgili sorunları yönetmek için hemşirelik mesleğinin temel yetkinliklerindendir. Bu uygulamalar, hasta konforu, güvenliği ve enfeksiyon kontrolü açısından büyük önem taşır.</p>
+            </div>
+            <div class="modal-footer">
+                <button type="button" class="btn btn-secondary" data-bs-dismiss="modal" data-bs-toggle="modal" data-bs-target="#modal-hemsirelik-esaslari-konular">Geri</button>
+                <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Kapat</button>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="modal fade" id="modal-bosaltim-sistemi-uygulamalari" tabindex="-1" aria-labelledby="label-bosaltim-sistemi-uygulamalari" aria-hidden="true">
+    <div class="modal-dialog modal-lg modal-dialog-scrollable">
+        <div class="modal-content">
+            <div class="modal-header bg-danger text-white">
+                <h5 class="modal-title" id="label-bosaltim-sistemi-uygulamalari">Boşaltım Sistemi Uygulamaları</h5>
+                <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Kapat"></button>
+            </div>
+            <div class="modal-body">
+                <p>Boşaltım sistemi uygulamaları, hastaların bağırsak fonksiyonlarını sürdürmelerine, bağırsak alışkanlıklarını düzenlemelerine ve dışkılama ile ilgili sorunları yönetmelerine yönelik hemşirelik girişimlerini kapsar. Bu uygulamalar, konstipasyon (kabızlık), diyare (ishal), fekal inkontinans (dışkı kaçırma) ve ostomi bakımı gibi durumlarla başa çıkmaya yardımcı olur.</p>
+
+                <h4>1. Bağırsak Eliminasyonunun Değerlendirilmesi</h4>
+                <p>Bağırsak fonksiyonlarının düzenli takibi, gastrointestinal sağlığın önemli bir göstergesidir.</p>
+                <h6>Değerlendirme Parametreleri:</h6>
+                <ul>
+                    <li><b>Sıklık:</b> Dışkılama sıklığı (bireysel farklılıklar gösterir).</li>
+                    <li><b>Kıvam:</b> Dışkının kıvamı (Bristol Dışkı Skalası kullanılabilir).</li>
+                    <li><b>Miktar:</b> Dışkı miktarı.</li>
+                    <li><b>Renk:</b> Normalde kahverengi. Siyah (melena), kırmızı (hematokezya), kil rengi (safra yolları tıkanıklığı).</li>
+                    <li><b>Koku:</b> Normalde karakteristik koku. Aşırı kötü koku (enfeksiyon).</li>
+                    <li><b>Şekil:</b> Dışkının şekli.</li>
+                    <li><b>Ağrı/Gerilme:</b> Dışkılama sırasında ağrı veya zorlanma.</li>
+                    <li><b>İlaç Kullanımı:</b> Laksatif veya diyare önleyici ilaç kullanımı.</li>
+                </ul>
+                <h6>Hemşirelik Yaklaşımı:</h6>
+                <ul>
+                    <li>Hastanın normal bağırsak alışkanlıkları hakkında bilgi alınır.</li>
+                    <li>Dışkı özellikleri ve sıklığı düzenli olarak kaydedilir.</li>
+                    <li>Diyet, sıvı alımı ve fiziksel aktivite değerlendirilir.</li>
+                </ul>
+
+                <h4>2. Konstipasyon (Kabızlık) Yönetimi</h4>
+                <p>Konstipasyon, dışkılamanın zor veya seyrek olması durumudur. Ağrı, rahatsızlık ve diğer komplikasyonlara yol açabilir.</p>
+                <h6>Yönetim Stratejileri:</h6>
+                <ul>
+                    <li><b>Diyet Düzenlemesi:</b> Yüksek lifli gıdalar (meyve, sebze, tam tahıllar) diyete eklenir.</li>
+                    <li><b>Sıvı Alımı:</b> Yeterli sıvı alımı teşvik edilir (günde en az 2-3 litre).</li>
+                    <li><b>Fiziksel Aktivite:</b> Düzenli egzersiz bağırsak hareketlerini artırır.</li>
+                    <li><b>Tuvalet Eğitimi:</b> Belirli saatlerde tuvalete gitme alışkanlığı kazandırma.</li>
+                    <li><b>Laksatifler:</b> Doktor istemiyle dışkı yumuşatıcılar veya laksatifler kullanılabilir.</li>
+                    <li><b>Lavman:</b> Gerekirse boşaltıcı lavman uygulanır.</li>
+                </ul>
+                <h6>Hemşirelik Yaklaşımı:</h6>
+                <ul>
+                    <li>Konstipasyonun nedenleri araştırılır (ilaçlar, yetersiz sıvı/lif, hareketsizlik).</li>
+                    <li>Hasta eğitimi (diyet, sıvı, egzersiz).</li>
+                    <li>Dışkı impaksiyonu (dışkı sıkışması) belirtileri açısından izlenir.</li>
+                </ul>
+
+                <h4>3. Diyare (İshal) Yönetimi</h4>
+                <p>Diyare, sık, sulu ve gevşek dışkılama durumudur. Dehidrasyon ve elektrolit dengesizliğine yol açabilir.</p>
+                <h6>Yönetim Stratejileri:</h6>
+                <ul>
+                    <li><b>Sıvı ve Elektrolit Replasmanı:</b> Bol miktarda sıvı (su, elektrolitli içecekler) alımı teşvik edilir. IV sıvı replasmanı gerekebilir.</li>
+                    <li><b>Diyet Düzenlemesi:</b> Bağırsakları tahriş etmeyen, kolay sindirilebilir gıdalar tercih edilir (muz, pirinç, elma püresi, tost - BRAT diyeti). Süt ürünleri, baharatlı ve yağlı gıdalardan kaçınılmalıdır.</li>
+                    <li><b>Antidiyareik İlaçlar:</b> Doktor istemiyle antidiyareik ilaçlar kullanılabilir.</li>
+                    <li><b>Cilt Bakımı:</b> Perianal bölgede cilt bütünlüğünü korumak için sık temizlik ve bariyer kremleri kullanılır.</li>
+                </ul>
+                <h6>Hemşirelik Yaklaşımı:</h6>
+                <ul>
+                    <li>Diyarenin nedeni araştırılır (enfeksiyon, ilaç, gıda intoleransı).</li>
+                    <li>Dehidrasyon belirtileri (cilt turgorunda azalma, mukozalarda kuruluk, oligüri) açısından hasta izlenir.</li>
+                    <li>Enfeksiyon kontrol önlemleri (el hijyeni) sıkıca uygulanır.</li>
+                </ul>
+
+                <h4>4. Fekal İnkontinans (Dışkı Kaçırma) Yönetimi</h4>
+                <p>Dışkı kontrolünün kaybedilmesi durumudur. Hastanın yaşam kalitesini ciddi şekilde etkiler.</p>
+                <h6>Yönetim Stratejileri:</h6>
+                <ul>
+                    <li><b>Bağırsak Eğitimi Programları:</b> Düzenli tuvalet saatleri oluşturma, dışkılama dürtüsü geldiğinde hemen tuvalete gitme.</li>
+                    <li><b>Diyet Değişiklikleri:</b> Lifli gıdaları ayarlama, bağırsakları tahriş eden gıdalardan kaçınma.</li>
+                    <li><b>Pelvik Taban Egzersizleri:</b> Kas gücünü artırmaya yönelik egzersizler.</li>
+                    <li><b>Cilt Bakımı:</b> Perianal bölgede cilt bütünlüğünü korumak için sık temizlik ve bariyer kremleri.</li>
+                    <li><b>Yardımcı Cihazlar:</b> Erişkin bezleri veya dışkı toplama sistemleri.</li>
+                </ul>
+                <h6>Hemşirelik Yaklaşımı:</h6>
+                <ul>
+                    <li>İnkontinansın tipi ve şiddeti değerlendirilir.</li>
+                    <li>Hasta ve ailesine yönetim stratejileri hakkında eğitim verilir.</li>
+                    <li>Hastanın sosyal ve psikolojik desteği sağlanır.</li>
+                </ul>
+
+                <h4>5. Rektal Tüp Uygulamaları</h4>
+                <p>Rektal tüp, rektumdan gaz veya dışkı boşaltımına yardımcı olmak için kullanılır.</p>
+                <h6>Amaç:</h6>
+                <ul>
+                    <li>Şiddetli karın şişkinliği ve gaz birikimi olan hastalarda rahatlama sağlamak.</li>
+                </ul>
+                <h6>Hemşirelik Yaklaşımı:</h6>
+                <ul>
+                    <li>Hastaya işlem hakkında bilgi verilir ve mahremiyeti korunur.</li>
+                    <li>Uygun pozisyon verilir (sol yan yatış - Sims pozisyonu).</li>
+                    <li>Tüpün ucu kayganlaştırılır ve rektuma nazikçe ilerletilir.</li>
+                    <li>Tüpün açık kalması ve drenajın sağlanması için düzenli kontrol yapılır.</li>
+                </ul>
+
+                <h3>Genel Hemşirelik Yaklaşımı ve Değerlendirme:</h3>
+                <p>Boşaltım sistemi uygulamalarında hemşirenin rolü, hastanın bağırsak fonksiyonlarını optimize etmek, eliminasyon sorunlarını yönetmek ve hastanın yaşam kalitesini artırmaktır:</p>
+                <ul>
+                    <li>Hastanın normal bağırsak alışkanlıklarını (sıklık, kıvam, miktar) ve ilaç kullanımını değerlendirin.</li>
+                    <li>Eliminasyon paternindeki değişiklikleri (konstipasyon, diyare, inkontinans) yakından takip edin ve kaydedin.</li>
+                    <li>Lavman gibi işlemlerde hastanın mahremiyetini koruyun ve konforunu sağlayın.</li>
+                    <li>Ostomi bakımı gerektiren hastalara stoma bakımı, torba değişimi ve yaşam tarzı değişiklikleri konusunda kapsamlı eğitim verin.</li>
+                    <li>Hastaya ve ailesine duygusal destek sağlayarak yeni duruma uyum sağlamalarına yardımcı olun.</li>
+                    <li>Tüm uygulamaları ve hastanın bu uygulamalara verdiği yanıtları doğru ve eksiksiz bir şekilde kaydedin.</li>
+                </ul>
+                <p>Hemşireler, boşaltım sistemi uygulamalarındaki bilgi ve becerileriyle hastaların bağırsak sağlığını korumalarına, eliminasyon sorunlarını yönetmelerine ve genel iyilik hallerini iyileştirmelerine yardımcı olurlar.</p>
+            </div>
+            <div class="modal-footer">
+                <button type="button" class="btn btn-secondary" data-bs-dismiss="modal" data-bs-toggle="modal" data-bs-target="#modal-hemsirelik-esaslari-konular">Geri</button>
+                <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Kapat</button>
+            </div>
+        </div>
+    </div>
+</div>
+
+
+<section id="featured-articles" style="position: relative; padding: 50px 0; background: linear-gradient(135deg, #a8dadc 0%, #b39ddb 100%); font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;">
+
+    <div style="max-width: 1200px; margin: 0 auto; text-align: center; color: #1E3A8A; font-weight: 700; letter-spacing: 1px;">
+        <h2 style="margin-bottom: 40px;">Öne Çıkan Konular ve Makaleler</h2>
+
+        <div style="display: flex; justify-content: space-around; gap: 40px; flex-wrap: wrap;">
+            <div class="carousel-container" style="flex: 1; min-width: 400px; max-width: 550px;">
+                <h3 style="color: #4A00B7; margin-bottom: 20px; font-size: 1.8rem;">Sağlık Alanı</h3>
+                <div class="carousel-wrapper" style="position: relative; width: 100%; height: 400px; perspective: 1200px; display: flex; justify-content: center; align-items: center; overflow: hidden;">
+
+                    <div class="carousel-3d" id="carousel-1" style="position: absolute; width: 100%; height: 100%; transform-style: preserve-3d; transition: transform 0.8s cubic-bezier(0.25, 0.46, 0.45, 0.94); transform: translateZ(-250px);">
+
+                        <div class="carousel-item-3d" data-modal-target="modal-dijital-hemsirelik" style="position: absolute; top: 50%; left: 50%; width: 220px; height: 220px;
+                            background: linear-gradient(135deg, #f0f0f0, #e0e0e0);
+                            border-radius: 50%; box-shadow: 0 8px 30px rgba(0,0,0,0.4);
+                            display: flex; flex-direction: column; justify-content: center; align-items: center; text-align: center; padding: 20px;
+                            transform-style: preserve-3d; transition: transform 0.8s, opacity 0.5s, box-shadow 0.3s; cursor: pointer; color: #333; font-size: 0.95rem; opacity: 0.9; border: 2px solid rgba(0,0,0,0.1);">
+                            <i class="fas fa-user-nurse" style="font-size: 3.8rem; margin-bottom: 15px; color: #FF5733; text-shadow: 0 0 10px rgba(255,87,51,0.7);"></i>
+                            <h5 style="font-weight: 700; font-size: 1.3rem; margin: 0;">Dijital Hemşirelik</h5>
+                        </div>
+
+                        <div class="carousel-item-3d" data-modal-target="modal-yapay-zeka" style="position: absolute; top: 50%; left: 50%; width: 220px; height: 220px;
+                            background: linear-gradient(135deg, #f5f5f5, #ebebeb);
+                            border-radius: 50%; box-shadow: 0 8px 30px rgba(0,0,0,0.4);
+                            display: flex; flex-direction: column; justify-content: center; align-items: center; text-align: center; padding: 20px;
+                            transform-style: preserve-3d; transition: transform 0.8s, opacity 0.5s, box-shadow 0.3s; cursor: pointer; color: #333; font-size: 0.95rem; opacity: 0.9; border: 2px solid rgba(0,0,0,0.1);">
+                            <i class="fas fa-robot" style="font-size: 3.8rem; margin-bottom: 15px; color: #33FF57; text-shadow: 0 0 10px rgba(51,255,87,0.7);"></i>
+                            <h5 style="font-weight: 700; font-size: 1.3rem; margin: 0;">Yapay Zeka</h5>
+                        </div>
+
+                        <div class="carousel-item-3d" data-modal-target="modal-kritik-bakim" style="position: absolute; top: 50%; left: 50%; width: 220px; height: 220px;
+                            background: linear-gradient(135deg, #e6e6e6, #dcdcdc);
+                            border-radius: 50%; box-shadow: 0 8px 30px rgba(0,0,0,0.4);
+                            display: flex; flex-direction: column; justify-content: center; align-items: center; text-align: center; padding: 20px;
+                            transform-style: preserve-3d; transition: transform 0.8s, opacity 0.5s, box-shadow 0.3s; cursor: pointer; color: #333; font-size: 0.95rem; opacity: 0.9; border: 2px solid rgba(0,0,0,0.1);">
+                            <i class="fas fa-heartbeat" style="font-size: 3.8rem; margin-bottom: 15px; color: #33A0FF; text-shadow: 0 0 10px rgba(51,160,255,0.7);"></i>
+                            <h5 style="font-weight: 700; font-size: 1.3rem; margin: 0;">Kritik Bakım</h5>
+                        </div>
+
+                        <div class="carousel-item-3d" data-modal-target="modal-python-saglik" style="position: absolute; top: 50%; left: 50%; width: 220px; height: 220px;
+                            background: linear-gradient(135deg, #f0f0f0, #e0e0e0);
+                            border-radius: 50%; box-shadow: 0 8px 30px rgba(0,0,0,0.4);
+                            display: flex; flex-direction: column; justify-content: center; align-items: center; text-align: center; padding: 20px;
+                            transform-style: preserve-3d; transition: transform 0.8s, opacity 0.5s, box-shadow 0.3s; cursor: pointer; color: #333; font-size: 0.95rem; opacity: 0.9; border: 2px solid rgba(0,0,0,0.1);">
+                            <i class="fas fa-laptop-code" style="font-size: 3.8rem; margin-bottom: 15px; color: #FF33A0; text-shadow: 0 0 10px rgba(255,51,160,0.7);"></i>
+                            <h5 style="font-weight: 700; font-size: 1.3rem; margin: 0;">Python</h5>
+                        </div>
+
+                        <div class="carousel-item-3d" data-modal-target="modal-psikiyatri" style="position: absolute; top: 50%; left: 50%; width: 220px; height: 220px;
+                            background: linear-gradient(135deg, #f5f5f5, #ebebeb);
+                            border-radius: 50%; box-shadow: 0 8px 30px rgba(0,0,0,0.4);
+                            display: flex; flex-direction: column; justify-content: center; align-items: center; text-align: center; padding: 20px;
+                            transform-style: preserve-3d; transition: transform 0.8s, opacity 0.5s, box-shadow 0.3s; cursor: pointer; color: #333; font-size: 0.95rem; opacity: 0.9; border: 2px solid rgba(0,0,0,0.1);">
+                            <i class="fas fa-brain" style="font-size: 3.8rem; margin-bottom: 15px; color: #A033FF; text-shadow: 0 0 10px rgba(160,51,255,0.7);"></i>
+                            <h5 style="font-weight: 700; font-size: 1.3rem; margin: 0;">Psikiyatri</h5>
+                        </div>
+                    </div>
+
+                    <button class="carousel-btn left" data-carousel="1" style="position: absolute; top: 50%; left: 20px; transform: translateY(-50%); background: rgba(75, 0, 130, 0.8); color: white; border: none; padding: 12px 18px; border-radius: 50%; font-size: 1.8rem; cursor: pointer; box-shadow: 0 4px 10px rgba(0,0,0,0.2); transition: background 0.3s, transform 0.3s; z-index: 20;">&#10094;</button>
+                    <button class="carousel-btn right" data-carousel="1" style="position: absolute; top: 50%; right: 20px; transform: translateY(-50%); background: rgba(75, 0, 130, 0.8); color: white; border: none; padding: 12px 18px; border-radius: 50%; font-size: 1.8rem; cursor: pointer; box-shadow: 0 4px 10px rgba(0,0,0,0.2); transition: background 0.3s, transform 0.3s; z-index: 20;">&#10095;</button>
+
+                </div>
+            </div>
+
+            <div class="carousel-container" style="flex: 1; min-width: 400px; max-width: 550px;">
+                <h3 style="color: #4A00B7; margin-bottom: 20px; font-size: 1.8rem;">TEKNOLOJİ VE BİLİM</h3>
+                <div class="carousel-wrapper" style="position: relative; width: 100%; height: 400px; perspective: 1200px; display: flex; justify-content: center; align-items: center; overflow: hidden;">
+
+                    <div class="carousel-3d" id="carousel-2" style="position: absolute; width: 100%; height: 100%; transform-style: preserve-3d; transition: transform 0.8s cubic-bezier(0.25, 0.46, 0.45, 0.94); transform: translateZ(-250px);">
+
+                        <div class="carousel-item-3d" data-modal-target="modal-donanim-gelistirme" style="position: absolute; top: 50%; left: 50%; width: 220px; height: 220px;
+                            background: linear-gradient(135deg, #e6e6e6, #dcdcdc);
+                            border-radius: 50%; box-shadow: 0 8px 30px rgba(0,0,0,0.4);
+                            display: flex; flex-direction: column; justify-content: center; align-items: center; text-align: center; padding: 20px;
+                            transform-style: preserve-3d; transition: transform 0.8s, opacity 0.5s, box-shadow 0.3s; cursor: pointer; color: #333; font-size: 0.95rem; opacity: 0.9; border: 2px solid rgba(0,0,0,0.1);">
+                            <i class="fas fa-microchip" style="font-size: 3.8rem; margin-bottom: 15px; color: #FFC0CB; text-shadow: 0 0 10px rgba(255,192,203,0.7);"></i>
+                            <h5 style="font-weight: 700; font-size: 1.3rem; margin: 0;">Donanım Geliştirme</h5>
+                        </div>
+
+                        <div class="carousel-item-3d" data-modal-target="modal-yazilim-muhendisligi" style="position: absolute; top: 50%; left: 50%; width: 220px; height: 220px;
+                            background: linear-gradient(135deg, #f0f0f0, #e0e0e0);
+                            border-radius: 50%; box-shadow: 0 8px 30px rgba(0,0,0,0.4);
+                            display: flex; flex-direction: column; justify-content: center; align-items: center; text-align: center; padding: 20px;
+                            transform-style: preserve-3d; transition: transform 0.8s, opacity 0.5s, box-shadow 0.3s; cursor: pointer; color: #333; font-size: 0.95rem; opacity: 0.9; border: 2px solid rgba(0,0,0,0.1);">
+                            <i class="fas fa-code" style="font-size: 3.8rem; margin-bottom: 15px; color: #8A2BE2; text-shadow: 0 0 10px rgba(138,43,226,0.7);"></i>
+                            <h5 style="font-weight: 700; font-size: 1.3rem; margin: 0;">Yazılım Mühendisliği</h5>
+                        </div>
+
+                        <div class="carousel-item-3d" data-modal-target="modal-ag-guvenligi" style="position: absolute; top: 50%; left: 50%; width: 220px; height: 220px;
+                            background: linear-gradient(135deg, #f5f5f5, #ebebeb);
+                            border-radius: 50%; box-shadow: 0 8px 30px rgba(0,0,0,0.4);
+                            display: flex; flex-direction: column; justify-content: center; align-items: center; text-align: center; padding: 20px;
+                            transform-style: preserve-3d; transition: transform 0.8s, opacity 0.5s, box-shadow 0.3s; cursor: pointer; color: #333; font-size: 0.95rem; opacity: 0.9; border: 2px solid rgba(0,0,0,0.1);">
+                            <i class="fas fa-network-wired" style="font-size: 3.8rem; margin-bottom: 15px; color: #00BFFF; text-shadow: 0 0 10px rgba(0,191,255,0.7);"></i>
+                            <h5 style="font-weight: 700; font-size: 1.3rem; margin: 0;">Ağ Güvenliği</h5>
+                        </div>
+
+                        <div class="carousel-item-3d" data-modal-target="modal-veri-bilimi" style="position: absolute; top: 50%; left: 50%; width: 220px; height: 220px;
+                            background: linear-gradient(135deg, #e6e6e6, #dcdcdc);
+                            border-radius: 50%; box-shadow: 0 8px 30px rgba(0,0,0,0.4);
+                            display: flex; flex-direction: column; justify-content: center; align-items: center; text-align: center; padding: 20px;
+                            transform-style: preserve-3d; transition: transform 0.8s, opacity 0.5s, box-shadow 0.3s; cursor: pointer; color: #333; font-size: 0.95rem; opacity: 0.9; border: 2px solid rgba(0,0,0,0.1);">
+                            <i class="fas fa-database" style="font-size: 3.8rem; margin-bottom: 15px; color: #FFD700; text-shadow: 0 0 10px rgba(255,215,0,0.7);"></i>
+                            <h5 style="font-weight: 700; font-size: 1.3rem; margin: 0;">Veri Bilimi</h5>
+                        </div>
+
+                        <div class="carousel-item-3d" data-modal-target="modal-bulut-bilisim" style="position: absolute; top: 50%; left: 50%; width: 220px; height: 220px;
+                            background: linear-gradient(135deg, #f0f0f0, #e0e0e0);
+                            border-radius: 50%; box-shadow: 0 8px 30px rgba(0,0,0,0.4);
+                            display: flex; flex-direction: column; justify-content: center; align-items: center; text-align: center; padding: 20px;
+                            transform-style: preserve-3d; transition: transform 0.8s, opacity 0.5s, box-shadow 0.3s; cursor: pointer; color: #333; font-size: 0.95rem; opacity: 0.9; border: 2px solid rgba(0,0,0,0.1);">
+                            <i class="fas fa-cloud" style="font-size: 3.8rem; margin-bottom: 15px; color: #00CED1; text-shadow: 0 0 10px rgba(0,206,209,0.7);"></i>
+                            <h5 style="font-weight: 700; font-size: 1.3rem; margin: 0;">Bulut Bilişim</h5>
+                        </div>
+                    </div>
+
+                    <button class="carousel-btn left" data-carousel="2" style="position: absolute; top: 50%; left: 20px; transform: translateY(-50%); background: rgba(75, 0, 130, 0.8); color: white; border: none; padding: 12px 18px; border-radius: 50%; font-size: 1.8rem; cursor: pointer; box-shadow: 0 4px 10px rgba(0,0,0,0.2); transition: background 0.3s, transform 0.3s; z-index: 20;">&#10094;</button>
+                    <button class="carousel-btn right" data-carousel="2" style="position: absolute; top: 50%; right: 20px; transform: translateY(-50%); background: rgba(75, 0, 130, 0.8); color: white; border: none; padding: 12px 18px; border-radius: 50%; font-size: 1.8rem; cursor: pointer; box-shadow: 0 4px 10px rgba(0,0,0,0.2); transition: background 0.3s, transform 0.3s; z-index: 20;">&#10095;</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div id="modal-dijital-hemsirelik" class="modal" style="display: none; position: fixed; z-index: 1000; left: 0; top: 0; width: 100%; height: 100%; overflow: auto; background-color: rgba(0,0,0,0.7);">
+        <div class="modal-content" style="background-color: #fefefe; margin: 15% auto; padding: 30px; border: 1px solid #888; width: 80%; max-width: 700px; border-radius: 10px; box-shadow: 0 5px 15px rgba(0,0,0,0.3);">
+            <span class="close-button" style="color: #aaa; float: right; font-size: 28px; font-weight: bold; cursor: pointer;">&times;</span>
+            <h2 style="color: #4A00B7; margin-bottom: 20px;">Dijital Hemşirelik Makalesi</h2>
+            <p>Bu modal, Dijital Hemşirelik kartına tıklandığında açıldı. Buraya Dijital Hemşirelik ile ilgili içerik yerleştirebilirsiniz.</p>
+            <p>Örneğin: Dijitalleşmenin hemşirelik üzerindeki etkileri, teletıp uygulamaları, elektronik sağlık kayıtları ve daha fazlası...</p>
+        </div>
+    </div>
+
+    <div id="modal-yapay-zeka" class="modal" style="display: none; position: fixed; z-index: 1000; left: 0; top: 0; width: 100%; height: 100%; overflow: auto; background-color: rgba(0,0,0,0.7);">
+        <div class="modal-content" style="background-color: #fefefe; margin: 15% auto; padding: 30px; border: 1px solid #888; width: 80%; max-width: 700px; border-radius: 10px; box-shadow: 0 5px 15px rgba(0,0,0,0.3);">
+            <span class="close-button" style="color: #aaa; float: right; font-size: 28px; font-weight: bold; cursor: pointer;">&times;</span>
+            <h2 style="color: #4A00B7; margin-bottom: 20px;">Yapay Zeka Makalesi</h2>
+            <p>Bu modal, Yapay Zeka kartına tıklandığında açıldı. Buraya Yapay Zeka ile ilgili içerik yerleştirebilirsiniz.</p>
+            <p>Örneğin: Sağlıkta yapay zeka uygulamaları, machine learning, derin öğrenme ve gelecekteki potansiyeli...</p>
+            
+        </div>
+    </div>
+
+    <div id="modal-kritik-bakim" class="modal" style="display: none; position: fixed; z-index: 1000; left: 0; top: 0; width: 100%; height: 100%; overflow: auto; background-color: rgba(0,0,0,0.7);">
+        <div class="modal-content" style="background-color: #fefefe; margin: 15% auto; padding: 30px; border: 1px solid #888; width: 80%; max-width: 700px; border-radius: 10px; box-shadow: 0 5px 15px rgba(0,0,0,0.3);">
+            <span class="close-button" style="color: #aaa; float: right; font-size: 28px; font-weight: bold; cursor: pointer;">&times;</span>
+            <h2 style="color: #4A00B7; margin-bottom: 20px;">Kritik Bakım Makalesi</h2>
+            <p>Bu modal, Kritik Bakım kartına tıklandığında açıldı. Buraya Kritik Bakım ile ilgili içerik yerleştirebilirsiniz.</p>
+        </div>
+    </div>
+
+    <div id="modal-python-saglik" class="modal" style="display: none; position: fixed; z-index: 1000; left: 0; top: 0; width: 100%; height: 100%; overflow: auto; background-color: rgba(0,0,0,0.7);">
+        <div class="modal-content" style="background-color: #fefefe; margin: 15% auto; padding: 30px; border: 1px solid #888; width: 80%; max-width: 700px; border-radius: 10px; box-shadow: 0 5px 15px rgba(0,0,0,0.3);">
+            <span class="close-button" style="color: #aaa; float: right; font-size: 28px; font-weight: bold; cursor: pointer;">&times;</span>
+            <h2 style="color: #4A00B7; margin-bottom: 20px;">Python (Sağlık Alanı) Makalesi</h2>
+            <p>Bu modal, Sağlık Alanı altındaki Python kartına tıklandığında açıldı. Buraya Python'ın sağlık uygulamaları ile ilgili içerik yerleştirebilirsiniz.</p>
+        </div>
+    </div>
+
+    <div id="modal-psikiyatri" class="modal" style="display: none; position: fixed; z-index: 1000; left: 0; top: 0; width: 100%; height: 100%; overflow: auto; background-color: rgba(0,0,0,0.7);">
+        <div class="modal-content" style="background-color: #fefefe; margin: 15% auto; padding: 30px; border: 1px solid #888; width: 80%; max-width: 700px; border-radius: 10px; box-shadow: 0 5px 15px rgba(0,0,0,0.3);">
+            <span class="close-button" style="color: #aaa; float: right; font-size: 28px; font-weight: bold; cursor: pointer;">&times;</span>
+            <h2 style="color: #4A00B7; margin-bottom: 20px;">Psikiyatri Makalesi</h2>
+            <p>Bu modal, Psikiyatri kartına tıklandığında açıldı. Buraya Psikiyatri ile ilgili içerik yerleştirebilirsiniz.</p>
+        </div>
+    </div>
+
+    <div id="modal-donanim-gelistirme" class="modal" style="display: none; position: fixed; z-index: 1000; left: 0; top: 0; width: 100%; height: 100%; overflow: auto; background-color: rgba(0,0,0,0.7);">
+        <div class="modal-content" style="background-color: #fefefe; margin: 15% auto; padding: 30px; border: 1px solid #888; width: 80%; max-width: 700px; border-radius: 10px; box-shadow: 0 5px 15px rgba(0,0,0,0.3);">
+            <span class="close-button" style="color: #aaa; float: right; font-size: 28px; font-weight: bold; cursor: pointer;">&times;</span>
+            <h2 style="color: #4A00B7; margin-bottom: 20px;">Donanım Geliştirme Makalesi</h2>
+            <p>Bu modal, Donanım Geliştirme kartına tıklandığında açıldı. Buraya Donanım Geliştirme ile ilgili içerik yerleştirebilirsiniz.</p>
+        </div>
+    </div>
+
+    <div id="modal-yazilim-muhendisligi" class="modal" style="display: none; position: fixed; z-index: 1000; left: 0; top: 0; width: 100%; height: 100%; overflow: auto; background-color: rgba(0,0,0,0.7);">
+        <div class="modal-content" style="background-color: #fefefe; margin: 15% auto; padding: 30px; border: 1px solid #888; width: 80%; max-width: 700px; border-radius: 10px; box-shadow: 0 5px 15px rgba(0,0,0,0.3);">
+            <span class="close-button" style="color: #aaa; float: right; font-size: 28px; font-weight: bold; cursor: pointer;">&times;</span>
+            <h2 style="color: #4A00B7; margin-bottom: 20px;">Yazılım Mühendisliği Makalesi</h2>
+            <p>Bu modal, Yazılım Mühendisliği kartına tıklandığında açıldı. Buraya Yazılım Mühendisliği ile ilgili içerik yerleştirebilirsiniz.</p>
+        </div>
+    </div>
+
+    <div id="modal-ag-guvenligi" class="modal" style="display: none; position: fixed; z-index: 1000; left: 0; top: 0; width: 100%; height: 100%; overflow: auto; background-color: rgba(0,0,0,0.7);">
+        <div class="modal-content" style="background-color: #fefefe; margin: 15% auto; padding: 30px; border: 1px solid #888; width: 80%; max-width: 700px; border-radius: 10px; box-shadow: 0 5px 15px rgba(0,0,0,0.3);">
+            <span class="close-button" style="color: #aaa; float: right; font-size: 28px; font-weight: bold; cursor: pointer;">&times;</span>
+            <h2 style="color: #4A00B7; margin-bottom: 20px;">Ağ Güvenliği Makalesi</h2>
+            <p>Bu modal, Ağ Güvenliği kartına tıklandığında açıldı. Buraya Ağ Güvenliği ile ilgili içerik yerleştirebilirsiniz.</p>
+        </div>
+    </div>
+
+    <div id="modal-veri-bilimi" class="modal" style="display: none; position: fixed; z-index: 1000; left: 0; top: 0; width: 100%; height: 100%; overflow: auto; background-color: rgba(0,0,0,0.7);">
+        <div class="modal-content" style="background-color: #fefefe; margin: 15% auto; padding: 30px; border: 1px solid #888; width: 80%; max-width: 700px; border-radius: 10px; box-shadow: 0 5px 15px rgba(0,0,0,0.3);">
+            <span class="close-button" style="color: #aaa; float: right; font-size: 28px; font-weight: bold; cursor: pointer;">&times;</span>
+            <h2 style="color: #4A00B7; margin-bottom: 20px;">Veri Bilimi Makalesi</h2>
+            <p>Bu modal, Veri Bilimi kartına tıklandığında açıldı. Buraya Veri Bilimi ile ilgili içerik yerleştirebilirsiniz.</p>
+        </div>
+    </div>
+
+    <div id="modal-bulut-bilisim" class="modal" style="display: none; position: fixed; z-index: 1000; left: 0; top: 0; width: 100%; height: 100%; overflow: auto; background-color: rgba(0,0,0,0.7);">
+        <div class="modal-content" style="background-color: #fefefe; margin: 15% auto; padding: 30px; border: 1px solid #888; width: 80%; max-width: 700px; border-radius: 10px; box-shadow: 0 5px 15px rgba(0,0,0,0.3);">
+            <span class="close-button" style="color: #aaa; float: right; font-size: 28px; font-weight: bold; cursor: pointer;">&times;</span>
+            <h2 style="color: #4A00B7; margin-bottom: 20px;">Bulut Bilişim Makalesi</h2>
+            <p>Bu modal, Bulut Bilişim kartına tıklandığında açıldı. Buraya Bulut Bilişim ile ilgili içerik yerleştirebilirsiniz.</p>
+        </div>
+    </div>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            function initializeCarousel(carouselId, leftBtnSelector, rightBtnSelector) {
+                const carousel = document.querySelector(carouselId);
+                const items = carousel.querySelectorAll(".carousel-item-3d");
+                const leftBtn = document.querySelector(`${leftBtnSelector}[data-carousel="${carouselId.split('-')[1]}"]`);
+                const rightBtn = document.querySelector(`${rightBtnSelector}[data-carousel="${carouselId.split('-')[1]}"]`);
+
+                const itemCount = items.length;
+                const itemWidth = 220;
+                const radius = (itemCount * itemWidth / (2 * Math.PI)) + 80;
+                const theta = 360 / itemCount;
+
+                let currentAngle = 0;
+                let activeIndex = 0;
+
+                function positionItems() {
+                    items.forEach((item, i) => {
+                        const angle = theta * i;
+                        item.style.transform = `translate(-50%, -50%) rotateY(${angle}deg) translateZ(${radius}px)`;
+                        item.style.setProperty('--angle', `${angle}deg`);
+                        item.style.opacity = '0.9';
+                        item.style.borderColor = 'rgba(0,0,0,0.1)';
+                        item.style.boxShadow = '0 8px 30px rgba(0,0,0,0.4)';
+                    });
+                }
+
+                function rotateCarousel(direction) {
+                    currentAngle += theta * direction;
+                    carousel.style.transform = `translateZ(-${radius}px) rotateY(${currentAngle}deg)`;
+                    activeIndex = (activeIndex - direction + itemCount) % itemCount;
+                    updateActiveItem();
+                }
+
+                function updateActiveItem() {
+                    items.forEach((item) => {
+                        item.classList.remove('active');
+                        item.style.zIndex = '5';
+                        item.style.transform = `translate(-50%, -50%) rotateY(var(--angle)) translateZ(${radius}px) scale(0.95)`;
+                        item.style.opacity = '0.9';
+                        item.style.borderColor = 'rgba(0,0,0,0.1)';
+                        item.style.boxShadow = '0 8px 30px rgba(0,0,0,0.4)';
+                    });
+                    const activeItem = items[activeIndex];
+                    activeItem.classList.add('active');
+                    activeItem.style.zIndex = '10';
+                    activeItem.style.transform = `translate(-50%, -50%) rotateY(var(--angle)) translateZ(${radius + 30}px) scale(1.15)`;
+                    activeItem.style.opacity = '1';
+                    activeItem.style.borderColor = '#7B1FA2';
+                    activeItem.style.boxShadow = `0 0 25px 5px rgba(123, 31, 162, 0.8), 0 15px 40px rgba(0,0,0,0.35), inset 0 0 60px rgba(255,255,255,0.5)`;
+                }
+
+                positionItems();
+                updateActiveItem();
+
+                leftBtn.addEventListener('click', () => rotateCarousel(-1));
+                rightBtn.addEventListener('click', () => rotateCarousel(1));
+
+                items.forEach(item => {
+                    item.addEventListener('click', (e) => {
+                        // Eğer tıklanan kart zaten aktif kart ise modalı aç
+                        if (item.classList.contains('active')) {
+                            const modalId = item.dataset.modalTarget;
+                            const modal = document.getElementById(modalId);
+                            if (modal) {
+                                modal.style.display = 'block';
+                            }
+                        } else {
+                            // Eğer tıklanan kart aktif değilse, karuseli o karta doğru döndür
+                            const clickedIndex = Array.from(items).indexOf(item);
+                            const diff = (clickedIndex - activeIndex + itemCount) % itemCount;
+                            let direction = 0;
+                            if (diff > itemCount / 2) {
+                                direction = -(itemCount - diff);
+                            } else {
+                                direction = diff;
+                            }
+                            rotateCarousel(direction);
+                            // Modal açılırken otomatik dönmeyi engellemek için preventDefault'a gerek yok
+                            // çünkü tıklama olayı zaten karusel dönme veya modal açma olarak ayrıldı.
+                        }
+                    });
+                });
+            }
+
+            // Her iki carousel'i ayrı ayrı başlat
+            initializeCarousel("#carousel-1", ".carousel-btn.left", ".carousel-btn.right");
+            initializeCarousel("#carousel-2", ".carousel-btn.left", ".carousel-btn.right");
+
+            // Modal kapatma işlevselliği
+            document.querySelectorAll('.close-button').forEach(button => {
+                button.addEventListener('click', () => {
+                    button.closest('.modal').style.display = 'none';
+                });
+            });
+
+            // Modal dışına tıklanınca kapatma
+            window.addEventListener('click', (event) => {
+                document.querySelectorAll('.modal').forEach(modal => {
+                    if (event.target == modal) {
+                        modal.style.display = 'none';
+                    }
+                });
+            });
+        });
+    </script>
+
+</section>
+
+<section class="assistant-apps py-5 bg-light" id="assistant-apps-section">
+  <div class="container">
+    <h2 class="text-center mb-4" style="color: #4B0082;"><strong>Hemşire Asistanı</strong></h2>
+
+    <p class="text-center mb-5 lead" style="color: #4B0082;">
+      <strong>Akıllı Uygulamalarla İşinizi Kolaylaştırın<br>
+      Profesyonel hemşirelik uygulamaları ile hasta bakımınızı en üst seviyeye çıkarın. Güvenilir, hızlı ve kullanımı kolay araçlar.</strong>
+    </p>
+
+    <div class="row g-4 justify-content-center">
+      <div class="col-md-4 col-lg-3">
+        <div class="card h-100 text-center shadow-sm custom-card">
+          <div class="card-body">
+            <i class="fas fa-book-medical fa-3x text-primary mb-3 icon-glow"></i>
+            <h5 class="card-title">
+              <a href="bilgibankası.html" class="card-link">Bilgi Bankası</a>
+            </h5>
+            <p class="card-text">Hastalıklar ve bakım hakkında geniş kapsamlı bilgiler.</p>
+          </div>
+        </div>
+      </div>   
+
+      <div class="col-md-4 col-lg-3">
+        <div class="card h-100 text-center shadow-sm custom-card">
+          <div class="card-body">
+            <i class="fas fa-heartbeat fa-3x text-danger mb-3 icon-glow"></i>
+            <h5 class="card-title">
+              <a href="vitaltakibi.html" class="card-link">Vital Takip</a>
+            </h5>
+            <p class="card-text">Hasta hayati değerlerini kolayca takip edin ve analiz edin.</p>
+          </div>
+        </div>
+      </div>    
+
+      <div class="col-md-4 col-lg-3">
+        <div class="card h-100 text-center shadow-sm custom-card">
+          <div class="card-body">
+            <i class="fas fa-ambulance fa-3x text-warning mb-3 icon-glow"></i>
+            <h5 class="card-title">
+              <a href="vakalar.html" class="card-link">Acil Rehberi</a>
+            </h5>
+            <p class="card-text">Acil durumlarda hızlı erişim ve pratik bilgiler.</p>
+          </div>
+        </div>
+      </div>    
+
+      <div class="col-md-4 col-lg-3">
+        <div class="card h-100 text-center shadow-sm custom-card">
+          <div class="card-body">
+            <i class="fas fa-pills fa-3x text-success mb-3 icon-glow"></i>
+            <h5 class="card-title">
+              <a href="ilachesaplama.html" class="card-link">İlaç Hesaplama</a>
+            </h5>
+            <p class="card-text">Dozaj hesaplamaları ve ilaç yönetimini kolaylaştırır.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="py-5 text-center" style="
+    background: linear-gradient(to top, 
+        #2c3e50 0%,       /* alt - koyu mavi-laçivert */
+        #6a54c1 50%,      /* orta - mor */
+        #c5b4e3 100%      /* üst - açık mor */
+    );
+    padding: 60px 0;
+">
+    <div class="container" style="
+        max-width: 450px;               /* önce 700px idi, küçülttüm */
+        margin: 0 auto;
+        background-color: rgba(197, 180, 227, 0.85);
+        padding: 25px 30px;             /* önce 40px idi, küçülttüm */
+        border-radius: 20px;
+        box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
+    ">
+        <h2 class="section-title" style="
+            font-size: 2rem;             /* 2.5rem'den küçüldü */
+            font-weight: 700;
+            color: #2c3e50;
+            margin-bottom: 15px;
+        ">
+            Hemen Şimdi Katılın!
+        </h2>
+
+        <p class="lead mb-4" style="
+            font-size: 1rem;             /* 1.2rem'den küçüldü */
+            color: #3a2f5a;
+            margin-bottom: 20px;
+        ">
+            Hemşirelik ve teknoloji alanındaki bilginizi bir üst seviyeye taşımak için eğitimlerimize göz atın.
+        </p>
+
+        <a href="giriş.html" style="
+            display: inline-block;
+            background-color: #6a54c1;
+            color: #fff;
+            padding: 10px 25px;           /* biraz küçültüldü */
+            border-radius: 50px;
+            text-decoration: none;
+            font-size: 1rem;              /* 1.1rem'den küçüldü */
+            font-weight: 600;
+            box-shadow: 0 5px 15px rgba(106, 84, 193, 0.5);
+            transition: all 0.3s ease;
+        "
+        onmouseover="this.style.backgroundColor='#563d7c'; this.style.transform='scale(1.05)'; this.style.boxShadow='0 8px 25px rgba(86, 61, 124, 0.7)';"
+        onmouseout="this.style.backgroundColor='#6a54c1'; this.style.transform='scale(1)'; this.style.boxShadow='0 5px 15px rgba(106, 84, 193, 0.5)';"
+        >
+            Eğitimlere Başla
+        </a>
+    </div>
+</section>
+
+
+
+<footer class="footer">
+   <div class="container">
+    <div class="row">
+        <div class="col-md-4 mb-4 mb-md-0 text-center text-md-start">
+            <h5 class="footer-heading">HemşireKod</h5>
+            <div style="
+                font-size: 1rem;
+                color: white;
+                line-height: 1.6;
+                font-weight: 500;
+                font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+                max-width: 600px;
+                margin: 0 auto;
+                user-select: none;
+                cursor: pointer;
+                transition: all 0.3s ease;
+                text-align: start;
+            "
+            onmouseover="this.style.color='#32CD32'; this.style.transform='scale(1.05)';"
+            onmouseout="this.style.color='white'; this.style.transform='scale(1)';"
+            ontouchstart="this.style.color='#32CD32'; this.style.transform='scale(1.05)';"
+            ontouchend="setTimeout(()=>{this.style.color='white'; this.style.transform='scale(1)';}, 300);">
+                <strong>HemşireKod</strong>, hemşirelik eğitimini modern teknoloji ve yapay zeka ile birleştiren öncü bir platformdur. İsmail SEYHAN tarafından geliştirilmiştir. Platformumuz; hemşirelik temel bilgileri, Python programlama ve sağlıkta yapay zeka gibi güncel ve kapsamlı eğitim başlıkları içerir.
+            </div>
+        </div>
+
+        <div class="col-md-4 mb-4 mb-md-0 text-center text-md-start">
+            <h5 class="footer-heading">Hızlı Linkler</h5>
+            <ul class="list-unstyled">
+                <li><a href="index.html" class="footer-link" style="color:white; transition: all 0.3s ease;" onmouseover="this.style.color='#32CD32'; this.style.transform='scale(1.1)';" onmouseout="this.style.color='white'; this.style.transform='scale(1)';">Anasayfa</a></li>
+                <li><a href="esaslar.html" class="footer-link" style="color:white; transition: all 0.3s ease;" onmouseover="this.style.color='#32CD32'; this.style.transform='scale(1.1)';" onmouseout="this.style.color='white'; this.style.transform='scale(1)';">Hemşirelik Esasları</a></li>
+                <li><a href="python-dersleri.html" class="footer-link" style="color:white; transition: all 0.3s ease;" onmouseover="this.style.color='#32CD32'; this.style.transform='scale(1.1)';" onmouseout="this.style.color='white'; this.style.transform='scale(1)';">Python Dersleri</a></li>
+                <li><a href="sağlıktayzalanları.html" class="footer-link" style="color:white; transition: all 0.3s ease;" onmouseover="this.style.color='#32CD32'; this.style.transform='scale(1.1)';" onmouseout="this.style.color='white'; this.style.transform='scale(1)';">Sağlıkta Yapay Zeka</a></li>
+                <li><a href="#featured-courses" class="footer-link" style="color:white; transition: all 0.3s ease;" onmouseover="this.style.color='#32CD32'; this.style.transform='scale(1.1)';" onmouseout="this.style.color='white'; this.style.transform='scale(1)';">Eğitimlere Göz Atın</a></li>
+                <li><a href="güncelhaberler.html" class="footer-link" style="color:white; transition: all 0.3s ease;" onmouseover="this.style.color='#32CD32'; this.style.transform='scale(1.1)';" onmouseout="this.style.color='white'; this.style.transform='scale(1)';">Güncel Haberler</a></li>
+                <li><a href="#assistant-apps-section" class="footer-link" style="color:white; transition: all 0.3s ease;" onmouseover="this.style.color='#32CD32'; this.style.transform='scale(1.1)';" onmouseout="this.style.color='white'; this.style.transform='scale(1)';">Hemşire Asistanı</a></li>
+                <li><a href="#featured-articles" class="footer-link" style="color:white; transition: all 0.3s ease;" onmouseover="this.style.color='#32CD32'; this.style.transform='scale(1.1)';" onmouseout="this.style.color='white'; this.style.transform='scale(1)';">Öne Çıkanlar</a></li>
+            </ul>
+        </div>
+
+        <div class="col-md-4 text-center text-md-start">
+            <h5 class="footer-heading">İletişim</h5>
+            <ul class="list-unstyled">
+                <li style="transition: all 0.3s ease;" onmouseover="this.style.color='#32CD32'; this.style.transform='scale(1.05)';" onmouseout="this.style.color='white'; this.style.transform='scale(1)';"><i class="fas fa-envelope me-2"></i> syhnismail4774@gmail.com</li>
+                <li style="transition: all 0.3s ease;" onmouseover="this.style.color='#32CD32'; this.style.transform='scale(1.05)';" onmouseout="this.style.color='white'; this.style.transform='scale(1)';"><i class="fas fa-phone me-2"></i> +90 5415196536</li>
+                <li>
+                    <a class="whatsapp-btn footer-link mt-2 d-inline-block" href="https://wa.me/905415196536" target="_blank" style="color:white; display:inline-flex; align-items:center; transition: all 0.3s ease;" onmouseover="this.style.color='#32CD32'; this.style.transform='scale(1.1)';" onmouseout="this.style.color='white'; this.style.transform='scale(1)';">
+                        <img src="https://upload.wikimedia.org/wikipedia/commons/6/6b/WhatsApp.svg" alt="WhatsApp" width="20" style="vertical-align: middle; margin-right: 8px;">
+                        WhatsApp ile İletişime Geç
+                    </a>
+                </li>
+            </ul>
+        </div>
+    </div>
+</div>
+
+        <hr class="footer-divider">
+        <div class="text-center">
+            <p class="mb-0">© <span id="currentYear"></span> HemşireKod. Tüm hakları saklıdır.</p>
+        </div>
+        
+    </div>
+    
+</footer>
+ <div class="topbar bg-dark text-light py-2">
+    <div class="container d-flex flex-column flex-md-row justify-content-between align-items-center small">
+        <div class="topbar-links text-center text-md-start mb-2 mb-md-0">           
+            <button type="button" class="btn btn-link text-light me-2 mb-1" data-bs-toggle="modal" data-bs-target="#contactModal">İletişim</button>
+            <button type="button" class="btn btn-link text-light me-2 mb-1" data-bs-toggle="modal" data-bs-target="#aboutAcademyModal">Hakkımızda</button>
+            <button type="button" class="btn btn-link text-light me-2 mb-1" data-bs-toggle="modal" data-bs-target="#supportersModal">Gizlilik Politikası</button>
+            <button type="button" class="btn btn-link text-light me-2 mb-1" data-bs-toggle="modal" data-bs-target="#kvkkModal">KVKK Aydınlatma Metni</button>
+            <button type="button" class="btn btn-link text-light mb-1" data-bs-toggle="modal" data-bs-target="#termsModal">Site Kullanım Koşulları</button>
+        </div>
+        <div class="topbar-social mt-2 mt-md-0">
+            <a href="https://instagram.com/syhnismail4774" target="_blank" class="text-light me-2"><i class="fab fa-instagram"></i></a>
+            <a href="https://x.com/smailSeyha28801?t=3aO3gjca2xuIje9OGS98Jw&s=09" target="_blank" class="text-light me-2"><i class="fab fa-twitter"></i></a>
+            <a href="https://youtube.com/" target="_blank" class="text-light me-2"><i class="fab fa-youtube"></i></a>
+            <a href="https://linkedin.com/" target="_blank" class="text-light"><i class="fab fa-linkedin"></i></a>
+        </div>
+    </div>
+</div>
+
+<div class="modal fade" id="aboutAcademyModal" tabindex="-1" aria-labelledby="aboutAcademyModalLabel" aria-hidden="true">
+    <div class="modal-dialog modal-lg">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h5 class="modal-title" id="aboutAcademyModalLabel">Hakkımızda</h5>
+                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+            </div>
+            <div class="modal-body bg-light">
+                <strong>Hemşirekod ile Geleceğin Hemşireliğini İnşa Ediyoruz</strong>
+                <br>
+                Hemşirekod, sağlık ve teknoloji arasındaki köprüyü kurarak hemşirelik mesleğini geleceğe taşımayı hedefleyen bir platformdur. Günümüz dünyasında bilginin hızla dönüştüğü ve teknolojinin her alana nüfuz ettiği bir gerçek. Biz de bu dönüşümün hemşirelik alanında öncüleri olmak için yola çıktık.
+                <br>
+                <strong>Misyonumuz</strong>
+                Hemşirekod, hemşirelerin mesleki bilgi ve becerilerini güncel tutarken, aynı zamanda hızla gelişen teknolojiye adapte olmalarını sağlamayı misyon edinmiştir. Sağlık sektöründeki dijitalleşmenin önemini kavrayan ve bu alanda yetkinlik kazanmak isteyen tüm hemşireler için kapsamlı, anlaşılır ve pratik eğitimler sunuyoruz. Amacımız, sadece bugünün değil, geleceğin ihtiyaçlarına cevap verebilen, donanımlı ve yenilikçi hemşireler yetiştirmektir.
+                <br>
+                <strong>Neler sunuyor</strong>
+                Platformda, hemşirelik eğitiminizin her aşamasını destekleyecek ve kariyerinize yeni ufuklar katacak çeşitli içerikler bulacaksınız:
+                <br>
+                Kapsamlı Hemşirelik Dersleri: Temel hemşirelik prensiplerinden ileri düzey klinik konulara kadar geniş bir yelpazede, güncel ve kanıta dayalı bilgilerle desteklenmiş dersler sunuyoruz. Öğrencilik hayatınızda başarılı olmanız ve mesleki bilginizi pekiştirmeniz için ihtiyacınız olan her şey burada.
+                Python ile Kodlama Becerileri: Teknolojiye ayak uydurmak artık bir lüks değil, bir gereklilik. Özellikle veri analizi ve otomasyonun giderek önem kazandığı sağlık sektöründe, Python gibi programlama dilleri hemşirelere büyük avantajlar sağlıyor. Bu bölümde, sıfırdan başlayarak Python'ın temellerini öğrenecek ve sağlık alanındaki uygulamalarını keşfedeceksiniz.
+                Sağlıkta Yapay Zeka Alanları: Yapay zeka, tanıdan tedaviye, hasta takibinden sağlık yönetimine kadar pek çok alanda devrim yaratıyor. Sağlıkta yapay zeka uygulamaları, bu teknolojinin hemşirelik pratiklerine nasıl entegre edilebileceğini, hangi fırsatları sunduğunu ve karşılaşabileceğiniz etik konuları detaylı bir şekilde ele alıyor. Geleceğin sağlık sistemlerinde aktif rol oynamak için bu alandaki gelişmeleri takip etmeniz çok önemli.
+                <br>
+                <strong>Vizyonumuz</strong>
+                Hemşirekod olarak vizyonumuz; hemşirelik mesleğinin teknolojiyle güçlendirilmiş, yenilikçi ve lider bir konuma ulaşmasına katkıda bulunmaktır. Bilgiye erişimi kolaylaştırarak, öğrenmeyi sürekli hale getirerek ve teknolojik yeterliliği teşvik ederek, daha etkin, verimli ve hasta odaklı bir sağlık hizmeti sunumuna destek olmayı hedefliyoruz.
+                <br>
+                Siz de bu heyecan verici yolculukta bize katılın ve hemşirelik kariyerinizi bir üst seviyeye taşıyın!
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="modal fade" id="supportersModal" tabindex="-1" aria-labelledby="supportersModalLabel" aria-hidden="true">
+    <div class="modal-dialog modal-lg">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h5 class="modal-title" id="supportersModalLabel">Gizlilik Politikası</h5>
+                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+            </div>
+            <div class="modal-body bg-light">
+                <strong>Gizlilik Politikası</strong>
+                Yürürlük Tarihi: [21.06.2025]
+                <strong>Giriş</strong>
+                Bu Gizlilik Politikası, Hemşirekod sitesi üzerinden toplanan bilgilerin nasıl toplandığını, kullanıldığını, saklandığını ve korunduğunu açıklamak amacıyla hazırlanmıştır. Site, hemşirelik, Python programlama ve sağlıkta yapay zeka konularında bilgi ve eğitim içeriği sağlamaktadır. Site bireysel olarak tarafımca yönetilmektedir, herhangi bir şirket veya kurum adına faaliyet göstermemektedir.
+                <strong>Toplanan Bilgiler</strong>
+                Siteyi ziyaret ettiğinizde veya iletişime geçtiğinizde aşağıdaki veriler toplanabilir:<br>Tarayıcı bilgisi, IP adresi,<br>
+                Formlar üzerinden ilettiğiniz ad, soyad, e-posta (isteğe bağlı)<br>Sitedeki kullanım davranışlarınız (sayfa görüntüleme, tıklama vb.)<br>Not: Kredi kartı, T.C. kimlik numarası gibi hassas veriler toplanmaz.<br>
+                <strong>Bilgilerin Kullanım Amacı</strong>
+                Toplanan kişisel veriler aşağıdaki amaçlarla kullanılabilir:<br>Site içeriğini geliştirmek<br>Geri bildirimlere yanıt vermek<br>Teknik sorunları analiz etmek ve çözmek<br>Yasal yükümlülükleri yerine getirmek<br>
+                <strong>Bilgilerin Paylaşımı</strong>
+                Kişisel verileriniz hiçbir şekilde üçüncü şahıslarla reklam, pazarlama veya ticari amaçlarla paylaşılmaz. Ancak aşağıdaki durumlarda paylaşım olabilir:
+                Yasal düzenleme veya resmi kurum talepleri doğrultusunda<br>
+                Web sitesinin barındırıldığı güvenli sunucu sağlayıcısı (yalnızca teknik erişim düzeyinde)<br>
+                <strong>Veri Güvenliği</strong>
+                Kişisel bilgiler, güvenli sunucular üzerinde barındırılmakta ve yetkisiz erişime karşı korunmaktadır. Ancak internet ortamında %100 güvenlik garantisi mümkün değildir.
+                <strong>Kullanıcı Hakları</strong>
+                KVKK kapsamında;<br>
+                Bilgilerinize erişme
+                Bilgilerinizin silinmesini veya düzeltilmesini isteme
+                İşleme itiraz etme
+                haklarına sahipsiniz. Bu haklarınızı kullanmak için iletişim adresinden bizimle iletişime geçebilirsiniz.<br>
+                İletişim
+                Herhangi bir soru, görüş veya talep için:<br>
+                📧 E-posta: syhnismail4774@gmail.com
+                <strong>Güncellemeler</strong>
+                Bu Gizlilik Politikası zaman zaman güncellenebilir. Değişiklikler, sitede yayımlandığı tarihten itibaren geçerli olur.
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="modal fade" id="contactModal" tabindex="-1" aria-labelledby="contactModalLabel" aria-hidden="true">
+    <div class="modal-dialog modal-lg">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h5 class="modal-title" id="contactModalLabel">İletişim Bilgileri</h5>
+                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+            </div>
+            <div class="modal-body bg-light">
+                <strong>İletişim Bilgileri</strong>
+                Her türlü soru, öneri veya destek talepleriniz için aşağıdaki iletişim kanallarından bize ulaşabilirsiniz:<br>
+                <strong>Adres</strong>
+                Mardin, Türkiye<br>
+                <strong>İletişim</strong>
+                +905415196536<br>
+                <a href="https://wa.me/905415196536" target="_blank" style="display: inline-block; width: 40px; height: 40px;">
+                    <img
+                        src="https://upload.wikimedia.org/wikipedia/commons/6/6b/WhatsApp.svg"
+                        alt="WhatsApp"
+                        style="width: 100%; height: 100%; display: block;"></a>
+                <strong>E-posta</strong>
+                syhnismail4774@gmail.com
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="modal fade" id="kvkkModal" tabindex="-1" aria-labelledby="kvkkModalLabel" aria-hidden="true">
+    <div class="modal-dialog modal-lg">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h5 class="modal-title" id="kvkkModalLabel">KVKK Aydınlatma Metni</h5>
+                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+            </div>
+            <div class="modal-body bg-light">
+                <strong>KVKK Aydınlatma Metni</strong>
+                HEMŞİREKOD (hemsirekod) KİŞİSEL VERİLERİN İŞLENMESİNE İLİŞKİN AYDINLATMA METNİ<br>Bu Aydınlatma Metni, Hemşirekod (“hemsirekod”) tarafından sitemizi kullanan ziyaretçilerimizin 6698 sayılı Kişisel Verilerin Korunma Kanunu (“KVKK”) kapsamında kişisel verilerinin işlenmesine ilişkin bilgilendirme amacıyla hazırlanmıştır.Kişisel verileriniz, elektronik ortamda toplanmakta olup, KVKK’nın 5. ve 6. maddelerinde belirtilen veri işleme şartları doğrultusunda işlenmekte ve korunmaktadır.
+                Kişisel verileriniz, Hemşirekod tarafından yalnızca sitemizin sunduğu hemşirelik, Python ve sağlıkta yapay zeka konularına ilişkin içeriklerin iyileştirilmesi, site deneyiminizin geliştirilmesi ve gerekli teknik işlemlerin yürütülmesi amacıyla işlenmektedir.
+                Kişisel verileriniz; Hemşirekod tarafından, yasal yükümlülüklerin yerine getirilmesi ve site güvenliğinin sağlanması amacıyla gerektiğinde hukuken yetkili kişi ve kurumlarla paylaşılabilir.
+                <strong>KVKK’nın 11. maddesi</strong> uyarınca kişisel veri sahibi olarak sahip olduğunuz haklar şunlardır:<br>
+                kişisel verilerinizin işlenip işlenmediğini öğrenme,<br>
+                İşlenmişse bilgi talep etme,<br>
+                İşlenme amacını ve verilerin amacına uygun kullanılıp kullanılmadığını öğrenme,<br>
+                Verilerin aktarıldığı üçüncü kişileri bilme,<br>
+                Yanlış veya eksik işlenen verilerin düzeltilmesini isteme,<br>
+                Kanun’a uygun olarak işlenmiş olmasına rağmen işlenmesini gerektiren sebeplerin ortadan kalkması halinde verilerin silinmesini veya yok edilmesini isteme,<br>
+                Otomatik sistemlerle aleyhinize sonuç doğmasına itiraz etme,<br>
+                Kanuna aykırı işlenmesi nedeniyle zarara uğramanız halinde zararın giderilmesini talep etme.<br>
+                Bu haklarınızı kullanmak için hemsirekod üzerinden iletişim e-posta adresimize (syhnismail4774@gmail.com) başvurabilirsiniz.
+                Başvurularınız en geç 30 gün içinde sonuçlandırılır.<br>
+
+                Not: Hemşirekod kişisel verilerinizi üçüncü şahıslarla pazarlama ya da reklam amacıyla paylaşmamaktadır.
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="modal fade" id="termsModal" tabindex="-1" aria-labelledby="termsModalLabel" aria-hidden="true">
+    <div class="modal-dialog modal-lg">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h5 class="modal-title" id="termsModalLabel">Site Kullanım Koşulları</h5>
+                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+            </div>
+            <div class="modal-body bg-light">
+                <strong>Site Kullanım Koşulları</strong> <br>Son Güncelleme: 21 Haziran 2025<strong>Kabul</strong><br>Bu web sitesini kullanarak, aşağıdaki kullanım koşullarını kabul etmiş sayılırsınız. Eğer bu koşulları kabul etmiyorsanız, lütfen siteyi kullanmayınız.<strong>Telif Hakları</strong> <br>Site içerisindeki tüm içerikler (metin, görsel, logo, tasarım, kod vb.) ilgili yasalara göre korunmaktadır. İçeriğin izinsiz kopyalanması, dağıtılması veya ticari amaçla kullanılması yasaktır.<strong> Kullanıcı Sorumlulukları</strong><br>Siteyi kullanırken yürürlükteki yasalara uygun davranmayı, başkalarının haklarına saygı göstermeyi ve siteyi kötü amaçlı kullanmamayı taahhüt edersiniz.
+                <strong>İçerik Doğruluğu</strong> <br>Sitedeki bilgiler güncel ve doğru olmaya çalışılsa da, herhangi bir hata, eksiklik veya yanlışlık durumunda site yönetimi sorumlu tutulamaz.
+                <strong>Üçüncü Taraf Bağlantıları</strong> <br>Site içerisinde üçüncü taraf web sitelerine bağlantılar olabilir. Bu sitelerin içeriği ve güvenilirliği site yönetimi tarafından kontrol edilmez, bu nedenle bu sitelerin kullanımı kendi sorumluluğunuzdadır.
+                <strong>Gizlilik ve Kişisel Veriler</strong><br>Site kullanımı sırasında toplanan kişisel veriler, ilgili gizlilik politikası kapsamında korunmaktadır. Lütfen Gizlilik Politikası’nı inceleyiniz.
+                <strong>Sorumluluğun Sınırlandırılması</strong> <br>Site kullanımı sonucu ortaya çıkabilecek doğrudan veya dolaylı zararlar için site yönetimi sorumluluk kabul etmez.
+                <strong>Değişiklikler</strong> <br>Site yönetimi bu kullanım koşullarını herhangi bir zamanda güncelleme hakkını saklı tutar. Güncellemeler sitede yayınlandığı anda geçerli olur.
+                <strong> İrtibat</strong> <br>Herhangi bir sorunuz veya talebiniz için lütfen iletişim sayfamızı kullanınız.Bu koşullar 21 Haziran 2025 tarihinde hazırlanmıştır ve yürürlüğe girmiştir.
+            </div>
+        </div>
+    </div>
+</div>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+<script src="https://kit.fontawesome.com/a076d05399.js" crossorigin="anonymous"></script>
+<script src="script.js"></script>
+</body>
+</html>

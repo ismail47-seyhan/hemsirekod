@@ -1,0 +1,495 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Psikiyatri Hemşireliği Portalı</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style1.css">
+</head>
+<body>
+    <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Menüyü Aç">
+        <i class="fas fa-bars"></i>
+    </button>
+
+    <div class="overlay" id="overlay" aria-hidden="true"></div>
+
+    <div class="container">
+        <aside class="sidebar" id="sidebar">
+            <div class="sidebar-header">
+                <h2><i class="fas fa-brain"></i> PSİKİYATRİ</h2>
+            </div>
+            
+            <div class="menu-section">
+                <div class="menu-title" onclick="toggleMenu('konular')">
+                    <i class="fas fa-book-medical"></i>
+                    <span>Konular</span>
+                    <i class="fas fa-chevron-down"></i>
+                </div>
+                <div class="submenu" id="konular-menu">
+                    <div class="submenu-item" onclick="showContent('ruh-sagligi-tanim')">Ruh Sağlığı ve Hastalıkları Hemşireliği Tanımı ve Tarihçesi</div>
+                    <div class="submenu-item" onclick="showContent('psikiyatrik-tanilama')">Psikiyatrik Tanılama, Kuram ve Kavramlar</div>
+                    <div class="submenu-item" onclick="showContent('duygudurum-bozukluklari')">Duygudurum Bozuklukları</div>
+                    <div class="submenu-item" onclick="showContent('sizofreni-kisilik')">Şizofreni ve Diğer Delüzyonel Bozukluklar, Kişilik Bozuklukları</div>
+                    <div class="submenu-item" onclick="showContent('cocuk-ruh-sagligi')">Çocuk Ruh Sağlığı ve Hastalıkları Hemşireliği</div>
+                    <div class="submenu-item" onclick="showContent('anksiyete-bagimlilik')">Anksiyete Bozuklukları, Somatoform Bozukluklar, Alkol ve Madde Bağımlılığı, Deliryum, Demans ve Diğer Amnestik Bozukluklar</div>
+                    <div class="submenu-item" onclick="showContent('yeme-cinsel-bozukluklar')">Yeme Bozuklukları ve Cinsel Bozukluklar Tedavileri ve Hemşirelik Yaklaşımları</div>
+                    <div class="submenu-item" onclick="showContent('toplum-ruh-sagligi')">Toplum Ruh Sağlığı Hizmetleri ve Hemşireliği</div>
+                    <div class="submenu-item" onclick="showContent('acil-durumlar')">Acil Durumlarda Psikiyatri Hemşireliği</div>
+                    <div class="submenu-item" onclick="showContent('konsultasyon-liyezon')">Konsültasyon-Liyezon Psikiyatri Hemşireliği</div>
+                    <div class="submenu-item" onclick="showContent('adli-psikiyatri')">Adli Psikiyatri Hemşireliği</div>
+                </div>
+            </div>
+        </aside>
+
+        <main class="content">
+            <div class="content-header">
+                <h1>Psikiyatri Hemşireliği Portalı</h1>
+                <p>Sol menüden bir konu seçerek detaylı bilgilere ulaşabilirsiniz.</p><br>
+                 <a href="giriş.html" class="btn btn-primary mt-3">Detaylı ders içeriklerine(PDF) ve videolara ulaşabilirsiniz<br>(Ücretli)</a>
+            </div>
+            
+            <div class="content-body" id="content-display">
+                <div class="welcome-message" id="welcome-content">
+                    <h2>Psikiyatri Hemşireliğine Hoş Geldiniz</h2>
+                    <p>Bu portalda psikiyatri hemşireliği alanındaki temel bilgilerden ileri düzey konulara, bakım protokollerinden vaka çalışmalarına kadar geniş bir yelpazede güncel bilgilere ulaşabilirsiniz. Amacımız, ruh sağlığı alanında çalışan veya çalışmayı hedefleyen hemşirelerin bilgi ve becerilerini geliştirmelerine katkı sağlamaktır.</p>
+                </div>
+
+                <div class="content-section" id="ruh-sagligi-tanim-content">
+                    <h2>Ruh Sağlığı ve Hastalıkları Hemşireliği Tanımı ve Tarihçesi</h2>
+                    <p><strong>Ruh Sağlığı ve Hastalıkları Hemşireliği</strong>, bireylerin, ailelerin ve toplulukların ruhsal sağlığını koruma, geliştirme, ruhsal bozuklukları önleme, tedavi etme ve rehabilite etme süreçlerinde hemşirelik bakımını sunan uzmanlık alanıdır.</p>
+                    <p>Bu alandaki hemşireler; ruhsal rahatsızlığı olan bireylerle terapötik ilişki kurar, belirti yönetimi yapar, ilaç tedavisini takip eder, psikoeğitim verir ve sosyal becerileri geliştirmeye yönelik destek sunarlar. Amaç, bireylerin en üst düzeyde fonksiyonel bağımsızlıklarını kazanmalarını ve yaşam kalitelerini artırmalarını sağlamaktır.</p>
+
+                    <h3>Tarihçesi</h3>
+                    <ul>
+                        <li><strong>Antik Dönem:</strong> Ruhsal rahatsızlıklar, kötü ruhların veya tanrıların gazabının bir sonucu olarak görülür, tedavi yaklaşımları genellikle dini ve batıl inançlara dayanıyordu.</li>
+                        <li><strong>Orta Çağ ve Akıl Hastaneleri:</strong> Ruhsal bozukluğu olan bireyler toplumdan izole edilerek akıl hastanelerine kapatıldı. Bakım koşulları genellikle insani standartlardan uzaktı.</li>
+                        <li><strong>18. ve 19. Yüzyıl (Reform Hareketleri):</strong> Pinel (Fransa) ve Tuke (İngiltere) gibi figürler, zincirlerin kaldırılması ve daha insancıl yaklaşımların benimsenmesi için mücadele ettiler. Bu dönemde "moral tedavi" kavramı ortaya çıktı.</li>
+                        <li><strong>Florence Nightingale Etkisi:</strong> Hemşireliğin kurucusu Nightingale, ruhsal sağlığı genel sağlığın bir parçası olarak görmüş ve temizlik, düzen ve hasta konforunun ruhsal iyilik hali üzerindeki önemini vurgulamıştır.</li>
+                        <li><strong>20. Yüzyıl (Modern Psikiyatri Hemşireliğinin Doğuşu):</strong> Linda Richards (ABD), ilk psikiyatri hemşiresi olarak kabul edilir. Peplau'nun (1952) "Interpersonal Relations in Nursing" teorisi, psikiyatri hemşireliğinde terapötik iletişimin ve hemşire-hasta ilişkisinin önemini vurgulayarak alana bilimsel bir temel kazandırmıştır. Bu dönemde psikiyatri hemşireliği ayrı bir uzmanlık alanı olarak kabul görmeye başladı.</li>
+                        <li><strong>Günümüz:</strong> Toplum temelli ruh sağlığı hizmetleri, multidisipliner ekip çalışması, kanıta dayalı uygulamalar ve stigma ile mücadele modern psikiyatri hemşireliğinin temelini oluşturmaktadır.</li>
+                    </ul>
+                </div>
+
+                <div class="content-section" id="psikiyatrik-tanilama-content">
+                    <h2>Psikiyatrik Tanılama, Kuram ve Kavramlar</h2>
+                    <h3>Psikiyatrik Tanılama Süreci</h3>
+                    <p>Psikiyatrik tanılama, bir bireyin ruhsal sağlığı ile ilgili sorunları anlamak, sınıflandırmak ve uygun tedavi planını oluşturmak için yapılan kapsamlı bir değerlendirme sürecidir. Bu süreç, sadece semptomları değil, aynı zamanda bireyin yaşam öyküsünü, çevresel faktörleri, güçlü yönlerini ve baş etme mekanizmalarını da içerir.</p>
+                    <ul>
+                        <li><strong>Anamnez (Öykü Alma):</strong> Hastanın kendi ifadeleri, aile üyelerinin görüşleri, geçmiş ruhsal hastalık öyküsü, ilaç kullanımı, madde kullanımı, aile öyküsü, sosyal ve mesleki işlevsellik gibi bilgiler toplanır.</li>
+                        <li><strong>Mental Durum Muayenesi (MDM):</strong> Hastanın o anki ruhsal durumunun sistematik bir değerlendirmesidir. Görünüm, konuşma, duygu durumu (mod ve affekt), düşünce içeriği ve akışı, algı (halüsinasyon, illüzyon), bilişsel işlevler (oryantasyon, dikkat, bellek), içgörü ve yargılama gibi alanlar incelenir.</li>
+                        <li><strong>Fiziksel Muayene ve Laboratuvar Testleri:</strong> Ruhsal belirtilere yol açabilecek organik nedenlerin (tiroid disfonksiyonu, vitamin eksiklikleri vb.) dışlanması için yapılır.</li>
+                        <li><strong>Psikometrik Testler:</strong> Depresyon, anksiyete, kişilik özellikleri gibi alanlarda standardize edilmiş ölçekler ve testler kullanılabilir.</li>
+                        <li><strong>Tanı Kriterleri:</strong> Genellikle DSM-5 (Mental Bozuklukların Tanısal ve İstatistiksel El Kitabı, 5. Baskı) veya ICD-10 (Hastalıkların ve Sağlık Sorunlarının Uluslararası İstatistiksel Sınıflaması, 10. Revizyon) gibi tanı sistemlerinin kriterleri kullanılır.</li>
+                    </ul>
+
+                    <h3>Temel Kuramlar ve Kavramlar</h3>
+                    <p>Psikiyatri hemşireliği uygulamaları, çeşitli kuramsal yaklaşımlarla zenginleşir:</p>
+                    <ul>
+                        <li><strong>Psikanalitik Kuram (Sigmund Freud):</strong> Bilinçdışı süreçlerin, çocukluk çağı deneyimlerinin ve iç çatışmaların ruhsal bozukluklar üzerindeki etkisini vurgular. Savunma mekanizmaları, transferans, karşı-transferans gibi kavramlar önemlidir.</li>
+                        <li><strong>Davranışçı Kuram (Pavlov, Skinner, Watson):</strong> Öğrenme süreçleri ve çevresel pekiştireçlerin davranış üzerindeki etkisine odaklanır. Fobilerin ve bazı bağımlılıkların tedavisinde kullanılır.</li>
+                        <li><strong>Bilişsel Kuram (Aaron Beck, Albert Ellis):</strong> Bilişsel çarpıtmaların (olumsuz düşünce kalıpları) ve inanç sistemlerinin ruhsal bozuklukların gelişimindeki rolünü vurgular. Bilişsel Davranışçı Terapi (BDT) bu kurama dayanır.</li>
+                        <li><strong>İnsancıl Kuram (Carl Rogers, Abraham Maslow):</strong> Bireyin potansiyelini gerçekleştirmesi, kendini gerçekleştirme, empati ve koşulsuz pozitif saygı gibi kavramlara odaklanır.</li>
+                        <li><strong>Sistem Kuramı (Aile Terapisi):</strong> Bireysel sorunların aile sisteminin bir yansıması olduğunu savunur. Aile içi etkileşim kalıpları ve iletişim önemlidir.</li>
+                        <li><strong>Biyolojik Kuram:</strong> Beyin kimyasındaki dengesizlikler, genetik yatkınlıklar ve nörobiyolojik faktörlerin ruhsal bozuklukların temelinde yattığını ileri sürer. Psikofarmakoloji bu kuramın bir uzantısıdır.</li>
+                        <li><strong>Terapötik İlişki:</strong> Hemşire-hasta arasında kurulan, güvene, empatiye ve koşulsuz kabule dayanan iyileştirici bir ilişkidir. Psikiyatri hemşireliğinin temel taşıdır.</li>
+                        <li><strong>Stigma:</strong> Ruhsal hastalığı olan bireylere karşı gelişen olumsuz tutumlar, önyargılar ve ayrımcılık. Stigma ile mücadele, psikiyatri hemşireliğinin önemli bir hedefidir.</li>
+                        <li><strong>Bütüncül Bakım:</strong> Bireyi biyolojik, psikolojik, sosyal ve ruhsal yönleriyle bir bütün olarak ele alma yaklaşımı.</li>
+                    </ul>
+                </div>
+
+                <div class="content-section" id="duygudurum-bozukluklari-content">
+                    <h2>Duygudurum Bozuklukları</h2>
+                    <p>Duygudurum bozuklukları, bireyin duygu durumunda (mizacında) belirgin ve kalıcı değişikliklerle seyreden bir grup ruhsal hastalıktır. Bu bozukluklar, günlük yaşam aktivitelerini, işlevselliği ve yaşam kalitesini ciddi şekilde etkileyebilir.</p>
+
+                    <h3>Majör Depresif Bozukluk (Depresyon)</h3>
+                    <p>En sık görülen duygudurum bozukluklarından biridir. Belirtiler en az iki hafta süreyle devam etmelidir.</p>
+                    <h4>Belirtileri:</h4>
+                    <ul>
+                        <li>Hemen her gün, günün büyük bir bölümünde çökkün duygu durumu (üzgün, boşlukta hissetme, ağlama).</li>
+                        <li>Eskiden zevk alınan aktivitelere karşı ilgi kaybı veya zevk alamama (anhedoni).</li>
+                        <li>Belirgin kilo kaybı veya alımı, iştahta artış veya azalma.</li>
+                        <li>Uykusuzluk (insomnia) veya aşırı uyku (hipersomnia).</li>
+                        <li>Psikomotor ajitasyon (huzursuzluk, yerinde duramama) veya retardasyon (yavaşlama, durgunluk).</li>
+                        <li>Yorgunluk, enerji kaybı.</li>
+                        <li>Değersizlik veya aşırı, uygunsuz suçluluk duyguları.</li>
+                        <li>Düşünme, odaklanma veya karar verme yeteneğinde azalma.</li>
+                        <li>Tekrarlayan ölüm düşünceleri, intihar düşünceleri veya girişimleri.</li>
+                    </ul>
+                    <h4>Hemşirelik Yaklaşımları:</h4>
+                    <ul>
+                        <li>Güvenli bir ortam sağlamak, intihar riskini değerlendirmek ve gerekli önlemleri almak.</li>
+                        <li>Terapötik iletişim kurarak hastanın duygularını ifade etmesine olanak tanımak.</li>
+                        <li>Günlük aktivitelerin sürdürülmesine destek olmak.</li>
+                        <li>İlaç tedavisinin (antidepresanlar) düzenli kullanımını ve yan etkilerini izlemek.</li>
+                        <li>Psikoeğitim vermek (hastalık, tedavi, baş etme yöntemleri hakkında).</li>
+                        <li>Sosyal destek sistemlerini güçlendirmeye yardımcı olmak.</li>
+                        <li>Bilişsel davranışçı terapi (BDT) ve diğer psikoterapilere yönlendirme.</li>
+                    </ul>
+
+                    <h3>Bipolar Bozukluk</h3>
+                    <p>Mani (yükselmiş, aşırı enerjik dönemler) ve depresyon (çökkün dönemler) arasında gidip gelen duygudurum dalgalanmaları ile karakterize kronik bir bozukluktur.</p>
+                    <h4>Mani Dönemi Belirtileri:</h4>
+                    <ul>
+                        <li>En az bir hafta süren, anormal ve kalıcı olarak yükselmiş, genişlemiş veya irritabl duygu durumu.</li>
+                        <li>Şişkin özsaygı veya büyüklük sanrıları.</li>
+                        <li>Uyku ihtiyacında azalma.</li>
+                        <li>Normalden daha fazla konuşma, basınçlı konuşma.</li>
+                        <li>Fikir uçuşması veya düşüncelerin hızlanması.</li>
+                        <li>Dikkatin kolayca dağılması.</li>
+                        <li>Psikomotor ajitasyon veya amaca yönelik aktivitede artış.</li>
+                        <li>Aşırı haz verici, potansiyel olarak zararlı aktivitelere aşırı katılım (örneğin, kontrolsüz alışveriş, cinsel pervasızlık, mantıksız yatırımlar).</li>
+                    </ul>
+                    <h4>Hemşirelik Yaklaşımları:</h4>
+                    <ul>
+                        <li>Mani döneminde güvenliği sağlamak, ajitasyonu yönetmek.</li>
+                        <li>Uyku düzenini sağlamaya yardımcı olmak.</li>
+                        <li>Beslenme ve sıvı alımını takip etmek.</li>
+                        <li>Uygun sosyal davranışları teşvik etmek.</li>
+                        <li>İlaç tedavisinin (duygudurum dengeleyiciler, antipsikotikler) düzenli kullanımını ve yan etkilerini izlemek.</li>
+                        <li>Depresif dönemde intihar riskini değerlendirmek ve destekleyici bakım sunmak.</li>
+                        <li>Hastalık yönetimi, tetikleyiciler ve erken uyarı işaretleri hakkında psikoeğitim vermek.</li>
+                        <li>Aile desteğini sağlamak.</li>
+                    </ul>
+                </div>
+
+                <div class="content-section" id="sizofreni-kisilik-content">
+                    <h2>Şizofreni ve Diğer Delüzyonel Bozukluklar, Kişilik Bozuklukları</h2>
+                    <h3>Şizofreni</h3>
+                    <p>Şizofreni, düşünce, algı, duygu ve davranışlarda bozulmalara yol açan, genellikle kronik seyirli ciddi bir ruhsal bozukluktur. Belirtiler pozitif ve negatif semptomlar olarak sınıflandırılır.</p>
+                    <h4>Pozitif Belirtiler (Var Olmayan Şeylerin Eklenmesi):</h4>
+                    <ul>
+                        <li><strong>Sanrılar (Delüzyonlar):</strong> Gerçekle ilgisi olmayan, kişinin mantıklı kanıtlarla değiştirilemeyen sabit yanlış inançları (örn. takip edilme, referans, büyüklük sanrıları).</li>
+                        <li><strong>Halüsinasyonlar:</strong> Dış bir uyaran olmaksızın algısal deneyimler (örn. işitsel halüsinasyonlar - sesler duyma, görsel halüsinasyonlar).</li>
+                        <li><strong>Dezorganize Konuşma:</strong> Düşünce içeriğinde bozukluk, konudan konuya atlama, çağrışım gevşekliği, kelime salatası.</li>
+                        <li><strong>Dezorganize veya Katatonik Davranış:</strong> Amaçsız ajitasyon, garip duruşlar, katılaşma (katatoni), uygunsuz kıyafetler.</li>
+                    </ul>
+                    <h4>Negatif Belirtiler (Normal Fonksiyonların Eksikliği):</h4>
+                    <ul>
+                        <li><strong>Duygusal Küntleşme (Affekt Küntleşmesi):</strong> Duygusal tepkilerin azalması veya yokluğu.</li>
+                        <li><strong>Alogi (Konuşma Azalması):</strong> Kendiliğinden konuşmanın azalması, kısa ve boş cevaplar.</li>
+                        <li><strong>Avolisyon (İrade Azalması):</strong> Amaçlı aktivite başlatma ve sürdürmede güçlük.</li>
+                        <li><strong>Sosyal Çekilme:</strong> Sosyal etkileşimlerden kaçınma.</li>
+                    </ul>
+                    <h4>Hemşirelik Yaklaşımları:</h4>
+                    <ul>
+                        <li>Güvenli ve destekleyici bir çevre sağlamak.</li>
+                        <li>Terapötik iletişimde net, kısa ve somut ifadeler kullanmak.</li>
+                        <li>Sanrılar ve halüsinasyonlarla ilgili hastanın deneyimini anlamaya çalışmak, ancak sanrıları doğrulamamak veya reddetmemek.</li>
+                        <li>İlaç tedavisinin (antipsikotikler) düzenli kullanımını teşvik etmek ve yan etkileri (özellikle ekstrapiramidal semptomlar) izlemek.</li>
+                        <li>Günlük yaşam becerilerini geliştirmeye yönelik eğitim ve destek sağlamak.</li>
+                        <li>Sosyal beceri eğitimi ve rehabilitasyon programlarına katılımı desteklemek.</li>
+                        <li>Aileyi hastalığın doğası, belirti yönetimi ve destek yaklaşımları konusunda eğitmek.</li>
+                    </ul>
+
+                    <h3>Diğer Delüzyonel Bozukluklar</h3>
+                    <p>Sanrıların, şizofreniye özgü diğer belirtiler olmaksızın baskın olduğu bozukluklardır (örn. erotomanik, grandiyöz, kıskançlık, persekütuvar, somatik delüzyonel bozukluklar).</p>
+
+                    <h3>Kişilik Bozuklukları</h3>
+                    <p>Kişilik bozuklukları, bireyin düşünce, duygu, kişilerarası ilişkiler ve dürtü kontrolü alanlarında süregelen, esnek olmayan ve kültürel beklentilerden belirgin sapma gösteren kalıplarla karakterizedir. Bu kalıplar genellikle ergenlik veya genç yetişkinlik döneminde başlar ve zaman içinde stabildir, belirgin sıkıntıya veya işlevsellikte bozulmaya yol açar. DSM-5'e göre üç kümede incelenir:</p>
+                    <ul>
+                        <li><strong>A Kümesi (Tuhaf-Eksantrik):</strong> Paranoid, Şizoid, Şizotipal Kişilik Bozuklukları.</li>
+                        <li><strong>B Kümesi (Dramatik-Duygusal-Düzensiz):</strong> Antisosyal, Borderline (Sınır), Histrionik, Narsisistik Kişilik Bozuklukları.</li>
+                        <li><strong>C Kümesi (Kaygılı-Korkulu):</strong> Çekingen, Bağımlı, Obsesif-Kompulsif Kişilik Bozuklukları.</li>
+                    </ul>
+                    <h4>Örnek: Borderline Kişilik Bozukluğu (BKB)</h4>
+                    <p>Duygudurumda, kişilerarası ilişkilerde, benlik imgesinde ve davranışlarda yaygın bir istikrarsızlık ile karakterizedir.</p>
+                    <ul>
+                        <li>Terk edilmekten kaçınmak için çılgınca çabalar.</li>
+                        <li>Yoğun ve istikrarsız kişilerarası ilişkiler (idealizasyon ve değersizleştirme arasında gidip gelme).</li>
+                        <li>Kimlik karmaşası, benlik imgesinde ve kendini algılamada istikrarsızlık.</li>
+                        <li>Dürtüsellik (madde kötüye kullanımı, aşırı yeme, pervasız sürüş).</li>
+                        <li>Tekrarlayan intihar davranışları, jestleri veya kendini yaralama (kesme, yakma).</li>
+                        <li>Duygudurumda hızlı ve yoğun değişiklikler (duygusal değişkenlik).</li>
+                        <li>Kronik boşluk hissi.</li>
+                        <li>Uygunsuz, yoğun öfke veya öfke kontrolünde güçlük.</li>
+                        <li>Geçici, stresle ilişkili paranoid düşünceler veya şiddetli disosiyatif belirtiler.</li>
+                    </ul>
+                    <h4>Kişilik Bozukluklarında Hemşirelik Yaklaşımları:</h4>
+                    <ul>
+                        <li>Güvenli bir ortam sağlamak, intihar ve kendine zarar verme davranışları için risk değerlendirmesi yapmak.</li>
+                        <li>Tutarlı sınırlar koymak ve bu sınırlara riayet etmek.</li>
+                        <li>Duyguları yönetme becerilerini öğretmek (duygu düzenleme).</li>
+                        <li>Problem çözme ve iletişim becerilerini geliştirmeye yönelik destek.</li>
+                        <li>Dürtü kontrolünü artırmak.</li>
+                        <li>İlaç tedavisinin (semptomları hedefleyen) takibi ve yan etkilerinin izlenmesi.</li>
+                        <li>Diyalektik Davranış Terapisi (DDT) gibi özelleşmiş psikoterapilere yönlendirme.</li>
+                        <li>Sabır ve empati ile yaklaşmak, terapötik ilişkiyi sürdürmek.</li>
+                    </ul>
+                </div>
+
+                <div class="content-section" id="cocuk-ruh-sagligi-content">
+                    <h2>Çocuk Ruh Sağlığı ve Hastalıkları Hemşireliği</h2>
+                    <p>Çocuk ruh sağlığı ve hastalıkları hemşireliği, bebeklikten ergenliğe kadar olan dönemde çocuk ve ergenlerin ruhsal sağlığını koruma, geliştirme, ruhsal bozuklukları tanılama, tedavi etme ve önleme süreçlerinde hemşirelik bakımı sunan uzmanlık alanıdır. Bu alanda çalışırken çocuğun gelişimsel özellikleri, aile dinamikleri ve okul ortamı gibi faktörler dikkate alınır.</p>
+
+                    <h3>Yaygın Çocukluk ve Ergenlik Dönemi Ruhsal Bozuklukları:</h3>
+                    <ul>
+                        <li><strong>Dikkat Eksikliği ve Hiperaktivite Bozukluğu (DEHB):</strong> Dikkat eksikliği, hiperaktivite ve dürtüsellik belirtileriyle karakterizedir. Okul başarısı, sosyal ilişkiler ve aile içi uyumu etkiler.</li>
+                        <li><strong>Otizm Spektrum Bozukluğu (OSB):</strong> Sosyal iletişim ve etkileşimde zorluklar, sınırlı, tekrarlayıcı davranışlar, ilgi alanları veya aktivitelerle karakterize nörogelişimsel bir bozukluktur.</li>
+                        <li><strong>Anksiyete Bozuklukları:</strong> Ayrılık Anksiyetesi Bozukluğu, Yaygın Anksiyete Bozukluğu, Sosyal Anksiyete Bozukluğu gibi çocuklarda görülen kaygı durumları.</li>
+                        <li><strong>Duygudurum Bozuklukları:</strong> Çocuk ve ergenlerde depresyon ve bipolar bozukluk farklı belirtilerle ortaya çıkabilir.</li>
+                        <li><strong>Yıkıcı, Dürtü Kontrol ve Davranış Bozuklukları:</strong> Karşıt Olma Karşı Gelme Bozukluğu (KOKGB), Davranım Bozukluğu.</li>
+                        <li><strong>Yeme Bozuklukları:</strong> Anoreksiya Nervoza, Bulimiya Nervoza, Pika.</li>
+                        <li><strong>Obsesif-Kompulsif Bozukluk (OKB):</strong> Tekrarlayıcı obsesyonlar (takıntılı düşünceler) ve kompulsiyonlar (tekrarlayıcı davranışlar).</li>
+                        <li><strong>Travma ve Stresle İlişkili Bozukluklar:</strong> Travma sonrası stres bozukluğu (TSSB).</li>
+                    </ul>
+
+                    <h3>Çocuk Ruh Sağlığı Hemşiresinin Rolleri:</h3>
+                    <ul>
+                        <li><strong>Değerlendirme:</strong> Çocuğun/ergenin gelişimsel düzeyini, ruhsal belirtilerini, aile içi dinamikleri, okul performansını ve sosyal çevreyi bütüncül bir yaklaşımla değerlendirme. Oyun terapisi teknikleri ve yaşa uygun iletişim stratejileri kullanılır.</li>
+                        <li><strong>Terapötik İlişki Kurma:</strong> Güvenli, destekleyici ve yargılamayan bir ortam oluşturarak çocukla ve ailesiyle terapötik ilişki kurmak.</li>
+                        <li><strong>Bireysel ve Aile Danışmanlığı:</strong> Çocuğun duygusal ifade becerilerini geliştirmesine, baş etme stratejileri öğrenmesine ve aile içi iletişimi güçlendirmeye yönelik danışmanlık hizmetleri.</li>
+                        <li><strong>Psikoeğitim:</strong> Hastalık, tedavi seçenekleri, ilaçların yan etkileri ve davranış yönetimi stratejileri hakkında çocukları, ergenleri ve ailelerini bilgilendirmek.</li>
+                        <li><strong>Davranış Yönetimi:</strong> Pozitif pekiştirme, ödül sistemleri, sınır koyma gibi yöntemlerle istenmeyen davranışları azaltma ve uygun davranışları teşvik etme.</li>
+                        <li><strong>İlaç Yönetimi:</strong> Psikotrop ilaçların doğru kullanımı, yan etkilerinin izlenmesi ve tedaviye uyumun sağlanması.</li>
+                        <li><strong>Okul ile İşbirliği:</strong> Çocuğun okul ortamındaki uyumunu desteklemek için öğretmenler ve okul personeli ile işbirliği yapmak.</li>
+                        <li><strong>Krize Müdahale:</strong> İntihar riski, kendine zarar verme, agresyon gibi acil durumlarda krize müdahale ve güvenlik planları oluşturma.</li>
+                        <li><strong>Koruyucu ve Önleyici Hizmetler:</strong> Okullarda ve topluluklarda ruh sağlığı taramaları yapmak, ruh sağlığı bilincini artırmak ve risk altındaki çocukları erken tespit etmek.</li>
+                    </ul>
+                    <p>Çocuk ruh sağlığı hemşireliği, multidisipliner bir ekip çalışmasını gerektiren dinamik bir alandır. Psikiyatristler, psikologlar, pedagoglar, sosyal hizmet uzmanları ve öğretmenlerle yakın işbirliği içinde çalışılır.</p>
+                </div>
+
+                <div class="content-section" id="anksiyete-bagimlilik-content">
+                    <h2>Anksiyete Bozuklukları, Somatoform Bozukluklar, Alkol ve Madde Bağımlılığı, Deliryum, Demans ve Diğer Amnestik Bozukluklar</h2>
+                    <h3>Anksiyete Bozuklukları</h3>
+                    <p>Anksiyete (kaygı), günlük yaşamın normal bir parçasıdır ancak aşırı, sürekli ve işlevselliği bozacak düzeyde olduğunda anksiyete bozukluğu olarak adlandırılır. Çeşitli türleri bulunur:</p>
+                    <ul>
+                        <li><strong>Yaygın Anksiyete Bozukluğu (YAB):</strong> Çeşitli olaylar veya aktiviteler hakkında kronik, aşırı endişe.</li>
+                        <li><strong>Panik Bozukluk:</strong> Beklenmedik panik atakları ve atakların tekrarlayacağı korkusu.</li>
+                        <li><strong>Sosyal Anksiyete Bozukluğu (Sosyal Fobi):</strong> Sosyal durumlarda başkaları tarafından yargılanma veya olumsuz değerlendirilme korkusu.</li>
+                        <li><strong>Spesifik Fobi:</strong> Belirli nesnelere veya durumlara (örn. yükseklik, hayvanlar, uçuş) karşı aşırı, irrasyonel korku.</li>
+                        <li><strong>Agorafobi:</strong> Kaçmanın zor veya utanılmaz olabileceği durum veya yerlerde bulunmaktan korkma.</li>
+                        <li><strong>Obsesif-Kompulsif Bozukluk (OKB):</strong> Tekrarlayıcı, istenmeyen düşünceler (obsesyonlar) ve bu düşüncelerin yarattığı kaygıyı azaltmak için yapılan tekrarlayıcı davranışlar (kompulsiyonlar).</li>
+                        <li><strong>Travma Sonrası Stres Bozukluğu (TSSB):</strong> Travmatik bir olaya maruz kalma sonrası ortaya çıkan belirtiler (olayı yeniden yaşama, kaçınma, olumsuz biliş ve duygudurum, uyarılmada artış).</li>
+                    </ul>
+                    <h4>Hemşirelik Yaklaşımları:</h4>
+                    <ul>
+                        <li>Kaygı düzeyini değerlendirmek ve hastanın gevşeme tekniklerini öğrenmesine yardımcı olmak (derin nefes egzersizleri, progresif kas gevşemesi).</li>
+                        <li>Kaygı yaratan durumlarla başa çıkma stratejileri geliştirmesine destek olmak.</li>
+                        <li>Psikoeğitim vermek (anksiyetenin doğası, tetikleyiciler, kaçınma davranışları).</li>
+                        <li>İlaç tedavisinin (antidepresanlar, anksiyolitikler) takibi ve yan etkilerin izlenmesi.</li>
+                        <li>Bilişsel Davranışçı Terapi (BDT) gibi psikoterapilere yönlendirme.</li>
+                        <li>Güvenli ve destekleyici bir ortam sağlamak.</li>
+                    </ul>
+
+                    <h3>Somatoform Bozukluklar (Şimdiki Adıyla Somatik Belirti Bozuklukları ve İlişkili Bozukluklar)</h3>
+                    <p>Fiziksel belirtilerin ön planda olduğu, ancak tıbbi bir açıklaması bulunmayan veya tıbbi durumla orantısız bir şekilde aşırı düşünce, duygu veya davranışlara yol açan bozukluklardır. Örnekler: Somatik Belirti Bozukluğu, Hastalık Anksiyetesi Bozukluğu (Hipokondriyazis), Dönüşüm Bozukluğu.</p>
+                    <h4>Hemşirelik Yaklaşımları:</h4>
+                    <ul>
+                        <li>Hastanın fiziksel şikayetlerini ciddiye almak ancak psikolojik boyutunu da göz önünde bulundurmak.</li>
+                        <li>Fiziksel belirtilere aşırı odaklanmayı azaltmaya yönelik destekleyici yaklaşımlar.</li>
+                        <li>Stres yönetimi ve baş etme becerilerini geliştirmeye yardımcı olmak.</li>
+                        <li>Anksiyete ve depresyon gibi eşlik eden ruhsal sorunlara yönelik girişimler.</li>
+                        <li>Multidisipliner ekip ile işbirliği (psikiyatrist, dahiliyeci vb.).</li>
+                    </ul>
+
+                    <h3>Alkol ve Madde Bağımlılığı (Maddeyle İlişkili ve Bağımlılık Bozuklukları)</h3>
+                    <p>Beyin işlevini bozan ve kompülsif madde arama, kullanma ve olumsuz sonuçlara rağmen kullanıma devam etme ile karakterize kronik, tekrarlayan bir hastalıktır.</p>
+                    <h4>Hemşirelik Yaklaşımları:</h4>
+                    <ul>
+                        <li>Detoksifikasyon sürecinde vital bulguları izlemek ve yoksunluk sendromu belirtilerini yönetmek.</li>
+                        <li>Güvenli bir ortam sağlamak, kendine veya başkalarına zarar verme riskini değerlendirmek.</li>
+                        <li>Motivasyonel görüşme teknikleriyle tedaviye uyumu artırmak.</li>
+                        <li>Psikoeğitim vermek (madde bağımlılığının etkileri, relapsın önlenmesi, baş etme stratejileri).</li>
+                        <li>Destek gruplarına (Adsız Alkolikler, Adsız Narkotikler) yönlendirme.</li>
+                        <li>Bireysel ve grup terapilerine katılımı teşvik etmek.</li>
+                        <li>Aile eğitimi ve desteği sağlamak.</li>
+                    </ul>
+
+                    <h3>Deliryum, Demans ve Diğer Amnestik Bozukluklar (Nörobilişsel Bozukluklar)</h3>
+                    <h4>Deliryum:</h4>
+                    <p>Akut başlangıçlı, dikkat, farkındalık ve bilişsel işlevlerde dalgalanmalarla seyreden, tıbbi bir duruma veya maddeye bağlı olarak ortaya çıkan genellikle geçici bir sendromdur. Acil tıbbi müdahale gerektirir.</p>
+                    <h4>Demans (Major Nörobilişsel Bozukluk):</h4>
+                    <p>Hafıza, dil, problem çözme ve diğer bilişsel yeteneklerde kalıcı ve ilerleyici bir düşüşle karakterizedir. Günlük yaşam aktivitelerini etkiler. En sık görülen nedeni Alzheimer hastalığıdır.</p>
+                    <h4>Hemşirelik Yaklaşımları (Deliryum ve Demans):</h4>
+                    <ul>
+                        <li><strong>Deliryumda:</strong> Altta yatan nedeni belirlemek ve tedavi etmek önceliklidir. Oryantasyonu sağlamaya yardımcı olmak, güvenli bir ortam sunmak, uyaranları azaltmak, vital bulguları ve bilişsel durumu yakından takip etmek.</li>
+                        <li><strong>Demansda:</strong> Hastanın güvenliğini sağlamak (dolaşma, düşme riski), oryantasyonu sürdürmeye yardımcı olmak (saat, takvim, fotoğraf), iletişimde basit ve net ifadeler kullanmak, günlük rutinleri sürdürmek, beslenme ve hijyenine destek olmak.</li>
+                        <li>Ailesine ve bakım verenlere eğitim ve destek sağlamak (hastalığın seyri, iletişim stratejileri, bakım yükünü azaltma).</li>
+                        <li>Yaşam kalitesini artırmaya yönelik aktivitelere teşvik etmek.</li>
+                        <li>Uyku düzenini ve ilaç tedavisini yönetmek.</li>
+                    </ul>
+                </div>
+
+                <div class="content-section" id="yeme-cinsel-bozukluklar-content">
+                    <h2>Yeme Bozuklukları ve Cinsel Bozukluklar Tedavileri ve Hemşirelik Yaklaşımları</h2>
+                    <h3>Yeme Bozuklukları</h3>
+                    <p>Yeme davranışlarında, yiyecek alımında veya kilonun kontrolünde ciddi bozukluklarla karakterize ruhsal hastalıklardır. Hem fiziksel hem de psikolojik sağlığı olumsuz etkiler.</p>
+                    <ul>
+                        <li><strong>Anoreksiya Nervoza:</strong> Beden ağırlığının yaş, cinsiyet ve boya göre normal kabul edilen en az düzeyde tutmayı reddetme, kilo alma korkusu, beden algısında bozukluk.</li>
+                        <li><strong>Bulimiya Nervoza:</strong> Tekrarlayan tıkınırcasına yeme nöbetleri ve ardından kilo almayı engellemeye yönelik uygunsuz telafi edici davranışlar (kusma, laksatif/diüretik kötüye kullanımı, aşırı egzersiz).</li>
+                        <li><strong>Tıkınırcasına Yeme Bozukluğu:</strong> Tekrarlayan tıkınırcasına yeme nöbetleri, ancak telafi edici davranışların olmaması.</li>
+                    </ul>
+                    <h4>Hemşirelik Yaklaşımları:</h4>
+                    <ul>
+                        <li>Yaşamı tehdit eden fiziksel komplikasyonları (elektrolit dengesizlikleri, kalp ritim bozuklukları) yakından izlemek ve yönetmek.</li>
+                        <li>Beslenme düzenini oluşturmak ve öğün takibi yapmak (özellikle yatarak tedavide).</li>
+                        <li>Hastanın yeme davranışları, kilo ve beden imgesiyle ilgili düşüncelerini ifade etmesine olanak tanımak.</li>
+                        <li>Bilişsel çarpıtmaları tanımlamasına ve değiştirmesine yardımcı olmak.</li>
+                        <li>Kendine güveni ve benlik saygısını artırmaya yönelik destekleyici yaklaşımlar.</li>
+                        <li>Aile eğitimi ve aile terapisi ile aile içi dinamikleri ele almak.</li>
+                        <li>Psikoterapilere (BDT, aile terapisi) yönlendirme.</li>
+                        <li>İlaç tedavisinin (eşlik eden depresyon, anksiyete için) takibi.</li>
+                    </ul>
+
+                    <h3>Cinsel Bozukluklar</h3>
+                    <p>Cinsel işlevlerde (istek, uyarılma, orgazm, ağrı) veya cinsel kimlikte sorunlarla karakterize bozukluklardır. Hem fiziksel hem de psikolojik faktörler rol oynayabilir.</p>
+                    <ul>
+                        <li><strong>Cinsel İşlev Bozuklukları:</strong> Erkeklerde erektil disfonksiyon, erken boşalma; kadınlarda orgazm bozukluğu, cinsel ilgi/uyarılma bozukluğu, genito-pelvik ağrı/penatrasyon bozukluğu.</li>
+                        <li><strong>Parafilik Bozukluklar:</strong> Atipik cinsel ilgi veya fanteziler (örn. fetişistik bozukluk, pedofilik bozukluk, teşhircilik bozukluğu).</li>
+                        <li><strong>Cinsel Kimlik Disforisi:</strong> Atanmış cinsiyet ile yaşanan cinsiyet arasında belirgin uyumsuzluk ve bu durumdan kaynaklanan klinik olarak anlamlı sıkıntı.</li>
+                    </ul>
+                    <h4>Hemşirelik Yaklaşımları:</h4>
+                    <ul>
+                        <li>Hasta gizliliğine ve mahremiyetine saygı göstererek güvenli bir ortam sağlamak.</li>
+                        <li>Cinsel sağlığın genel sağlık ve yaşam kalitesinin bir parçası olduğunu vurgulamak.</li>
+                        <li>Açık ve yargılayıcı olmayan bir iletişimle hastanın endişelerini ve sorunlarını ifade etmesini sağlamak.</li>
+                        <li>Cinsel eğitim ve danışmanlık hizmeti vermek.</li>
+                        <li>Fiziksel nedenleri dışlamak için doktorla işbirliği yapmak.</li>
+                        <li>Stres, kaygı, depresyon gibi eşlik eden ruhsal sorunlara yönelik müdahaleler.</li>
+                        <li>Cinsel terapi veya çift terapisi gibi özelleşmiş tedavilere yönlendirme.</li>
+                        <li>Cinsel istismar mağdurlarına destekleyici bakım sunmak ve gerekli yönlendirmeleri yapmak.</li>
+                        <li>Cinsel kimlik disforisi olan bireylere duyarlı ve destekleyici yaklaşmak, cinsiyet uyum sürecinde rehberlik etmek.</li>
+                    </ul>
+                </div>
+
+                <div class="content-section" id="toplum-ruh-sagligi-content">
+                    <h2>Toplum Ruh Sağlığı Hizmetleri ve Hemşireliği</h2>
+                    <p>Toplum ruh sağlığı hizmetleri, ruhsal rahatsızlığı olan bireylerin hastane ortamı dışında, kendi yaşam çevrelerinde tedavi, bakım ve rehabilitasyon hizmetleri almasını amaçlayan bir yaklaşımdır. Bu model, bireylerin topluma entegrasyonunu ve yaşam kalitelerini artırmayı hedefler.</p>
+
+                    <h3>Temel İlkeler:</h3>
+                    <ul>
+                        <li><strong>Kapsayıcılık:</strong> Herkese eşit ve ulaşılabilir hizmet sunumu.</li>
+                        <li><strong>Entegrasyon:</strong> Ruhsal rahatsızlığı olan bireylerin toplumdan dışlanmaması, aktif katılımlarının teşvik edilmesi.</li>
+                        <li><strong>Bütüncül Yaklaşım:</strong> Bireyin biyolojik, psikolojik, sosyal ve ruhsal ihtiyaçlarını bir arada ele alma.</li>
+                        <li><strong>Birey Merkezlilik:</strong> Hizmetlerin bireyin özel ihtiyaçlarına göre şekillendirilmesi.</li>
+                        <li><strong>Güçlendirme (Empowerment):</strong> Bireylerin kendi tedavi ve yaşam kararlarında aktif rol almalarını desteklemek.</li>
+                        <li><strong>Stigmayla Mücadele:</strong> Ruhsal hastalığa yönelik önyargıları ve ayrımcılığı azaltmaya yönelik çalışmalar.</li>
+                    </ul>
+
+                    <h3>Toplum Ruh Sağlığı Hemşiresinin Rolleri:</h3>
+                    <ul>
+                        <li><strong>Değerlendirme:</strong> Bireyin ev ortamı, aile dinamikleri, sosyal destek ağı, günlük yaşam becerileri ve ruhsal durumu gibi faktörleri bütüncül olarak değerlendirme.</li>
+                        <li><strong>Vaka Yönetimi:</strong> Bireyin ihtiyaçlarına göre uygun hizmetlere (psikiyatrist, sosyal hizmetler, mesleki rehabilitasyon, destek grupları) yönlendirme ve bu hizmetler arasındaki koordinasyonu sağlama.</li>
+                        <li><strong>İlaç Yönetimi ve İzlemi:</strong> Bireylerin ilaçlarını düzenli kullanmasını sağlamak, yan etkilerini izlemek ve ilaç uyumunu artırıcı stratejiler geliştirmek.</li>
+                        <li><strong>Psikoeğitim:</strong> Bireylere ve ailelerine hastalık, belirti yönetimi, ilaçlar, relapsın önlenmesi ve baş etme becerileri hakkında eğitim vermek.</li>
+                        <li><strong>Kriz Yönetimi ve Önleme:</strong> Krize müdahale planları oluşturmak, erken uyarı işaretlerini tanımak ve acil durumlarda destek sağlamak.</li>
+                        <li><strong>Sosyal Beceri Eğitimi:</strong> Bireylerin iletişim, problem çözme ve sosyal etkileşim becerilerini geliştirmelerine yardımcı olmak.</li>
+                        <li><strong>Rehabilitasyon:</strong> Mesleki rehabilitasyon, yaşam becerileri eğitimi ve boş zaman aktivitelerine katılımı teşvik ederek bireylerin toplumsal yaşama yeniden entegrasyonunu desteklemek.</li>
+                        <li><strong>Ev Ziyaretleri:</strong> Bireylerin kendi doğal ortamlarında destek ve bakım hizmeti sunmak.</li>
+                        <li><strong>Toplum Farkındalığı:</strong> Ruh sağlığı hakkında toplumsal farkındalığı artırmak ve stigma ile mücadele etmek için eğitimler ve kampanyalar düzenlemek.</li>
+                        <li><strong>Sağlık Promosyonu:</strong> Genel sağlığın (fiziksel aktivite, beslenme, uyku) ruh sağlığı üzerindeki önemini vurgulamak.</li>
+                    </ul>
+                    <p>Toplum ruh sağlığı hemşireliği, ruhsal bozuklukların tedavisini hastane duvarları dışına taşıyarak bireylerin daha kaliteli ve bağımsız bir yaşam sürmelerine önemli katkılar sağlar.</p>
+                </div>
+
+                <div class="content-section" id="acil-durumlar-content">
+                    <h2>Acil Durumlarda Psikiyatri Hemşireliği</h2>
+                    <p>Acil durumlarda psikiyatri hemşireliği, ruhsal sağlığı tehdit eden veya akut davranışsal sorunlarla başvuran bireylere hızlı, güvenli ve etkili bakım sunmayı kapsar. Bu durumlar genellikle intihar girişimi, kendine zarar verme, şiddet, akut psikoz veya madde kaynaklı krizler gibi durumlardır.</p>
+
+                    <h3>Temel Yaklaşımlar ve Öncelikler:</h3>
+                    <ul>
+                        <li><strong>Güvenliği Sağlamak:</strong> Hemşirenin, hastanın ve çevrenin güvenliği her zaman önceliklidir. Ortamdaki potansiyel tehlikeler (kesici aletler, kaçış yolları) değerlendirilmeli ve uzaklaştırılmalıdır. Gerekirse güvenlik personeli veya ekip desteği sağlanır.</li>
+                        <li><strong>Hızlı Değerlendirme:</strong> Kısa sürede kapsamlı bir değerlendirme yapılmalıdır:
+                            <ul>
+                                <li><strong>Risk Değerlendirmesi:</strong> İntihar riski (plan, niyet, geçmiş girişimler), kendine zarar verme riski, başkalarına yönelik şiddet riski (geçmiş şiddet öyküsü, ajitasyon düzeyi, sanrılar/halüsinasyonlar).</li>
+                                <li><strong>Ruhsal Durum:</strong> Bilinç düzeyi, oryantasyon, duygu durumu, düşünce içeriği, algı bozuklukları (halüsinasyonlar, sanrılar), dürtü kontrolü.</li>
+                                <li><strong>Fiziksel Nedenlerin Dışlanması:</strong> Akut tıbbi durumlar (hipoglisemi, kafa travması, enfeksiyonlar, elektrolit dengesizlikleri) veya madde etkisi/yoksunluğunun ruhsal belirtilere yol açıp açmadığını belirlemek için vital bulgular, kan testleri vb. değerlendirilir.</li>
+                            </ul>
+                        </li>
+                        <li><strong>De-eskalasyon Teknikleri (Gerilimi Azaltma):</strong>
+                            <ul>
+                                <li>Sakin ve destekleyici bir tavır sergilemek.</li>
+                                <li>Sözel iletişimde net, kısa ve somut ifadeler kullanmak, yüksek ses tonundan kaçınmak.</li>
+                                <li>Hastanın kişisel alanına saygı duymak.</li>
+                                <li>Empati göstermek ve hastanın duygularını anlamaya çalışmak.</li>
+                                <li>Seçenekler sunmak ve işbirliğini teşvik etmek.</li>
+                                <li>Sınırlamalar gerektiğinde net ve tutarlı olmak.</li>
+                            </ul>
+                        </li>
+                        <li><strong>Farmakolojik Müdahale:</strong> Gerekirse, ajitasyonu ve tehlikeli davranışları kontrol altına almak için doktor istemiyle hızlı etkili sedatif/antipsikotik ilaçlar uygulanabilir.</li>
+                        <li><strong>Fiziksel Kısıtlama ve İzolasyon:</strong> Sözel de-eskalasyon ve farmakolojik müdahale başarısız olduğunda veya acil bir risk durumunda, hasta ve personelin güvenliği için en son çare olarak fiziksel kısıtlama veya izolasyon uygulanabilir. Bu uygulamalar etik ve yasal kurallara uygun olmalı, sürekli izlem yapılmalı ve mümkün olan en kısa sürede sonlandırılmalıdır.</li>
+                        <li><strong>Kriz Sonrası Bakım:</strong> Kriz durumu yatıştıktan sonra, olayı analiz etmek, hastayla deneyimi tartışmak, tetikleyicileri belirlemek ve tekrarlamayı önleyici stratejiler geliştirmek önemlidir.</li>
+                        <li><strong>Destekleyici Yaklaşımlar:</strong> Hastaya ve ailesine psikososyal destek sağlamak, durumu normalleştirmeye yardımcı olmak ve uygun takip hizmetlerine yönlendirmek.</li>
+                        <li><strong>Multidisipliner İşbirliği:</strong> Psikiyatrist, acil tıp hekimi, güvenlik personeli ve diğer sağlık profesyonelleri ile yakın işbirliği içinde çalışmak.</li>
+                    </ul>
+                    <p>Acil durumlarda psikiyatri hemşireliği, hızlı karar verme, iyi gözlem, etkili iletişim ve stres altında sakin kalma becerisi gerektiren zorlu ancak kritik bir alandır.</p>
+                </div>
+
+                <div class="content-section" id="konsultasyon-liyezon-content">
+                    <h2>Konsültasyon-Liyezon Psikiyatri Hemşireliği</h2>
+                    <p><strong>Konsültasyon-Liyezon Psikiyatri Hemşireliği (KLP Hemşireliği)</strong>, tıbbi (cerrahi veya dahili) hastalığı olan bireylerde ortaya çıkan ruhsal belirti ve bozuklukların tanılanması, değerlendirilmesi ve yönetimi konusunda multidisipliner ekibe danışmanlık ve destek sunan uzmanlık alanıdır.</p>
+                    <p>Bu hemşireler, genel hastanelerin servislerinde, yoğun bakımlarda, acil servislerde veya polikliniklerde çalışarak fiziksel sağlık sorunları olan hastaların ruhsal ihtiyaçlarını ele alırlar. Amaç, fiziksel hastalığın ruhsal durumu nasıl etkilediğini veya ruhsal sorunların fiziksel hastalığın seyrini nasıl etkilediğini anlamak ve bütüncül bir bakım sağlamaktır.</p>
+
+                    <h3>KLP Hemşiresinin Rolleri ve Sorumlulukları:</h3>
+                    <ul>
+                        <li><strong>Ruhsal Durum Değerlendirmesi:</strong> Fiziksel hastalığı olan hastalarda depresyon, anksiyete, deliryum, demans, uyum bozuklukları, intihar riski, madde yoksunluğu gibi ruhsal belirtilerin veya bozuklukların kapsamlı değerlendirmesini yapmak.</li>
+                        <li><strong>Tıbbi Ekibe Danışmanlık:</strong> Hastaların ruhsal durumları hakkında tıbbi ve cerrahi ekibe (doktorlar, hemşireler, fizyoterapistler vb.) bilgi ve öneri sağlamak. Ruhsal belirtilerin tıbbi duruma etkilerini açıklamak ve yönetim stratejileri sunmak.</li>
+                        <li><strong>Psikoeğitim:</strong> Hastalara ve ailelerine, fiziksel hastalıklarıyla ilişkili ruhsal belirtiler, baş etme yöntemleri, ilaçlar ve tedavi süreçleri hakkında bilgi vermek.</li>
+                        <li><strong>İlaç Yönetimi ve İzlemi:</strong> Hastaların kullandığı psikotrop ilaçların yan etkilerini, etkileşimlerini ve tedaviye uyumunu izlemek. Gerektiğinde ilaç dozajları veya seçimleri hakkında önerilerde bulunmak (doktorla işbirliği içinde).</li>
+                        <li><strong>Kriz Müdahalesi:</strong> Acil durumlarda (ajitasyon, intihar girişimi, şiddet) krize müdahale etmek ve güvenliği sağlamak.</li>
+                        <li><strong>Başa Çıkma Stratejilerini Destekleme:</strong> Hastaların hastalık, tedavi ve hastaneye yatış sürecinin getirdiği stresle başa çıkma becerilerini güçlendirmelerine yardımcı olmak.</li>
+                        <li><strong>Uyumu Artırma:</strong> Tedaviye uyum sorunları (örneğin, ilaçları reddetme, tedavi planına uymama) olan hastalara destek olmak ve motivasyonel görüşme tekniklerini kullanmak.</li>
+                        <li><strong>Taburculuk Planlaması:</strong> Hastanın taburculuk sonrası ruhsal sağlığını destekleyecek kaynaklara (destek grupları, ayaktan psikiyatri hizmetleri, evde bakım) yönlendirme yapmak.</li>
+                        <li><strong>Liaison (İrtibat) Fonksiyonu:</strong> Farklı disiplinler ve departmanlar arasında köprü görevi görerek iletişimi ve işbirliğini kolaylaştırmak. Ruhsal ve fiziksel sağlık arasındaki bağlantıyı vurgulamak.</li>
+                        <li><strong>Etik Danışmanlık:</strong> Tedavi kararları, hasta özerkliği veya yaşam sonu bakımı gibi etik ikilemlerde rehberlik etmek.</li>
+                    </ul>
+                    <p>KLP hemşireliği, modern sağlık hizmetlerinde bütüncül ve hasta merkezli bakımın sağlanmasında kilit bir rol oynar. Bu sayede fiziksel hastalıkları olan bireylerin ruhsal sağlığı da etkin bir şekilde desteklenir.</p>
+                </div>
+
+              <div class="content-section" id="adli-psikiyatri-content">
+    <h2>Adli Psikiyatri Hemşireliği</h2>
+    <p>
+        Adli Psikiyatri Hemşireliği, ruhsal bozuklukları olan ve yasal sistemle temas halinde bulunan bireylere hemşirelik bakımı sunan özel bir uzmanlık alanıdır. Bu alan, ruh sağlığı ve hukuk sisteminin kesişim noktasında yer alır. Adli psikiyatri hemşireleri, ceza adalet sistemi içinde (cezaevleri, adli psikiyatri hastaneleri, denetimli serbestlik birimleri) veya adli süreçlerin bir parçası olarak ruhsal değerlendirme ve bakım hizmetleri sunar. Bu rol, hemşirelik prensiplerini adli sistemin kendine özgü dinamikleriyle birleştirir.
+    </p>
+
+    ---
+
+    <h3>Adli Psikiyatri Hemşiresinin Rolleri ve Sorumlulukları:</h3>
+    <p>Adli psikiyatri hemşireleri, karmaşık ve hassas bir ortamda çok çeşitli görevler üstlenirler:</p>
+    <ul>
+        <li>
+            Kapsamlı Değerlendirme: Tutuklu veya hükümlü bireylerin ruhsal durumlarını, madde kullanım öykülerini, travma geçmişlerini, intihar ve şiddet risklerini, bilişsel işlevlerini ve adli geçmişlerini detaylı bir şekilde değerlendirirler. Bu değerlendirme, bireye özel bakım planlarının temelini oluşturur.
+        </li>
+        <li>
+            Güvenli Ortam Sağlama: Hemşirenin, hastanın, diğer hastaların ve personelin fiziksel güvenliğini sağlaması en önemli önceliktir. Bu, sürekli risk değerlendirmesi yapmayı, uygun güvenlik önlemlerini uygulamayı ve gerektiğinde fiziksel kısıtlama veya izolasyon protokollerini yasal ve etik sınırlar içinde uygulamayı içerir.
+        </li>
+        <li>
+            İlaç Yönetimi ve İzlemi: Ruhsal bozukluklar için verilen psikotrop ilaçların düzenli kullanımını sağlar, ilaçların yan etkilerini dikkatle izler ve tedaviye uyumu teşvik eder. Ayrıca, zorla ilaç uygulama gibi etik ve yasal olarak hassas konulara hakim olmaları gerekir.
+        </li>
+        <li>
+            Kriz Müdahalesi: Acil psikiyatrik kriz durumlarında (ajitasyon, intihar girişimi, psikotik alevlenme gibi) etkin krize müdahale yöntemlerini uygular ve bireyin stabilize edilmesini sağlar.
+        </li>
+        <li>
+            Terapötik İlişki Kurma: Zorlu koşullar altında bile, güvene dayalı ve terapötik bir ilişki kurmaya çalışırlar. Bu, kurumsal sınırlılıkları ve güvenlik endişelerini göz önünde bulundurarak yapılır; sabır ve empatik bir yaklaşım gerektirir.
+        </li>
+        <li>
+            Rehabilitasyon ve Yeniden Entegrasyon: Bireylerin işlevselliklerini artırmaya, sosyal becerilerini geliştirmeye ve topluma yeniden entegrasyonlarına yardımcı olacak rehabilitasyon programlarına katılımını teşvik ederler. Bu, bireylerin suç döngüsünden uzaklaşmalarına yardımcı olmayı hedefler.
+        </li>
+        <li>
+            Yasal Süreçlere Destek: Mahkeme süreçleri, bilirkişilik raporları veya denetimli serbestlik koşulları hakkında bilgi sahibi olurlar. Bireylere bu karmaşık yasal süreçlerde rehberlik eder ve onların haklarını anlamalarına yardımcı olurlar.
+        </li>
+        <li>
+            Etik ve Yasal Konulara Uyum: Hasta hakları, gizlilik, rıza alma, zorunlu tedavi, kısıtlama ve izolasyon gibi adli psikiyatrideki etik ve yasal düzenlemelere sıkı sıkıya bağlı kalmak zorundadırlar. Kararlarını ve uygulamalarını yasal çerçevede belgelendirirler.
+        </li>
+        <li>
+            Ekiple İşbirliği: Psikiyatristler, psikologlar, sosyal hizmet uzmanları, avukatlar, gardiyanlar ve diğer adli personel ile multidisipliner bir ekip içinde yakın işbirliği yaparlar. Bu işbirliği, bireye bütüncül bir yaklaşım sunmanın anahtarıdır.
+        </li>
+        <li>
+            Psikoeğitim: Bireyleri ve ailelerini ruhsal hastalıklar, tedavi seçenekleri, ilacın önemi, semptom yönetimi ve ilgili yasal süreçler hakkında bilgilendirerek farkındalıklarını artırırlar.
+        </li>
+    </ul>
+    <p>
+        Adli psikiyatri hemşireliği, hem ruh sağlığı hemşireliği hem de adli bilimler alanında derinlemesine bilgi, keskin gözlem becerileri, güçlü iletişim yetenekleri ve yüksek etik standartlar gerektiren son derece uzmanlaşmış ve zorlu bir alandır.
+    </p>
+    ---
+    Adli psikiyatri hemşireliği veya bu alanın farklı yönleri hakkında başka sorularınız var mı?
+</div>
+            </div>
+        </main>
+    </div>
+
+     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+<script src="script.js"></script>
+</body>
+</html>

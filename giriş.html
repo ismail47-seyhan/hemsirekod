@@ -1,0 +1,807 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>HemşireKod Eğitim Platformu</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background: #f0f4f8; /* Light blue-gray background */
+        }
+        /* Custom styles for animations if needed beyond Tailwind */
+        .fade-in {
+            animation: fadeIn 0.5s ease-out;
+        }
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(10px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        /* Custom styles for input focus, etc., can be added here if not covered by Tailwind */
+        input:focus {
+            outline: none;
+            box-shadow: 0 0 0 2px rgba(5, 150, 105, 0.5); /* Teal-500 equivalent */
+            border-color: #059669; /* Teal-600 */
+        }
+
+        /* Custom color classes for cards - now with more vibrant options */
+        .card-color-1 { background-color: #e0ffe0; border-color: #4CAF50; color: #1B5E20; } /* Soft Green */
+        .card-color-2 { background-color: #e0f2f7; border-color: #2196F3; color: #0D47A1; } /* Soft Blue */
+        .card-color-3 { background-color: #fff0e0; border-color: #FF9800; color: #E65100; } /* Soft Orange */
+        .card-color-4 { background-color: #f7e0f7; border-color: #9C27B0; color: #4A148C; } /* Soft Purple */
+        .card-color-5 { background-color: #e0f7f7; border-color: #00BCD4; color: #006064; } /* Soft Cyan */
+        .card-color-6 { background-color: #ffebee; border-color: #F44336; color: #B71C1C; } /* Soft Red */
+        .card-color-7 { background-color: #fce4ec; border-color: #E91E63; color: #880E4F; } /* Soft Pink */
+        .card-color-8 { background-color: #f3e5f5; border-color: #673AB7; color: #311B92; } /* Deeper Purple */
+
+        /* Enhanced card styles for more visual pop */
+        .education-card {
+            box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15); /* Stronger, more modern shadow */
+            transition: all 0.3s cubic-bezier(0.25, 0.8, 0.25, 1); /* Smooth transition */
+            border-width: 2px; /* Thicker border for definition */
+            position: relative;
+            overflow: hidden; /* Ensures pseudo-elements stay within bounds */
+        }
+        .education-card:hover {
+            transform: translateY(-8px) scale(1.03); /* Lift and slight enlarge */
+            box-shadow: 0 12px 35px rgba(0, 0, 0, 0.25); /* Even stronger shadow on hover */
+            /* border-color handled by JS for selected state, or default color via var */
+        }
+        /* Gradient overlay for cards - adds depth and "sparkle" */
+        .education-card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(135deg, rgba(255,255,255,0.05) 0%, rgba(255,255,255,0.15) 100%);
+            z-index: 1;
+            pointer-events: none; /* Allows clicks to pass through */
+            border-radius: inherit; /* Inherit border-radius from parent */
+        }
+
+        /* Card selected state */
+        .education-card.selected {
+            border-color: #059669; /* Teal-600 */
+            box-shadow: 0 0 0 4px rgba(5, 150, 105, 0.4); /* Teal ring */
+        }
+        .education-card.selected .check-icon {
+            display: block; /* Show checkmark */
+        }
+
+        /* Category buttons active state - more prominent */
+        .filter-btn.active {
+            background-color: #059669; /* Teal-600 */
+            color: white;
+            box-shadow: 0 4px 10px rgba(5, 150, 105, 0.4);
+            transform: translateY(-2px);
+        }
+        .filter-btn {
+            transition: all 0.2s ease-in-out;
+        }
+
+    </style>
+</head>
+<body class="flex justify-center items-start min-h-screen p-4 sm:p-6 bg-gray-100">
+    <div class="container max-w-6xl w-full bg-white shadow-xl rounded-xl p-6 sm:p-8 my-8">
+        <div id="top-message-box" class="hidden text-center py-3 px-4 mb-4 rounded-lg font-medium"></div>
+
+        <div id="register-section" class="hidden">
+            <h2 class="text-3xl font-bold text-center text-teal-700 mb-6">HemşireKod'a Kayıt Ol</h2>
+            <form id="registerForm" class="space-y-4">
+                <input type="text" name="fullname" placeholder="Ad Soyad" required
+                       class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-teal-500 transition duration-200" />
+                <input type="email" name="email" placeholder="E-posta" required
+                       class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-teal-500 transition duration-200" />
+                <input type="password" name="password" placeholder="Şifre" required
+                       class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-teal-500 transition duration-200" />
+                <input type="password" name="confirmPassword" placeholder="Şifreyi Onayla" required
+                       class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-teal-500 transition duration-200" />
+                <button type="submit"
+                        class="w-full py-3 bg-teal-700 text-white font-semibold rounded-lg shadow-md hover:bg-teal-800 transition duration-300 ease-in-out transform hover:scale-105">
+                    Kayıt Ol
+                </button>
+            </form>
+            <p class="text-red-500 text-center mt-3" id="register-error"></p>
+            <p class="text-center mt-4 text-gray-700">Zaten hesabınız var mı?
+                <button class="text-teal-700 hover:underline font-medium ml-1" id="go-to-login">Giriş Yap</button>
+            </p>
+        </div>
+
+        <div id="login-section" class="hidden">
+            <h2 class="text-3xl font-bold text-center text-teal-700 mb-6">HemşireKod'a Giriş Yap</h2>
+            <form id="loginForm" class="space-y-4">
+                <input type="email" name="email" placeholder="E-posta" required
+                       class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-teal-500 transition duration-200" />
+                <input type="password" name="password" placeholder="Şifre" required
+                       class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-teal-500 transition duration-200" />
+                <button type="submit"
+                        class="w-full py-3 bg-teal-700 text-white font-semibold rounded-lg shadow-md hover:bg-teal-800 transition duration-300 ease-in-out transform hover:scale-105">
+                    Giriş Yap
+                </button>
+            </form>
+            <p class="text-red-500 text-center mt-3" id="login-error"></p>
+            <p class="text-center mt-4 text-gray-700">Hesabınız yok mu?
+                <button class="text-teal-700 hover:underline font-medium ml-1" id="go-to-register">Kayıt Ol</button>
+            </p>
+        </div>
+
+        <div id="education-section">
+            <div class="flex justify-between items-center mb-6">
+                <h2 class="text-3xl font-bold text-teal-700">Eğitimlerini Seç</h2>
+                <div id="auth-buttons" class="space-x-2 flex items-center">
+                    <button class="px-4 py-2 bg-gray-200 text-gray-700 font-semibold rounded-lg shadow-md hover:bg-gray-300 transition duration-200" id="header-login-btn">
+                        Giriş Yap
+                    </button>
+                    <button class="px-4 py-2 bg-teal-700 text-white font-semibold rounded-lg shadow-md hover:bg-teal-800 transition duration-200" id="header-register-btn">
+                        Kayıt Ol
+                    </button>
+                    <button class="px-4 py-2 bg-red-500 text-white font-semibold rounded-lg shadow-md hover:bg-red-600 transition duration-200 hidden" id="header-logout-btn">
+                        Çıkış Yap
+                    </button>
+                </div>
+            </div>
+            
+            <div class="flex flex-wrap justify-center gap-3 mb-6">
+                <button class="filter-btn px-4 py-2 rounded-full bg-teal-100 text-teal-800 text-sm font-semibold hover:bg-teal-200 transition duration-200" data-category="all">Tüm Dersler</button>
+                <button class="filter-btn px-4 py-2 rounded-full bg-blue-100 text-blue-800 text-sm font-semibold hover:bg-blue-200 transition duration-200" data-category="hemsirelik">Hemşirelik</button>
+                <button class="filter-btn px-4 py-2 rounded-full bg-purple-100 text-purple-800 text-sm font-semibold hover:bg-purple-200 transition duration-200" data-category="python">Python</button>
+                <button class="filter-btn px-4 py-2 rounded-full bg-red-100 text-red-800 text-sm font-semibold hover:bg-red-200 transition duration-200" data-category="yapay_zeka">Sağlıkta Yapay Zeka</button>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-6 mt-6" id="education-cards">
+            </div>
+
+            <p id="payment-auth-warning" class="hidden text-red-600 text-center mt-4 mb-2 font-medium">
+                Lütfen ödeme yapabilmeniz için kayıt olun veya giriş yapın.
+            </p>
+            <button class="mt-4 w-full py-3 bg-teal-700 text-white font-semibold rounded-lg shadow-md hover:bg-teal-800 transition duration-300 ease-in-out transform hover:scale-105" id="proceed-to-payment-btn">
+                Ödeme Yap
+            </button>
+        </div>
+
+        <div id="payment-section" class="hidden">
+            <h2 class="text-3xl font-bold text-center text-teal-700 mb-6">Ödeme Yap</h2>
+            <div id="selected-educations-summary" class="bg-gray-50 p-4 rounded-lg mb-4 border border-gray-200">
+                <p class="text-lg text-gray-700 font-medium mb-2">Seçilen Eğitimler:</p>
+                <ul id="selected-educations-list" class="list-disc pl-5 text-gray-600">
+                    </ul>
+                <p class="text-xl text-teal-700 font-bold mt-3">Toplam Tutar: <span id="total-payment-amount">0 TL</span></p>
+            </div>
+
+            <form id="paymentForm" class="space-y-4">
+                <div>
+                    <label for="cardHolder" class="block text-gray-700 font-medium mb-1">Kart Sahibinin Adı Soyadı</label>
+                    <input type="text" id="cardHolder" name="cardHolder" required placeholder="Ad Soyad"
+                           class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-teal-500 transition duration-200" />
+                </div>
+                <div>
+                    <label for="cardNumber" class="block text-gray-700 font-medium mb-1">Kart Numarası</label>
+                    <input type="text" id="cardNumber" name="cardNumber" required placeholder="0000 0000 0000 0000" pattern="\d{16}" maxlength="16"
+                           class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-teal-500 transition duration-200" />
+                </div>
+                <div class="grid grid-cols-2 gap-4">
+                    <div>
+                        <label for="expiry" class="block text-gray-700 font-medium mb-1">Son Kullanma Tarihi (AA/YY)</label>
+                        <input type="text" id="expiry" name="expiry" required placeholder="AA/YY" pattern="(0[1-9]|1[0-2])\/\d{2}" maxlength="5"
+                               class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-teal-500 transition duration-200" />
+                    </div>
+                    <div>
+                        <label for="cvv" class="block text-gray-700 font-medium mb-1">CVV</label>
+                        <input type="text" id="cvv" name="cvv" required placeholder="123" pattern="\d{3}" maxlength="3"
+                               class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-teal-500 transition duration-200" />
+                    </div>
+                </div>
+                <button type="submit"
+                        class="w-full py-3 bg-teal-700 text-white font-semibold rounded-lg shadow-md hover:bg-teal-800 transition duration-300 ease-in-out transform hover:scale-105">
+                    Ödemeyi Onayla
+                </button>
+            </form>
+            <p class="text-red-500 text-center mt-3" id="payment-error"></p>
+            <p class="text-gray-700 text-center mt-4 text-base">
+                Ödeme şu an gerçekleştirilemiyor. Anlayışınız için teşekkür ederiz.
+            </p>
+            <div class="flex flex-col items-center mt-4">
+                <a href="https://wa.me/905415196536?text=Merhaba,%20HemşireKod%20eğitimi%20ödeme%20konusunda%20yardımcı%20olabilir%20misiniz?" target="_blank"
+                   class="flex items-center justify-center p-3 rounded-full bg-green-500 text-white shadow-lg hover:bg-green-600 transition duration-300">
+                    <i class="fab fa-whatsapp text-3xl"></i>
+                </a>
+                <p class="text-center text-gray-700 mt-2 text-sm">
+                    Lütfen site sahibiyle WhatsApp üzerinden iletişime geçerek ödeme konusunda yardım alınız.
+                </p>
+            </div>
+            <button class="mt-4 w-full py-3 bg-gray-200 text-gray-700 font-semibold rounded-lg shadow-md hover:bg-gray-300 transition duration-300 ease-in-out transform hover:scale-105" id="cancel-payment">
+                İptal
+            </button>
+        </div>
+
+        <div id="access-section" class="hidden">
+            <h2 class="text-3xl font-bold text-center text-teal-700 mb-6">Ödemeniz Onaylandı!</h2>
+            <p class="text-lg text-gray-700 mb-4">Seçtiğiniz eğitim içeriğine aşağıdan erişebilirsiniz.</p>
+            <div id="education-content" class="bg-gray-50 p-6 rounded-lg shadow-inner border border-gray-200">
+                </div>
+            <ul id="purchased-educations-list" class="list-disc pl-5 text-gray-600 mb-4">
+                </ul>
+
+            <button class="mt-8 w-full py-3 bg-teal-700 text-white font-semibold rounded-lg shadow-md hover:bg-teal-800 transition duration-300 ease-in-out transform hover:scale-105" id="go-to-education">
+                Başka Eğitim Seç
+            </button>
+        </div>
+
+    </div>
+
+    <script>
+        // Custom message box function to replace alert()
+        function showMessage(message, type = 'info', targetElementId = 'top-message-box') {
+            const msgBox = document.getElementById(targetElementId);
+            msgBox.textContent = message;
+            msgBox.classList.remove('hidden', 'bg-red-100', 'text-red-700', 'bg-green-100', 'text-green-700', 'bg-blue-100', 'text-blue-700');
+
+            if (type === 'error') {
+                msgBox.classList.add('bg-red-100', 'text-red-700');
+            } else if (type === 'success') {
+                msgBox.classList.add('bg-green-100', 'text-green-700');
+            } else { // info
+                msgBox.classList.add('bg-blue-100', 'text-blue-700');
+            }
+
+            msgBox.classList.add('fade-in'); // Add fade-in animation
+            // Keep the payment warning visible until dismissed by user action (login/register)
+            if (targetElementId !== 'payment-auth-warning') { 
+                setTimeout(() => {
+                    msgBox.classList.add('hidden');
+                    msgBox.classList.remove('fade-in');
+                }, 5000); // Hide after 5 seconds
+            }
+        }
+
+        function hideMessage(targetElementId) {
+            const msgBox = document.getElementById(targetElementId);
+            msgBox.classList.add('hidden');
+            msgBox.classList.remove('fade-in');
+        }
+
+
+        // --- Local Storage Management (for demonstration purposes) ---
+        const usersKey = 'hemsirekod_users';
+        const sessionsKey = 'hemsirekod_session';
+        const paymentsKey = 'hemsirekod_payments';
+
+        // Sample education data with categories and distinct colors
+        const educations = [
+            {
+                id: 'hemsirelik_temelleri',
+                title: 'Hemşirelik Temelleri ve İleri Uygulamalar',
+                description: 'Hemşirelik alanında temelden ileri seviyeye kapsamlı eğitimler, vaka çalışmaları ve güncel protokoller.',
+                price: 150,
+                category: 'hemsirelik',
+                colorClass: 'card-color-1',
+                file: 'https://placehold.co/200x100/34d399/FFFFFF?text=PDF_Hemsirelik',
+                video: 'https://placehold.co/400x200/34d399/FFFFFF?text=Video_Hemsirelik'
+            },
+            {
+                id: 'python_saglik',
+                title: 'Hemşireler için Python Programlama',
+                description: 'Sağlık verilerini analiz etme, otomasyon ve temel programlama becerileri için Python eğitimi.',
+                price: 250,
+                category: 'python',
+                colorClass: 'card-color-2',
+                file: 'https://placehold.co/200x100/60a5fa/FFFFFF?text=PDF_Python',
+                video: 'https://placehold.co/400x200/60a5fa/FFFFFF?text=Video_Python'
+            },
+            {
+                id: 'yapay_zeka_saglik',
+                title: 'Sağlıkta Yapay Zeka Uygulamaları',
+                description: 'Yapay zeka prensipleri, makine öğrenimi ve sağlık sektöründeki yenilikçi uygulamalar.',
+                price: 300,
+                category: 'yapay_zeka',
+                colorClass: 'card-color-3',
+                file: 'https://placehold.co/200x100/ef4444/FFFFFF?text=PDF_Yapay_Zeka',
+                video: 'https://placehold.co/400x200/ef4444/FFFFFF?text=Video_Yapay_Zeka'
+            },
+            {
+                id: 'klinik_arastirma',
+                title: 'Klinik Araştırmalarda Hemşirenin Rolü',
+                description: 'Klinik araştırmaların metodolojisi, etik ilkeler ve hemşirelerin bu süreçteki kritik görevleri.',
+                price: 180,
+                category: 'hemsirelik',
+                colorClass: 'card-color-4',
+                file: 'https://placehold.co/200x100/fbbf24/FFFFFF?text=PDF_Klinik_Arastirma',
+                video: 'https://placehold.co/400x200/fbbf24/FFFFFF?text=Video_Klinik_Arastirma'
+            },
+            {
+                id: 'veri_analizi',
+                title: 'Sağlık Verileri Analizi ve Raporlama',
+                description: 'Epidemiyolojik verilerin toplanması, analizi ve etkili raporlama teknikleri.',
+                price: 220,
+                category: 'yapay_zeka',
+                colorClass: 'card-color-5',
+                file: 'https://placehold.co/200x100/a78bfa/FFFFFF?text=PDF_Veri_Analizi',
+                video: 'https://placehold.co/400x200/a78bfa/FFFFFF?text=Video_Veri_Analizi'
+            },
+            {
+                id: 'ameliyathane_hemsireligi',
+                title: 'Ameliyathane Hemşireliği Uzmanlık Eğitimi',
+                description: 'Cerrahi operasyonlarda hemşirelik prensipleri, sterilizasyon ve hasta bakımı.',
+                price: 200,
+                category: 'hemsirelik',
+                colorClass: 'card-color-6',
+                file: 'https://placehold.co/200x100/F44336/FFFFFF?text=PDF_Ameliyathane',
+                video: 'https://placehold.co/400x200/F44336/FFFFFF?text=Video_Ameliyathane'
+            },
+            {
+                id: 'ileri_python_saglik',
+                title: 'İleri Python ile Tıbbi Görüntü İşleme',
+                description: 'Python kullanarak tıbbi görüntüler üzerinde analiz ve işleme teknikleri.',
+                price: 350,
+                category: 'python',
+                colorClass: 'card-color-7',
+                file: 'https://placehold.co/200x100/E91E63/FFFFFF?text=PDF_Ileri_Python',
+                video: 'https://placehold.co/400x200/E91E63/FFFFFF?text=Video_Ileri_Python'
+            },
+            {
+                id: 'derin_ogrenme_saglik',
+                title: 'Sağlıkta Derin Öğrenme Modelleri',
+                description: 'Yapay zekanın alt dalı olan derin öğrenmenin sağlık alanındaki uygulamaları.',
+                price: 400,
+                category: 'yapay_zeka',
+                colorClass: 'card-color-8',
+                file: 'https://placehold.co/200x100/673AB7/FFFFFF?text=PDF_Derin_Ogrenme',
+                video: 'https://placehold.co/400x200/673AB7/FFFFFF?text=Video_Derin_Ogrenme'
+            }
+        ];
+
+        // --- DOM Element References ---
+        const registerSection = document.getElementById('register-section');
+        const loginSection = document.getElementById('login-section');
+        const educationSection = document.getElementById('education-section');
+        const paymentSection = document.getElementById('payment-section');
+        const accessSection = document.getElementById('access-section'); // This section is now hidden/unused
+
+        const registerForm = document.getElementById('registerForm');
+        const loginForm = document.getElementById('loginForm');
+        const educationCardsContainer = document.getElementById('education-cards');
+        const paymentForm = document.getElementById('paymentForm');
+
+        const registerError = document.getElementById('register-error');
+        const loginError = document.getElementById('login-error');
+        const paymentError = document.getElementById('payment-error'); // Added for payment error messages
+
+        const selectedEducationsListSummary = document.getElementById('selected-educations-list');
+        const totalPaymentAmount = document.getElementById('total-payment-amount');
+
+        const goToLoginBtn = document.getElementById('go-to-login');
+        const goToRegisterBtn = document.getElementById('go-to-register');
+        const cancelPaymentBtn = document.getElementById('cancel-payment');
+        const goToEducationBtn = document.getElementById('go-to-education'); 
+        const filterButtons = document.querySelectorAll('.filter-btn');
+
+        // Header auth buttons
+        const headerLoginBtn = document.getElementById('header-login-btn');
+        const headerRegisterBtn = document.getElementById('header-register-btn');
+        const headerLogoutBtn = document.getElementById('header-logout-btn');
+
+        // "Ödeme Yap" button on education page
+        const proceedToPaymentBtn = document.getElementById('proceed-to-payment-btn');
+        const paymentAuthWarning = document.getElementById('payment-auth-warning'); // The warning element for payment button
+
+        let currentUser = null;
+        let selectedEducations = []; // Array to hold multiple selected education objects
+
+        // --- Local Storage Helper Functions ---
+        function getUsers() {
+            const users = localStorage.getItem(usersKey);
+            return users ? JSON.parse(users) : [];
+        }
+
+        function saveUsers(users) {
+            localStorage.setItem(usersKey, JSON.stringify(users));
+        }
+
+        function registerUser(fullname, email, password) {
+            let users = getUsers();
+            if (users.find(u => u.email === email)) return false; // User already exists
+            users.push({ fullname, email, password });
+            saveUsers(users);
+            return true;
+        }
+
+        function loginUser(email, password) {
+            const users = getUsers();
+            return users.find(u => u.email === email && u.password === password) || null;
+        }
+
+        function setSession(user) {
+            localStorage.setItem(sessionsKey, JSON.stringify(user));
+            currentUser = user; // Also update current user in memory
+            updateAuthButtons(); // Update header buttons on session change
+            hideMessage('payment-auth-warning'); // Hide warning on successful login/register
+        }
+
+        function getSession() {
+            const session = localStorage.getItem(sessionsKey);
+            return session ? JSON.parse(session) : null;
+        }
+
+        function clearSession() {
+            localStorage.removeItem(sessionsKey);
+            currentUser = null; // Clear current user in memory
+            selectedEducations = []; // Clear any selected courses on logout
+            updateAuthButtons(); // Update header buttons on session change
+            hideMessage('payment-auth-warning'); // Hide warning on logout (if visible)
+        }
+
+        function getPayments() {
+            const payments = localStorage.getItem(paymentsKey);
+            return payments ? JSON.parse(payments) : {};
+        }
+
+        function savePayments(payments) {
+            localStorage.setItem(paymentsKey, JSON.stringify(payments));
+        }
+
+        function hasAccess(userEmail, educationId) {
+            const payments = getPayments();
+            return payments[userEmail] && payments[userEmail].includes(educationId);
+        }
+
+        function addPayment(userEmail, educationId) {
+            let payments = getPayments();
+            if (!payments[userEmail]) payments[userEmail] = [];
+            if (!payments[userEmail].includes(educationId)) {
+                payments[userEmail].push(educationId);
+            }
+            savePayments(payments);
+        }
+
+        // --- UI Logic Functions ---
+
+        // Dynamically displays education cards based on category
+        function showEducationCards(category = 'all') {
+            educationCardsContainer.innerHTML = ''; // Clear existing cards
+            const filteredEducations = category === 'all' ? educations : educations.filter(edu => edu.category === category);
+
+            filteredEducations.forEach(edu => {
+                const hasPaid = currentUser ? hasAccess(currentUser.email, edu.id) : false;
+                const isSelected = selectedEducations.some(sEdu => sEdu.id === edu.id); // Check if currently selected
+
+                const card = document.createElement('div');
+                card.className = `
+                    education-card rounded-xl p-5 border cursor-pointer
+                    flex flex-col justify-between ${edu.colorClass}
+                    ${isSelected ? 'selected' : ''}
+                `;
+                card.innerHTML = `
+                    <h3 class="text-xl font-bold mb-2 z-10">${edu.title}</h3>
+                    <p class="text-sm mb-3 flex-grow z-10">${edu.description}</p>
+                    <p class="text-lg font-extrabold z-10">Fiyat: ${edu.price} TL</p>
+                    ${hasPaid ? '<span class="absolute top-3 right-3 bg-green-500 text-white text-xs font-bold px-2.5 py-1 rounded-full shadow z-20">Ödendi</span>' : ''}
+                    <div class="check-icon absolute top-2 left-2 text-teal-600 text-2xl" style="display: ${isSelected ? 'block' : 'none'};">
+                        <i class="fas fa-check-circle"></i>
+                    </div>
+                `;
+                card.addEventListener('click', () => {
+                    // If already paid, inform user. Direct access is now via WhatsApp or admin.
+                    if (hasPaid) {
+                        showMessage(`Zaten "${edu.title}" eğitimine erişiminiz var. Eğitim içeriğine erişmek için lütfen WhatsApp üzerinden iletişime geçin.`, 'info', 'top-message-box');
+                        return;
+                    }
+
+                    // Toggle selection for unpaid courses
+                    const index = selectedEducations.findIndex(s => s.id === edu.id);
+                    if (index > -1) {
+                        selectedEducations.splice(index, 1); // Remove if already selected
+                        card.classList.remove('selected');
+                        card.querySelector('.check-icon').style.display = 'none';
+                    } else {
+                        selectedEducations.push(edu); // Add if not selected
+                        card.classList.add('selected');
+                        card.querySelector('.check-icon').style.display = 'block';
+                    }
+                });
+                educationCardsContainer.appendChild(card);
+            });
+        }
+
+        // Shows the specified section and hides others
+        function showSection(sectionElement) {
+            [registerSection, loginSection, educationSection, paymentSection, accessSection].forEach(s => {
+                s.classList.add('hidden');
+            });
+            sectionElement.classList.remove('hidden');
+            sectionElement.classList.add('fade-in'); // Add animation
+        }
+
+        // Update header auth buttons visibility based on login status
+        function updateAuthButtons() {
+            if (currentUser) {
+                headerLoginBtn.classList.add('hidden');
+                headerRegisterBtn.classList.add('hidden');
+                headerLogoutBtn.classList.remove('hidden');
+            } else {
+                headerLoginBtn.classList.remove('hidden');
+                headerRegisterBtn.classList.remove('hidden');
+                headerLogoutBtn.classList.add('hidden');
+            }
+        }
+
+        // Populates the payment summary section
+        function populatePaymentSummary() {
+            selectedEducationsListSummary.innerHTML = '';
+            let total = 0;
+            if (selectedEducations.length === 0) {
+                selectedEducationsListSummary.innerHTML = '<li class="text-gray-500">Henüz bir eğitim seçmediniz.</li>';
+            } else {
+                selectedEducations.forEach(edu => {
+                    const listItem = document.createElement('li');
+                    listItem.textContent = `${edu.title} - ${edu.price} TL`;
+                    selectedEducationsListSummary.appendChild(listItem);
+                    total += edu.price;
+                });
+            }
+            totalPaymentAmount.textContent = `${total} TL`;
+        }
+
+
+        // --- Event Listeners ---
+
+        // Register Form Submission
+        registerForm.addEventListener('submit', (e) => {
+            e.preventDefault();
+            registerError.textContent = ''; // Clear previous error
+            const fullname = registerForm.fullname.value.trim();
+            const email = registerForm.email.value.trim().toLowerCase();
+            const password = registerForm.password.value;
+            const confirmPassword = registerForm.confirmPassword.value;
+
+            if (password !== confirmPassword) {
+                registerError.textContent = 'Şifreler uyuşmuyor!';
+                return;
+            }
+            if (registerUser(fullname, email, password)) {
+                showMessage('Kayıt başarılı! Şimdi giriş yapabilirsiniz.', 'success', 'top-message-box');
+                registerForm.reset();
+                console.log(`Kayıt bilgileri (normalde arka uca gönderilecek):`, { fullname, email });
+                // Automatically log in the new user after successful registration
+                const user = loginUser(email, password);
+                if (user) {
+                    setSession(user);
+                    // After login, always return to education section
+                    showEducationCards('all'); // Re-render cards to show "Ödendi" if applies
+                    showSection(educationSection);
+                    document.querySelector('.filter-btn[data-category="all"]').classList.add('active');
+                } else {
+                    // Fallback, should not happen if registration was successful
+                    showSection(loginSection); 
+                }
+            } else {
+                registerError.textContent = 'Bu e-posta zaten kayıtlı.';
+            }
+        });
+
+        // Login Form Submission
+        loginForm.addEventListener('submit', (e) => {
+            e.preventDefault();
+            loginError.textContent = ''; // Clear previous error
+            const email = loginForm.email.value.trim().toLowerCase();
+            const password = loginForm.password.value;
+
+            const user = loginUser(email, password);
+            if (user) {
+                setSession(user); // Sets currentUser and updates buttons
+                loginForm.reset();
+                showMessage('Giriş başarılı!', 'success', 'top-message-box');
+                // After login, always return to education section
+                showEducationCards('all'); // Re-render cards to show "Ödendi" if applies
+                showSection(educationSection);
+                document.querySelector('.filter-btn[data-category="all"]').classList.add('active');
+            } else {
+                loginError.textContent = 'E-posta veya şifre yanlış!';
+            }
+        });
+
+        // Navigation Buttons (Go to Login/Register from internal forms)
+        goToLoginBtn.addEventListener('click', () => {
+            registerError.textContent = '';
+            registerForm.reset();
+            showSection(loginSection);
+        });
+        goToRegisterBtn.addEventListener('click', () => {
+            loginError.textContent = '';
+            loginForm.reset();
+            showSection(registerSection);
+        });
+
+        // Header Login/Register/Logout Buttons
+        headerLoginBtn.addEventListener('click', () => {
+            showSection(loginSection);
+        });
+        headerRegisterBtn.addEventListener('click', () => {
+            showSection(registerSection);
+        });
+        headerLogoutBtn.addEventListener('click', () => {
+            clearSession();
+            showMessage('Başarıyla çıkış yapıldı.', 'info', 'top-message-box');
+            showEducationCards('all'); // Return to education page with logout state
+            showSection(educationSection);
+            document.querySelector('.filter-btn[data-category="all"]').classList.add('active');
+        });
+
+        // "Ödeme Yap" button on Education Page
+        proceedToPaymentBtn.addEventListener('click', () => {
+            if (selectedEducations.length === 0) {
+                showMessage('Lütfen önce bir eğitim seçin.', 'info', 'top-message-box');
+                hideMessage('payment-auth-warning'); // Hide if no selection
+                return;
+            }
+
+            if (!currentUser) {
+                showMessage('Lütfen ödeme yapabilmeniz için kayıt olun veya giriş yapın.', 'error', 'payment-auth-warning'); // Show specific warning
+            } else {
+                hideMessage('payment-auth-warning'); // Hide warning if user is logged in
+                populatePaymentSummary(); // Update summary before showing payment form
+                showSection(paymentSection);
+            }
+        });
+
+        // Cancel Payment
+        cancelPaymentBtn.addEventListener('click', () => {
+            // selectedEducations remains, user can proceed later or deselect courses
+            showEducationCards('all'); // Go back to all educations, re-rendering with selected state
+            showSection(educationSection);
+            document.querySelector('.filter-btn[data-category="all"]').classList.add('active');
+            hideMessage('payment-auth-warning'); // Hide warning on cancellation
+        });
+
+        // Payment Form Submission (Simulation)
+        paymentForm.addEventListener('submit', (e) => {
+            e.preventDefault();
+            paymentError.textContent = ''; // Clear previous error
+
+            // Basic client-side validation
+            const cardHolder = paymentForm.cardHolder.value.trim();
+            const cardNumber = paymentForm.cardNumber.value.trim();
+            const expiry = paymentForm.expiry.value.trim();
+            const cvv = paymentForm.cvv.value.trim();
+
+            if (!cardHolder || !cardNumber || !expiry || !cvv) {
+                paymentError.textContent = 'Lütfen tüm ödeme bilgilerini doldurun.';
+                return;
+            }
+            if (cardNumber.length !== 16 || !/^\d+$/.test(cardNumber)) {
+                paymentError.textContent = 'Kart numarası 16 rakam olmalı ve sadece sayı içermeli.';
+                return;
+            }
+            if (!/^(0[1-9]|1[0-2])\/\d{2}$/.test(expiry)) {
+                paymentError.textContent = 'Son kullanma tarihi AA/YY formatında (örn: 12/25) olmalı.';
+                return;
+            }
+            if (cvv.length !== 3 || !/^\d+$/.test(cvv)) {
+                paymentError.textContent = 'CVV 3 rakam olmalı ve sadece sayı içermeli.';
+                return;
+            }
+
+            // --- SIMULATED PAYMENT FAILURE/WHATSAPP REDIRECTION ---
+            // In a real app, this would be an actual API call.
+            // For now, we simulate a "not successful" payment requiring manual intervention.
+
+            // Simulate the payment attempt and immediately direct to WhatsApp
+            // We still "record" the payment attempt for the current user and selected items
+            // This is just for demonstration purposes; in a real scenario, payments might
+            // not be recorded until successful.
+            if (currentUser && selectedEducations.length > 0) {
+                selectedEducations.forEach(edu => {
+                    // We can still mark them as "attempted payment" or "pending" if needed
+                    // For now, let's keep the existing `addPayment` to simulate recording a transaction
+                    addPayment(currentUser.email, edu.id); 
+                });
+            }
+
+            // Always show the "payment not successful, contact WhatsApp" message
+            paymentError.textContent = 'Ödemeniz şu anda gerçekleştirilemiyor.';
+            // The existing HTML below the form already provides the WhatsApp link and message.
+            // We just need to make sure this section is visible.
+            
+            // Clear selected courses after the payment attempt
+            selectedEducations = []; 
+            paymentForm.reset(); // Clear payment form fields
+            
+            // The user stays on the payment section to see the WhatsApp message.
+            // They can then choose to "İptal" (Cancel) to go back to education list.
+        });
+
+
+        // The access section (showAccessSection function) is now completely repurposed
+        // It should no longer be called to display course content directly.
+        /*
+        function showAccessSection(educationsToDisplay) {
+            educationContent.innerHTML = ''; 
+            purchasedEducationsList.innerHTML = ''; 
+
+            if (Array.isArray(educationsToDisplay)) { 
+                document.querySelector('#access-section h2').textContent = 'Ödemeniz Onaylandı!';
+                document.querySelector('#access-section p').textContent = 'Seçtiğiniz eğitim içeriklerine aşağıdan erişebilirsiniz:';
+
+                educationsToDisplay.forEach(edu => {
+                    const listItem = document.createElement('li');
+                    listItem.className = 'mb-4';
+                    listItem.innerHTML = `
+                        <h3 class="text-xl font-bold text-teal-700 mb-1">${edu.title}</h3>
+                        <p class="text-gray-600 text-sm mb-2">${edu.description}</p>
+                        <a class="inline-block px-4 py-2 bg-teal-600 text-white text-sm font-semibold rounded-lg shadow-md hover:bg-teal-700 transition duration-300 ease-in-out mr-2"
+                            href="${edu.file}" download="${edu.title.replace(/\s/g, '_')}_DersNotlari.pdf">
+                            PDF İndir
+                        </a>
+                        <a class="inline-block px-4 py-2 bg-blue-600 text-white text-sm font-semibold rounded-lg shadow-md hover:bg-blue-700 transition duration-300 ease-in-out"
+                            href="${edu.video}" target="_blank">
+                            Videoyu İzle
+                        </a>
+                    `;
+                    purchasedEducationsList.appendChild(listItem);
+                });
+            } else { 
+                const edu = educationsToDisplay;
+                document.querySelector('#access-section h2').textContent = 'Eğitime Erişim!';
+                document.querySelector('#access-section p').textContent = `"${edu.title}" içeriğine aşağıdan erişebilirsiniz.`;
+                educationContent.innerHTML = `
+                    <h3 class="text-2xl font-bold text-teal-700 mb-2">${edu.title}</h3>
+                    <p class="text-gray-600 mb-4">${edu.description}</p>
+                    <p class="text-lg font-bold text-gray-800 mb-4">Fiyat: ${edu.price} TL</p>
+                    <a class="inline-block px-6 py-3 bg-teal-700 text-white font-semibold rounded-lg shadow-md hover:bg-teal-800 transition duration-300 ease-in-out mr-4 mb-4"
+                        href="${edu.file}" download="${edu.title.replace(/\s/g, '_')}_DersNotlari.pdf">
+                        PDF İndir
+                    </a>
+                    <video controls class="w-full h-auto rounded-lg shadow-md mt-4 border border-gray-200">
+                        <source src="${edu.video}" type="video/mp4">
+                        Tarayıcınız video etiketini desteklemiyor.
+                    </video>
+                `;
+            }
+            showSection(accessSection);
+        }
+        */
+
+        // Filter buttons event listeners
+        filterButtons.forEach(button => {
+            button.addEventListener('click', () => {
+                const category = button.dataset.category;
+                showEducationCards(category);
+
+                // Update active state of filter buttons
+                filterButtons.forEach(btn => {
+                    btn.classList.remove('active');
+                });
+                button.classList.add('active');
+            });
+        });
+
+        // Initial check on page load
+        window.addEventListener('load', () => {
+            currentUser = getSession(); // Get user from session
+            updateAuthButtons(); // Set initial state of header buttons
+
+            showEducationCards('all'); // Always show all educations initially
+            showSection(educationSection);
+            document.querySelector('.filter-btn[data-category="all"]').classList.add('active'); // Set 'Tüm Dersler' button as active
+        });
+
+        // Back to Education Selection (from payment/access page)
+        goToEducationBtn.addEventListener('click', () => {
+            selectedEducations = []; // Clear selected courses when returning
+            showEducationCards('all'); // Go back to all educations
+            showSection(educationSection);
+            // Ensure 'Tüm Dersler' button is active
+            filterButtons.forEach(btn => {
+                btn.classList.remove('active');
+            });
+            document.querySelector('.filter-btn[data-category="all"]').classList.add('active');
+            hideMessage('payment-auth-warning'); // Hide warning if returning from payment/access
+        });
+
+    </script>
+</body>
+</html>

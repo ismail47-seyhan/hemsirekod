@@ -1,0 +1,878 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dahiliye Hemşireliği Portalı</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="icon" type="image/png" href="icondhl.jpg">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <style>
+        :root {
+            --primary-color: #2c3e50; /* Dark Blue */
+            --secondary-color: #3498db; /* Bright Blue */
+            --accent-color: #e74c3c; /* Red */
+            --light-color: #ecf0f1; /* Light Gray */
+            --dark-color: #2c3e50; /* Same as primary for text */
+            --text-color: #333;
+            --heading-color: #2c3e50;
+            --primary-gradient: linear-gradient(135deg, #2c3e50, #3498db);
+            --light-bg-soft: #f8f9fa; /* Slightly off-white for sections */
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: var(--text-color);
+            background-color: #f4f7f6; /* A very subtle background */
+            margin: 0;
+            overflow-x: hidden; /* Yatay kaydırmayı engelle */
+        }
+
+        /* --- Utility Classes & General Styles --- */
+        .section-title {
+            position: relative;
+            margin-bottom: 40px;
+            padding-bottom: 10px;
+            font-weight: 700;
+            color: var(--heading-color);
+            font-size: 2.2rem;
+        }
+
+        .section-title::after {
+            content: '';
+            position: absolute;
+            left: 50%;
+            transform: translateX(-50%); /* Center the underline */
+            bottom: 0;
+            width: 70px;
+            height: 4px;
+            background-color: var(--secondary-color);
+            border-radius: 2px;
+        }
+
+        .text-center .section-title::after {
+            left: 50%;
+            transform: translateX(-50%);
+        }
+
+        .btn-primary {
+            background-color: var(--secondary-color);
+            border-color: var(--secondary-color);
+            transition: all 0.3s ease;
+        }
+
+        .btn-primary:hover {
+            background-color: #2980b9; /* Darker blue on hover */
+            border-color: #2980b9;
+            transform: translateY(-2px);
+        }
+
+        .btn-outline-primary {
+            color: var(--secondary-color);
+            border-color: var(--secondary-color);
+        }
+
+        .btn-outline-primary:hover {
+            background-color: var(--secondary-color);
+            color: white;
+        }
+
+        .bg-primary-gradient {
+            background: var(--primary-gradient);
+        }
+
+        .bg-light-soft {
+            background-color: var(--light-bg-soft);
+        }
+        
+        /* Navbar */
+        .navbar {
+            background-color: var(--primary-color); /* Fallback */
+            box-shadow: 0 3px 15px rgba(0, 0, 0, 0.15);
+            background: linear-gradient(135deg, #1b1464, #2a2e8f) !important;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.7) !important;
+            z-index: 1030; /* Navbar'ın diğer öğelerden üstte olmasını sağlar */
+        }
+        .navbar-brand {
+            font-weight: 700;
+            font-size: 1.6rem;
+            color: white !important;
+        }
+        .navbar-brand .fa-user-nurse {
+            font-size:1.8rem;
+            color: white;
+            text-shadow: 2px 2px 3px rgba(0,0,0,0.6);
+            filter: none;
+            transform: translateZ(0);
+        }
+        .navbar-brand .logo-text {
+            font-weight: 900;
+            font-size: 1.6rem;
+            color: white;
+            text-shadow: 2px 2px 3px rgba(0,0,0,0.6);
+            transform: translateZ(0);
+        }
+        .navbar-toggler-icon {
+            filter: drop-shadow(0 0 3px rgba(255,255,255,0.9));
+        }
+        .nav-link {
+            color: white !important;
+            font-weight: 500;
+            margin: 0 12px;
+            transition: all 0.3s ease-in-out;
+            position: relative;
+        }
+        .navbar-nav .nav-link:hover {
+            color: #20c997 !important; /* Canlı parlak yeşil */
+            text-shadow: 0 0 10px #20c997;
+        }
+        .nav-link.active {
+            color: #9bb2ff !important;
+            font-weight: 700;
+            text-shadow: 0 0 10px #9bb2ff;
+        }
+        .nav-link.active::after {
+            content: '';
+            position: absolute;
+            bottom: -5px;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 60%;
+            height: 2px;
+            background-color: var(--secondary-color);
+            border-radius: 1px;
+        }
+        .dropdown-menu {
+            background-color: var(--primary-color);
+            border: none;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+        }
+        .dropdown-menu-dark .dropdown-item:hover {
+            background-color: rgba(32, 201, 151, 0.2);
+            color: #20c997 !important;
+            text-shadow: 0 0 6px #20c997;
+        }
+        .dropdown-item {
+            color: white !important;
+            transition: background-color 0.2s, color 0.2s;
+        }
+        .dropdown-item:hover {
+            background-color: var(--secondary-color);
+            color: white !important;
+        }
+        .nav-link.dropdown-toggle:hover {
+            color: #20c997 !important;
+            text-shadow: 0 0 12px #20c997;
+        }
+        .btn-light:hover {
+            background-color: #20c997 !important;
+            color: #fff !important;
+            box-shadow: 0 0 10px #20c997;
+        }
+
+        /* Dropdown specific backgrounds */
+        .dropdown-menu[aria-labelledby="nursingDropdown"] {
+            background: linear-gradient(135deg, #342e88 0%, #20c997 100%);
+            border-radius: 0.5rem;
+        }
+        .dropdown-menu[aria-labelledby="pythonDropdown"] {
+            background: linear-gradient(135deg, #306998 0%, #4B8BBE 100%);
+            border-radius: 0.5rem;
+        }
+        .dropdown-menu[aria-labelledby="healthAIDropdown"] {
+            background: linear-gradient(135deg, #6f42c1 0%, #b76eff 100%);
+            border-radius: 0.5rem;
+        }
+
+        /* Responsive adjustments for navbar */
+        @media (max-width: 768px) {
+            .navbar-brand {
+                font-size: 1.4rem;
+            }
+            .nav-link {
+                margin: 5px 0;
+            }
+        }
+
+        /* --- Fixed Sidebar Layout --- */
+        .main-wrapper {
+            display: flex;
+            min-height: calc(100vh - 56px); /* Navbar yüksekliği kadar boşluk */
+            position: relative;
+        }
+
+        .sidebar {
+            width: 280px;
+            background-color: var(--primary-color);
+            color: white;
+            padding: 20px;
+            box-shadow: 2px 0 10px rgba(0, 0, 0, 0.1);
+            position: fixed; /* Sol menü sabit kalır */
+            top: 56px; /* Navbar'ın altında başlasın */
+            height: calc(100vh - 56px); /* Kalan yüksekliği doldurur */
+            overflow-y: auto;
+            left: 0;
+            z-index: 1000;
+            transition: transform 0.3s ease-in-out;
+            padding-top: 20px; /* Sidebar'ın kendi üst boşluğu */
+        }
+
+        .sidebar.active {
+            transform: translateX(0);
+        }
+        
+        .sidebar.hidden {
+            transform: translateX(-100%);
+        }
+
+        .content {
+            margin-left: 280px; /* Sabit sol menü genişliği kadar boşluk bırak */
+            flex-grow: 1;
+            padding: 20px;
+            background-color: #f4f7f6;
+            transition: margin-left 0.3s ease-in-out;
+            padding-top: 70px; /* Navbar'ın altından başlasın */
+        }
+
+        .content.shifted {
+            margin-left: 0;
+        }
+
+        .sidebar-header {
+            text-align: center;
+            margin-bottom: 30px;
+            padding-bottom: 15px;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+            position: sticky; /* Menü içinde sabit kalır ama ana sayfa akışına göre değil */
+            top: 0;
+            width: 100%; /* Sidebar içinde tam genişlik */
+            background-color: var(--primary-color);
+            z-index: 1020; /* Navbar'dan düşük, sidebar içeriğinden yüksek */
+            padding-top: 15px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.2); /* Hafif gölge */
+        }
+
+        .sidebar-header h2 {
+            color: white;
+            font-size: 1.8rem;
+            margin: 0;
+        }
+
+        .sidebar-header i {
+            margin-right: 10px;
+            color: var(--secondary-color);
+        }
+
+        .menu-section {
+            margin-top: 20px; /* Sidebar header'dan sonraki boşluk */
+            margin-bottom: 20px;
+        }
+
+        .menu-title {
+            display: flex;
+            align-items: center;
+            padding: 12px 15px;
+            background-color: rgba(255, 255, 255, 0.05);
+            border-radius: 8px;
+            cursor: pointer;
+            font-weight: 600;
+            transition: background-color 0.3s ease;
+            user-select: none;
+        }
+
+        .menu-title:hover {
+            background-color: rgba(255, 255, 255, 0.1);
+        }
+
+        .menu-title i {
+            margin-right: 12px;
+            color: var(--secondary-color);
+            font-size: 1.2rem;
+        }
+
+        .menu-title span {
+            flex-grow: 1;
+        }
+
+        .menu-title .fa-chevron-down {
+            margin-right: 0;
+            transition: transform 0.3s ease;
+        }
+
+        .menu-title.active .fa-chevron-down {
+            transform: rotate(180deg);
+        }
+
+        .submenu {
+            max-height: 0;
+            overflow: hidden;
+            transition: max-height 0.4s ease-out;
+            background-color: rgba(0, 0, 0, 0.1);
+            border-radius: 0 0 8px 8px;
+            margin-top: -5px;
+            padding-top: 5px;
+        }
+
+        .submenu.active {
+            max-height: 500px; /* Yeterince büyük bir değer */
+            transition: max-height 0.5s ease-in;
+        }
+
+        .submenu-item {
+            padding: 10px 15px 10px 45px;
+            color: var(--light-color);
+            cursor: pointer;
+            transition: background-color 0.2s ease, color 0.2s ease;
+        }
+
+        .submenu-item:hover {
+            background-color: var(--secondary-color);
+            color: white;
+        }
+
+        .submenu-item.active {
+            background-color: var(--accent-color);
+            color: white;
+            font-weight: 600;
+        }
+
+        /* --- Mobile Menu Button & Overlay --- */
+        .mobile-menu-btn {
+            position: fixed; /* Buton sabit kalır */
+            top: 15px; /* Navbar'dan bağımsız olarak sayfanın üstünde kalır */
+            left: 15px;
+            background-color: var(--primary-color);
+            color: white;
+            border: none;
+            padding: 10px 15px;
+            border-radius: 8px;
+            font-size: 20px;
+            cursor: pointer;
+            z-index: 1001; /* Sidebar'dan daha yüksek */
+            display: none; /* Varsayılan olarak gizli */
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.2);
+        }
+
+        .overlay {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background-color: rgba(0, 0, 0, 0.5);
+            z-index: 999; /* Sidebar'dan daha düşük, ancak içerikten yüksek */
+            display: none;
+        }
+
+        .overlay.active {
+            display: block;
+        }
+        
+        body.no-scroll {
+            overflow: hidden;
+        }
+
+        /* --- Content Area --- */
+        .content-header {
+            background-color: white;
+            padding: 30px;
+            border-radius: 12px;
+            margin-bottom: 20px;
+            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+            text-align: center;
+        }
+
+        .content-header h1 {
+            color: var(--primary-color);
+            margin-bottom: 10px;
+            font-size: 2.5rem;
+        }
+
+        .content-header p {
+            color: var(--text-color);
+            font-size: 1.1rem;
+        }
+
+        .content-body {
+            background-color: white;
+            padding: 30px;
+            border-radius: 12px;
+            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+            min-height: 600px;
+        }
+
+        .content-section {
+            display: none;
+        }
+
+        .content-section.active {
+            display: block;
+        }
+
+        .welcome-message {
+            text-align: center;
+            padding: 50px 20px;
+            color: var(--text-color);
+        }
+
+        .welcome-message h2 {
+            color: var(--primary-color);
+            margin-bottom: 15px;
+            font-size: 2rem;
+        }
+
+        /* --- Responsive Design --- */
+        @media (max-width: 992px) {
+            .sidebar {
+                transform: translateX(-100%);
+                position: fixed;
+                top: 56px; /* Mobil görünümde de navbar'ın altında başlasın */
+                height: calc(100vh - 56px); /* Kalan yüksekliği doldurur */
+                z-index: 1000;
+                padding-top: 20px; /* Mobil'de sidebar kendi üst boşluğu */
+            }
+            .sidebar-header {
+                position: sticky; /* Mobile'da da sticky kalsın */
+                top: 0;
+                background-color: var(--primary-color);
+                box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+                padding: 15px;
+                width: 100%;
+            }
+            .sidebar.active {
+                transform: translateX(0);
+            }
+
+            .content {
+                margin-left: 0;
+                padding-top: 15px; /* Mobil görünümde content padding'i */
+            }
+
+            .mobile-menu-btn {
+                display: block; /* Mobil cihazlarda görünür */
+            }
+            .main-wrapper {
+                min-height: calc(100vh); /* Mobile'da tam yükseklik */
+            }
+        }
+    </style>
+</head>
+<body>
+    
+    <nav class="navbar navbar-expand-lg navbar-dark sticky-top" style="background: linear-gradient(135deg, #1b1464, #2a2e8f); box-shadow: 0 4px 15px rgba(0,0,0,0.7);">
+        <div class="container">
+            <a class="navbar-brand d-flex align-items-center fw-bold" href="index.html" id="animated-logo">
+                <i class="fas fa-user-nurse me-2" style="font-size:1.8rem; 
+                    color: white;
+                    text-shadow:
+                        2px 2px 3px rgba(0,0,0,0.6);
+                    filter: none;
+                    transform: translateZ(0);
+                "></i>
+                <span class="logo-text" style="
+                    font-weight: 900;
+                    font-size: 1.6rem;
+                    color: white;
+                    text-shadow:
+                        2px 2px 3px rgba(0,0,0,0.6);
+                    transform: translateZ(0);
+                    ">
+                    HEMŞİREKOD
+                </span>
+            </a>
+
+            <button class="navbar-toggler border-0" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" 
+                    aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation" 
+                    style="filter: drop-shadow(0 0 3px rgba(255,255,255,0.9));">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto fw-semibold">
+                    <li class="nav-item">
+                        <a class="nav-link active" aria-current="page" href="index.html" style="color:#9bb2ff; transition: color 0.3s;">
+                            ANASAYFA
+                        </a>
+                    </li>
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle text-white"  id="nursingDropdown" role="button" 
+                            data-bs-toggle="dropdown" aria-expanded="false"
+                            style="transition: color 0.3s;">
+                            HEMŞİRELİK
+                        </a>
+                        <ul class="dropdown-menu dropdown-menu-dark shadow-lg" aria-labelledby="nursingDropdown" 
+                            style="background: linear-gradient(135deg, #342e88 0%, #20c997 100%); border-radius: 0.5rem;">
+                            <li><a class="dropdown-item text-white" href="esaslar.html">Hemşirelik Esasları</a></li>
+                            <li><a class="dropdown-item text-white" href="dahiliye.html">Dahiliye</a></li>
+                            <li><a class="dropdown-item text-white" href="cerrahi.html">Cerrahi</a></li>
+                            <li><a class="dropdown-item text-white" href="dogum.html">Doğum ve Kadın Sağlığı</a></li>
+                            <li><a class="dropdown-item text-white" href="pediatri.html">Pediatri</a></li>
+                            <li><a class="dropdown-item text-white" href="halk.html">Halk Sağlığı</a></li>
+                            <li><a class="dropdown-item text-white" href="psikiyatri.html">Psikiyatri</a></li>
+                            <li><a class="dropdown-item text-white" href="vakalar.html">Hemşirelik Vakaları</a></li>
+                        </ul>
+                    </li>
+
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle text-white"  id="pythonDropdown" role="button" 
+                            data-bs-toggle="dropdown" aria-expanded="false" style="transition: color 0.3s;">
+                            PYTHON
+                        </a>
+                        <ul class="dropdown-menu dropdown-menu-dark shadow-lg" aria-labelledby="pythonDropdown" 
+                            style="background: linear-gradient(135deg, #306998 0%, #4B8BBE 100%); border-radius: 0.5rem;">
+                            <li><a class="dropdown-item text-white" href="pythondersleri.html">Python Dersleri</a></li>
+                            <li><a class="dropdown-item text-white" href="verianalizi.html">Veri Analizi</a></li>
+                            <li><a class="dropdown-item text-white" href="python-vaka-analizi.html">Hemşirelik Vakalarını Pythonla Analiz Etme</a></li>
+                        </ul>
+                    </li>
+
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle text-white" id="healthAIDropdown" role="button" 
+                            data-bs-toggle="dropdown" aria-expanded="false" style="transition: color 0.3s;">
+                            SAĞLIKTA YAPAY ZEKA
+                        </a>
+                        <ul class="dropdown-menu dropdown-menu-dark shadow-lg" aria-labelledby="healthAIDropdown" 
+                            style="background: linear-gradient(135deg, #6f42c1 0%, #b76eff 100%); border-radius: 0.5rem;">
+                            <li><a class="dropdown-item text-white" href="sağlıktayzalanları.html">Sağlıkta Yapay Zeka Alanları</a></li>
+                            <li><a class="dropdown-item text-white" href="uygulamalar.html">Uygulamalar</a></li>
+                        </ul>
+                    </li><br>
+
+                    <li class="nav-item d-flex align-items-center ms-lg-3">
+                        <a href="giriş.html" class="btn btn-light btn-sm shadow-sm fw-semibold" 
+                            style="border-radius: 0.375rem; transition: background-color 0.3s;">
+                            Giriş
+                        </a>
+                    </li><br>
+                    <li class="nav-item d-flex align-items-center ms-lg-3">
+                       <a href="https://instagram.com/syhnismail4774" target="_blank" class="text-light me-2"><i class="fab fa-instagram"></i></a>
+                       <a href="https://x.com/smailSeyha28801?t=3aO3gjca2xuIje9OGS98Jw&s=09" target="_blank" class="text-light me-2"><i class="fab fa-twitter"></i></a>
+                       <a href="https://youtube.com/" target="_blank" class="text-light me-2"><i class="fab fa-youtube"></i></a>
+                       <a href="https://linkedin.com/" target="_blank" class="text-light"><i class="fab fa-linkedin"></i></a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Menüyü Aç">
+        <i class="fas fa-bars"></i>
+    </button>
+
+    <div class="overlay" id="overlay" aria-hidden="true"></div>
+
+    <div class="main-wrapper">
+        <aside class="sidebar" id="sidebar">
+            <div class="sidebar-header">
+                <h2><i class="fas fa-stethoscope"></i> DAHİLİYE</h2>
+            </div>
+            
+            <div class="menu-section">
+                <div class="menu-title" onclick="toggleMenu('konular')">
+                    <i class="fas fa-book-medical"></i>
+                    <span>Konular</span>
+                    <i class="fas fa-chevron-down"></i>
+                </div>
+                <div class="submenu" id="konular-menu">
+                    <div class="submenu-item" onclick="showContent('temel-kavramlar')">Temel kavram ve kuramlar</div>
+                    <div class="submenu-item" onclick="showContent('homeostazis')">Homeostazis ve stres</div>
+                    <div class="submenu-item" onclick="showContent('sivi-elektrolit')">Sıvı-elektrolit dengesi</div>
+                    <div class="submenu-item" onclick="showContent('asit-baz')">Asit-baz dengesi</div>
+                    <div class="submenu-item" onclick="showContent('sok')">Şok ve Hemşirelik Bakımı</div>
+                    <div class="submenu-item" onclick="showContent('agri')">Ağrı</div>
+                    <div class="submenu-item" onclick="showContent('palyatif-bakim')">Palyatif Hasta Bakımı</div>
+                    <div class="submenu-item" onclick="showContent('geriatri')">Geriatri Hemşireliği</div>
+                    <div class="submenu-item" onclick="showContent('immun-sistem')">İmmun Sistem Hastalıkları ve Hemşirelik Bakımı</div>
+                    <div class="submenu-item" onclick="showContent('kalp-damar')">Kalp ve Damar Hastalıkları ve Hemşirelik Bakımı</div>
+                    <div class="submenu-item" onclick="showContent('solunum-sistemi')">Solunum Sistemi Hastalıkları ve Hemşirelik Bakımı</div>
+                    <div class="submenu-item" onclick="showContent('endokrin-sistemi')">Endokrin Sistemi Hastalıkları ve Hemşirelik Bakımı</div>
+                    <div class="submenu-item" onclick="showContent('kanser')">Kanser ve Hemşirelik Bakımı</div>
+                    <div class="submenu-item" onclick="showContent('kan-hastaliklari')">Kan Hastalıkları ve Hemşirelik Bakımı</div>
+                    <div class="submenu-item" onclick="showContent('sindirim-sistemi')">Sindirim Sistemi Hastalıkları ve Hemşirelik Bakımı</div>
+                    <div class="submenu-item" onclick="showContent('eklem-bag-dokusu')">Eklem Bağ Dokusu Hastalıkları ve Hemşirelik Bakımı</div>
+                    <div class="submenu-item" onclick="showContent('deri-hastaliklari')">Deri Hastalıkları ve Hemşirelik Bakımı</div>
+                </div>
+            </div>
+        </aside>
+
+        <main class="content">
+            <div class="content-header">
+                <h1>Dahiliye Hemşireliği Portalı</h1>
+                <p>Sol menüden bir konu seçerek detaylı bilgilere ulaşabilirsiniz</p><br>
+                 <a href="giriş.html" class="btn btn-primary mt-3">Detaylı ders içeriklerine(PDF) ve videolara ulaşabilirsiniz (Ücretli)</a>
+            </div>       
+            <div class="content-body" id="content-display">
+                <div class="welcome-message active" id="welcome-content">
+                    <h2>Dahiliye Hemşireliğine Hoşgeldiniz</h2>
+                    <p>Bu portalda dahiliye hemşireliği ile ilgili güncel bilgiler, bakım protokolleri ve vaka çalışmalarına ulaşabilirsiniz.</p>
+                </div>
+
+                <div class="content-section" id="temel-kavramlar-content"></div>
+                <div class="content-section" id="homeostazis-content"></div>
+                <div class="content-section" id="sivi-elektrolit-content"></div>
+                <div class="content-section" id="asit-baz-content"></div>
+                <div class="content-section" id="sok-content"></div>
+                <div class="content-section" id="agri-content"></div>
+                <div class="content-section" id="palyatif-bakim-content"></div>
+                <div class="content-section" id="geriatri-content"></div>
+                <div class="content-section" id="immun-sistem-content"></div>
+                <div class="content-section" id="kalp-damar-content"></div>
+                <div class="content-section" id="solunum-sistemi-content"></div>
+                <div class="content-section" id="endokrin-sistemi-content"></div>
+                <div class="content-section" id="kanser-content"></div>
+                <div class="content-section" id="kan-hastaliklari-content"></div>
+                <div class="content-section" id="sindirim-sistemi-content"></div>
+                <div class="content-section" id="eklem-bag-dokusu-content"></div>
+                <div class="content-section" id="deri-hastaliklari-content"></div>
+            </div>
+        </main>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            // Dynamically set the current year in the footer
+            const currentYearSpan = document.getElementById('currentYear');
+            if (currentYearSpan) {
+                currentYearSpan.textContent = new Date().getFullYear();
+            }
+
+            // Optional: Smooth scroll for hero button (if .hero-btn exists on your page)
+            const heroBtn = document.querySelector('.hero-btn');
+            if (heroBtn) {
+                heroBtn.addEventListener('click', function(e) {
+                    e.preventDefault();
+                    const targetId = this.getAttribute('href');
+                    const targetElement = document.querySelector(targetId);
+                    if (targetElement) {
+                        targetElement.scrollIntoView({ behavior: 'smooth' });
+                    }
+                });
+            }
+          
+            // Menü açma/kapama fonksiyonu
+            window.toggleMenu = function(menuId) { 
+                const submenu = document.getElementById(`${menuId}-menu`);
+                const menuTitle = submenu.previousElementSibling;
+                const chevron = menuTitle ? menuTitle.querySelector('.fa-chevron-down, .fa-chevron-up') : null;
+                
+                // Tüm menüleri kapat ve chevron'ları sıfırla (eğer aynı anda sadece biri açık kalacaksa)
+                document.querySelectorAll('.submenu').forEach(sub => {
+                    if (sub.id !== `${menuId}-menu`) {
+                        sub.classList.remove('active');
+                        const otherMenuTitle = sub.previousElementSibling;
+                        const otherChevron = otherMenuTitle ? otherMenuTitle.querySelector('.fa-chevron-down, .fa-chevron-up') : null;
+                        if (otherChevron && otherChevron.classList.contains('fa-chevron-up')) {
+                            otherChevron.classList.replace('fa-chevron-up', 'fa-chevron-down');
+                            otherMenuTitle.classList.remove('active'); 
+                        }
+                    }
+                });
+
+                // Tıklanan menüyü aç/kapat
+                if (submenu) {
+                    submenu.classList.toggle('active');
+                    if (menuTitle) menuTitle.classList.toggle('active'); 
+                    if (chevron) {
+                        if (submenu.classList.contains('active')) {
+                            chevron.classList.replace('fa-chevron-down', 'fa-chevron-up');
+                        } else {
+                            chevron.classList.replace('fa-chevron-up', 'fa-chevron-down');
+                        }
+                    }
+                }
+            };
+
+            // İçerik gösterme fonksiyonu
+            window.showContent = function(contentId) { 
+                // Tüm içerik bölümlerini gizle
+                document.querySelectorAll('.content-section').forEach(section => {
+                    section.classList.remove('active');
+                });
+                
+                // Hoşgeldin mesajını gizle
+                const welcomeContent = document.getElementById('welcome-content');
+                if (welcomeContent) {
+                    welcomeContent.style.display = 'none';
+                }
+                
+                // Seçilen içeriği göster (ID'ye "-content" ekledik)
+                const content = document.getElementById(`${contentId}-content`);
+                if (content) { 
+                    content.classList.add('active');
+                } else {
+                    console.warn(`Content section with ID ${contentId}-content not found.`);
+                    if (welcomeContent) {
+                        welcomeContent.style.display = 'block';
+                    }
+                }
+                
+                // Tüm alt menü öğelerinin aktif sınıfını kaldır
+                document.querySelectorAll('.submenu-item').forEach(item => {
+                    item.classList.remove('active');
+                });
+
+                // Tıklanan alt menü öğesine aktif sınıfını ekle
+                const clickedItem = event.target; 
+                if (clickedItem && clickedItem.classList.contains('submenu-item')) {
+                    clickedItem.classList.add('active');
+                }
+
+
+                // Mobilde menüyü kapat
+                const sidebar = document.getElementById('sidebar');
+                const overlay = document.getElementById('overlay');
+                if (window.innerWidth <= 992 && sidebar && overlay) {
+                    sidebar.classList.remove('active');
+                    overlay.classList.remove('active');
+                    document.body.classList.remove('no-scroll'); 
+                }
+                
+                // İçeriğin başına otomatik kaydır
+                const contentHeader = document.querySelector('.content-header');
+                if (contentHeader) {
+                    window.scrollTo({
+                        top: contentHeader.offsetTop, 
+                        behavior: 'smooth'
+                    });
+                }
+            };
+
+            // Mobil menü toggle
+            document.getElementById('mobileMenuBtn')?.addEventListener('click', function() {
+                const sidebar = document.getElementById('sidebar');
+                const overlay = document.getElementById('overlay');
+                if (sidebar && overlay) {
+                    sidebar.classList.toggle('active');
+                    overlay.classList.toggle('active');
+                    document.body.classList.toggle('no-scroll', sidebar.classList.contains('active'));
+                }
+            });
+
+            // Overlay tıklama
+            document.getElementById('overlay')?.addEventListener('click', function() {
+                const sidebar = document.getElementById('sidebar');
+                const overlay = document.getElementById('overlay');
+                if (sidebar && overlay) {
+                    sidebar.classList.remove('active');
+                    this.classList.remove('active');
+                    document.body.classList.remove('no-scroll'); 
+                }
+            });
+
+            // Sayfa yüklendiğinde ilk menüyü açık tutmak için (isteğe bağlı, şu an kapalı)
+            const konularMenu = document.getElementById('konular-menu');
+            if (konularMenu) {
+                // konularMenu.classList.add('active'); 
+                // const chevron = konularMenu.previousElementSibling.querySelector('.fa-chevron-down, .fa-chevron-up');
+                // if (chevron) {
+                //     chevron.classList.replace('fa-chevron-down', 'fa-chevron-up');
+                //     konularMenu.previousElementSibling.classList.add('active');
+                // }
+            }
+            
+            // Başlangıçta hoşgeldin mesajını göster
+            const welcomeContent = document.getElementById('welcome-content');
+            if (welcomeContent) {
+                welcomeContent.style.display = 'block';
+            }
+
+            // Mobil cihazlarda açılışta menünün gizli olmasını sağla
+            const sidebar = document.getElementById('sidebar');
+            const overlay = document.getElementById('overlay');
+            if (window.innerWidth <= 992 && sidebar && overlay) {
+                sidebar.classList.remove('active');
+                overlay.classList.remove('active');
+                document.body.classList.remove('no-scroll');
+            }
+
+            // Carousel script (eğer ana sayfanızda kullanılıyorsa, bu dahiliye sayfası için gerekmeyebilir)
+            const track = document.querySelector('.carousel-track');
+            if (track) {
+                const cards = Array.from(track.children);
+                const prevButton = document.querySelector('.carousel-control.prev');
+                const nextButton = document.querySelector('.carousel-control.next');
+                let currentIndex = 0;
+
+                function updateCarousel() {
+                    cards.forEach((card, index) => {
+                        card.classList.remove('active', 'prev-card', 'next-card');
+                        if (index === currentIndex) {
+                            card.classList.add('active');
+                        } else if (index === (currentIndex - 1 + cards.length) % cards.length) {
+                            card.classList.add('prev-card');
+                        } else if (index === (currentIndex + 1) % cards.length) {
+                            card.classList.add('next-card');
+                        }
+                    });
+                }
+
+                prevButton?.addEventListener('click', () => {
+                    currentIndex = (currentIndex - 1 + cards.length) % cards.length;
+                    updateCarousel();
+                });
+
+                nextButton?.addEventListener('click', () => {
+                    currentIndex = (currentIndex + 1) % cards.length;
+                    updateCarousel();
+                });
+
+                // Initial load
+                updateCarousel();
+            }
+
+            // 3D Carousel script (eğer ana sayfanızda kullanılıyorsa, bu dahiliye sayfası için gerekmeyebilir)
+            const carousel3d = document.querySelector(".carousel-3d");
+            if (carousel3d) {
+                const items = document.querySelectorAll(".carousel-item-3d");
+                const leftBtn = document.querySelector(".carousel-btn.left");
+                const rightBtn = document.querySelector(".carousel-btn.right");
+
+                const itemCount = items.length;
+                const itemWidth = 220;
+                const radius = itemCount * itemWidth / (2 * Math.PI) + 50;
+                const theta = 360 / itemCount;
+
+                let currentAngle = 0;
+                let activeIndex = 0;
+
+                function positionItems() {
+                    items.forEach((item, i) => {
+                        const angle = theta * i;
+                        item.style.transform = `translate(-50%, -50%) rotateY(${angle}deg) translateZ(${radius}px)`;
+                        item.style.setProperty('--angle', `${angle}deg`);
+                    });
+                }
+
+                function rotateCarousel(direction) {
+                    currentAngle += theta * direction;
+                    carousel3d.style.transform = `translateZ(-${radius}px) rotateY(${currentAngle}deg)`;
+
+                    activeIndex = (activeIndex - direction + itemCount) % itemCount;
+                    updateActiveItem();
+                }
+
+                function updateActiveItem() {
+                    items.forEach((item, i) => {
+                        item.classList.remove('active');
+                        item.style.zIndex = '5';
+                        item.style.transform = `translate(-50%, -50%) rotateY(var(--angle)) translateZ(${radius}px) scale(0.95)`;
+                    });
+
+                    const activeItem = items[activeIndex];
+                    activeItem.classList.add('active');
+                    activeItem.style.zIndex = '10';
+                    activeItem.style.transform = `translate(-50%, -50%) rotateY(var(--angle)) translateZ(${radius + 30}px) scale(1.15)`;
+                }
+
+                positionItems();
+                updateActiveItem();
+
+                leftBtn?.addEventListener('click', () => rotateCarousel(-1));
+                rightBtn?.addEventListener('click', () => rotateCarousel(1));
+            }
+        });
+    </script>
+</body>
+</html>

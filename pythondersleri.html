@@ -1,0 +1,1041 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dahiliye Hemşireliği Portalı</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style1.css">
+</head>
+<body>
+    <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Menüyü Aç">
+        <i class="fas fa-bars"></i>
+    </button>
+
+    <div class="overlay" id="overlay" aria-hidden="true"></div>
+
+    <div class="container">
+        <aside class="sidebar" id="sidebar">
+            <div class="sidebar-header">
+                <h2><i class="fas fa-stethoscope"></i> PYHTON DERSLERİ</h2>
+            </div>
+            
+            <div class="menu-section">
+                <div class="menu-title" onclick="toggleMenu('konular')">
+                    <i class="fas fa-book-medical"></i>
+                    <span>Konular</span>
+                    <i class="fas fa-chevron-down"></i>
+                </div>
+                <div class="submenu" id="konular-menu">
+                    <div class="submenu-item" onclick="showContent('python-giris')">Python’a Giriş ve Kurulum</div>
+                    <div class="submenu-item" onclick="showContent('degiskenler-veri-tipleri')">Değişkenler ve Veri Tipleri</div>
+                    <div class="submenu-item" onclick="showContent('girdi-cikti')">Girdi ve Çıktı İşlemleri (input, print)</div>
+                    <div class="submenu-item" onclick="showContent('operatorler')">Operatörler (Aritmetik, Karşılaştırma, Mantıksal)</div>
+                    <div class="submenu-item" onclick="showContent('kosullu-ifadeler')">Koşullu İfadeler (if, elif, else)</div>
+                    <div class="submenu-item" onclick="showContent('donguler')">Döngüler (for, while)</div>
+                    <div class="submenu-item" onclick="showContent('listeler')">Listeler ve Liste İşlemleri</div>
+                    <div class="submenu-item" onclick="showContent('demetler')">Demetler (Tuples)</div>
+                    <div class="submenu-item" onclick="showContent('kumeler')">Kümeler (Sets)</div>
+                    <div class="submenu-item" onclick="showContent('sozlukler')">Sözlükler (Dictionaries)</div>
+                    <div class="submenu-item" onclick="showContent('fonksiyonlar')">Fonksiyonlar (def, return)</div>
+                    <div class="submenu-item" onclick="showContent('hata-istisna')">Hatalar ve İstisna Yönetimi (try, except)</div>
+                    <div class="submenu-item" onclick="showContent('moduller-kutuphaneler')">Modüller ve Kütüphaneler (import)</div>
+                    <div class="submenu-item" onclick="showContent('standart-kutuphaneler')">Python Standart Kütüphaneleri</div>
+                    <div class="submenu-item" onclick="showContent('liste-uretecleri')">Liste Üreteçleri (List Comprehension)</div>
+                    <div class="submenu-item" onclick="showContent('lambda-map-filter-reduce')">Lambda Fonksiyonları, Map, Filter, Reduce</div>
+                    <div class="submenu-item" onclick="showContent('oop')">Nesne Tabanlı Programlama (OOP)</div>
+                </div>
+            </div>
+        </aside>
+
+        <main class="content">
+            <div class="content-header">
+                <h1>Python Öğrenme Portalı</h1>
+                <p>Sol menüden bir konu seçerek detaylı bilgilere ve kod örneklerine ulaşabilirsiniz.</p><br>
+                 <a href="giriş.html" class="btn btn-primary mt-3">Detaylı ders içeriklerine(PDF) ve videolara ulaşabilirsiniz<br>(Ücretli)</a>
+            </div>
+            
+            <div class="content-body" id="content-display">
+                <div class="welcome-message" id="welcome-content">
+                    <h2>Python Öğrenme Portalına Hoşgeldiniz</h2>
+                    <p>Bu portalda Python programlama dilinin temelden ileri seviyeye kadar tüm konularını, anlaşılır açıklamalar ve interaktif kod örnekleri ile bulabilirsiniz.</p>
+                </div>
+
+               <div class="content-section" id="python-giris-content">
+    <h2>Python'a Giriş ve Kurulum</h2>
+
+    <p>
+        Python, okunabilirliği yüksek, çok yönlü ve kullanımı kolay bir programlama dilidir. Web geliştirme, veri bilimi, yapay zeka, otomasyon ve daha birçok alanda yaygın olarak kullanılır.
+    </p>
+
+    <h3>1. Python İndirme ve Kurulum</h3>
+    <p>
+        Python'u kullanmaya başlamak için öncelikle bilgisayarınıza kurmanız gerekir. Python'ın resmi web sitesi olan 
+        <a href="https://www.python.org/" target="_blank">python.org</a> adresinden en güncel sürümünü indirebilirsiniz.
+    </p>
+    <ol>
+        <li><strong>Siteye gidin:</strong> <a href="https://www.python.org/" target="_blank">https://www.python.org/</a></li>
+        <li><strong>“Download Python 3.x.x”</strong butonuna tıklayın.</li>
+        <li>İndirilen dosyayı açın. Açılan pencerede <strong>“Add Python to PATH”</strong kutucuğunu <u>mutlaka</u> işaretleyin.</li>
+        <li><strong>“Install Now”</strong butonuna tıklayarak kurulumu başlatın.</li>
+        <li>Kurulum tamamlandığında "Setup was successful" mesajı görünecektir.</li>
+    </ol>
+
+    <h3>2. Kurulumun Doğrulanması</h3>
+    <p>
+        Başlat menüsüne <code>cmd</code> yazıp Enter'a basarak komut istemini açın. Aşağıdaki komutu yazın:
+    </p>
+    <pre><code>python --version</code></pre>
+    <p>Eğer kurulum başarılıysa şöyle bir çıktı görmelisiniz: <code>Python 3.x.x</code></p>
+
+    <h3>3. Python Kodlarını Nerede Yazacağım?</h3>
+    <p>Aşağıdaki iki araçtan birini kullanabilirsiniz:</p>
+
+    <ul>
+        <li>
+            <strong>Visual Studio Code (VS Code):</strong> Profesyonel bir kod editörüdür.
+            <ol>
+                <li><a href="https://code.visualstudio.com/" target="_blank">code.visualstudio.com</a> adresinden indirip kurun.</li>
+                <li>Açıldıktan sonra sol menüden uzantılar sekmesine (kare simgesi) tıklayın.</li>
+                <li>Arama kutusuna <code>Python</code> yazın ve Microsoft tarafından geliştirileni yükleyin.</li>
+                <li><code>.py</code> uzantılı bir dosya açıp Python kodlarını yazabilirsiniz.</li>
+            </ol>
+        </li>
+        <li>
+            <strong>IDLE:</strong> Python ile birlikte otomatik gelen basit bir ortamdır.
+            <ul>
+                <li>Başlat menüsünden <code>IDLE (Python 3.x)</code> yazıp Enter'a basarak açabilirsiniz.</li>
+                <li>Açılan pencereye doğrudan kod yazıp çalıştırabilirsiniz.</li>
+            </ul>
+        </li>
+    </ul>
+
+    <h3>4. İlk Python Kodunuz</h3>
+    <p>Aşağıdaki örneği herhangi bir Python editöründe yazabilirsiniz:</p>
+    <pre><code class="language-python">print("Merhaba Python!")</code></pre>
+
+    <p>Bu satır çalıştırıldığında, ekrana şu yazı gelir: <code>Merhaba Python!</code></p>
+
+
+                    <h3>Neden Python?</h3>
+                    <ul>
+                        <li><span class="code-keyword">Basit ve Okunabilir Söz Dizimi:</span> Yeni başlayanlar için idealdir.</li>
+                        <li><span class="code-keyword">Geniş Kütüphane Desteği:</span> Birçok alanda hazır modüller sunar.</li>
+                        <li><span class="code-keyword">Çapraz Platform:</span> Windows, macOS, Linux gibi farklı işletim sistemlerinde çalışır.</li>
+                        <li><span class="code-keyword">Geniş Topluluk Desteği:</span> Sorunlarınıza kolayca çözüm bulabilirsiniz.</li>
+                    </ul>
+                    <h3>İlk Python Kodunuz: "Merhaba Dünya!"</h3>
+                    <p>
+                        Bir programlama dilinde genellikle öğrenilen ilk şey, ekrana "Merhaba Dünya!" yazdıran basit bir koddur. Python'da bu oldukça basittir:
+                    </p>
+<pre><code class="language-python">
+<span class="code-function">print</span>(<span class="code-string">"Merhaba Dünya!"</span>)  <span class="code-comment"># print() fonksiyonu metni ekrana yazdırır</span>
+</code></pre>
+                    <p>Bu kodu bir metin dosyasına kaydedip `.py` uzantısıyla (örn: `ilk_kod.py`) kaydettikten sonra terminalinizden `python ilk_kod.py` komutuyla çalıştırabilirsiniz.</p>
+                </div>
+
+                <div class="content-section" id="degiskenler-veri-tipleri-content">
+                    <h2>Değişkenler ve Veri Tipleri</h2>
+                    <p>
+                        Python'da <strong>değişkenler</strong>, verileri depolamak için kullanılan adlandırılmış bellek konumlarıdır. Bir değişkene değer atamak için `=` operatörünü kullanırız. Python, veri tipini otomatik olarak algılar, bu yüzden veri tipini belirtmenize gerek yoktur.
+                    </p>
+                    <h3>Temel Veri Tipleri:</h3>
+                    <ul>
+                        <li><strong>Sayılar (Numbers):</strong>
+                            <ul>
+                                <li><span class="code-builtin">int</span> (Tam Sayılar): `10`, `-5`, `0`</li>
+                                <li><span class="code-builtin">float</span> (Ondalıklı Sayılar): `3.14`, `-0.5`, `10.0`</li>
+                            </ul>
+                        </li>
+                        <li><strong>Metinler (Strings - <span class="code-builtin">str</span>):</strong> Tek veya çift tırnak içinde yazılan karakter dizileri. Örn: <span class="code-string">"Merhaba"</span>, <span class="code-string">'Python'</span>.</li>
+                        <li><strong>Doğruluk Değerleri (Booleans - <span class="code-builtin">bool</span>):</strong> Sadece iki değeri vardır: <span class="code-keyword">True</span> (Doğru) veya <span class="code-keyword">False</span> (Yanlış).</li>
+                    </ul>
+                    <h3>Değişken Tanımlama ve Kullanımı:</h3>
+<pre><code class="language-python">
+<span class="code-comment"># Değişken tanımlama ve değer atama</span>
+<span class="code-variable">isim</span> <span class="code-operator">=</span> <span class="code-string">"İsmail"</span>          <span class="code-comment"># string (metin)</span>
+<span class="code-variable">yas</span> <span class="code-operator">=</span> <span class="code-number">21</span>              <span class="code-comment"># int (tam sayı)</span>
+<span class="code-variable">boy</span> <span class="code-operator">=</span> <span class="code-number">1.81</span>            <span class="code-comment"># float (ondalıklı sayı)</span>
+<span class="code-variable">ogrenci_mi</span> <span class="code-operator">=</span> <span class="code-keyword">True</span>   <span class="code-comment"># bool (boolean)</span>
+
+<span class="code-comment"># Değişkenleri ekrana yazdırma</span>
+<span class="code-function">print</span>(<span class="code-string">"Adı:"</span>, <span class="code-variable">isim</span>)
+<span class="code-function">print</span>(<span class="code-string">"Yaşı:"</span>, <span class="code-variable">yas</span>)
+<span class="code-function">print</span>(<span class="code-string">"Boyu:"</span>, <span class="code-variable">boy</span>)
+<span class="code-function">print</span>(<span class="code-string">"Öğrenci mi:"</span>, <span class="code-variable">ogrenci_mi</span>)
+
+<span class="code-comment"># Değişkenlerin tiplerini kontrol etme</span>
+<span class="code-function">print</span>(<span class="code-function">type</span>(<span class="code-variable">isim</span>))
+<span class="code-function">print</span>(<span class="code-function">type</span>(<span class="code-variable">yas</span>))
+</code></pre>
+                    <p>Çıktı:</p>
+<pre><code class="language-plaintext">
+Adı: İsmail
+Yaşı: 21
+Boyu: 1.81
+Öğrenci mi: True
+&lt;class 'str'&gt;
+&lt;class 'int'&gt;
+</code></pre>
+                </div>
+
+                <div class="content-section" id="girdi-cikti-content">
+                    <h2>Girdi ve Çıktı İşlemleri (input, print)</h2>
+                    <p>
+                        Python'da kullanıcıdan bilgi almak (girdi) ve programdan bilgi göstermek (çıktı) için özel fonksiyonlar kullanılır.
+                    </p>
+                    <h3><span class="code-function">print()</span> Fonksiyonu: Çıktı Alma</h3>
+                    <p>
+                        Daha önce gördüğünüz gibi, <span class="code-function">print()</span> fonksiyonu ekrana metin veya değişken değerleri yazdırmak için kullanılır. Birden fazla öğeyi virgülle ayırarak yazdırabilirsiniz; bu durumda öğeler arasında varsayılan olarak bir boşluk bırakılır.
+                    </p>
+<pre><code class="language-python">
+<span class="code-variable">urun_adi</span> <span class="code-operator">=</span> <span class="code-string">"Laptop"</span>
+<span class="code-variable">fiyat</span> <span class="code-operator">=</span> <span class="code-number">12500</span>
+
+<span class="code-function">print</span>(<span class="code-string">"Ürün Adı:"</span>, <span class="code-variable">urun_adi</span>, <span class="code-string">"Fiyat:"</span>, <span class="code-variable">fiyat</span>, <span class="code-string">"TL"</span>)
+
+<span class="code-comment"># f-string ile daha modern çıktı formatlama (Python 3.6+)</span>
+<span class="code-function">print</span>(<span class="code-string">f"Ürün: {urun_adi}, Fiyatı: {fiyat} TL"</span>)
+</code></pre>
+                    <p>Çıktı:</p>
+<pre><code class="language-plaintext">
+Ürün Adı: Laptop Fiyat: 12500 TL
+Ürün: Laptop, Fiyatı: 12500 TL
+</code></pre>
+
+                    <h3><span class="code-function">input()</span> Fonksiyonu: Girdi Alma</h3>
+                    <p>
+                        <span class="code-function">input()</span> fonksiyonu kullanıcıdan klavye aracılığıyla girdi almanızı sağlar. Kullanıcı bir değer girdikten sonra Enter tuşuna bastığında, bu değer bir string (metin) olarak döndürülür.
+                    </p>
+<pre><code class="language-python">
+<span class="code-comment"># Kullanıcıdan isim alma</span>
+<span class="code-variable">kullanici_adi</span> <span class="code-operator">=</span> <span class="code-function">input</span>(<span class="code-string">"Lütfen adınızı girin: "</span>)
+<span class="code-function">print</span>(<span class="code-string">"Merhaba,"</span>, <span class="code-variable">kullanici_adi</span>, <span class="code-string">"Hoş geldiniz!"</span>)
+
+<span class="code-comment"># Sayısal girdi alırken tip dönüşümüne dikkat!</span>
+<span class="code-variable">sayi1_str</span> <span class="code-operator">=</span> <span class="code-function">input</span>(<span class="code-string">"İlk sayıyı girin: "</span>)
+<span class="code-variable">sayi2_str</span> <span class="code-operator">=</span> <span class="code-function">input</span>(<span class="code-string">"İkinci sayıyı girin: "</span>)
+
+<span class="code-comment"># String'i int'e dönüştürme</span>
+<span class="code-variable">sayi1</span> <span class="code-operator">=</span> <span class="code-function">int</span>(<span class="code-variable">sayi1_str</span>)
+<span class="code-variable">sayi2</span> <span class="code-operator">=</span> <span class="code-function">int</span>(<span class="code-variable">sayi2_str</span>)
+
+<span class="code-variable">toplam</span> <span class="code-operator">=</span> <span class="code-variable">sayi1</span> <span class="code-operator">+</span> <span class="code-variable">sayi2</span>
+<span class="code-function">print</span>(<span class="code-string">"Toplam:"</span>, <span class="code-variable">toplam</span>)
+</code></pre>
+                    <p>Yukarıdaki örnekte, <span class="code-function">input()</span> fonksiyonundan dönen değerler metin (<span class="code-builtin">str</span>) olduğu için sayısal işlem yapmadan önce <span class="code-function">int()</span> fonksiyonu ile tam sayıya dönüştürdüğümüze dikkat edin.</p>
+                </div>
+
+                <div class="content-section" id="operatorler-content">
+                    <h2>Operatörler (Aritmetik, Karşılaştırma, Mantıksal)</h2>
+                    <p>
+                        Operatörler, değişkenler ve değerler üzerinde işlemler yapmak için kullanılan özel sembollerdir. Python'da başlıca operatör türleri şunlardır:
+                    </p>
+                    <h3>1. Aritmetik Operatörler:</h3>
+                    <p>Sayısal değerler üzerinde matematiksel işlemler yapmak için kullanılır.</p>
+                    <ul>
+                        <li><span class="code-operator">+</span> Toplama</li>
+                        <li><span class="code-operator">-</span> Çıkarma</li>
+                        <li><span class="code-operator">*</span> Çarpma</li>
+                        <li><span class="code-operator">/</span> Bölme (ondalıklı sonuç verir)</li>
+                        <li><span class="code-operator">%</span> Mod alma (kalanı verir)</li>
+                        <li><span class="code-operator">**</span> Üs alma</li>
+                        <li><span class="code-operator">//</span> Tam sayı bölme (sonucun tam kısmını verir)</li>
+                    </ul>
+<pre><code class="language-python">
+<span class="code-variable">a</span> <span class="code-operator">=</span> <span class="code-number">10</span>
+<span class="code-variable">b</span> <span class="code-operator">=</span> <span class="code-number">3</span>
+
+<span class="code-function">print</span>(<span class="code-string">f"Toplama: {a + b}"</span>)     <span class="code-comment"># 13</span>
+<span class="code-function">print</span>(<span class="code-string">f"Çıkarma: {a - b}"</span>)     <span class="code-comment"># 7</span>
+<span class="code-function">print</span>(<span class="code-string">f"Çarpma: {a * b}"</span>)      <span class="code-comment"># 30</span>
+<span class="code-function">print</span>(<span class="code-string">f"Bölme: {a / b}"</span>)       <span class="code-comment"># 3.333...</span>
+<span class="code-function">print</span>(<span class="code-string">f"Mod Alma: {a % b}"</span>)    <span class="code-comment"># 1 (10'un 3'e bölümünden kalan)</span>
+<span class="code-function">print</span>(<span class="code-string">f"Üs Alma: {a ** b}"</span>)   <span class="code-comment"># 1000 (10 üzeri 3)</span>
+<span class="code-function">print</span>(<span class="code-string">f"Tam Sayı Bölme: {a // b}"</span>) <span class="code-comment"># 3 (10/3 = 3.33..., tam kısmı 3)</span>
+</code></pre>
+
+                    <h3>2. Karşılaştırma Operatörleri:</h3>
+                    <p>İki değeri karşılaştırmak ve bir boolean (<span class="code-keyword">True</span> veya <span class="code-keyword">False</span>) sonuç döndürmek için kullanılır.</p>
+                    <ul>
+                        <li><span class="code-operator">==</span> Eşit mi?</li>
+                        <li><span class="code-operator">!=</span> Eşit değil mi?</li>
+                        <li><span class="code-operator">></span> Büyüktür</li>
+                        <li><span class="code-operator"><</span> Küçüktür</li>
+                        <li><span class="code-operator">>=</span> Büyük veya eşit mi?</li>
+                        <li><span class="code-operator"><=</span> Küçük veya eşit mi?</li>
+                    </ul>
+<pre><code class="language-python">
+<span class="code-variable">x</span> <span class="code-operator">=</span> <span class="code-number">5</span>
+<span class="code-variable">y</span> <span class="code-operator">=</span> <span class="code-number">8</span>
+
+<span class="code-function">print</span>(<span class="code-string">f"x == y: {x == y}"</span>)    <span class="code-comment"># False</span>
+<span class="code-function">print</span>(<span class="code-string">f"x != y: {x != y}"</span>)    <span class="code-comment"># True</span>
+<span class="code-function">print</span>(<span class="code-string">f"x > y: {x > y}"</span>)     <span class="code-comment"># False</span>
+<span class="code-function">print</span>(<span class="code-string">f"x < y: {x < y}"</span>)     <span class="code-comment"># True</span>
+<span class="code-function">print</span>(<span class="code-string">f"x >= y: {x >= y}"</span>)   <span class="code-comment"># False</span>
+<span class="code-function">print</span>(<span class="code-string">f"x <= y: {x <= y}"</span>)   <span class="code-comment"># True</span>
+</code></pre>
+
+                    <h3>3. Mantıksal Operatörler:</h3>
+                    <p>Boolean değerleri birleştirmek veya tersine çevirmek için kullanılır.</p>
+                    <ul>
+                        <li><span class="code-keyword">and</span>: Her iki koşul da doğruysa <span class="code-keyword">True</span>.</li>
+                        <li><span class="code-keyword">or</span>: Koşullardan herhangi biri doğruysa <span class="code-keyword">True</span>.</li>
+                        <li><span class="code-keyword">not</span>: Koşulun tersini alır.</li>
+                    </ul>
+<pre><code class="language-python">
+<span class="code-variable">durum1</span> <span class="code-operator">=</span> <span class="code-keyword">True</span>
+<span class="code-variable">durum2</span> <span class="code-operator">=</span> <span class="code-keyword">False</span>
+
+<span class="code-function">print</span>(<span class="code-string">f"durum1 and durum2: {durum1 and durum2}"</span>) <span class="code-comment"># False</span>
+<span class="code-function">print</span>(<span class="code-string">f"durum1 or durum2: {durum1 or durum2}"</span>)  <span class="code-comment"># True</span>
+<span class="code-function">print</span>(<span class="code-string">f"not durum1: {not durum1}"</span>)           <span class="code-comment"># False</span>
+</code></pre>
+                </div>
+
+                <div class="content-section" id="kosullu-ifadeler-content">
+                    <h2>Koşullu İfadeler (if, elif, else)</h2>
+                    <p>
+                        Programlarımızda belirli koşullara göre farklı işlemler yapmak istediğimizde **koşullu ifadeler** kullanırız. Python'da bunlar <span class="code-keyword">if</span>, <span class="code-keyword">elif</span> ve <span class="code-keyword">else</span> anahtar kelimeleriyle tanımlanır.
+                    </p>
+                    <h3><span class="code-keyword">if</span> ifadesi:</h3>
+                    <p>Belirtilen koşul doğru ise belirli bir kod bloğunu çalıştırır.</p>
+<pre><code class="language-python">
+<span class="code-variable">yas</span> <span class="code-operator">=</span> <span class="code-number">18</span>
+
+<span class="code-keyword">if</span> <span class="code-variable">yas</span> <span class="code-operator">>=</span> <span class="code-number">18</span>:
+    <span class="code-function">print</span>(<span class="code-string">"Oy kullanabilirsiniz."</span>)
+</code></pre>
+
+                    <h3><span class="code-keyword">if</span>-<span class="code-keyword">else</span> ifadesi:</h3>
+                    <p>Koşul doğru ise bir blok, yanlış ise başka bir blok çalıştırılır.</p>
+<pre><code class="language-python">
+<span class="code-variable">hava_durumu</span> <span class="code-operator">=</span> <span class="code-string">"yağmurlu"</span>
+
+<span class="code-keyword">if</span> <span class="code-variable">hava_durumu</span> <span class="code-operator">==</span> <span class="code-string">"güneşli"</span>:
+    <span class="code-function">print</span>(<span class="code-string">"Dışarıda piknik yapabiliriz."</span>)
+<span class="code-keyword">else</span>:
+    <span class="code-function">print</span>(<span class="code-string">"Evde kalıp film izleyelim."</span>)
+</code></pre>
+
+                    <h3><span class="code-keyword">if</span>-<span class="code-keyword">elif</span>-<span class="code-keyword">else</span> ifadesi:</h3>
+                    <p>Birden fazla koşulu kontrol etmek için kullanılır. <span class="code-keyword">elif</span> ("else if" kısaltması) yeni bir koşul belirtir. İlk doğru koşul bloğu çalıştırılır ve diğerleri atlanır.</p>
+<pre><code class="language-python">
+<span class="code-variable">not_degeri</span> <span class="code-operator">=</span> <span class="code-number">75</span>
+
+<span class="code-keyword">if</span> <span class="code-variable">not_degeri</span> <span class="code-operator">>=</span> <span class="code-number">90</span>:
+    <span class="code-function">print</span>(<span class="code-string">"Harika! Notunuz A."</span>)
+<span class="code-keyword">elif</span> <span class="code-variable">not_degeri</span> <span class="code-operator">>=</span> <span class="code-number">70</span>:
+    <span class="code-function">print</span>(<span class="code-string">"İyi! Notunuz B."</span>)
+<span class="code-keyword">elif</span> <span class="code-variable">not_degeri</span> <span class="code-operator">>=</span> <span class="code-number">50</span>:
+    <span class="code-function">print</span>(<span class="code-string">"Geçer! Notunuz C."</span>)
+<span class="code-keyword">else</span>:
+    <span class="code-function">print</span>(<span class="code-string">"Maalesef kaldınız. Notunuz F."</span>)
+</code></pre>
+                    <p>Koşullu ifadelerde girinti (indentation) çok önemlidir. Python, kod bloklarını girintilerle belirler.</p>
+                </div>
+
+                <div class="content-section" id="donguler-content">
+                    <h2>Döngüler (for, while)</h2>
+                    <p>
+                        Döngüler, belirli bir kod bloğunu tekrar tekrar çalıştırmak için kullanılır. Bu, tekrarlayan görevleri otomatikleştirmek ve kodu daha verimli hale getirmek için çok önemlidir. Python'da iki ana döngü türü vardır: <span class="code-keyword">for</span> döngüsü ve <span class="code-keyword">while</span> döngüsü.
+                    </p>
+                    <h3>1. <span class="code-keyword">for</span> Döngüsü:</h3>
+                    <p>
+                        Belirli bir dizinin (liste, demet, metin, sözlük vb.) her öğesi üzerinde yineleme yapmak için kullanılır.
+                    </p>
+<pre><code class="language-python">
+<span class="code-comment"># Bir listedeki her sayıyı yazdırma</span>
+<span class="code-variable">sayilar</span> <span class="code-operator">=</span> [<span class="code-number">1</span>, <span class="code-number">2</span>, <span class="code-number">3</span>, <span class="code-number">4</span>, <span class="code-number">5</span>]
+<span class="code-keyword">for</span> <span class="code-variable">sayi</span> <span class="code-keyword">in</span> <span class="code-variable">sayilar</span>:
+    <span class="code-function">print</span>(<span class="code-variable">sayi</span>)
+
+<span class="code-comment"># Bir metnin her harfini yazdırma</span>
+<span class="code-variable">kelime</span> <span class="code-operator">=</span> <span class="code-string">"Python"</span>
+<span class="code-keyword">for</span> <span class="code-variable">harf</span> <span class="code-keyword">in</span> <span class="code-variable">kelime</span>:
+    <span class="code-function">print</span>(<span class="code-variable">harf</span>)
+
+<span class="code-comment"># range() fonksiyonu ile belirli sayıda tekrar</span>
+<span class="code-keyword">for</span> <span class="code-variable">i</span> <span class="code-keyword">in</span> <span class="code-function">range</span>(<span class="code-number">5</span>): <span class="code-comment"># 0'dan 4'e kadar sayılar üretir</span>
+    <span class="code-function">print</span>(<span class="code-string">"Tekrar"</span>, <span class="code-variable">i</span> <span class="code-operator">+</span> <span class="code-number">1</span>)
+</code></pre>
+
+                    <h3>2. <span class="code-keyword">while</span> Döngüsü:</h3>
+                    <p>
+                        Belirtilen bir koşul doğru olduğu sürece kod bloğunu çalıştırmaya devam eder. Koşul yanlış olduğunda döngü durur.
+                    </p>
+<pre><code class="language-python">
+<span class="code-comment"># 5'ten geriye sayma</span>
+<span class="code-variable">sayac</span> <span class="code-operator">=</span> <span class="code-number">5</span>
+<span class="code-keyword">while</span> <span class="code-variable">sayac</span> <span class="code-operator">></span> <span class="code-number">0</span>:
+    <span class="code-function">print</span>(<span class="code-variable">sayac</span>)
+    <span class="code-variable">sayac</span> <span class="code-operator">-=</span> <span class="code-number">1</span> <span class="code-comment"># sayac = sayac - 1 ile aynı</span>
+<span class="code-function">print</span>(<span class="code-string">"Bitti!"</span>)
+</code></pre>
+
+                    <h3>Döngü Kontrol Deyimleri:</h3>
+                    <ul>
+                        <li><span class="code-keyword">break</span>: Döngüyü tamamen sonlandırır.</li>
+                        <li><span class="code-keyword">continue</span>: Döngünün mevcut iterasyonunu atlar ve bir sonraki iterasyona geçer.</li>
+                    </ul>
+<pre><code class="language-python">
+<span class="code-comment"># break örneği</span>
+<span class="code-keyword">for</span> <span class="code-variable">i</span> <span class="code-keyword">in</span> <span class="code-function">range</span>(<span class="code-number">10</span>):
+    <span class="code-keyword">if</span> <span class="code-variable">i</span> <span class="code-operator">==</span> <span class="code-number">5</span>:
+        <span class="code-keyword">break</span>  <span class="code-comment"># i 5 olduğunda döngüden çık</span>
+    <span class="code-function">print</span>(<span class="code-variable">i</span>) <span class="code-comment"># Çıktı: 0, 1, 2, 3, 4</span>
+
+<span class="code-comment"># continue örneği</span>
+<span class="code-keyword">for</span> <span class="code-variable">i</span> <span class="code-keyword">in</span> <span class="code-function">range</span>(<span class="code-number">5</span>):
+    <span class="code-keyword">if</span> <span class="code-variable">i</span> <span class="code-operator">==</span> <span class="code-number">2</span>:
+        <span class="code-keyword">continue</span> <span class="code-comment"># i 2 olduğunda bu iterasyonu atla</span>
+    <span class="code-function">print</span>(<span class="code-variable">i</span>) <span class="code-comment"># Çıktı: 0, 1, 3, 4</span>
+</code></pre>
+                </div>
+
+                <div class="content-section" id="listeler-content">
+                    <h2>Listeler ve Liste İşlemleri</h2>
+                    <p>
+                        <strong>Listeler</strong>, Python'da birden fazla öğeyi sıralı bir şekilde depolayabilen, değiştirilebilir (mutable) ve heterojen (farklı tiplerde öğeler içerebilen) bir veri yapısıdır. Köşeli parantezler `[]` arasına öğeler virgülle ayrılarak oluşturulur.
+                    </p>
+                    <h3>Liste Oluşturma:</h3>
+<pre><code class="language-python">
+<span class="code-variable">meyveler</span> <span class="code-operator">=</span> [<span class="code-string">"elma"</span>, <span class="code-string">"muz"</span>, <span class="code-string">"kiraz"</span>]
+<span class="code-variable">karisik_liste</span> <span class="code-operator">=</span> [<span class="code-string">"Ahmet"</span>, <span class="code-number">25</span>, <span class="code-number">1.80</span>, <span class="code-keyword">True</span>]
+<span class="code-variable">bos_liste</span> <span class="code-operator">=</span> []
+</code></pre>
+                    <h3>Liste Elemanlarına Erişim:</h3>
+                    <p>
+                        Listelerdeki öğelere indeks numaralarıyla (sıfırdan başlayarak) erişilir.
+                    </p>
+<pre><code class="language-python">
+<span class="code-function">print</span>(<span class="code-variable">meyveler</span>[<span class="code-number">0</span>])  <span class="code-comment"># elma</span>
+<span class="code-function">print</span>(<span class="code-variable">meyveler</span>[<span class="code-number">1</span>])  <span class="code-comment"># muz</span>
+<span class="code-function">print</span>(<span class="code-variable">meyveler</span>[<span class="code-operator">-1</span>]) <span class="code-comment"># kiraz (son eleman)</span>
+</code></pre>
+                    <h3>Liste İşlemleri (Metotlar):</h3>
+                    <ul>
+                        <li><span class="code-function">append()</span>: Listeye yeni bir öğe ekler (sona).</li>
+                        <li><span class="code-function">insert()</span>: Belirli bir indekse öğe ekler.</li>
+                        <li><span class="code-function">remove()</span>: Belirtilen ilk öğeyi siler.</li>
+                        <li><span class="code-function">pop()</span>: Belirtilen indeksteki veya son öğeyi siler ve döndürür.</li>
+                        <li><span class="code-function">del</span>: Belirtilen indeksteki öğeyi siler.</li>
+                        <li><span class="code-function">len()</span>: Listenin uzunluğunu (eleman sayısını) verir.</li>
+                        <li><span class="code-function">sort()</span>: Listeyi sıralar.</li>
+                        <li><span class="code-function">reverse()</span>: Listeyi tersine çevirir.</li>
+                        <li><span class="code-function">count()</span>: Belirtilen öğenin listede kaç kez geçtiğini sayar.</li>
+                        <li><span class="code-function">index()</span>: Belirtilen öğenin ilk indeksini verir.</li>
+                    </ul>
+<pre><code class="language-python">
+<span class="code-variable">sayilar</span> <span class="code-operator">=</span> [<span class="code-number">1</span>, <span class="code-number">5</span>, <span class="code-number">2</span>, <span class="code-number">8</span>, <span class="code-number">5</span>]
+
+<span class="code-variable">sayilar</span>.<span class="code-function">append</span>(<span class="code-number">10</span>)      <span class="code-comment"># [1, 5, 2, 8, 5, 10]</span>
+<span class="code-variable">sayilar</span>.<span class="code-function">insert</span>(<span class="code-number">2</span>, <span class="code-number">7</span>)    <span class="code-comment"># [1, 5, 7, 2, 8, 5, 10]</span>
+<span class="code-function">print</span>(<span class="code-string">"Eklendikten sonra:"</span>, <span class="code-variable">sayilar</span>)
+
+<span class="code-variable">sayilar</span>.<span class="code-function">remove</span>(<span class="code-number">5</span>)      <span class="code-comment"># İlk 5'i siler: [1, 7, 2, 8, 5, 10]</span>
+<span class="code-function">print</span>(<span class="code-string">"5 silindikten sonra:"</span>, <span class="code-variable">sayilar</span>)
+
+<span class="code-variable">son_eleman</span> <span class="code-operator">=</span> <span class="code-variable">sayilar</span>.<span class="code-function">pop</span>() <span class="code-comment"># Son elemanı (10) siler ve döndürür</span>
+<span class="code-function">print</span>(<span class="code-string">"Pop sonrası:"</span>, <span class="code-variable">sayilar</span>, <span class="code-string">"Silinen eleman:"</span>, <span class="code-variable">son_eleman</span>)
+
+<span class="code-keyword">del</span> <span class="code-variable">sayilar</span>[<span class="code-number">0</span>]        <span class="code-comment"># İlk elemanı (1) siler</span>
+<span class="code-function">print</span>(<span class="code-string">"del sonrası:"</span>, <span class="code-variable">sayilar</span>)
+
+<span class="code-function">print</span>(<span class="code-string">"Liste uzunluğu:"</span>, <span class="code-function">len</span>(<span class="code-variable">sayilar</span>))
+
+<span class="code-variable">sayilar</span>.<span class="code-function">sort</span>()         <span class="code-comment"># Listeyi sıralar: [2, 5, 7, 8]</span>
+<span class="code-function">print</span>(<span class="code-string">"Sıralandıktan sonra:"</span>, <span class="code-variable">sayilar</span>)
+
+<span class="code-variable">sayilar</span>.<span class="code-function">reverse</span>()      <span class="code-comment"># Listeyi tersine çevirir: [8, 7, 5, 2]</span>
+<span class="code-function">print</span>(<span class="code-string">"Ters çevrildikten sonra:"</span>, <span class="code-variable">sayilar</span>)
+</code></pre>
+                </div>
+
+                <div class="content-section" id="demetler-content">
+                    <h2>Demetler (Tuples)</h2>
+                    <p>
+                        <strong>Demetler (Tuples)</strong>, listelere benzer şekilde birden fazla öğeyi sıralı bir şekilde depolayan veri yapılarıdır. Ancak listelerden farklı olarak **değiştirilemezler (immutable)**. Yani bir demet oluşturulduktan sonra elemanları eklenemez, çıkarılamaz veya değiştirilemez. Parantez `()` arasına öğeler virgülle ayrılarak oluşturulur.
+                    </p>
+                    <h3>Demet Oluşturma:</h3>
+<pre><code class="language-python">
+<span class="code-variable">koordinatlar</span> <span class="code-operator">=</span> (<span class="code-number">10</span>, <span class="code-number">20</span>)
+<span class="code-variable">renkler</span> <span class="code-operator">=</span> (<span class="code-string">"kırmızı"</span>, <span class="code-string">"mavi"</span>, <span class="code-string">"yeşil"</span>)
+<span class="code-variable">tek_elemanli_demet</span> <span class="code-operator">=</span> (<span class="code-string">"tek"</span>,) <span class="code-comment"># Tek elemanlı demet için virgül önemlidir!</span>
+<span class="code-variable">bos_demet</span> <span class="code-operator">=</span> ()
+</code></pre>
+                    <h3>Demet Elemanlarına Erişim:</h3>
+                    <p>
+                        Listelerde olduğu gibi indeks numaralarıyla erişilir.
+                    </p>
+<pre><code class="language-python">
+<span class="code-function">print</span>(<span class="code-variable">renkler</span>[<span class="code-number">0</span>])    <span class="code-comment"># kırmızı</span>
+<span class="code-function">print</span>(<span class="code-variable">koordinatlar</span>[<span class="code-number">1</span>]) <span class="code-comment"># 20</span>
+</code></pre>
+                    <h3>Neden Demet Kullanılır?</h3>
+                    <ul>
+                        <li><span class="code-keyword">Değiştirilemezlik:</span> Demetlerin içeriği sabittir, bu da onları "sabit veri" veya "konfigürasyon" gibi durumlar için güvenli hale getirir.</li>
+                        <li><span class="code-keyword">Performans:</span> Listelere göre biraz daha hızlıdırlar, çünkü boyutları sabittir.</li>
+                        <li><span class="code-keyword">Sözlük Anahtarları:</span> Demetler, hash'lenebilir (hashed) oldukları için sözlük anahtarı olarak kullanılabilirken, listeler kullanılamaz.</li>
+                        <li><span class="code-keyword">Fonksiyonlardan Çoklu Değer Döndürme:</span> Fonksiyonlar genellikle birden fazla değeri bir demet olarak döndürür.</li>
+                    </ul>
+<pre><code class="language-python">
+<span class="code-comment"># Fonksiyondan demet döndürme örneği</span>
+<span class="code-keyword">def</span> <span class="code-function">kullanici_bilgisi</span>():
+    <span class="code-keyword">return</span> <span class="code-string">"Ali"</span>, <span class="code-number">30</span>, <span class="code-string">"İstanbul"</span>
+
+<span class="code-variable">ad</span>, <span class="code-variable">yas</span>, <span class="code-variable">sehir</span> <span class="code-operator">=</span> <span class="code-function">kullanici_bilgisi</span>() <span class="code-comment"># Demet açma (unpacking)</span>
+<span class="code-function">print</span>(<span class="code-string">f"Ad: {ad}, Yaş: {yas}, Şehir: {sehir}"</span>)
+</code></pre>
+                </div>
+
+                <div class="content-section" id="kumeler-content">
+                    <h2>Kümeler (Sets)</h2>
+                    <p>
+                        <strong>Kümeler (Sets)</strong>, Python'da benzersiz (duplicate olmayan) öğeleri depolayan, sırasız ve değiştirilebilir bir veri yapısıdır. Matematikteki küme teorisine benzerler. Süslü parantez `{}` arasına öğeler virgülle ayrılarak veya <span class="code-function">set()</span> fonksiyonu ile oluşturulur.
+                    </p>
+                    <h3>Küme Oluşturma:</h3>
+<pre><code class="language-python">
+<span class="code-variable">meyveler</span> <span class="code-operator">=</span> {<span class="code-string">"elma"</span>, <span class="code-string">"muz"</span>, <span class="code-string">"kiraz"</span>, <span class="code-string">"elma"</span>} <span class="code-comment"># "elma" tekrar ediyor</span>
+<span class="code-function">print</span>(<span class="code-variable">meyveler</span>) <span class="code-comment"># Çıktı: {'elma', 'kiraz', 'muz'} (sıra garanti değil, yinelenenler yok)</span>
+
+<span class="code-variable">sayilar_listesi</span> <span class="code-operator">=</span> [<span class="code-number">1</span>, <span class="code-number">2</span>, <span class="code-number">2</span>, <span class="code-number">3</span>, <span class="code-number">4</span>, <span class="code-number">4</span>]
+<span class="code-variable">benzersiz_sayilar</span> <span class="code-operator">=</span> <span class="code-function">set</span>(<span class="code-variable">sayilar_listesi</span>)
+<span class="code-function">print</span>(<span class="code-variable">benzersiz_sayilar</span>) <span class="code-comment"># Çıktı: {1, 2, 3, 4}</span>
+
+<span class="code-variable">bos_kume</span> <span class="code-operator">=</span> <span class="code-function">set</span>() <span class="code-comment"># Boş küme oluşturma</span>
+<span class="code-comment"># bos_kume = {} şeklinde oluşturulursa boş sözlük olur!</span>
+</code></pre>
+                    <h3>Küme İşlemleri (Metotlar):</h3>
+                    <ul>
+                        <li><span class="code-function">add()</span>: Kümeye bir öğe ekler.</li>
+                        <li><span class="code-function">remove()</span>: Kümden bir öğeyi siler (öğe yoksa hata verir).</li>
+                        <li><span class="code-function">discard()</span>: Kümden bir öğeyi siler (öğe yoksa hata vermez).</li>
+                        <li><span class="code-function">union()</span> veya `|`: İki kümenin birleşimini döndürür.</li>
+                        <li><span class="code-function">intersection()</span> veya `&`: İki kümenin kesişimini döndürür.</li>
+                        <li><span class="code-function">difference()</span> veya `-`: Bir kümenin diğerinde olmayan öğelerini döndürür.</li>
+                        <li><span class="code-function">issubset()</span>: Bir kümenin diğerinin alt kümesi olup olmadığını kontrol eder.</li>
+                        <li><span class="code-function">issuperset()</span>: Bir kümenin diğerini içerip içermediğini kontrol eder.</li>
+                        <li><span class="code-function">clear()</span>: Kümedeki tüm öğeleri siler.</li>
+                    </ul>
+<pre><code class="language-python">
+<span class="code-variable">kume1</span> <span class="code-operator">=</span> {<span class="code-number">1</span>, <span class="code-number">2</span>, <span class="code-number">3</span>, <span class="code-number">4</span>}
+<span class="code-variable">kume2</span> <span class="code-operator">=</span> {<span class="code-number">3</span>, <span class="code-number">4</span>, <span class="code-number">5</span>, <span class="code-number">6</span>}
+
+<span class="code-variable">kume1</span>.<span class="code-function">add</span>(<span class="code-number">5</span>)
+<span class="code-function">print</span>(<span class="code-string">"Eklendikten sonra:"</span>, <span class="code-variable">kume1</span>) <span class="code-comment"># {1, 2, 3, 4, 5}</span>
+
+<span class="code-variable">kume1</span>.<span class="code-function">discard</span>(<span class="code-number">1</span>)
+<span class="code-function">print</span>(<span class="code-string">"1 atıldıktan sonra:"</span>, <span class="code-variable">kume1</span>) <span class="code-comment"># {2, 3, 4, 5}</span>
+
+<span class="code-function">print</span>(<span class="code-string">"Birleşim:"</span>, <span class="code-variable">kume1</span>.<span class="code-function">union</span>(<span class="code-variable">kume2</span>)) <span class="code-comment"># {2, 3, 4, 5, 6}</span>
+<span class="code-function">print</span>(<span class="code-string">"Kesişim:"</span>, <span class="code-variable">kume1</span>.<span class="code-function">intersection</span>(<span class="code-variable">kume2</span>)) <span class="code-comment"># {3, 4, 5}</span>
+<span class="code-function">print</span>(<span class="code-string">"Fark (kume1 - kume2):"</span>, <span class="code-variable">kume1</span>.<span class="code-function">difference</span>(<span class="code-variable">kume2</span>)) <span class="code-comment"># {2}</span>
+</code></pre>
+                </div>
+
+                <div class="content-section" id="sozlukler-content">
+                    <h2>Sözlükler (Dictionaries)</h2>
+                    <p>
+                        <strong>Sözlükler (Dictionaries)</strong>, Python'da öğeleri anahtar-değer çiftleri (<span class="code-keyword">key-value pairs</span>) halinde depolayan sırasız ve değiştirilebilir bir veri yapısıdır. Her anahtar benzersiz olmalıdır ve bir değere karşılık gelir. Süslü parantez `{}` arasına anahtar-değer çiftleri virgülle ayrılarak oluşturulur.
+                    </p>
+                    <h3>Sözlük Oluşturma:</h3>
+<pre><code class="language-python">
+<span class="code-variable">ogrenci</span> <span class="code-operator">=</span> {
+    <span class="code-string">"ad"</span>: <span class="code-string">"Ayşe"</span>,
+    <span class="code-string">"soyad"</span>: <span class="code-string">"Yılmaz"</span>,
+    <span class="code-string">"yas"</span>: <span class="code-number">20</span>,
+    <span class="code-string">"bolum"</span>: <span class="code-string">"Bilgisayar Mühendisliği"</span>
+}
+
+<span class="code-variable">telefon_rehberi</span> <span class="code-operator">=</span> {<span class="code-string">"Ali"</span>: <span class="code-string">"555-1234"</span>, <span class="code-string">"Veli"</span>: <span class="code-string">"555-5678"</span>}
+<span class="code-variable">bos_sozluk</span> <span class="code-operator">=</span> {}
+</code></pre>
+                    <h3>Sözlük Elemanlarına Erişim:</h3>
+                    <p>
+                        Değerlere ilgili anahtarları kullanarak köşeli parantez `[]` veya <span class="code-function">get()</span> metodu ile erişilir.
+                    </p>
+<pre><code class="language-python">
+<span class="code-function">print</span>(<span class="code-variable">ogrenci</span>[<span class="code-string">"ad"</span>])    <span class="code-comment"># Ayşe</span>
+<span class="code-function">print</span>(<span class="code-variable">ogrenci</span>.<span class="code-function">get</span>(<span class="code-string">"yas"</span>)) <span class="code-comment"># 20</span>
+
+<span class="code-comment"># Olmayan bir anahtara doğrudan erişmek hata verir, get() metodu None döndürür.</span>
+<span class="code-comment"># print(ogrenci["adres"])  # KeyError: 'adres'</span>
+<span class="code-function">print</span>(<span class="code-variable">ogrenci</span>.<span class="code-function">get</span>(<span class="code-string">"adres"</span>, <span class="code-string">"Bilinmiyor"</span>)) <span class="code-comment"># Bilinmiyor (varsayılan değer)</span>
+</code></pre>
+                    <h3>Sözlük İşlemleri (Metotlar):</h3>
+                    <ul>
+                        <li>Yeni anahtar-değer çifti ekleme veya güncelleme.</li>
+                        <li><span class="code-function">pop()</span>: Belirtilen anahtara ait öğeyi siler ve değerini döndürür.</li>
+                        <li><span class="code-function">del</span>: Belirtilen anahtara ait öğeyi siler.</li>
+                        <li><span class="code-function">keys()</span>: Sözlükteki tüm anahtarları döndürür.</li>
+                        <li><span class="code-function">values()</span>: Sözlükteki tüm değerleri döndürür.</li>
+                        <li><span class="code-function">items()</span>: Sözlükteki tüm anahtar-değer çiftlerini döndürür.</li>
+                        <li><span class="code-function">len()</span>: Sözlüğün eleman (anahtar-değer çifti) sayısını verir.</li>
+                    </ul>
+<pre><code class="language-python">
+<span class="code-variable">urun</span> <span class="code-operator">=</span> {<span class="code-string">"isim"</span>: <span class="code-string">"Klavye"</span>, <span class="code-string">"fiyat"</span>: <span class="code-number">300</span>}
+
+<span class="code-comment"># Yeni öğe ekleme</span>
+<span class="code-variable">urun</span>[<span class="code-string">"stok"</span>] <span class="code-operator">=</span> <span class="code-number">50</span>
+<span class="code-function">print</span>(<span class="code-string">"Stok eklendi:"</span>, <span class="code-variable">urun</span>)
+
+<span class="code-comment"># Değer güncelleme</span>
+<span class="code-variable">urun</span>[<span class="code-string">"fiyat"</span>] <span class="code-operator">=</span> <span class="code-number">350</span>
+<span class="code-function">print</span>(<span class="code-string">"Fiyat güncellendi:"</span>, <span class="code-variable">urun</span>)
+
+<span class="code-variable">silinen_fiyat</span> <span class="code-operator">=</span> <span class="code-variable">urun</span>.<span class="code-function">pop</span>(<span class="code-string">"fiyat"</span>)
+<span class="code-function">print</span>(<span class="code-string">"Fiyat silindi:"</span>, <span class="code-variable">urun</span>, <span class="code-string">"Silinen değer:"</span>, <span class="code-variable">silinen_fiyat</span>)
+
+<span class="code-function">print</span>(<span class="code-string">"Anahtarlar:"</span>, <span class="code-variable">urun</span>.<span class="code-function">keys</span>())
+<span class="code-function">print</span>(<span class="code-string">"Değerler:"</span>, <span class="code-variable">urun</span>.<span class="code-function">values</span>())
+<span class="code-function">print</span>(<span class="code-string">"Çiftler:"</span>, <span class="code-variable">urun</span>.<span class="code-function">items</span>())
+
+<span class="code-keyword">for</span> <span class="code-variable">anahtar</span>, <span class="code-variable">deger</span> <span class="code-keyword">in</span> <span class="code-variable">urun</span>.<span class="code-function">items</span>():
+    <span class="code-function">print</span>(<span class="code-string">f"{anahtar}: {deger}"</span>)
+</code></pre>
+                </div>
+
+                <div class="content-section" id="fonksiyonlar-content">
+                    <h2>Fonksiyonlar (def, return)</h2>
+                    <p>
+                        <strong>Fonksiyonlar</strong>, belirli bir görevi yerine getiren, yeniden kullanılabilir kod bloklarıdır. Kodun düzenlenmesini, okunabilirliğini ve bakımını kolaylaştırırlar. Python'da fonksiyonlar <span class="code-keyword">def</span> anahtar kelimesiyle tanımlanır.
+                    </p>
+                    <h3>Fonksiyon Tanımlama:</h3>
+<pre><code class="language-python">
+<span class="code-keyword">def</span> <span class="code-function">selamla</span>():
+    <span class="code-string">"Bu fonksiyon kullanıcıyı selamlar."</span> <span class="code-comment"># Docstring (fonksiyon açıklaması)</span>
+    <span class="code-function">print</span>(<span class="code-string">"Merhaba, hoş geldiniz!"</span>)
+
+<span class="code-comment"># Fonksiyonu çağırma</span>
+<span class="code-function">selamla</span>()
+</code></pre>
+
+                    <h3>Parametre Alan Fonksiyonlar:</h3>
+                    <p>Fonksiyonlar, kendilerine gönderilen verileri işlemek için **parametreler** alabilirler.</p>
+<pre><code class="language-python">
+<span class="code-keyword">def</span> <span class="code-function">kare_hesapla</span>(<span class="code-variable">sayi</span>): <span class="code-comment"># 'sayi' bir parametredir</span>
+    <span class="code-variable">kare</span> <span class="code-operator">=</span> <span class="code-variable">sayi</span> <span class="code-operator">**</span> <span class="code-number">2</span>
+    <span class="code-function">print</span>(<span class="code-string">f"{sayi} sayısının karesi: {kare}"</span>)
+
+<span class="code-function">kare_hesapla</span>(<span class="code-number">5</span>)  <span class="code-comment"># 5 değeri 'sayi' parametresine gönderilir</span>
+<span class="code-function">kare_hesapla</span>(<span class="code-number">7</span>)
+</code></pre>
+
+                    <h3>Değer Döndüren Fonksiyonlar (<span class="code-keyword">return</span>):</h3>
+                    <p>
+                        Bir fonksiyon, <span class="code-keyword">return</span> anahtar kelimesini kullanarak bir değer veya değerler döndürebilir. Bu döndürülen değer, fonksiyonun çağrıldığı yerde kullanılabilir.
+                    </p>
+<pre><code class="language-python">
+<span class="code-keyword">def</span> <span class="code-function">topla</span>(<span class="code-variable">a</span>, <span class="code-variable">b</span>):
+    <span class="code-variable">sonuc</span> <span class="code-operator">=</span> <span class="code-variable">a</span> <span class="code-operator">+</span> <span class="code-variable">b</span>
+    <span class="code-keyword">return</span> <span class="code-variable">sonuc</span> <span class="code-comment"># Sonucu döndür</span>
+
+<span class="code-variable">toplam_deger</span> <span class="code-operator">=</span> <span class="code-function">topla</span>(<span class="code-number">10</span>, <span class="code-number">15</span>)
+<span class="code-function">print</span>(<span class="code-string">"Toplam değer:"</span>, <span class="code-variable">toplam_deger</span>) <span class="code-comment"># Çıktı: Toplam değer: 25</span>
+
+<span class="code-comment"># Birden fazla değer döndürme (demet olarak)</span>
+<span class="code-keyword">def</span> <span class="code-function">min_max_bul</span>(<span class="code-variable">liste</span>):
+    <span class="code-keyword">return</span> <span class="code-function">min</span>(<span class="code-variable">liste</span>), <span class="code-function">max</span>(<span class="code-variable">liste</span>)
+
+<span class="code-variable">sayilar</span> <span class="code-operator">=</span> [<span class="code-number">3</span>, <span class="code-number">1</span>, <span class="code-number">4</span>, <span class="code-number">1</span>, <span class="code-number">5</span>, <span class="code-number">9</span>]
+<span class="code-variable">minimum</span>, <span class="code-variable">maksimum</span> <span class="code-operator">=</span> <span class="code-function">min_max_bul</span>(<span class="code-variable">sayilar</span>)
+<span class="code-function">print</span>(<span class="code-string">f"Minimum: {minimum}, Maksimum: {maksimum}"</span>)
+</code></pre>
+                </div>
+
+                <div class="content-section" id="hata-istisna-content">
+                    <h2>Hatalar ve İstisna Yönetimi (try, except)</h2>
+                    <p>
+                        Programlar çalışırken çeşitli nedenlerle hatalar (errors) veya istisnalar (exceptions) meydana gelebilir. Örneğin, bir dosya bulunamayabilir, geçersiz bir işlem yapılmaya çalışılabilir veya matematiksel bir hata oluşabilir. Python'da bu tür durumları ele almak ve programın çökmesini engellemek için **istisna yönetimi** kullanılır.
+                    </p>
+                    <h3>Hata Türleri:</h3>
+                    <ul>
+                        <li><span class="code-builtin">SyntaxError</span>: Kodun yazım kurallarında hata olması (program çalışmadan önce yakalanır).</li>
+                        <li><span class="code-builtin">NameError</span>: Tanımlanmamış bir değişken kullanmaya çalışma.</li>
+                        <li><span class="code-builtin">TypeError</span>: Yanlış veri tipinde işlem yapmaya çalışma.</li>
+                        <li><span class="code-builtin">ZeroDivisionError</span>: Bir sayıyı sıfıra bölmeye çalışma.</li>
+                        <li><span class="code-builtin">FileNotFoundError</span>: Var olmayan bir dosyayı açmaya çalışma.</li>
+                    </ul>
+
+                    <h3><span class="code-keyword">try</span> ve <span class="code-keyword">except</span> Blokları:</h3>
+                    <p>
+                        Potansiyel olarak hata oluşturabilecek kodları <span class="code-keyword">try</span> bloğuna yerleştiririz. Eğer bu blokta bir hata meydana gelirse, programın çökmesi yerine ilgili <span class="code-keyword">except</span> bloğu çalıştırılır.
+                    </p>
+<pre><code class="language-python">
+<span class="code-comment"># ZeroDivisionError örneği</span>
+<span class="code-keyword">try</span>:
+    <span class="code-variable">sonuc</span> <span class="code-operator">=</span> <span class="code-number">10</span> <span class="code-operator">/</span> <span class="code-number">0</span>
+    <span class="code-function">print</span>(<span class="code-variable">sonuc</span>)
+<span class="code-keyword">except</span> <span class="code-builtin">ZeroDivisionError</span>:
+    <span class="code-function">print</span>(<span class="code-string">"Hata: Sıfıra bölme hatası!"</span>)
+
+<span class="code-comment"># ValueError örneği (int'e dönüştürülemez metin)</span>
+<span class="code-keyword">try</span>:
+    <span class="code-variable">sayi</span> <span class="code-operator">=</span> <span class="code-function">int</span>(<span class="code-function">input</span>(<span class="code-string">"Bir sayı girin: "</span>))
+    <span class="code-function">print</span>(<span class="code-string">"Girilen sayı:"</span>, <span class="code-variable">sayi</span>)
+<span class="code-keyword">except</span> <span class="code-builtin">ValueError</span>:
+    <span class="code-function">print</span>(<span class="code-string">"Hata: Geçersiz sayı formatı! Lütfen bir tam sayı girin."</span>)
+</code></pre>
+
+                    <h3>Birden Fazla <span class="code-keyword">except</span> ve <span class="code-keyword">finally</span>:</h3>
+                    <ul>
+                        <li>Birden fazla <span class="code-keyword">except</span> bloğu ile farklı hata türlerini yakalayabilirsiniz.</li>
+                        <li><span class="code-keyword">finally</span> bloğu, hata oluşsa da oluşmasa da her zaman çalıştırılır. Genellikle kaynakları (dosyalar gibi) kapatmak için kullanılır.</li>
+                    </ul>
+<pre><code class="language-python">
+<span class="code-keyword">try</span>:
+    <span class="code-variable">dosya</span> <span class="code-operator">=</span> <span class="code-function">open</span>(<span class="code-string">"olmayan_dosya.txt"</span>, <span class="code-string">"r"</span>)
+    <span class="code-variable">icerik</span> <span class="code-operator">=</span> <span class="code-variable">dosya</span>.<span class="code-function">read</span>()
+    <span class="code-function">print</span>(<span class="code-variable">icerik</span>)
+<span class="code-keyword">except</span> <span class="code-builtin">FileNotFoundError</span>:
+    <span class="code-function">print</span>(<span class="code-string">"Hata: Dosya bulunamadı!"</span>)
+<span class="code-keyword">except</span> <span class="code-builtin">IOError</span> <span class="code-keyword">as</span> <span class="code-variable">e</span>: <span class="code-comment"># Diğer giriş/çıkış hataları</span>
+    <span class="code-function">print</span>(<span class="code-string">f"Hata: Bir I/O hatası oluştu: {e}"</span>)
+<span class="code-keyword">except</span> <span class="code-builtin">Exception</span> <span class="code-keyword">as</span> <span class="code-variable">e</span>: <span class="code-comment"># Diğer tüm hataları yakalar</span>
+    <span class="code-function">print</span>(<span class="code-string">f"Beklenmeyen bir hata oluştu: {e}"</span>)
+<span class="code-keyword">finally</span>:
+    <span class="code-function">print</span>(<span class="code-string">"İşlem tamamlandı (dosya kapama vs. burada yapılır)."</span>)
+    <span class="code-comment"># dosya.close() gibi işlemler burada yapılmalı</span>
+</code></pre>
+                </div>
+
+                <div class="content-section" id="moduller-kutuphaneler-content">
+                    <h2>Modüller ve Kütüphaneler (import)</h2>
+                    <p>
+                        Python'da **modüller**, Python kodlarını içeren `.py` uzantılı dosyalardır. Fonksiyonları, sınıfları ve değişkenleri barındırabilirler. **Kütüphaneler** ise genellikle ilgili modüllerin bir koleksiyonudur ve belirli bir alanda (veri bilimi, web geliştirme vb.) işlevsellik sağlar. Modüller, <span class="code-keyword">import</span> anahtar kelimesiyle programınıza dahil edilir.
+                    </p>
+                    <h3>Neden Modül ve Kütüphane Kullanırız?</h3>
+                    <ul>
+                        <li><span class="code-keyword">Yeniden Kullanılabilirlik:</span> Yazdığınız kodu farklı projelerde tekrar kullanabilirsiniz.</li>
+                        <li><span class="code-keyword">Modülerlik:</span> Kodu daha küçük, yönetilebilir parçalara ayırarak karmaşıklığı azaltır.</li>
+                        <li><span class="code-keyword">Organizasyon:</span> İlgili fonksiyonları bir araya getirerek kodunuzu düzenli tutar.</li>
+                        <li><span class="code-keyword">Performans:</span> Bazı kütüphaneler C veya C++ gibi dillerde yazılmış optimize edilmiş kodlar içerebilir.</li>
+                    </ul>
+
+                    <h3>Modül İçe Aktarma (<span class="code-keyword">import</span>):</h3>
+                    <p>
+                        Bir modülü tamamen içe aktarmak için <span class="code-keyword">import</span> anahtar kelimesini kullanırız. Modül içindeki fonksiyonlara `modul_adi.fonksiyon_adi()` şeklinde erişiriz.
+                    </p>
+<pre><code class="language-python">
+<span class="code-keyword">import</span> <span class="code-builtin">math</span> <span class="code-comment"># Matematiksel fonksiyonlar için standart modül</span>
+
+<span class="code-variable">karekok</span> <span class="code-operator">=</span> <span class="code-builtin">math</span>.<span class="code-function">sqrt</span>(<span class="code-number">25</span>)
+<span class="code-function">print</span>(<span class="code-string">"25'in karekökü:"</span>, <span class="code-variable">karekok</span>)
+
+<span class="code-function">print</span>(<span class="code-string">"Pi değeri:"</span>, <span class="code-builtin">math</span>.<span class="code-variable">pi</span>)
+</code></pre>
+
+                    <h3>Belirli Fonksiyonları İçe Aktarma (<span class="code-keyword">from ... import ...</span>):</h3>
+                    <p>
+                        Sadece belirli fonksiyonları veya değişkenleri içe aktarmak için <span class="code-keyword">from ... import ...</span> yapısını kullanırız. Bu durumda, bu fonksiyonlara doğrudan isimleriyle erişebiliriz.
+                    </p>
+<pre><code class="language-python">
+<span class="code-keyword">from</span> <span class="code-builtin">random</span> <span class="code-keyword">import</span> <span class="code-function">randint</span>, <span class="code-function">choice</span> <span class="code-comment"># random modülünden randint ve choice fonksiyonlarını al</span>
+
+<span class="code-variable">rastgele_sayi</span> <span class="code-operator">=</span> <span class="code-function">randint</span>(<span class="code-number">1</span>, <span class="code-number">10</span>) <span class="code-comment"># 1 ile 10 arasında rastgele bir tam sayı</span>
+<span class="code-function">print</span>(<span class="code-string">"Rastgele sayı:"</span>, <span class="code-variable">rastgele_sayi</span>)
+
+<span class="code-variable">secenekler</span> <span class="code-operator">=</span> [<span class="code-string">"taş"</span>, <span class="code-string">"kağıt"</span>, <span class="code-string">"makas"</span>]
+<span class="code-variable">secilen</span> <span class="code-operator">=</span> <span class="code-function">choice</span>(<span class="code-variable">secenekler</span>)
+<span class="code-function">print</span>(<span class="code-string">"Seçilen:"</span>, <span class="code-variable">secilen</span>)
+</code></pre>
+
+                    <h3>Modüle Takma Ad Verme (<span class="code-keyword">as</span>):</h3>
+                    <p>
+                        Modül isimleri uzunsa veya çakışma riski varsa, <span class="code-keyword">as</span> anahtar kelimesiyle takma ad verebiliriz.
+                    </p>
+<pre><code class="language-python">
+<span class="code-keyword">import</span> <span class="code-builtin">numpy</span> <span class="code-keyword">as</span> <span class="code-variable">np</span> <span class="code-comment"># NumPy bilimsel hesaplama kütüphanesi (genellikle np olarak kısaltılır)</span>
+
+<span class="code-variable">dizi</span> <span class="code-operator">=</span> <span class="code-variable">np</span>.<span class="code-function">array</span>([<span class="code-number">1</span>, <span class="code-number">2</span>, <span class="code-number">3</span>])
+<span class="code-function">print</span>(<span class="code-variable">dizi</span>)
+</code></pre>
+                </div>
+
+                <div class="content-section" id="standart-kutuphaneler-content">
+                    <h2>Python Standart Kütüphaneleri</h2>
+                    <p>
+                        Python, dilin kurulumuyla birlikte gelen zengin bir **Standart Kütüphane** ile birlikte gelir. Bu kütüphane, dosya işlemleri, ağ iletişimi, matematiksel hesaplamalar, tarih ve saat işlemleri gibi birçok yaygın görevi yerine getirmek için hazır modüller içerir. Bu, geliştiricilerin tekerleği yeniden icat etmesine gerek kalmadan hızlıca uygulama geliştirmesine olanak tanır.
+                    </p>
+                    <p>
+                        En sık kullanılan standart kütüphane modüllerinden bazıları şunlardır:
+                    </p>
+                    <h3>1. <span class="code-builtin">datetime</span> Modülü:</h3>
+                    <p>Tarih ve saat nesneleriyle çalışmak için kullanılır.</p>
+<pre><code class="language-python">
+<span class="code-keyword">import</span> <span class="code-builtin">datetime</span>
+
+<span class="code-comment"># Mevcut tarih ve saati al</span>
+<span class="code-variable">simdi</span> <span class="code-operator">=</span> <span class="code-builtin">datetime</span>.<span class="code-builtin">datetime</span>.<span class="code-function">now</span>()
+<span class="code-function">print</span>(<span class="code-string">"Şu an:"</span>, <span class="code-variable">simdi</span>)
+<span class="code-function">print</span>(<span class="code-string">"Yıl:"</span>, <span class="code-variable">simdi</span>.<span class="code-variable">year</span>)
+<span class="code-function">print</span>(<span class="code-string">"Ay:"</span>, <span class="code-variable">simdi</span>.<span class="code-variable">month</span>)
+<span class="code-function">print</span>(<span class="code-string">"Gün:"</span>, <span class="code-variable">simdi</span>.<span class="code-variable">day</span>)
+
+<span class="code-comment"># Belirli bir tarih oluşturma</span>
+<span class="code-variable">dogum_gunu</span> <span class="code-operator">=</span> <span class="code-builtin">datetime</span>.<span class="code-builtin">datetime</span>(<span class="code-number">2000</span>, <span class="code-number">5</span>, <span class="code-number">15</span>, <span class="code-number">10</span>, <span class="code-number">30</span>, <span class="code-number">0</span>)
+<span class="code-function">print</span>(<span class="code-string">"Doğum Günü:"</span>, <span class="code-variable">dogum_gunu</span>)
+
+<span class="code-comment"># Tarihler arası fark</span>
+<span class="code-variable">gecen_sure</span> <span class="code-operator">=</span> <span class="code-variable">simdi</span> <span class="code-operator">-</span> <span class="code-variable">dogum_gunu</span>
+<span class="code-function">print</span>(<span class="code-string">"Geçen Süre (gün):"</span>, <span class="code-variable">gecen_sure</span>.<span class="code-variable">days</span>)
+</code></pre>
+
+                    <h3>2. <span class="code-builtin">os</span> Modülü:</h3>
+                    <p>İşletim sistemiyle etkileşim kurmak için kullanılır. Dosya ve dizin işlemleri, ortam değişkenleri gibi görevler için faydalıdır.</p>
+<pre><code class="language-python">
+<span class="code-keyword">import</span> <span class="code-builtin">os</span>
+
+<span class="code-comment"># Mevcut çalışma dizinini öğrenme</span>
+<span class="code-function">print</span>(<span class="code-string">"Mevcut Dizin:"</span>, <span class="code-builtin">os</span>.<span class="code-function">getcwd</span>())
+
+<span class="code-comment"># Bir dizin oluşturma (varsa hata vermez)</span>
+<span class="code-variable">yeni_dizin</span> <span class="code-operator">=</span> <span class="code-string">"deneme_klasoru"</span>
+<span class="code-keyword">if</span> <span class="code-keyword">not</span> <span class="code-builtin">os</span>.<span class="code-function">path</span>.<span class="code-function">exists</span>(<span class="code-variable">yeni_dizin</span>):
+    <span class="code-builtin">os</span>.<span class="code-function">makedirs</span>(<span class="code-variable">yeni_dizin</span>)
+    <span class="code-function">print</span>(<span class="code-string">f"'{yeni_dizin}' dizini oluşturuldu."</span>)
+<span class="code-keyword">else</span>:
+    <span class="code-function">print</span>(<span class="code-string">f"'{yeni_dizin}' dizini zaten mevcut."</span>)
+
+<span class="code-comment"># Bir dosyayı silme (dikkatli olun!)</span>
+<span class="code-comment"># if os.path.exists("test.txt"):</span>
+<span class="code-comment">#     os.remove("test.txt")</span>
+<span class="code-comment">#     print("test.txt silindi.")</span>
+</code></pre>
+
+                    <h3>3. <span class="code-builtin">random</span> Modülü:</h3>
+                    <p>Rastgele sayılar üretmek, listelerden rastgele seçim yapmak gibi görevler için kullanılır.</p>
+<pre><code class="language-python">
+<span class="code-keyword">import</span> <span class="code-builtin">random</span>
+
+<span class="code-comment"># 0.0 ile 1.0 arasında rastgele ondalıklı sayı</span>
+<span class="code-function">print</span>(<span class="code-string">"Rastgele ondalıklı sayı:"</span>, <span class="code-builtin">random</span>.<span class="code-function">random</span>())
+
+<span class="code-comment"># Belirli bir aralıkta rastgele tam sayı (dahil)</span>
+<span class="code-function">print</span>(<span class="code-string">"1 ile 10 arasında rastgele tam sayı:"</span>, <span class="code-builtin">random</span>.<span class="code-function">randint</span>(<span class="code-number">1</span>, <span class="code-number">10</span>))
+
+<span class="code-variable">liste</span> <span class="code-operator">=</span> [<span class="code-string">"elma"</span>, <span class="code-string">"armut"</span>, <span class="code-string">"çilek"</span>]
+<span class="code-function">print</span>(<span class="code-string">"Listeden rastgele seçim:"</span>, <span class="code-builtin">random</span>.<span class="code-function">choice</span>(<span class="code-variable">liste</span>))
+
+<span class="code-comment"># Listeyi karıştırma</span>
+<span class="code-variable">sayilar</span> <span class="code-operator">=</span> [<span class="code-number">1</span>, <span class="code-number">2</span>, <span class="code-number">3</span>, <span class="code-number">4</span>, <span class="code-number">5</span>]
+<span class="code-builtin">random</span>.<span class="code-function">shuffle</span>(<span class="code-variable">sayilar</span>)
+<span class="code-function">print</span>(<span class="code-string">"Karıştırılmış liste:"</span>, <span class="code-variable">sayilar</span>)
+</code></pre>
+
+                    <h3>4. <span class="code-builtin">math</span> Modülü:</h3>
+                    <p>Gelişmiş matematiksel işlemler (trigonometri, logaritma vb.) için kullanılır.</p>
+<pre><code class="language-python">
+<span class="code-keyword">import</span> <span class="code-builtin">math</span>
+
+<span class="code-function">print</span>(<span class="code-string">"Pi değeri:"</span>, <span class="code-builtin">math</span>.<span class="code-variable">pi</span>)
+<span class="code-function">print</span>(<span class="code-string">"Euler sabiti (e):"</span>, <span class="code-builtin">math</span>.<span class="code-variable">e</span>)
+<span class="code-function">print</span>(<span class="code-string">"16'nın karekökü:"</span>, <span class="code-builtin">math</span>.<span class="code-function">sqrt</span>(<span class="code-number">16</span>))
+<span class="code-function">print</span>(<span class="code-string">"sin(30 derece):"</span>, <span class="code-builtin">math</span>.<span class="code-function">sin</span>(<span class="code-builtin">math</span>.<span class="code-function">radians</span>(<span class="code-number">30</span>))) <span class="code-comment"># Dereceyi radyana çevirme</span>
+<span class="code-function">print</span>(<span class="code-string">"log10(100):"</span>, <span class="code-builtin">math</span>.<span class="code-function">log10</span>(<span class="code-number">100</span>))
+</code></pre>
+                </div>
+
+                <div class="content-section" id="liste-uretecleri-content">
+                    <h2>Liste Üreteçleri (List Comprehension)</h2>
+                    <p>
+                        **Liste Üreteçleri (List Comprehension)**, Python'da listeleri daha kısa ve okunabilir bir şekilde oluşturmak için kullanılan güçlü ve özlü bir yapıdır. Mevcut bir dizi (liste, demet, metin vb.) üzerinde bir döngü ve isteğe bağlı olarak bir koşul uygulayarak yeni bir liste oluşturmanızı sağlar.
+                    </p>
+                    <p>Genel Yapı:</p>
+<pre><code class="language-python">
+[<span class="code-variable">ifade</span> <span class="code-keyword">for</span> <span class="code-variable">eleman</span> <span class="code-keyword">in</span> <span class="code-variable">iterasyon_nesnesi</span> <span class="code-keyword">if</span> <span class="code-variable">koşul</span>]
+</code></pre>
+                    <ul>
+                        <li><span class="code-variable">ifade</span>: Her eleman için uygulanacak işlem (yeni listedeki değer).</li>
+                        <li><span class="code-variable">eleman</span>: İterasyon nesnesindeki her bir öğe için geçici değişken.</li>
+                        <li><span class="code-variable">iterasyon_nesnesi</span>: Üzerinde döngü yapılacak liste, demet vb.</li>
+                        <li><span class="code-keyword">if koşul</span> (isteğe bağlı): Sadece koşulu sağlayan elemanları yeni listeye dahil eder.</li>
+                    </ul>
+
+                    <h3>Örnekler:</h3>
+                    <h4>1. Basit Liste Oluşturma:</h4>
+<pre><code class="language-python">
+<span class="code-comment"># 0'dan 9'a kadar olan sayıların karesini içeren bir liste oluşturma</span>
+<span class="code-variable">kareler</span> <span class="code-operator">=</span> [<span class="code-variable">x</span> <span class="code-operator">**</span> <span class="code-number">2</span> <span class="code-keyword">for</span> <span class="code-variable">x</span> <span class="code-keyword">in</span> <span class="code-function">range</span>(<span class="code-number">10</span>)]
+<span class="code-function">print</span>(<span class="code-variable">kareler</span>) <span class="code-comment"># [0, 1, 4, 9, 16, 25, 36, 49, 64, 81]</span>
+
+<span class="code-comment"># Her kelimeyi büyük harfe çevirme</span>
+<span class="code-variable">kelimeler</span> <span class="code-operator">=</span> [<span class="code-string">"elma"</span>, <span class="code-string">"armut"</span>, <span class="code-string">"kiraz"</span>]
+<span class="code-variable">buyuk_kelimeler</span> <span class="code-operator">=</span> [<span class="code-variable">kelime</span>.<span class="code-function">upper</span>() <span class="code-keyword">for</span> <span class="code-variable">kelime</span> <span class="code-keyword">in</span> <span class="code-variable">kelimeler</span>]
+<span class="code-function">print</span>(<span class="code-variable">buyuk_kelimeler</span>) <span class="code-comment"># ['ELMA', 'ARMUT', 'KİRAZ']</span>
+</code></pre>
+
+                    <h4>2. Koşullu Liste Üreteçleri:</h4>
+<pre><code class="language-python">
+<span class="code-comment"># 0'dan 9'a kadar olan çift sayıların listesi</span>
+<span class="code-variable">cift_sayilar</span> <span class="code-operator">=</span> [<span class="code-variable">x</span> <span class="code-keyword">for</span> <span class="code-variable">x</span> <span class="code-keyword">in</span> <span class="code-function">range</span>(<span class="code-number">10</span>) <span class="code-keyword">if</span> <span class="code-variable">x</span> <span class="code-operator">%</span> <span class="code-number">2</span> <span class="code-operator">==</span> <span class="code-number">0</span>]
+<span class="code-function">print</span>(<span class="code-variable">cift_sayilar</span>) <span class="code-comment"># [0, 2, 4, 6, 8]</span>
+
+<span class="code-comment"># Belirli bir uzunluktan uzun olan kelimeler</span>
+<span class="code-variable">cumle</span> <span class="code-operator">=</span> <span class="code-string">"Python programlama dili çok güçlüdür"</span>
+<span class="code-variable">uzun_kelimeler</span> <span class="code-operator">=</span> [<span class="code-variable">kelime</span> <span class="code-keyword">for</span> <span class="code-variable">kelime</span> <span class="code-keyword">in</span> <span class="code-variable">cumle</span>.<span class="code-function">split</span>() <span class="code-keyword">if</span> <span class="code-function">len</span>(<span class="code-variable">kelime</span>) <span class="code-operator">></span> <span class="code-number">5</span>]
+<span class="code-function">print</span>(<span class="code-variable">uzun_kelimeler</span>) <span class="code-comment"># ['programlama', 'güçlüdür']</span>
+</code></pre>
+
+                    <h4>3. İç İçe Liste Üreteçleri:</h4>
+                    <p>Çok boyutlu listeleri işlemek veya oluşturmak için de kullanılabilir.</p>
+<pre><code class="language-python">
+<span class="code-comment"># 3x3 matris oluşturma</span>
+<span class="code-variable">matris</span> <span class="code-operator">=</span> [[<span class="code-variable">j</span> <span class="code-keyword">for</span> <span class="code-variable">j</span> <span class="code-keyword">in</span> <span class="code-function">range</span>(<span class="code-number">3</span>)] <span class="code-keyword">for</span> <span class="code-variable">i</span> <span class="code-keyword">in</span> <span class="code-function">range</span>(<span class="code-number">3</span>)]
+<span class="code-function">print</span>(<span class="code-variable">matris</span>) <span class="code-comment"># [[0, 1, 2], [0, 1, 2], [0, 1, 2]]</span>
+
+<span class="code-comment"># Her iki listeden elemanları birleştirerek yeni çiftler oluşturma</span>
+<span class="code-variable">liste1</span> <span class="code-operator">=</span> [<span class="code-string">'A'</span>, <span class="code-string">'B'</span>]
+<span class="code-variable">liste2</span> <span class="code-operator">=</span> [<span class="code-number">1</span>, <span class="code-number">2</span>]
+<span class="code-variable">birlesim</span> <span class="code-operator">=</span> [(<span class="code-variable">x</span>, <span class="code-variable">y</span>) <span class="code-keyword">for</span> <span class="code-variable">x</span> <span class="code-keyword">in</span> <span class="code-variable">liste1</span> <span class="code-keyword">for</span> <span class="code-variable">y</span> <span class="code-keyword">in</span> <span class="code-variable">liste2</span>]
+<span class="code-function">print</span>(<span class="code-variable">birlesim</span>) <span class="code-comment"># [('A', 1), ('A', 2), ('B', 1), ('B', 2)]</span>
+</code></pre>
+                </div>
+
+                <div class="content-section" id="lambda-map-filter-reduce-content">
+                    <h2>Lambda Fonksiyonları, Map, Filter, Reduce Kullanımı</h2>
+                    <p>
+                        Python'da fonksiyonel programlama prensiplerini uygulamanıza yardımcı olan güçlü araçlardır. Kodunuzu daha kısa, okunabilir ve işlevsel hale getirebilirler.
+                    </p>
+                    <h3>1. Lambda Fonksiyonları (Anonim Fonksiyonlar):</h3>
+                    <p>
+                        <span class="code-keyword">lambda</span> fonksiyonları, tek satırda tanımlanan küçük, anonim (isimsiz) fonksiyonlardır. Genellikle bir kerelik kullanımlar veya başka bir fonksiyonun argümanı olarak geçerken tercih edilirler.
+                    </p>
+<pre><code class="language-python">
+<span class="code-comment"># Normal fonksiyon</span>
+<span class="code-keyword">def</span> <span class="code-function">kare</span>(<span class="code-variable">x</span>):
+    <span class="code-keyword">return</span> <span class="code-variable">x</span> <span class="code-operator">**</span> <span class="code-number">2</span>
+<span class="code-function">print</span>(<span class="code-function">kare</span>(<span class="code-number">5</span>)) <span class="code-comment"># 25</span>
+
+<span class="code-comment"># Lambda fonksiyonu eşdeğeri</span>
+<span class="code-variable">lambda_kare</span> <span class="code-operator">=</span> <span class="code-keyword">lambda</span> <span class="code-variable">x</span>: <span class="code-variable">x</span> <span class="code-operator">**</span> <span class="code-number">2</span>
+<span class="code-function">print</span>(<span class="code-variable">lambda_kare</span>(<span class="code-number">5</span>)) <span class="code-comment"># 25</span>
+
+<span class="code-comment"># Birden fazla argüman</span>
+<span class="code-variable">topla</span> <span class="code-operator">=</span> <span class="code-keyword">lambda</span> <span class="code-variable">a</span>, <span class="code-variable">b</span>: <span class="code-variable">a</span> <span class="code-operator">+</span> <span class="code-variable">b</span>
+<span class="code-function">print</span>(<span class="code-function">topla</span>(<span class="code-number">3</span>, <span class="code-number">4</span>)) <span class="code-comment"># 7</span>
+</code></pre>
+
+                    <h3>2. <span class="code-function">map()</span> Fonksiyonu:</h3>
+                    <p>
+                        Bir fonksiyonu bir dizi (liste, demet vb.) içindeki her öğeye uygulamak ve sonuçları yeni bir <span class="code-function">map</span> nesnesi (daha sonra listeye dönüştürülebilir) olarak döndürmek için kullanılır.
+                    </p>
+<pre><code class="language-python">
+<span class="code-variable">sayilar</span> <span class="code-operator">=</span> [<span class="code-number">1</span>, <span class="code-number">2</span>, <span class="code-number">3</span>, <span class="code-number">4</span>]
+
+<span class="code-comment"># Her sayının karesini hesaplama</span>
+<span class="code-variable">kareler_map</span> <span class="code-operator">=</span> <span class="code-function">map</span>(<span class="code-keyword">lambda</span> <span class="code-variable">x</span>: <span class="code-variable">x</span> <span class="code-operator">**</span> <span class="code-number">2</span>, <span class="code-variable">sayilar</span>)
+<span class="code-function">print</span>(<span class="code-function">list</span>(<span class="code-variable">kareler_map</span>)) <span class="code-comment"># [1, 4, 9, 16]</span>
+
+<span class="code-comment"># Kelimeleri büyük harfe çevirme</span>
+<span class="code-variable">kelimeler</span> <span class="code-operator">=</span> [<span class="code-string">"elma"</span>, <span class="code-string">"armut"</span>, <span class="code-string">"kiraz"</span>]
+<span class="code-variable">buyuk_kelimeler_map</span> <span class="code-operator">=</span> <span class="code-function">map</span>(<span class="code-builtin">str</span>.<span class="code-function">upper</span>, <span class="code-variable">kelimeler</span>) <span class="code-comment"># string.upper() metodu</span>
+<span class="code-function">print</span>(<span class="code-function">list</span>(<span class="code-variable">buyuk_kelimeler_map</span>)) <span class="code-comment"># ['ELMA', 'ARMUT', 'KİRAZ']</span>
+</code></pre>
+
+                    <h3>3. <span class="code-function">filter()</span> Fonksiyonu:</h3>
+                    <p>
+                        Bir fonksiyonu bir dizi içindeki her öğeye uygular ve fonksiyonun <span class="code-keyword">True</span> döndürdüğü öğeleri içeren yeni bir <span class="code-function">filter</span> nesnesi (daha sonra listeye dönüştürülebilir) döndürür.
+                    </p>
+<pre><code class="language-python">
+<span class="code-variable">sayilar</span> <span class="code-operator">=</span> [<span class="code-number">1</span>, <span class="code-number">2</span>, <span class="code-number">3</span>, <span class="code-number">4</span>, <span class="code-number">5</span>, <span class="code-number">6</span>]
+
+<span class="code-comment"># Çift sayıları filtreleme</span>
+<span class="code-variable">cift_sayilar_filter</span> <span class="code-operator">=</span> <span class="code-function">filter</span>(<span class="code-keyword">lambda</span> <span class="code-variable">x</span>: <span class="code-variable">x</span> <span class="code-operator">%</span> <span class="code-number">2</span> <span class="code-operator">==</span> <span class="code-number">0</span>, <span class="code-variable">sayilar</span>)
+<span class="code-function">print</span>(<span class="code-function">list</span>(<span class="code-variable">cift_sayilar_filter</span>)) <span class="code-comment"># [2, 4, 6]</span>
+
+<span class="code-comment"># 'a' harfi içeren kelimeleri filtreleme</span>
+<span class="code-variable">kelimeler</span> <span class="code-operator">=</span> [<span class="code-string">"elma"</span>, <span class="code-string">"armut"</span>, <span class="code-string">"muz"</span>, <span class="code-string">"nar"</span>]
+<span class="code-variable">a_iceren_kelimeler</span> <span class="code-operator">=</span> <span class="code-function">filter</span>(<span class="code-keyword">lambda</span> <span class="code-variable">k</span>: <span class="code-string">'a'</span> <span class="code-keyword">in</span> <span class="code-variable">k</span>, <span class="code-variable">kelimeler</span>)
+<span class="code-function">print</span>(<span class="code-function">list</span>(<span class="code-variable">a_iceren_kelimeler</span>)) <span class="code-comment"># ['elma', 'armut', 'nar']</span>
+</code></pre>
+
+                    <h3>4. <span class="code-function">reduce()</span> Fonksiyonu:</h3>
+                    <p>
+                        Bir dizideki öğeler üzerinde bir fonksiyonu art arda uygulayarak tek bir sonuç üretir. <span class="code-function">reduce()</span> fonksiyonu, Python'ın yerleşik fonksiyonu değildir; <span class="code-builtin">functools</span> modülünden içe aktarılması gerekir.
+                    </p>
+<pre><code class="language-python">
+<span class="code-keyword">from</span> <span class="code-builtin">functools</span> <span class="code-keyword">import</span> <span class="code-function">reduce</span>
+
+<span class="code-variable">sayilar</span> <span class="code-operator">=</span> [<span class="code-number">1</span>, <span class="code-number">2</span>, <span class="code-number">3</span>, <span class="code-number">4</span>, <span class="code-number">5</span>]
+
+<span class="code-comment"># Tüm sayıları toplama</span>
+<span class="code-variable">toplam_reduce</span> <span class="code-operator">=</span> <span class="code-function">reduce</span>(<span class="code-keyword">lambda</span> <span class="code-variable">x</span>, <span class="code-variable">y</span>: <span class="code-variable">x</span> <span class="code-operator">+</span> <span class="code-variable">y</span>, <span class="code-variable">sayilar</span>)
+<span class="code-function">print</span>(<span class="code-string">"Sayıların toplamı (reduce):"</span>, <span class="code-variable">toplam_reduce</span>) <span class="code-comment"># 15</span>
+
+<span class="code-comment"># Tüm sayıları çarpma</span>
+<span class="code-variable">carpim_reduce</span> <span class="code-operator">=</span> <span class="code-function">reduce</span>(<span class="code-keyword">lambda</span> <span class="code-variable">x</span>, <span class="code-variable">y</span>: <span class="code-variable">x</span> <span class="code-operator">*</span> <span class="code-variable">y</span>, <span class="code-variable">sayilar</span>)
+<span class="code-function">print</span>(<span class="code-string">"Sayıların çarpımı (reduce):"</span>, <span class="code-variable">carpim_reduce</span>) <span class="code-comment"># 120</span>
+</code></pre>
+                </div>
+
+                <div class="content-section" id="oop-content">
+                    <h2>Nesne Tabanlı Programlama (OOP)</h2>
+                    <p>
+                        **Nesne Tabanlı Programlama (OOP)**, Python'da ve birçok modern programlama dilinde yaygın olarak kullanılan bir programlama paradigmasıdır. Gerçek dünyadaki nesneleri modelleyerek kodun daha düzenli, modüler ve yeniden kullanılabilir olmasını sağlar. OOP'nin temel kavramları **sınıflar (classes)** ve **nesneler (objects)**dir.
+                    </p>
+                    <h3>Temel OOP Kavramları:</h3>
+                    <ul>
+                        <li><span class="code-keyword">Sınıf (Class):</span> Nesnelerin blueprint'i veya şablonudur. Benzer özelliklere (nitelikler/attributes) ve davranışlara (metotlar/methods) sahip nesneler oluşturmak için kullanılır.</li>
+                        <li><span class="code-keyword">Nesne (Object/Instance):</span> Bir sınıfın somutlaştırılmış halidir. Sınıftan türetilen gerçek varlıklardır.</li>
+                        <li><span class="code-keyword">Nitelik (Attribute):</span> Bir nesnenin özelliklerini tanımlayan değişkenlerdir (örn: bir arabanın rengi, hızı).</li>
+                        <li><span class="code-keyword">Metot (Method):</span> Bir nesnenin yapabileceği eylemleri veya davranışları tanımlayan fonksiyonlardır (örn: bir arabanın hızlanması, fren yapması).</li>
+                        <li><span class="code-keyword">Self:</span> Bir sınıfın metodu içindeki özel bir parametredir ve metodun çağrıldığı nesnenin kendisini temsil eder.</li>
+                        <li><span class="code-function">__init__()</span> Metodu (Constructor): Bir nesne oluşturulduğunda otomatik olarak çağrılan özel bir metottur. Nesnenin başlangıç durumunu ayarlamak için kullanılır.</li>
+                    </ul>
+
+                    <h3>Sınıf ve Nesne Oluşturma Örneği:</h3>
+<pre><code class="language-python">
+<span class="code-keyword">class</span> <span class="code-builtin">Araba</span>: <span class="code-comment"># Araba sınıfı tanımlama</span>
+    <span class="code-comment"># Yapıcı (Constructor) metot</span>
+    <span class="code-keyword">def</span> <span class="code-function">__init__</span>(<span class="code-variable">self</span>, <span class="code-variable">marka</span>, <span class="code-variable">model</span>, <span class="code-variable">yil</span>):
+        <span class="code-variable">self</span>.<span class="code-variable">marka</span> <span class="code-operator">=</span> <span class="code-variable">marka</span>   <span class="code-comment"># Nitelik (attribute)</span>
+        <span class="code-variable">self</span>.<span class="code-variable">model</span> <span class="code-operator">=</span> <span class="code-variable">model</span>
+        <span class="code-variable">self</span>.<span class="code-variable">yil</span> <span class="code-operator">=</span> <span class="code-variable">yil</span>
+        <span class="code-variable">self</span>.<span class="code-variable">hiz</span> <span class="code-operator">=</span> <span class="code-number">0</span>
+
+    <span class="code-comment"># Metot</span>
+    <span class="code-keyword">def</span> <span class="code-function">hizlan</span>(<span class="code-variable">self</span>, <span class="code-variable">artis</span>):
+        <span class="code-variable">self</span>.<span class="code-variable">hiz</span> <span class="code-operator">+=</span> <span class="code-variable">artis</span>
+        <span class="code-function">print</span>(<span class="code-string">f"{self.marka} {self.model} hızı: {self.hiz} km/s"</span>)
+
+    <span class="code-keyword">def</span> <span class="code-function">fren_yap</span>(<span class="code-variable">self</span>, <span class="code-variable">azalis</span>):
+        <span class="code-variable">self</span>.<span class="code-variable">hiz</span> <span class="code-operator">-=</span> <span class="code-variable">azalis</span>
+        <span class="code-keyword">if</span> <span class="code-variable">self</span>.<span class="code-variable">hiz</span> <span class="code-operator"><</span> <span class="code-number">0</span>:
+            <span class="code-variable">self</span>.<span class="code-variable">hiz</span> <span class="code-operator">=</span> <span class="code-number">0</span>
+        <span class="code-function">print</span>(<span class="code-string">f"{self.marka} {self.model} hızı: {self.hiz} km/s"</span>)
+
+<span class="code-comment"># Nesneler (Object) oluşturma</span>
+<span class="code-variable">araba1</span> <span class="code-operator">=</span> <span class="code-builtin">Araba</span>(<span class="code-string">"BMW"</span>, <span class="code-string">"X5"</span>, <span class="code-number">2022</span>)
+<span class="code-variable">araba2</span> <span class="code-operator">=</span> <span class="code-builtin">Araba</span>(<span class="code-string">"Mercedes"</span>, <span class="code-string">"C200"</span>, <span class="code-number">2023</span>)
+
+<span class="code-comment"># Niteliklere erişim</span>
+<span class="code-function">print</span>(<span class="code-string">f"Araba 1: {araba1.marka} {araba1.model}, Yıl: {araba1.yil}"</span>)
+
+<span class="code-comment"># Metotları çağırma</span>
+<span class="code-variable">araba1</span>.<span class="code-function">hizlan</span>(<span class="code-number">50</span>)
+<span class="code-variable">araba2</span>.<span class="code-function">hizlan</span>(<span class="code-number">70</span>)
+<span class="code-variable">araba1</span>.<span class="code-function">fren_yap</span>(<span class="code-number">20</span>)
+</code></pre>
+
+                    <h3>OOP Prensipleri:</h3>
+                    <ul>
+                        <li><span class="code-keyword">Kapsülleme (Encapsulation):</span> Verileri (nitelikler) ve bu veriler üzerinde çalışan metotları tek bir birim (sınıf) içinde bir araya getirme.</li>
+                        <li><span class="code-keyword">Miras (Inheritance):</span> Bir sınıfın (alt sınıf) başka bir sınıftan (üst sınıf) nitelik ve metotları devralabilmesi. Bu, kod tekrarını azaltır ve hiyerarşik ilişkiler kurmaya yardımcı olur.</li>
+                        <li><span class="code-keyword">Çok Biçimlilik (Polymorphism):</span> Farklı sınıflardaki nesnelerin aynı isimli metotlara sahip olabilmesi, ancak her birinin kendi sınıfına özgü şekilde davranması.</li>
+                        <li><span class="code-keyword">Soyutlama (Abstraction):</span> Karmaşık detayları gizleyerek sadece temel ve gerekli bilgileri gösterme.</li>
+                    </ul>
+                    <p>
+                        OOP, büyük ve karmaşık uygulamaların geliştirilmesinde, kodun daha yönetilebilir, genişletilebilir ve hata ayıklanabilir olmasını sağlar.
+                    </p>
+                </div>
+            </div>
+        </main>
+    </div>
+
+ <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+<script src="script.js"></script>
+</body>
+</html>

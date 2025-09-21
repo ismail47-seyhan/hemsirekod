@@ -1,0 +1,1319 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Halk Sağlığı Hemşireliği Portalı</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style1.css">
+</head>
+<body>
+    <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Menüyü Aç">
+        <i class="fas fa-bars"></i>
+    </button>
+
+    <div class="overlay" id="overlay" aria-hidden="true"></div>
+
+    <div class="container">
+        <aside class="sidebar" id="sidebar">
+            <div class="sidebar-header">
+                <h2><i class="fas fa-hand-holding-medical"></i> HALK SAĞLIĞI</h2>
+            </div>
+            
+            <div class="menu-section">
+                <div class="menu-title" onclick="showContent('halk-sagligi-giris')">
+                    <i class="fas fa-book-medical"></i>
+                    <span>Halk Sağlığı Konuları</span>
+                    <i class="fas fa-chevron-down"></i> 
+                </div>
+                <div class="submenu active" id="konular-menu">
+                    <div class="submenu-item" onclick="showContent('halk-sagligi-giris')">Halk Sağlığı /Halk Sağlığı Hemşireliği</div>
+                    <div class="submenu-item" onclick="showContent('saglik-hizmetleri-orgutlenme')">Sağlık Hizmetlerinin Örgütlenmesi</div>
+                    <div class="submenu-item" onclick="showContent('birinci-basamak-kayit-sistemleri')">Birinci Basamakta Kullanılan Kayıt Sistemleri</div>
+                    <div class="submenu-item" onclick="showContent('aile-sagligi-hemsireligi')">Aile Sağlığı Hemşireliği</div>
+                    <div class="submenu-item" onclick="showContent('sagligin-gelistirilmesi')">Sağlığın Geliştirilmesi</div>
+                    <div class="submenu-item" onclick="showContent('ev-ziyaretleri')">Ev Ziyaretleri ve Aileyi Tanıma Süreci</div>
+                    <div class="submenu-item" onclick="showContent('toplumla-iletisim-egitim')">Toplumla İletişim ve Sağlık Eğitimi</div>
+                    <div class="submenu-item" onclick="showContent('rehberlik-danismanlik-taramalar')">Rehberlik, Danışmanlık ve Erken Tanı Taramaları</div>
+                    <div class="submenu-item" onclick="showContent('cevre-sagligi-kulturlerarasi')">Çevre Sağlığı ve Kültürlerarası Hemşirelik</div>
+                    <div class="submenu-item" onclick="showContent('okul-sagligi')">Okul Sağlığı Hemşireliği</div>
+                    <div class="submenu-item" onclick="showContent('toplumu-tanima-is-sagligi')">Toplumu Tanıma ve İş/İşçi Sağlığı Hemşireliği</div>
+                    <div class="submenu-item" onclick="showContent('riskli-gruplarda-rol')">Toplumda Riskli Gruplarda Halk Sağlığı Hemşiresinin Rolü</div>
+                    <div class="submenu-item" onclick="showContent('bulasici-hastaliklar-ruh-sagligi')">Bulaşıcı Hastalıklar ve Toplum Ruh Sağlığı Hemşireliği</div>
+                    <div class="submenu-item" onclick="showContent('yas-donemleri-izlem')">Yaş Dönemleri ve Birey İzlemleri</div>
+                    <div class="submenu-item" onclick="showContent('yasli-sagligi')">Yaşlı Sağlığı ve Halk Sağlığı Hemşiresinin Rolü</div>
+                    <div class="submenu-item" onclick="showContent('kronik-hastalik-yonetimi-evde-bakim')">Kronik Hastalık Yönetimi, Olağan Dışı Durumlar ve Evde Bakım</div>
+                </div>
+            </div>
+        </aside>
+
+        <main class="content">
+            <div class="content-header">
+                <h1>Halk Sağlığı Hemşireliği Portalı</h1>
+                <p>Sol menüden bir konu seçerek detaylı bilgilere ulaşabilirsiniz.</p><br>
+                 <a href="giriş.html" class="btn btn-primary mt-3">Detaylı ders içeriklerine(PDF) ve videolara ulaşabilirsiniz<br>(Ücretli)</a>
+            </div>
+            
+            <div class="content-body" id="content-display">
+                <div class="welcome-message active" id="welcome-content">
+                    <h2>Halk Sağlığı Hemşireliğine Hoş Geldiniz!</h2>
+                    <p>Bu portal, halk sağlığı hemşireliği alanındaki güncel bilgileri, temel kavramları ve uygulama esaslarını içermektedir. Hemşirelik öğrencilerinin ve sahada çalışan hemşirelerin bilgi birikimlerini güçlendirmeleri ve toplum sağlığına katkıda bulunmaları için tasarlanmıştır.</p>
+                </div>
+
+              <div class="content-section" id="halk-sagligi-giris-content">
+    <h2>Halk Sağlığı / Halk Sağlığı Hemşireliği</h2>
+    <p>
+        Halk Sağlığı, organize çabalar ve bilinçli toplumsal seçimler aracılığıyla hastalıkları önleme, yaşamı uzatma ve sağlığı geliştirme bilimi ve sanatıdır. 
+        Odak noktası, hastanelerdeki bireysel tedavi yerine, toplumun tamamının sağlığını iyileştirmek ve korumaktır. Bu, çevresel faktörlerden yaşam tarzı seçimlerine kadar geniş bir yelpazeyi kapsayan müdahalelerle gerçekleştirilir.
+    </p>
+
+    ---
+
+    <h3>Halk Sağlığı Hemşireliği Nedir?</h3>
+    <p>
+        Halk Sağlığı Hemşireliği, hemşirelik ilke ve uygulamalarını halk sağlığı bilimleriyle birleştiren özel bir uzmanlık alanıdır. 
+        Bu alandaki hemşireler, bireysel iyileşmeden çok, birey, aile, grup ve toplum sağlığını koruma, geliştirme ve hastalık durumunda bakımı sağlamak için çalışır. 
+        Temel amaç, toplumdaki sağlık eşitsizliklerini azaltmak ve herkesin daha sağlıklı bir yaşam sürmesine katkıda bulunmaktır.
+    </p>
+
+    ---
+
+    <h3>Temel Yaklaşımları:</h3>
+    <p>Halk sağlığı hemşireliğinin temel yaklaşımları şunlardır:</p>
+    <ul>
+        <li>
+            Koruyucu Yaklaşım: Hastalıkların ortaya çıkmasını önlemeye odaklanır ve üç ana düzeyde ele alınır:
+            <ul>
+                <li>Birincil Koruma: Hastalık başlamadan önce önleyici tedbirler almak (örneğin, aşılar, sağlık eğitimi, düzenli egzersiz teşviki, sağlıklı beslenme).</li>
+                <li>İkincil Koruma: Hastalığın erken evrelerinde tespit edilip ilerlemesini durdurmak (örneğin, erken tanı ve taramalar gibi meme kanseri taraması, hipertansiyon ölçümü).</li>
+                <li>Üçüncül Koruma: Hastalık veya sakatlık geliştikten sonra fonksiyonları iyileştirmek ve komplikasyonları önlemek (rehabilitasyon, kronik hastalık yönetimi eğitimi).</li>
+            </ul>
+        </li>
+        <li>
+            Toplum Odaklılık: Bireysel hastalıklara odaklanmak yerine, toplumu bir bütün olarak ele alır. 
+            Toplumun genel sağlık ihtiyaçlarını ve risk faktörlerini belirler ve bu ihtiyaçlara yönelik geniş kapsamlı müdahaleler geliştirir.
+        </li>
+        <li>
+            Katılımcılık: Toplumun kendi sağlığı ile ilgili kararlara aktif olarak katılımını teşvik eder. 
+            Bu, sağlık programlarının planlanması, uygulanması ve değerlendirilmesinde toplum üyelerinin söz sahibi olmasını içerir.
+        </li>
+        <li>
+            Sağlık Eğitimi: Bireylerin ve toplumun sağlığına ilişkin bilgi ve becerilerini artırmayı, sağlıklı yaşam tarzı seçimleri yapmalarını sağlamayı hedefler. 
+            Bu, hastalık önleme, beslenme, hijyen ve kronik hastalık yönetimi gibi konuları kapsar.
+        </li>
+        <li>
+            Eşitlik ve Adalet: Sağlık hizmetlerine erişimde ve sağlık sonuçlarında eşitliği sağlamayı amaçlar. 
+            Risk altındaki veya dezavantajlı gruplara özel dikkat gösterir, sağlık hizmetlerinin herkes için ulaşılabilir ve adil olmasını sağlamaya çalışır.
+        </li>
+    </ul>
+
+    ---
+
+    <h3>Halk Sağlığı Hemşiresinin Görevleri:</h3>
+    <p>Halk sağlığı hemşireleri, toplum sağlığının korunması ve geliştirilmesinde çok yönlü görevler üstlenir:</p>
+    <ul>
+        <li>
+            Toplumun Sağlık Durumunu Değerlendirmek ve Risk Faktörlerini Belirlemek: Demografik verileri, hastalık oranlarını, 
+            çevresel etkenleri ve sağlık davranışlarını analiz ederek toplumun sağlık profilini çıkarır ve olası risk alanlarını tespit eder.
+        </li>
+        <li>
+            Sağlık Taramaları ve Bağışıklama Programları Düzenlemek: Erken tanı ve önleme amacıyla okul taramaları, 
+            kanser taramaları (örneğin servikal kanser taraması), kan basıncı ölçümleri gibi taramalar yapar. 
+            Aşılama kampanyaları düzenleyerek toplum bağışıklığını artırır.
+        </li>
+        <li>
+            Sağlık Eğitimi ve Danışmanlık Hizmetleri Sunmak: Okullarda, toplum merkezlerinde veya ev ziyaretlerinde 
+            sağlıklı beslenme, hijyen, sigarayı bırakma, stres yönetimi gibi konularda eğitimler ve bireysel danışmanlık sağlar.
+        </li>
+        <li>
+            Kronik Hastalıkların Yönetimine Destek Olmak: Diyabet, hipertansiyon, astım gibi kronik hastalığı olan bireylere 
+            hastalıklarını yönetmeleri, ilaçlarını düzenli kullanmaları ve sağlıklı yaşam tarzı benimsemeleri konusunda destek ve rehberlik eder.
+        </li>
+        <li>
+            Acil Durumlarda ve Afetlerde Toplum Sağlığını Korumak: Doğal afetler veya salgın hastalıklar gibi acil durumlarda 
+            ilk müdahale ekiplerinde yer alır, salgınların kontrol altına alınması, yaralı ve hastaların bakımı ve psikososyal destek sağlar.
+        </li>
+        <li>
+            Çevre Sağlığı Sorunlarına Yönelik Çalışmalar Yapmak: Temiz su kaynaklarına erişim, atık yönetimi, hava kirliliği gibi 
+            çevresel faktörlerin sağlık üzerindeki etkilerini izler ve bu sorunların çözümü için ilgili kurumlarla işbirliği yapar.
+        </li>
+        <li>
+            İş Yerlerinde Çalışan Sağlığını Korumak ve Geliştirmek: İş sağlığı ve güvenliği programlarının geliştirilmesine katılır, 
+            iş yerinde sağlık taramaları yapar, işe bağlı hastalık ve yaralanmaları önleyici eğitimler verir.
+        </li>
+        <li>
+            Araştırmalar Yaparak Kanıta Dayalı Uygulamaları Desteklemek: Toplum sağlığı alanındaki sorunları belirlemek, 
+            müdahalelerin etkinliğini değerlendirmek ve en iyi uygulamaları geliştirmek için araştırmalar yürütür veya destekler.
+        </li>
+    </ul>
+    <p>
+        Halk sağlığı hemşireleri, toplumun sağlığını bir bütün olarak ele alarak, önleyici, geliştirici ve koruyucu roller üstlenirler. 
+        Bu dinamik ve geniş kapsamlı alan, bireylerin ve toplulukların daha sağlıklı bir geleceğe sahip olmasında kilit bir rol oynar.
+    </p>
+</div>
+                
+                <div class="content-section" id="saglik-hizmetleri-orgutlenme-content">
+    <h2>Sağlık Hizmetlerinin Örgütlenmesi</h2>
+    <p>
+        Sağlık hizmetlerinin örgütlenmesi, bir ülkede veya bölgede sağlık hizmetlerinin nasıl **planlandığını, organize edildiğini, sunulduğunu ve finanse edildiğini** kapsayan karmaşık bir yapıdır. 
+        Bu organizasyon, toplumun sağlık ihtiyaçlarını karşılamak ve bireylerin sağlıklı bir yaşam sürmelerini desteklemek için tasarlanmıştır. 
+        Bir halk sağlığı hemşiresi için bu yapıları ve işleyişi bilmek, **etkili hizmet sunumu** ve sağlık alanında **savunuculuk** yapabilmek adına kritik öneme sahiptir.
+    </p>
+
+    ---
+
+    <h3>Sağlık Hizmeti Sunum Modelleri:</h3>
+    <p>Sağlık hizmetleri genellikle basamaklı bir sistemle sunulur. Bu basamaklar, hizmetin karmaşıklığına ve uzmanlık düzeyine göre ayrılır:</p>
+    <ul>
+        <li>
+            Birinci Basamak Sağlık Hizmetleri: Hastaların sağlık sorunları için ilk başvuru noktasıdır. 
+            Bu basamakta genellikle **aile hekimliği, toplum sağlığı merkezleri, ana çocuk sağlığı merkezleri** gibi kurumlar yer alır. 
+            Halk sağlığı hemşiresinin ana çalışma alanı burasıdır. Birinci basamak, hastalıkların önlenmesi (koruyucu hizmetler), 
+            erken tanı, tedavi ve rehabilitasyon gibi hem **koruyucu hem de iyileştirici hizmetlerin temelini** oluşturur. 
+            Toplum tabanlı sağlık hizmetlerinin kalbi niteliğindedir.
+        </li>
+        <li>
+            İkinci Basamak Sağlık Hizmetleri: Genel hastaneler ve dal hastaneleri (örneğin, çocuk hastanesi, kadın doğum hastanesi) gibi 
+            **uzmanlık gerektiren hizmetlerin** sunulduğu basamaktır. Hastalar genellikle birinci basamaktan gelen sevk ile buraya yönlendirilir. 
+            Daha ileri tanı ve tedavi yöntemleri bu basamakta uygulanır.
+        </li>
+        <li>
+            Üçüncü Basamak Sağlık Hizmetleri: **Üniversite hastaneleri, eğitim ve araştırma hastaneleri** gibi 
+            **ileri düzeyde tanı ve tedavi hizmetlerinin** sunulduğu, özellikli ve karmaşık vakaların yönetildiği basamaktır. 
+            Bu kurumlar aynı zamanda tıp eğitimi ve araştırmaların yapıldığı yerlerdir. Organ nakli, kalp cerrahisi gibi 
+            yüksek teknoloji ve uzmanlık gerektiren işlemler bu basamakta gerçekleştirilir.
+        </li>
+    </ul>
+
+    ---
+
+    <h3>Sağlık Sistemlerinin Temel Bileşenleri:</h3>
+    <p>Bir sağlık sisteminin etkin bir şekilde çalışabilmesi için belirli temel bileşenlere ihtiyaç duyar:</p>
+    <ul>
+        <li>
+            Finansman: Sağlık hizmetlerinin nasıl finanse edildiğini ifade eder. 
+            Bu, **devlet bütçesinden karşılanma, zorunlu veya özel sağlık sigorta primleri** veya hastaların doğrudan **cepten ödeme** yapması gibi farklı modellerle sağlanabilir. 
+            Finansman modeli, hizmetlere erişimi ve kalitesini doğrudan etkiler.
+        </li>
+        <li>
+            İnsan Kaynakları: Sağlık hizmetlerini sunan profesyonelleri kapsar. 
+            **Doktorlar, hemşireler, ebeler, teknisyenler**, paramedikler ve diğer sağlık destek personeli gibi çeşitli disiplinlerden oluşur. 
+            İnsan kaynaklarının yeterli eğitimi, ülke genelindeki dengeli dağılımı ve etkin yönetimi hayati önem taşır.
+        </li>
+        <li>
+            Altyapı: Hastaneler, klinikler, laboratuvarlar, sağlık ocakları, dispanserler gibi sağlık hizmetlerinin sunulduğu **fiziksel yapıları** ve tesisleri ifade eder. 
+            Modern ve yeterli altyapı, kaliteli hizmet sunumunun ön koşuludur.
+        </li>
+        <li>
+            İlaç ve Tıbbi Malzeme Tedariki: Tanı, tedavi ve bakım için gerekli olan ilaçların, aşıların, tıbbi cihazların ve sarf malzemelerinin 
+            **erişilebilirliğini, kalitesini ve düzenli dağıtımını** kapsar. Kesintisiz tedarik zinciri, sağlık hizmetlerinin sürdürülebilirliği için gereklidir.
+        </li>
+        <li>
+            Bilgi Sistemleri: Sağlık verilerinin (hasta kayıtları, teşhisler, tedaviler, epidemiyolojik veriler) 
+            **toplanması, analizi, depolanması ve raporlanması** için kullanılan sistemlerdir. 
+            Güçlü bilgi sistemleri, karar verme süreçlerini destekler, hizmet kalitesini artırır ve kaynakların etkin kullanımına yardımcı olur.
+        </li>
+    </ul>
+
+    ---
+
+    <h3>Türkiye'deki Sağlık Sistemi Yapısı:</h3>
+    <p>Türkiye'deki sağlık sistemi, genel olarak karma bir yapıya sahiptir ve hem kamu hem de özel sektörü içerir:</p>
+    <ul>
+        <li>
+            Sağlık Bakanlığı Merkezi ve Yerel Teşkilatları: Sağlık politikalarını belirleyen, uygulayan ve denetleyen ana otoritedir. 
+            Merkezi birimlerin yanı sıra il sağlık müdürlükleri gibi yerel teşkilatları da bulunur.
+        </li>
+        <li>
+            Aile Sağlığı Merkezleri (ASM) ve Toplum Sağlığı Merkezleri (TSM): Birinci basamak sağlık hizmetlerinin temelini oluşturur. 
+            ASM'ler, aile hekimleri ve aile sağlığı hemşirelerinin hizmet verdiği yerlerdir. 
+            TSM'ler ise koruyucu sağlık hizmetleri, çevre sağlığı ve halk sağlığı programları yürütür.
+        </li>
+        <li>
+            Devlet Hastaneleri, Üniversite Hastaneleri ve Özel Hastaneler: İkinci ve üçüncü basamak sağlık hizmetlerini sunan kuruluşlardır. 
+            Devlet hastaneleri ve üniversite hastaneleri kamuya aitken, özel hastaneler özel sektör tarafından işletilir.
+        </li>
+        <li>
+            Sosyal Güvenlik Kurumu (SGK) ve Sağlık Sigortası Sistemleri: Türkiye'de genel sağlık sigortası sistemi bulunmaktadır. 
+            Vatandaşların büyük çoğunluğu, SGK aracılığıyla sağlık hizmetlerinden faydalanır. 
+            Bu sistem, sağlık hizmetlerinin finansmanının önemli bir kısmını karşılar.
+        </li>
+    </ul>
+    <p>
+        Halk sağlığı hemşiresi olarak, bu sistem içindeki yerinizi, farklı basamaklar arasındaki sevk zincirini ve hizmet akışını bilmek, 
+        toplum sağlığına yönelik müdahalelerinizi daha etkili hale getirecek ve ihtiyaç duyan bireyleri doğru hizmetlere yönlendirmenizi sağlayacaktır. 
+        Sağlık hizmetlerinin örgütlenmesindeki bilgi birikiminiz, aynı zamanda sağlık politikalarının geliştirilmesinde de bir savunucu olmanıza olanak tanır.
+    </p>
+    ---
+    Bu bilgiler ışığında, Türkiye'deki sağlık sisteminin işleyişi hakkında başka merak ettikleriniz var mı?
+</div>
+
+               <div class="content-section" id="birinci-basamak-kayit-sistemleri-content">
+    <h2>Birinci Basamakta Kullanılan Kayıt Sistemleri</h2>
+    <p>
+        Birinci basamak sağlık hizmetlerinde kullanılan kayıt sistemleri, hasta takibi, hizmet planlaması, epidemiyolojik verilerin toplanması ve sağlık politikalarının oluşturulması için hayati öneme sahiptir. Bu sistemler, sağlık profesyonellerinin, özellikle de halk sağlığı hemşiresinin, görevlerini etkin bir şekilde yerine getirmesi için temel bir araçtır. Halk sağlığı hemşiresi, bu kayıtları doğru ve eksiksiz tutmakla yükümlüdür.
+    </p>
+
+    ---
+
+    <h3>Kayıt Sistemlerinin Önemi:</h3>
+    <p>Sağlık kayıt sistemlerinin önemi birçok boyutuyla açıklanabilir:</p>
+    <ul>
+        <li>
+            Süreklilik: Hasta takibinde sürekliliği sağlar, böylece sağlık profesyonelleri önceki ziyaretlere ilişkin bilgilere kolayca erişebilir. Bu, hasta geçmişinin tam olarak anlaşılmasına ve kesintisiz bakım sağlanmasına yardımcı olur.
+        </li>
+        <li>
+            Hizmet Kalitesi: Doğru ve güncel verilerle daha iyi tanı ve tedavi kararları alınmasına yardımcı olur. Eksiksiz kayıtlar, yanlış teşhis riskini azaltır ve hastaya özel, etkili tedavi planlarının oluşturulmasını destekler.
+        </li>
+        <li>
+            Hukuki Geçerlilik: Kayıtlar, hukuki süreçlerde kanıt niteliği taşır. Herhangi bir tıbbi-hukuki durumda, eksiksiz ve düzenli tutulan kayıtlar, sağlık profesyonelini ve kurumu korur.
+        </li>
+        <li>
+            Epidemiyolojik Veri Toplama: Hastalıkların yayılımı, risk faktörleri gibi toplum sağlığı verilerinin analizini sağlar. Bu veriler, salgınların izlenmesi, önleyici stratejilerin geliştirilmesi ve halk sağlığı müdahalelerinin hedeflenmesi için kritik öneme sahiptir.
+        </li>
+        <li>
+            Planlama ve Değerlendirme: Sunulan hizmetlerin etkinliğini değerlendirme ve gelecekteki hizmetleri planlama için temel oluşturur. Kayıtlar sayesinde, hangi hizmetlerin daha fazla ihtiyaç duyulduğu veya hangi alanlarda iyileştirme yapılması gerektiği belirlenebilir.
+        </li>
+    </ul>
+
+    ---
+
+    <h3>Temel Kayıt Türleri:</h3>
+    <p>Birinci basamak sağlık kuruluşlarında sıkça kullanılan temel kayıt türleri şunlardır:</p>
+    <ul>
+        <li>
+            Elektronik Sağlık Kayıtları (ESK/EHR): Günümüzde en yaygın ve tercih edilen yöntemdir. Merkezi veri tabanları aracılığıyla hastanın tüm sağlık bilgilerine (geçmiş hastalıklar, kullanılan ilaçlar, alerjiler, aşılar, muayene notları vb.) dijital ortamda hızlı ve güvenli bir şekilde erişim sağlar. Örneğin, Türkiye'deki E-Nabız sistemi bunun önemli bir örneğidir.
+        </li>
+        <li>
+            Hasta Dosyaları: Geleneksel kağıt tabanlı dosyalama sistemleridir. Hasta bilgileri, muayene notları, test sonuçları, tedavi planları gibi verileri içerir. Birçok kurumda dijitalleşmeye geçilse de, bazı yerlerde hala kullanılabilmektedir.
+        </li>
+        <li>
+            İzlem Defterleri/Kayıt Formları: Özellikle bebek-çocuk izlemleri, gebe izlemleri, aşı kayıtları, kronik hastalık takipleri gibi belirli programlara yönelik tutulan özel defterler veya basılı formlardır. Bu defterler, belirli bir popülasyonun veya hastalığın takibini kolaylaştırır.
+        </li>
+        <li>
+            Aşı Kartları: Çocukluk çağı ve yetişkin aşılamalarının kaydedildiği, bireye özel olarak verilen kartlardır. Ailelerin aşı takibini yapmalarına ve sağlık kurumlarının aşı programlarını denetlemesine yardımcı olur.
+        </li>
+        <li>
+            Sevk Formları: Hastanın daha ileri bir sağlık kuruluşuna yönlendirildiği durumlarda kullanılan resmi belgelerdir. Hastanın mevcut durumu, yapılan tetkikler ve sevk nedeni gibi bilgileri içerir.
+        </li>
+        <li>
+            Eğitim Kayıtları: Hastalara veya topluma verilen sağlık eğitimlerinin içeriğini, tarihini, eğitim materyallerini ve katılan bireyleri/grupları gösteren kayıtlardır. Bu kayıtlar, eğitim programlarının etkinliğini değerlendirmek için kullanılır.
+        </li>
+    </ul>
+
+    ---
+
+    <h3>Halk Sağlığı Hemşiresinin Rolü:</h3>
+    <p>Halk sağlığı hemşiresi, kayıt sistemlerinin doğru ve etkin kullanımı konusunda merkezi bir role sahiptir:</p>
+    <ul>
+        <li>
+            Kayıtların doğru, eksiksiz ve güncel olmasını sağlamak: Bu, hem bireysel hasta bakımı hem de toplum sağlığı verilerinin güvenilirliği açısından esastır.
+        </li>
+        <li>
+            Kayıt gizliliği ve veri güvenliği ilkelerine uymak: Hasta bilgilerinin mahremiyetini korumak ve yasal düzenlemelere uygun hareket etmek halk sağlığı hemşiresinin temel sorumluluklarındandır.
+        </li>
+        <li>
+            Verileri analiz ederek toplum sağlığı sorunlarını tespit etmek: Toplanan veriler ışığında, belirli hastalıkların yaygınlığı, risk grupları ve müdahale alanları belirlenebilir.
+        </li>
+        <li>
+            Toplanan verileri raporlayarak sağlık otoritelerine sunmak: Bu raporlar, ulusal ve bölgesel sağlık politikalarının belirlenmesinde ve kaynak tahsisinde kullanılır.
+        </li>
+        <li>
+            Yeni kayıt sistemlerinin entegrasyonuna ve kullanımına adaptasyon sağlamak: Teknolojik gelişmeleri takip ederek, elektronik sistemlere geçiş süreçlerinde aktif rol almak ve diğer sağlık çalışanlarına rehberlik etmek.
+        </li>
+    </ul>
+    <p>
+        Doğru kayıt tutma, halk sağlığı hemşiresinin hem bireysel hasta bakımında hem de toplum sağlığı müdahalelerinde temel bir yetkinliğidir. Sağlık verilerinin kalitesi, nihayetinde sunulan hizmetlerin kalitesini doğrudan etkiler.
+    </p>
+    ---
+    Birinci basamak sağlık hizmetlerindeki kayıt sistemleri hakkında başka sorularınız var mı?
+</div>
+
+               <div class="content-section" id="aile-sagligi-hemsireligi-content">
+    <h2>Aile Sağlığı Hemşireliği</h2>
+    <p>
+        Aile sağlığı hemşireliği, **aile odaklı bir yaklaşımla** aile bireylerinin tüm yaşam dönemlerindeki sağlık ihtiyaçlarını karşılamayı, hastalıkları önlemeyi, sağlığı geliştirmeyi ve kronik durumları yönetmeyi amaçlayan önemli bir halk sağlığı hemşireliği alanıdır. Bu uzmanlık alanı, sadece hastalıklara değil, sağlığın korunmasına ve iyileştirilmesine de odaklanarak kapsamlı bir hizmet sunar.
+    </p>
+
+    ---
+
+    <h3>Temel Yaklaşımlar ve İlkeler:</h3>
+    <p>Aile sağlığı hemşireliğinin temel yaklaşımları ve ilkeleri şunlardır:</p>
+    <ul>
+        <li>
+            Bütüncül Yaklaşım: Ailenin sadece fiziksel değil, psikososyal, kültürel ve ekonomik boyutlarını da dikkate alır. Aile üyelerinin birbirleriyle etkileşimlerini ve aile dinamiklerini değerlendirerek, sağlık sorunlarına geniş bir perspektiften yaklaşır.
+        </li>
+        <li>
+            Primer Bakım Odaklı: Birinci basamak sağlık hizmetlerinin temelini oluşturur. Ailenin sağlıkla ilgili ilk başvuru noktası ve sürekli sağlık danışmanıdır. Bu sayede, sağlık sorunları erken aşamada tespit edilebilir ve yönetilebilir.
+        </li>
+        <li>
+            Süreklilik: Ailenin yaşam döngüsü boyunca sağlık ihtiyaçlarını takip eder ve hizmet sunar. Doğum öncesi dönemden yaşlılık dönemine kadar her yaş grubundan bireyin sağlık takibini yaparak kesintisiz bir bakım sağlar.
+        </li>
+        <li>
+            Ev Odaklılık: Ev ziyaretleri aracılığıyla ailenin kendi doğal ortamında değerlendirilmesi ve müdahale edilmesi önem taşır. Bu yaklaşım, ailenin yaşam koşullarını, alışkanlıklarını ve destek sistemlerini daha iyi anlamayı sağlar.
+        </li>
+        <li>
+            Koruyucu ve Geliştirici: Hastalıkları önleyici (aşılar, taramalar, risk faktörlerinin belirlenmesi) ve sağlığı geliştirici (sağlıklı yaşam tarzı eğitimi, fiziksel aktivite, beslenme danışmanlığı) hizmetlere odaklanır.
+        </li>
+    </ul>
+
+    ---
+
+    <h3>Aile Sağlığı Hemşiresinin Rol ve Sorumlulukları:</h3>
+    <p>Aile sağlığı hemşiresi, geniş bir yelpazede görev ve sorumluluk üstlenir:</p>
+    <ul>
+        <li>
+            Sağlık Değerlendirmesi: Aile bireylerinin ve ailenin bir bütün olarak sağlık durumunu, risk faktörlerini, yaşam tarzlarını, kaynaklarını ve baş etme mekanizmalarını değerlendirir.
+        </li>
+        <li>
+            Bakım Planlama ve Uygulama: Ailenin sağlık gereksinimlerine yönelik bireyselleştirilmiş bakım planları oluşturur ve uygular. Buna gebelik takibi, bebek-çocuk izlemi, kronik hasta takibi ve yaşlı sağlığı hizmetleri dahildir.
+        </li>
+        <li>
+            Sağlık Eğitimi ve Danışmanlık: Hastalıkların önlenmesi, sağlıklı beslenme, egzersiz, hijyen, kronik hastalık yönetimi, anne sütüyle beslenme, cinsel sağlık ve aile planlaması gibi konularda kapsamlı eğitim ve danışmanlık sağlar.
+        </li>
+        <li>
+            Aşılama Hizmetleri: Çocukluk çağı ve yetişkin aşılarını düzenli olarak uygular ve kayıtlarını titizlikle tutar. Aşılama takvimlerine uyumu teşvik eder.
+        </li>
+        <li>
+            Taramalar: Rahim ağzı kanseri, meme kanseri, kolon kanseri gibi kanser taramalarına, obezite, diyabet ve hipertansiyon gibi kronik hastalık tarama programlarına katılımı teşvik eder ve bu taramaları yapar.
+        </li>
+        <li>
+            Kriz Yönetimi: Ailede yaşanan sağlık krizleri (akut hastalık, kronik hastalık tanısı, kayıp, engellilik, şiddet) durumunda aileye duygusal destek ve rehberlik eder, krizle baş etme stratejileri geliştirmelerine yardımcı olur.
+        </li>
+        <li>
+            Vaka Yönetimi: Kompleks sağlık ihtiyaçları olan veya birden fazla sağlık sorunu bulunan aileleri multidisipliner ekiple birlikte yönetir, gerekli sevkleri yapar ve hizmetlere erişimlerini koordine eder.
+        </li>
+        <li>
+            Savunuculuk: Ailenin sağlık haklarını ve hizmetlere erişimini sağlamak için savunuculuk yapar. Özellikle dezavantajlı veya risk altındaki ailelerin ihtiyaçlarının karşılanmasına yardımcı olur.
+        </li>
+        <li>
+            Kayıt Tutma ve Raporlama: Sunulan tüm hizmetlerin doğru, eksiksiz ve güncel kayıtlarını tutar. Bu kayıtlar, hizmetlerin değerlendirilmesi, planlaması ve sağlık otoritelerine raporlanması için temel oluşturur.
+        </li>
+    </ul>
+    <p>
+        Aile sağlığı hemşireliği, toplum sağlığının temel taşlarından biridir ve bireylerin sağlık yolculuklarında onlara rehberlik eden önemli bir köprüdür. Ailelerin sağlığını güçlendirerek daha sağlıklı nesillerin yetişmesine katkıda bulunur.
+    </p>
+    ---
+    Aile sağlığı hemşireliğinin önemi veya görevleri hakkında başka sorularınız var mı?
+</div>
+
+              <div class="content-section" id="sagligin-gelistirilmesi-content">
+    <h2>Sağlığın Geliştirilmesi</h2>
+    <p>
+        Sağlığın geliştirilmesi, insanların kendi sağlıklarını kontrol etme ve iyileştirme süreçlerini artırmalarını sağlayan bir yaklaşımdır. Bu, sadece hastalıkları önlemekle kalmaz, aynı zamanda bireylerin ve toplumların tam potansiyellerine ulaşabilmeleri için gerekli koşulları yaratmayı hedefler. Temelde, bireylerin ve toplulukların sağlıklarını iyileştirmek için bilgi, araç ve fırsatlarla donatılması anlamına gelir.
+    </p>
+
+    ---
+
+    <h3>Temel İlkeler ve Yaklaşımlar (Ottawa Şartı):</h3>
+    <p>1986'da kabul edilen Ottawa Sağlığı Geliştirme Şartı, sağlığın geliştirilmesinin beş temel eylem alanını tanımlamıştır. Bu alanlar, sağlık için kapsamlı ve çok sektörlü bir yaklaşımın önemini vurgular:</p>
+    <ol>
+        <li>
+            Sağlıklı Kamu Politikaları Oluşturma: Sağlığa olumlu etki eden politikaların geliştirilmesi ve uygulanması kritik önem taşır. Bu, sigara yasağı, gıda güvenliği düzenlemeleri, çevre koruma yasaları, trafik güvenliği önlemleri ve sağlıklı şehir planlamaları gibi geniş yelpazede adımları içerir.
+        </li>
+        <li>
+            Sağlık Destekleyici Ortamlar Yaratma: İnsanların yaşadığı, çalıştığı, öğrendiği ve eğlendiği yerlerde sağlığı destekleyen çevresel koşulların sağlanması esastır. Güvenli çalışma alanları, erişilebilir yeşil alanlar, temiz su kaynakları, sağlıklı okul ortamları ve toplu taşıma olanakları bu kapsamdadır.
+        </li>
+        <li>
+            Toplum Eylemlerini Güçlendirme: Toplumların sağlık konularında kendi karar alma ve uygulama süreçlerine aktif katılımını teşvik etmek, sürdürülebilir sağlık iyileştirmeleri için vazgeçilmezdir. Bu, yerel sağlık girişimlerinin desteklenmesi ve toplulukların kendi sağlık ihtiyaçlarını belirlemesine olanak tanımak anlamına gelir.
+        </li>
+        <li>
+            Kişisel Becerileri Geliştirme: Bireylerin sağlıklı seçimler yapabilmeleri için bilgi, beceri ve kendine güven kazanmalarını sağlama önemlidir. Beslenme eğitimi, stres yönetimi teknikleri, yaşam becerileri eğitimleri ve cinsel sağlık danışmanlığı gibi programlar bu amaca hizmet eder.
+        </li>
+        <li>
+            Sağlık Hizmetlerini Yeniden Yönlendirme: Sağlık sisteminin odağını hastalıklardan tedaviye yönelik yaklaşımdan, hastalıkları önleme ve sağlığın geliştirme yönüne kaydırmak hedeflenir. Bu, birinci basamak sağlık hizmetlerinin güçlendirilmesi, koruyucu hekimlik uygulamalarının yaygınlaştırılması ve sağlık profesyonellerinin bu alanda eğitilmesiyle mümkündür.
+        </li>
+    </ol>
+
+    ---
+
+    <h3>Halk Sağlığı Hemşiresinin Rolü:</h3>
+    <p>Halk sağlığı hemşiresi, sağlığın geliştirilmesi sürecinde çok yönlü ve kilit bir role sahiptir:</p>
+    <ul>
+        <li>
+            Eğitimci: Sağlıklı yaşam tarzları, hastalık önleme, risk faktörleri, beslenme, egzersiz ve hijyen gibi konularda bireylere, ailelere ve topluluklara bilgi sağlar. Bu eğitimler, farkındalığı artırır ve sağlıklı davranışları teşvik eder.
+        </li>
+        <li>
+            Danışman: Sağlıkla ilgili kararlarında bireylere ve ailelere rehberlik eder, onların özel durumlarına uygun, kişiselleştirilmiş tavsiyelerde bulunur.
+        </li>
+        <li>
+            Savunucu: Sağlıklı kamu politikalarının geliştirilmesi, uygun kaynakların ayrılması ve uygulanması için toplumsal düzeyde savunuculuk yapar. Bu, sağlık eşitsizliklerinin azaltılmasına katkıda bulunur.
+        </li>
+        <li>
+            Toplum Lideri: Toplumun kendi sağlık sorunlarını tanımlamasına, çözüm üretmesine yardımcı olur ve toplulukları ortak sağlık hedefleri doğrultusunda mobilize eder. Toplumun katılımını teşvik ederek sürdürülebilir değişimleri destekler.
+        </li>
+        <li>
+            Kaynak Sağlayıcı/Yönlendirici: Bireylerin ve toplulukların ihtiyaç duydukları sağlık kaynaklarına (sağlık hizmetleri, sosyal destek programları, ruh sağlığı hizmetleri) erişimini kolaylaştırır ve doğru yönlendirmeleri yapar.
+        </li>
+        <li>
+            Araştırmacı: Sağlık geliştirme programlarının etkinliğini değerlendirir, yeni kanıtlar toplar ve bu kanıtları temel alarak daha etkili uygulamalar geliştirir. Bilimsel verilerle desteklenen yaklaşımlar sunar.
+        </li>
+    </ul>
+    <p>
+        Sağlığın geliştirilmesi, hastalıkların ortaya çıkmadan engellenmesi ve bireylerin yaşam kalitesinin artırılması için proaktif bir yaklaşımdır. Halk sağlığı hemşiresi bu süreçte, bireylerin ve toplumların sağlık kapasitelerini güçlendirerek, daha sağlıklı ve dirençli topluluklar inşa edilmesinde temel bir rol oynar.
+    </p>
+    ---
+    Sağlığın geliştirilmesi veya halk sağlığı hemşireliğinin diğer yönleri hakkında daha fazla bilgi almak ister misiniz?
+</div>
+
+              <div class="content-section" id="ev-ziyaretleri-content">
+    <h2>Ev Ziyaretleri ve Halk Sağlığı Hemşiresinin Aileyi Tanıma Süreci (Vaka Yönetimi, Danışmanlık)</h2>
+    <p>
+        Ev ziyaretleri, halk sağlığı hemşireliğinin en temel ve etkili uygulamalarından biridir. Ailenin kendi doğal ortamında, sağlık ihtiyaçlarını bütüncül bir yaklaşımla değerlendirme, destekleme ve müdahale etme imkanı sunar. Bu uygulama, hemşireye ailenin yaşam koşullarını, kültürel değerlerini ve sosyal dinamiklerini daha yakından anlama fırsatı verir.
+    </p>
+
+    ---
+
+    <h3>Ev Ziyaretinin Amaçları:</h3>
+    <p>Ev ziyaretlerinin başlıca amaçları şunlardır:</p>
+    <ul>
+        <li>Ailenin fiziksel, sosyal, ekonomik ve kültürel çevresini yerinde değerlendirmek. Bu, ailenin sağlığını etkileyen dış faktörleri anlamayı sağlar.</li>
+        <li>Ailenin sağlık gereksinimlerini ve sorunlarını belirlemek. Bu sayede, ailenin öncelikli sağlık ihtiyaçlarına odaklanılır.</li>
+        <li>Ailenin güçlü yönlerini ve zorluklarla baş etme mekanizmalarını keşfetmek. Bu bilgiler, müdahale planlarının ailenin kapasitesine uygun şekilde tasarlanmasına yardımcı olur.</li>
+        <li>Sağlık eğitimi ve danışmanlık hizmetlerini aileye özel duruma göre sunmak. Her ailenin farklı ihtiyaçları olduğu için, eğitim ve danışmanlık da kişiselleştirilir.</li>
+        <li>Hastalıkların önlenmesi ve sağlığın geliştirilmesi için bireyselleştirilmiş müdahaleler planlamak ve uygulamak. Bu, aşı takibi, taramalar veya yaşam tarzı değişiklikleri gibi konuları içerebilir.</li>
+        <li>Hizmetlere erişimde engelleri tespit etmek ve gidermek. Ulaşım sorunları, finansal kısıtlamalar veya bilgi eksikliği gibi engellerin aşılmasına destek olmak.</li>
+        <li>Vaka yönetimi ile karmaşık sağlık sorunları olan ailelere kapsamlı destek sağlamak. Birden fazla sağlık sorunu olan veya çoklu sağlık profesyonelinin desteğine ihtiyaç duyan aileler için koordinasyon sağlamak.</li>
+    </ul>
+
+    ---
+
+    <h3>Aileyi Tanıma Süreci (Hemşirelik Süreci Adımları):</h3>
+    <p>Halk sağlığı hemşiresi, aileyi tanıma sürecinde hemşirelik sürecinin adımlarını uygular:</p>
+    <ol>
+        <li>
+            Veri Toplama (Değerlendirme): Bu aşama, ailenin sağlık durumuna ilişkin kapsamlı bilgi toplamayı içerir:
+            <ul>
+                <li>Demografik Bilgiler: Aile üyelerinin sayısı, yaşları, cinsiyetleri, eğitim düzeyleri ve meslekleri gibi temel veriler.</li>
+                <li>Sağlık Öyküsü: Aile üyelerinin geçmiş hastalıkları, genetik yatkınlıklar, aşı durumları ve mevcut kronik hastalıkları.</li>
+                <li>Çevre Değerlendirmesi: Ev koşulları (hijyen, güvenlik, barınma durumu), içme suyu kaynakları, kanalizasyon sistemi ve çöp durumu gibi çevresel faktörler.</li>
+                <li>Sosyal ve Ekonomik Durum: Ailenin gelir düzeyi, sosyal destek sistemleri (akrabalar, arkadaşlar, komşuluk ilişkileri) ve toplumsal katılımları.</li>
+                <li>Aile İşlevleri: Aile içi iletişim şekilleri, rol dağılımı, karar alma süreçleri ve problem çözme becerileri.</li>
+                <li>Beslenme Alışkanlıkları: Ailenin gıda güvenliği (yeterli ve dengeli beslenmeye erişim), beslenme şekli ve alışkanlıkları.</li>
+                <li>Yaşam Tarzı: Fiziksel aktivite düzeyleri, sigara ve alkol kullanımı gibi sağlık davranışları.</li>
+            </ul>
+        </li>
+        <li>
+            Tanılama: Toplanan verilere dayanarak ailenin mevcut ve potansiyel sağlık sorunlarını belirlemek ve hemşirelik tanılarını koymak (örneğin, "Etkisiz Aile Baş Etme", "Riskli Beslenme Alışkanlıkları", "Sağlık Bilgi Eksikliği", "Ev İçi Güvenlik Riski").</li>
+        <li>
+            Planlama: Belirlenen tanılara yönelik ulaşılabilir, ölçülebilir, gerçekçi ve zaman kısıtlı hedefler belirlemek. Bu hedeflere ulaşmak için hemşirelik girişimlerini (yapılacak eylemleri) planlamak. Bu aşamada aile üyeleri de planlama sürecine dahil edilir.</li>
+        <li>
+            Uygulama: Planlanan girişimleri aile ile işbirliği içinde hayata geçirmek. Bu, sağlık eğitimi verme, ilgili kaynaklara yönlendirme, bakım uygulama veya koordinasyon sağlama gibi faaliyetleri kapsayabilir.</li>
+        <li>
+            Değerlendirme: Uygulanan girişimlerin etkinliğini ve belirlenen hedeflere ne ölçüde ulaşıldığını değerlendirmek. Bu aşamada, ailenin geri bildirimi de alınır ve gerekirse bakım planı revize edilir.
+        </li>
+    </ol>
+
+    ---
+
+    <h3>Vaka Yönetimi ve Danışmanlık:</h3>
+    <p>Ev ziyaretleri sırasında halk sağlığı hemşiresinin öne çıkan rollerinden ikisi vaka yönetimi ve danışmanlıktır:</p>
+    <ul>
+        <li>
+            Vaka Yönetimi: Özellikle çoklu sağlık sorunları olan, karmaşık ihtiyaçlara sahip veya birden fazla sağlık profesyonelinin desteğine ihtiyaç duyan ailelerde hemşirenin koordinatör rol üstlenmesidir. Hemşire, ailenin farklı sağlık ve sosyal hizmetlere erişimini kolaylaştırır, hizmetlerin bütünlüğünü ve sürekliliğini sağlamak için diğer disiplinlerle işbirliği yapar.
+        </li>
+        <li>
+            Danışmanlık: Aile üyelerinin sağlıkla ilgili endişeleri, kararları ve sorunları hakkında rehberlik etmek, alternatif çözümler sunmak ve destek olmak. Danışmanlık, sadece bilgi aktarımından çok, bireyin veya ailenin kendi sağlık kararlarını vermesini güçlendirmeyi hedefler. Hemşire, dinleyici ve kolaylaştırıcı bir rol üstlenir.
+        </li>
+    </ul>
+    <p>
+        Ev ziyaretleri, halk sağlığı hemşiresine sadece klinik bilgi değil, aynı zamanda empati, kültürel duyarlılık ve etkili iletişim becerileri kazandıran eşsiz bir deneyim sunar. Bu, hemşirelerin topluma dayalı sağlık hizmetlerinin kalitesini artırmalarına olanak tanır.
+    </p>
+    ---
+    Ev ziyaretleri ve halk sağlığı hemşireliğinin diğer yönleri hakkında daha fazla bilgi almak ister misiniz?
+</div>
+
+               <div class="content-section" id="toplumla-iletisim-egitim-content">
+    <h2>Toplumla İletişim, Sağlık Eğitimi</h2>
+    <p>
+        Halk sağlığı hemşireliğinin temelini oluşturan bu iki kavram, toplumun sağlık düzeyini yükseltmek için vazgeçilmezdir. Etkili iletişim, sağlık eğitiminin kapılarını açar ve bireylerin sağlıklarını iyileştirmeye yönelik kalıcı davranış değişikliklerinin temelini atar.
+    </p>
+
+    ---
+
+    <h3>Toplumla İletişim:</h3>
+    <p>
+        Toplumla iletişim, halk sağlığı hemşiresinin toplumun üyeleri, grupları ve organizasyonlarıyla bilgi alışverişinde bulunma, güven ilişkisi kurma ve ortak hedefler doğrultusunda işbirliği yapma sürecidir. Bu, tek yönlü bir bilgi aktarımı değil, **çift yönlü bir diyalogdur**; karşılıklı anlayış ve güvene dayanır.
+    </p>
+    <ul>
+        <li>
+            Sözlü İletişim: Konuşmalar, grup toplantıları ve sunumlar gibi yüz yüze etkileşimleri içerir. Hemşirenin net, anlaşılır ve kültürel olarak uygun bir dil kullanması bu noktada hayati önem taşır.
+        </li>
+        <li>
+            Sözsüz İletişim: Beden dili, mimikler, göz teması gibi unsurlar, sözlü mesajı destekler veya bazen tamamen değiştirir. Güven verici ve açık bir duruş sergilemek, topluluk üyeleriyle sağlam bir bağ kurmada yardımcı olur.
+        </li>
+        <li>
+            Yazılı İletişim: Broşürler, posterler, sağlık bilgisi içeren makaleler ve sosyal medya paylaşımları gibi basılı veya dijital materyalleri kapsar. Bu materyallerin hedef kitlenin okuryazarlık düzeyine ve kültürel arka planına uygun olması, mesajın etkili bir şekilde iletilmesini sağlar.
+        </li>
+        <li>
+            Dinleme Becerileri: Toplumun endişelerini, ihtiyaçlarını ve bakış açılarını anlamak için aktif ve empatik dinleme şarttır. Bu, bireylerin kendilerini değerli hissetmelerini sağlar ve hemşireye gerçek ihtiyaçları tespit etme fırsatı verir.
+        </li>
+        <li>
+            Kültürel Duyarlılık: Toplumun değerlerine, inançlarına ve geleneklerine saygı göstermek, iletişimi buna göre uyarlamak demektir. Sağlık mesajlarının kültürel bağlamda anlaşılır ve kabul edilebilir olması, eğitimlerin başarısı için kritik öneme sahiptir.
+        </li>
+    </ul>
+
+    ---
+
+    <h3>Sağlık Eğitimi:</h3>
+    <p>
+        Sağlık eğitimi, bireylere, ailelere ve topluluklara sağlıklarını korumak ve geliştirmek için gerekli bilgi ve becerileri kazandırma sürecidir. Temel amaç, insanların **sağlıkla ilgili bilinçli kararlar almasını ve sağlıklı davranışları benimsemesini** sağlamaktır. Bu, sadece hastalık bilgisi vermekle kalmaz, aynı zamanda bireylerin kendi sağlıklarını yönetme yetkinliklerini artırır.
+    </p>
+
+    <h3>Sağlık Eğitiminin Hedefleri:</h3>
+    <p>Sağlık eğitiminin belirgin hedefleri şunlardır:</p>
+    <ul>
+        <li>Sağlık bilgisini artırmak: Bireylerin doğru ve güncel sağlık bilgilerine ulaşmasını sağlamak.</li>
+        <li>Sağlıkla ilgili olumlu tutum ve inançlar geliştirmek: Sağlıklı yaşam tarzını benimsemeye yönelik motivasyonu artırmak.</li>
+        <li>Sağlıklı davranışları benimsemek için gerekli becerileri kazandırmak: Örneğin, doğru hijyen uygulamaları, düzenli egzersiz rutinleri veya dengeli beslenme alışkanlıkları gibi pratik beceriler sunmak.</li>
+        <li>Sağlık hizmetlerinden doğru ve etkin bir şekilde yararlanmayı öğretmek: Bireylerin ne zaman, nerede ve nasıl sağlık hizmetlerine başvuracaklarını bilmelerini sağlamak.</li>
+    </ul>
+
+    <h3>Sağlık Eğitiminde Halk Sağlığı Hemşiresinin Rolü:</h3>
+    <p>Halk sağlığı hemşiresi, sağlık eğitimi sürecinde çok önemli görevler üstlenir:</p>
+    <ul>
+        <li>
+            Eğitim İhtiyacını Belirleme: Toplumun veya bireylerin hangi sağlık konularında bilgiye veya beceriye ihtiyacı olduğunu tespit etmek için değerlendirmeler yapar.
+        </li>
+        <li>
+            Eğitim Planlama: Hedef kitleye (yaş, eğitim düzeyi, kültürel arka plan) uygun, anlaşılır ve ilgi çekici eğitim materyalleri ve yöntemleri geliştirir. Planlama, öğrenme hedeflerini ve değerlendirme kriterlerini de içerir.
+        </li>
+        <li>
+            Eğitimi Uygulama: Çeşitli yöntemler kullanarak (bireysel görüşmeler, grup eğitimleri, seminerler, atölye çalışmaları, ev ziyaretleri) eğitimi sunar. Katılımcıların aktif katılımını teşvik eden interaktif yaklaşımları tercih eder.
+        </li>
+        <li>
+            Eğitimi Değerlendirme: Eğitimin hedeflerine ulaşıp ulaşmadığını, katılımcıların bilgi, tutum ve davranışlarında herhangi bir değişiklik olup olmadığını değerlendirir. Bu değerlendirme, gelecekteki eğitim programlarını iyileştirmek için geri bildirim sağlar.
+        </li>
+        <li>
+            Uygun Materyal Kullanımı: Broşürler, görsel materyaller, modeller, interaktif uygulamalar veya dijital platformlar gibi çeşitli materyallerden yararlanarak eğitimi daha etkili ve çekici hale getirir.
+        </li>
+    </ul>
+    <p>
+        Etkili toplum iletişimi ve sağlık eğitimi, halk sağlığı hemşiresinin toplumda pozitif sağlık değişimleri yaratmasındaki en güçlü araçlarıdır. Bu beceriler, hemşirelerin toplulukların sağlık potansiyellerini tam olarak ortaya çıkarmalarına yardımcı olur.
+    </p>
+    ---
+    Toplumla iletişim ve sağlık eğitimi konusunda başka merak ettiğiniz bir nokta var mı?
+</div>
+
+                <div class="content-section" id="rehberlik-danismanlik-taramalar-content">
+    <h2>Rehberlik, Danışmanlık ve Erken Tanı Taramaları</h2>
+    <p>
+        Halk sağlığı hemşireliği, sadece hastalıkların tedavisini değil, aynı zamanda onların önlenmesini ve erken tanınmasını da esas alır. Rehberlik, danışmanlık ve erken tanı taramaları, bu hedefe ulaşmada merkezi bir role sahiptir; çünkü hastalıklar henüz ilerlemeden müdahale etme ve bireylerin sağlık bilinçlerini artırma fırsatı sunar.
+    </p>
+
+    ---
+
+    <h3>Rehberlik ve Danışmanlık:</h3>
+    <p>
+        **Rehberlik**, bireylere ve topluluklara sağlıkla ilgili konularda bilgi sunarak ve seçenekler hakkında yol göstererek bilinçli kararlar almalarına yardımcı olma sürecidir. Bu yaklaşım daha çok bilgi verme ve doğru yöne yönlendirme odaklıdır. Örneğin, bir hemşirenin aşıların önemi hakkında bilgi vermesi rehberlik kapsamına girer.
+    </p>
+    <p>
+        **Danışmanlık** ise, daha derinlemesine bir etkileşimdir. Bireyin veya ailenin sağlık sorunlarını anlamasına, duygularını ifade etmesine, kendi çözüm yollarını bulmasına ve zorluklarla baş etme becerilerini geliştirmesine destek olmayı içerir. Danışmanlık sürecinde empati, aktif dinleme ve yargılamama esastır. Bu, bireyin kendi iç kaynaklarını harekete geçirmesine yardımcı olmayı amaçlar.
+    </p>
+
+    <h4>Halk Sağlığı Hemşiresinin Rolü:</h4>
+    <ul>
+        <li>Bilgi Sağlayıcı: Hastalıklar, risk faktörleri, sağlıklı yaşam tarzları, aşılar ve tarama testleri hakkında güncel ve doğru bilgi sunar. Bilginin anlaşılır ve erişilebilir olmasına özen gösterir.</li>
+        <li>Motivatör: Bireyleri sağlıklı davranışları benimsemeye veya gerekli sağlık hizmetlerine başvurmaya teşvik eder. Sağlık davranış değişikliği için gerekli motivasyonu sağlamaya çalışır.</li>
+        <li>Destekleyici: Sağlık sorunları veya zorlu kararlar karşısında bireylere duygusal ve pratik destek sağlar. Hastaların ve ailelerin süreçle baş etmelerine yardımcı olur.</li>
+        <li>Kaynak Yönlendirici: İhtiyaç duyan bireyleri gerekli sağlık ve sosyal hizmetlere doğru şekilde yönlendirir. Hizmetlere erişimde köprü görevi görür.</li>
+        <li>Davranış Değişikliği Kolaylaştırıcı: Bireylerin sigara bırakma, sağlıklı beslenme, düzenli egzersiz gibi davranış değişikliklerini yapmaları için stratejiler sunar ve bu süreçte onlara eşlik eder.</li>
+    </ul>
+
+    ---
+
+    <h3>Erken Tanı ve Taramalar:</h3>
+    <p>
+        **Erken tanı**, bir hastalığın belirti vermeden veya belirtileri çok hafifken, hastalığın ilerlemesini durdurmak veya seyrini yavaşlatmak amacıyla saptanmasıdır. Bu, tedavinin daha başarılı olma şansını artırır. **Taramalar** ise, belirti göstermeyen, ancak risk altında olabilecek geniş nüfus gruplarını veya bireyleri belirli bir hastalık açısından değerlendirmek için yapılan testlerdir. Toplum sağlığı için çok önemli koruyucu hizmetlerdir.
+    </p>
+
+    <h4>Önemli Erken Tanı ve Tarama Programları:</h4>
+    <ul>
+        <li>
+            Kanser Taramaları:
+            <ul>
+                <li>Meme Kanseri: Meme kendini muayenesi eğitimi, klinik meme muayenesi ve belirli yaş üstü kadınlar için mamografi çekilmesi.</li>
+                <li>Rahim Ağzı Kanseri: Pap Smear testi ve HPV (İnsan Papilloma Virüsü) testi ile düzenli taramalar.</li>
+                <li>Kolorektal Kanser: Gaitada gizli kan testi ve belirli yaş ve risk faktörleri olan bireyler için kolonoskopi.</li>
+            </ul>
+        </li>
+        <li>Diyabet Taramaları: Özellikle risk altındaki bireyler için açlık kan şekeri ölçümü ve oral glikoz tolerans testi.</li>
+        <li>Hipertansiyon Taramaları: Düzenli kan basıncı ölçümleri ile yüksek tansiyonun erken tespiti.</li>
+        <li>Osteoporoz Taramaları: Özellikle menopoz sonrası kadınlar ve risk grubundaki bireyler için kemik yoğunluğu ölçümleri.</li>
+        <li>Yenidoğan Taramaları: Doğum sonrası bebeklerde fenilketonüri ve hipotroidi gibi metabolik hastalıkların erken tanısı için topuk kanı testi.</li>
+        <li>Bebek ve Çocuk Gelişim Taramaları: Çocukların motor, bilişsel, sosyal ve dil gelişimlerinin düzenli takibi ve olası gecikmelerin erken tespiti.</li>
+        <li>İşitme ve Görme Taramaları: Özellikle çocuklarda ve yaşlılarda görülebilecek işitme ve görme sorunlarının erken tespiti.</li>
+    </ul>
+
+    <h4>Halk Sağlığı Hemşiresinin Rolü:</h4>
+    <ul>
+        <li>Toplumda tarama bilincini artırmak, tarama programlarının önemi hakkında bilgilendirme yapmak ve katılımı teşvik etmek.</li>
+        <li>Taramaları uygulamak veya uygulamasına yardımcı olmak, testlerin doğru şekilde yapılmasını sağlamak.</li>
+        <li>Tarama sonuçlarını yorumlamak ve pozitif çıkan bireyleri gerekli durumlarda daha ileri tetkik ve tedavi için sevk etmek.</li>
+        <li>Tarama sonrası takip ve danışmanlık hizmeti vermek, bireylerin tedavi sürecine uyumunu desteklemek.</li>
+        <li>Riskli grupları belirlemek ve onlara yönelik özel tarama programları önermek veya mevcut programlara yönlendirmek.</li>
+    </ul>
+    <p>
+        Rehberlik, danışmanlık ve erken tanı taramaları, halk sağlığı hemşiresinin proaktif rolünü güçlendirerek toplumda sağlıklı yaşam sürelerinin artırılmasına ve hastalık yükünün azaltılmasına önemli katkı sağlar. Bu yaklaşımlar, bireylerin kendi sağlıkları üzerinde daha fazla kontrol sahibi olmalarını ve yaşam kalitelerini yükseltmelerini destekler.
+    </p>
+    ---
+    Erken tanı taramaları veya danışmanlık hizmetleri hakkında aklınıza takılan başka bir şey var mı?
+</div>
+
+                <div class="content-section" id="cevre-sagligi-kulturlerarasi-content">
+    <h2>Çevre Sağlığı ve Kültürlerarası Hemşirelik</h2>
+    <p>
+        Halk sağlığı hemşireliği, bireyin sağlığını sadece bireysel faktörlerle değil, içinde yaşadığı çevre ve kültürel bağlamla birlikte değerlendiren bütüncül bir yaklaşıma sahiptir. **Çevre sağlığı** ve **kültürlerarası hemşirelik** bu bütüncül yaklaşımın önemli ve ayrılmaz bileşenleridir. Her iki alan da, bireylerin ve toplulukların sağlık çıktılarını doğrudan etkileyen dışsal faktörleri ele alır.
+    </p>
+
+    ---
+
+    <h3>Çevre Sağlığı:</h3>
+    <p>
+        Çevre sağlığı, fiziksel, kimyasal ve biyolojik faktörler ile sosyal ve kültürel çevre arasındaki etkileşimi inceleyerek insan sağlığını etkileyen tüm faktörleri kapsar. Temel amaç, çevresel riskleri belirlemek ve minimize etmek suretiyle hastalıkları önlemek, sağlığı geliştirmek ve yaşam kalitesini artırmaktır.
+    </p>
+
+    <h4>Çevre Sağlığının Temel Alanları:</h4>
+    <ul>
+        <li>Su Kalitesi ve Hijyeni: Güvenli içme suyu temini, atık suyun etkin yönetimi ve su kaynaklı hastalıkların (kolera, tifo gibi) önlenmesi bu alandaki temel konulardır.</li>
+        <li>Hava Kalitesi: Hava kirliliği kaynakları (endüstriyel atıklar, araç egzozları, evsel yakıtlar) ve bunların insan sağlığı üzerindeki etkileri (solunum yolu hastalıkları, alerjiler, kalp-damar rahatsızlıkları) izlenir ve azaltılmaya çalışılır.</li>
+        <li>Atık Yönetimi: Katı ve sıvı atıkların uygun şekilde toplanması, depolanması, geri dönüştürülmesi ve bertaraf edilmesi büyük önem taşır. Özellikle tıbbi atık yönetimi, enfeksiyon kontrolü açısından kritiktir.</li>
+        <li>Gıda Güvenliği: Gıdaların üretimi, depolanması, hazırlanması ve tüketimi sırasındaki hijyen standartları, gıda kaynaklı hastalıkların (zehirlenmeler) önlenmesi için esastır.</li>
+        <li>Konut ve Çalışma Ortamı Sağlığı: Güvenli ve sağlıklı yaşam/çalışma alanlarının sağlanması, iç mekan hava kalitesi, zararlı maddelere maruz kalma riskleri ve iş kazalarının önlenmesi bu kapsamdadır.</li>
+        <li>Vektör Kontrolü: Hastalık taşıyan böcekler (sivrisinekler, keneler) ve kemirgenlerle mücadele, vektör kaynaklı hastalıkların (sıtma, Lyme hastalığı) yayılımını engellemek için yapılır.</li>
+        <li>İklim Değişikliği ve Sağlık: Aşırı hava olayları (sel, kuraklık), sıcaklık artışları, vektör kaynaklı hastalıkların yayılım alanlarının değişmesi gibi iklim değişikliğinin sağlık üzerindeki doğrudan ve dolaylı etkileri incelenir ve bunlara karşı adaptasyon stratejileri geliştirilir.</li>
+    </ul>
+
+    <h4>Halk Sağlığı Hemşiresinin Rolü:</h4>
+    <ul>
+        <li>Çevresel riskleri değerlendirme ve raporlama: Topluluklardaki potansiyel çevresel tehditleri (kirli su kaynakları, tehlikeli atık alanları) belirler ve ilgili kurumlara bildirir.</li>
+        <li>Topluma çevre sağlığı riskleri hakkında eğitim verme: Güvenli su kullanımı, gıda hijyeni, hava kirliliğinin etkileri gibi konularda farkındalık oluşturur.</li>
+        <li>Güvenli su, gıda ve hijyen uygulamaları hakkında danışmanlık: Bireylere ve ailelere pratik bilgiler sunarak sağlıklı çevre davranışlarını teşvik eder.</li>
+        <li>Çevresel tehlikelerin azaltılmasına yönelik politikaları savunma: Yerel ve ulusal düzeyde daha sağlıklı çevre politikalarının oluşturulması için aktif rol alır.</li>
+        <li>Hava kirliliği, iklim değişikliği gibi konularda farkındalık yaratma: Bu küresel sorunların yerel halk sağlığı üzerindeki etkileri konusunda toplumu bilgilendirir.</li>
+    </ul>
+
+    ---
+
+    <h3>Kültürlerarası Hemşirelik:</h3>
+    <p>
+        Kültürlerarası hemşirelik, farklı kültürel geçmişlere sahip bireylere ve topluluklara, onların kültürel değerlerini, inançlarını ve yaşam tarzlarını dikkate alarak **kültürel açıdan duyarlı ve yetkin bakım** sunmayı ifade eder. Kültürel yeterlilik, kaliteli ve hasta merkezli bakımın anahtarıdır; çünkü her bireyin sağlık algısı ve tedaviye yaklaşımı kültürel bağlamdan etkilenir.
+    </p>
+
+    <h4>Temel Kavramlar:</h4>
+    <ul>
+        <li>Kültür: Bir grup insanın paylaştığı inançlar, değerler, normlar, gelenekler, diller, davranışlar ve yaşam tarzları bütünüdür. Sağlık ve hastalık algısını doğrudan etkiler.</li>
+        <li>Kültürel Duyarlılık: Farklı kültürlerin varlığını kabul etmek, onlara saygı duymak ve kendi kültürel önyargılarının farkında olmak demektir.</li>
+        <li>Kültürel Yetkinlik: Kültürel farklılıkları anlamak, bu bilgiye dayanarak yargılamadan etkili iletişim kurmak ve bakım planlamasında bu bilgiyi etkili bir şekilde kullanma becerisidir.</li>
+        <li>Etnik Köken: Bireyin kültürel mirasından, ortak kökeninden ve paylaşılan kimliğinden gelen aidiyet duygusudur.</li>
+        <li>Sağlık İnançları ve Uygulamaları: Her kültürün hastalığa, sağlığa, tedaviye, iyileşmeye, acıya ve ölüme dair kendine özgü inanç ve uygulamaları vardır. Örneğin, bazı kültürlerde geleneksel tedavi yöntemleri modern tıbbın önüne geçebilir.</li>
+    </ul>
+
+    <h4>Halk Sağlığı Hemşiresinin Rolü:</h4>
+    <ul>
+        <li>Farklı kültürel grupların sağlık inançlarını ve uygulamalarını öğrenmek: Bu, bakımın kültürel olarak uygun olmasını sağlar.</li>
+        <li>Bireylerin ve ailelerin kültürel beklentilerini ve ihtiyaçlarını değerlendirmek: Bakım planı oluştururken bu beklentileri dikkate almak.</li>
+        <li>Bakım planlarını kültürel değerlere uygun şekilde bireyselleştirmek: Örneğin, beslenme tavsiyelerini kültürel diyet alışkanlıklarına göre uyarlamak.</li>
+        <li>Kültürel çatışmaları tanımak ve çözmeye yönelik stratejiler geliştirmek: Sağlık inançlarındaki farklılıklar nedeniyle ortaya çıkabilecek yanlış anlaşılmaları veya dirençleri yönetmek.</li>
+        <li>Dil bariyerlerini aşmak için tercümanlık hizmetlerinden yararlanmak: Etkili iletişimin sağlanması ve yanlış anlaşılmaların önüne geçilmesi için profesyonel tercümanlarla çalışmak.</li>
+        <li>Önyargılardan arınmış, kapsayıcı bir iletişim kurmak: Tüm bireylere eşit ve saygılı bir yaklaşımla hizmet sunmak.</li>
+    </ul>
+    <p>
+        Hem çevre hem de kültür, bireyin ve toplumun sağlığı üzerinde derinlemesine etkilere sahiptir. Halk sağlığı hemşiresi, bu faktörleri anlayarak, değerlendirerek ve yöneterek daha etkili, kapsamlı ve birey odaklı sağlık hizmetleri sunar. Bu bütüncül yaklaşım, toplumun genel sağlık düzeyinin yükseltilmesinde kritik bir rol oynar.
+    </p>
+    ---
+    Çevre sağlığı veya kültürlerarası hemşirelik alanında başka hangi konulara değinmemi istersiniz?
+</div>
+
+               <div class="content-section" id="okul-sagligi-content">
+    <h2>Okul Sağlığı Hemşireliği</h2>
+    <p>
+        Okul sağlığı hemşireliği, okul çağı çocuklarının ve gençlerin fiziksel, zihinsel, sosyal ve duygusal sağlıklarını korumayı, geliştirmeyi ve öğrenmelerini desteklemeyi amaçlayan önemli bir halk sağlığı hemşireliği alt dalıdır. Okul, çocukların yaşamının önemli bir bölümünü geçirdiği, büyüdüğü, geliştiği ve sağlığa etki eden bir ortam olduğu için, bu alandaki hemşirelik hizmetleri büyük bir önem taşır.
+    </p>
+
+    ---
+
+    <h3>Okul Sağlığı Programlarının Bileşenleri:</h3>
+    <p>Etkili bir okul sağlığı programı, birden fazla bileşenin bir araya gelmesiyle oluşur:</p>
+    <ul>
+        <li>
+            Sağlık Eğitimi: Öğrencilere sağlıklı yaşam tarzları, dengeli beslenme, kişisel hijyen, cinsel sağlık, madde bağımlılığı önleme, akran zorbalığı, ruh sağlığı ve stres yönetimi gibi konularda yaş gruplarına uygun ve interaktif eğitimler sunulur.
+        </li>
+        <li>
+            Sağlık Hizmetleri: Okulda temel sağlık hizmetlerinin sunulması esastır. Bu, düzenli aşılamalar, görme, işitme, skolyoz ve diş sağlığı gibi taramalar, ilk yardım ve acil durum yönetimi gibi hizmetleri kapsar. Diyabet veya astım gibi kronik hastalığı olan öğrencilerin takibi ve yönetimi de bu kapsamdadır.
+        </li>
+        <li>
+            Sağlıklı Okul Çevresi: Öğrenciler için güvenli ve hijyenik bir okul ortamı sağlamak kritik öneme sahiptir. Temiz içme suyu, uygun tuvaletler, güvenli oyun ve spor alanları, kantin denetimi, okul binasının fiziksel güvenliği ve acil durum planlaması bu bileşeni oluşturur.
+        </li>
+        <li>
+            Psikolojik Danışmanlık ve Sosyal Hizmetler: Öğrencilerin ruh sağlığı ihtiyaçlarını belirleme, stres, anksiyete, depresyon ve diğer psikososyal sorunlar konusunda destek ve yönlendirme sağlanır. Sosyal uyum sorunları yaşayan veya risk altındaki öğrencilere yardımcı olmak da bu bileşenin bir parçasıdır.
+        </li>
+        <li>
+            Beslenme Hizmetleri: Sağlıklı beslenme alışkanlıklarını teşvik etme ve okul kantinlerinde sağlıklı gıda seçeneklerinin bulunmasını sağlama, öğrencilerin fiziksel gelişimini ve öğrenme kapasitesini destekler.
+        </li>
+        <li>
+            Fiziksel Aktivite: Öğrencilerin düzenli fiziksel aktivite yapmaları için olanaklar sunma ve onları teşvik etme, obezite ve ilişkili sağlık sorunlarının önlenmesinde etkilidir.
+        </li>
+        <li>
+            Öğretmen ve Personel Sağlığı: Okul personelinin sağlığını koruma ve geliştirme faaliyetleri, iş sağlığı ve güvenliği uygulamaları, tüm okul topluluğunun refahını artırır.
+        </li>
+        <li>
+            Aile ve Toplum Katılımı: Okul sağlığı programlarının başarısı için ailelerin ve toplumun aktif katılımını sağlamak önemlidir. Bu, sağlık eğitimlerine katılım, okul etkinliklerine destek ve işbirliği anlamına gelir.
+        </li>
+    </ul>
+
+    ---
+
+    <h3>Okul Sağlığı Hemşiresinin Rol ve Sorumlulukları:</h3>
+    <p>Okul sağlığı hemşiresi, yukarıda bahsedilen tüm bileşenlerde aktif rol oynayan, çok yönlü bir profesyoneldir:</p>
+    <ul>
+        <li>
+            Değerlendirme: Öğrencilerin genel sağlık durumunu, büyüme ve gelişimini düzenli olarak izler; potansiyel sağlık sorunlarını erkenden tespit eder.
+        </li>
+        <li>
+            Bakım Uygulama: Hafif yaralanmalar, ani hastalıklar ve kronik hastalıkların belirti yönetimi gibi konularda temel bakım sağlar. Gerekli durumlarda ilaç uygulamalarını denetler.
+        </li>
+        <li>
+            Eğitimci: Öğrencilere, öğretmenlere ve velilere yaş ve gelişim düzeylerine uygun, kanıta dayalı sağlık konularında bilgi ve beceri kazandırır.
+        </li>
+        <li>
+            Danışman: Öğrencilerin, ailelerin ve okul personelinin sağlıkla ilgili sorularına yanıt verir, endişeleri dinler ve rehberlik eder. Gizlilik ve güvenilirlik esastır.
+        </li>
+        <li>
+            Savunucu: Öğrencilerin sağlık haklarını savunur ve sağlıklı bir okul ortamı yaratmak için okul yönetimi ve diğer paydaşlarla işbirliği yapar.
+        </li>
+        <li>
+            Koordinatör: Öğrencilerin sağlık sorunlarında okul, aile, birinci basamak ve ikinci basamak sağlık kuruluşları arasında iletişimi ve koordinasyonu sağlar.
+        </li>
+        <li>
+            Vaka Bulma ve Yönlendirme: Sağlık sorunları olan veya risk altında bulunan öğrencileri erken dönemde belirleyerek ilgili sağlık profesyonellerine veya sosyal hizmetlere yönlendirir.
+        </li>
+        <li>
+            Kayıt Tutma ve Raporlama: Sunulan tüm sağlık hizmetlerini, gözlemleri ve müdahaleleri doğru, eksiksiz ve yasalara uygun bir şekilde kaydeder. İlgili raporları hazırlar.
+        </li>
+    </ul>
+    <p>
+        Okul sağlığı hemşiresi, geleceğin sağlıklı bireylerini yetiştirmede ve toplum sağlığına uzun vadeli katkı sağlamada kilit bir aktördür. Çocukların sağlıklı büyümesi ve gelişmesi, onların akademik başarıları ve gelecekteki yaşam kaliteleri üzerinde doğrudan etkilidir.
+    </p>
+    ---
+    Okul sağlığı hemşireliği hakkında başka sorularınız var mı, yoksa başka bir konuya mı geçelim?
+</div>
+              <div class="content-section" id="toplumu-tanima-is-sagligi-content">
+    <h2>Toplumu Tanıma Verilerinin Tartışılması / İş/İşçi Sağlığı Hemşireliği</h2>
+    <p>
+        Halk sağlığı hemşireliği, hizmetlerini sunacağı toplumu detaylı bir şekilde tanımayı gerektirir. Bu, **toplumu tanıma verilerinin tartışılması** ile başlar ve toplumun özel bir kesimi olan çalışanları kapsayan **iş/işçi sağlığı hemşireliği** ile devam eder. Bu iki alan, hemşirenin toplumun genel sağlık ihtiyaçlarını ve spesifik risklerini anlamasına olanak tanır.
+    </p>
+
+    ---
+
+    <h3>Toplumu Tanıma Verilerinin Tartışılması:</h3>
+    <p>
+        Toplumu tanıma, bir hemşirenin belirli bir coğrafi alandaki (mahalle, köy, ilçe vb.) veya belirli bir ortak özelliği paylaşan (öğrenciler, yaşlılar, göçmenler vb.) nüfusun sağlık durumunu, ihtiyaçlarını, risk faktörlerini, kaynaklarını ve kültürel özelliklerini sistemli bir şekilde topladığı ve analiz ettiği süreçtir. Bu verilerin tartışılması, sağlık sorunlarının doğru anlaşılması ve uygun, etkili müdahalelerin geliştirilmesi için kritik öneme sahiptir.
+    </p>
+
+    <h4>Toplanan Veri Türleri:</h4>
+    <p>Toplumu tanıma sürecinde çeşitli türlerde veriler toplanır:</p>
+    <ul>
+        <li>Demografik Veriler: Nüfus büyüklüğü, yaş ve cinsiyet dağılımı, eğitim düzeyi, gelir durumu, medeni hal ve etnik köken gibi temel nüfus özellikleri.</li>
+        <li>Sağlık Durumu Verileri: Doğum ve ölüm oranları, hastalık insidansı/prevalansı (bulaşıcı ve kronik hastalıklar), bebek/çocuk ölüm oranları, anne sağlığı göstergeleri ve aşılanma oranları gibi sağlık göstergeleri.</li>
+        <li>Sosyal ve Ekonomik Veriler: İşsizlik oranı, konut koşulları, eğitim kurumlarının varlığı, suç oranları ve ulaşım imkanları gibi sosyal ve ekonomik belirleyiciler.</li>
+        <li>Çevresel Veriler: Su ve hava kalitesi, atık yönetimi uygulamaları, sanayileşme durumu ve doğal afet riskleri gibi çevresel faktörler.</li>
+        <li>Sağlık Hizmetlerine Erişim: Sağlık kuruluşlarının sayısı ve türü, sağlık personeli sayısı, hizmetlerin coğrafi dağılımı ve bireylerin sağlık sigortası durumu.</li>
+        <li>Kültürel Veriler: Halkın sağlık inançları, gelenekleri, dini uygulamaları, iletişim şekilleri ve sağlıkla ilgili algıları.</li>
+        <li>Kaynaklar: Toplumdaki sivil toplum kuruluşları, gönüllü gruplar, yerel liderler ve sosyal destek ağları gibi mevcut kaynaklar ve güçlü yönler.</li>
+    </ul>
+
+    <h4>Tartışma ve Analiz:</h4>
+    <p>Toplanan veriler çeşitli yöntemlerle tartışılır ve analiz edilir:</p>
+    <ul>
+        <li>Toplanan veriler grafikler, haritalar ve istatistiksel analizlerle görselleştirilerek daha anlaşılır hale getirilir.</li>
+        <li>Veriler arasındaki ilişkiler ve eğilimler belirlenir (örneğin, düşük eğitim seviyesi ile yüksek obezite oranları arasındaki ilişki veya belirli bir bölgedeki çevresel faktörlerin hastalık yayılımına etkisi).</li>
+        <li>Toplumun güçlü yönleri (örneğin, güçlü sosyal destek ağları) ve zayıf yönleri (riskler, eksiklikler) tespit edilir.</li>
+        <li>Bu analizler sonucunda öncelikli sağlık sorunları belirlenir ve bu sorunlara yönelik kanıta dayalı çözüm önerileri geliştirilir.</li>
+        <li>Toplum üyeleri ve ilgili paydaşlarla (yerel yönetimler, diğer sivil toplum kuruluşları) birlikte veriler paylaşılır ve ortak bir anlayış oluşturularak müdahale planları oluşturulur.</li>
+    </ul>
+
+    ---
+
+    <h3>İş/İşçi Sağlığı Hemşireliği:</h3>
+    <p>
+        İş/işçi sağlığı hemşireliği, çalışanların işyerindeki sağlık, güvenlik ve refahını korumayı ve geliştirmeyi amaçlayan bir uzmanlık alanıdır. Bu alandaki hemşireler, çalışanların işe bağlı risklere maruz kalmasını önlemek, meslek hastalıklarını ve iş kazalarını engellemek ve genel sağlıklarını desteklemek için çalışır.
+    </p>
+
+    <h4>Temel Faaliyet Alanları:</h4>
+    <p>İş/işçi sağlığı hemşiresinin başlıca görev ve sorumlulukları şunlardır:</p>
+    <ul>
+        <li>Risk Değerlendirmesi: İşyerindeki fiziksel (gürültü, titreşim), kimyasal (madde maruziyeti), biyolojik (mikroorganizmalar), ergonomik (yanlış duruş) ve psikososyal (stres, mobbing) risk faktörlerini belirler ve bunlara karşı önlemlerin alınmasını sağlar.</li>
+        <li>Sağlık Taramaları ve İzlemler: İşe giriş muayeneleri ve çalışanların periyodik sağlık muayenelerinin organize edilmesi, kronik hastalık takibi ve çalışanların genel sağlık durumunun izlenmesi.</li>
+        <li>Meslek Hastalıkları ve İş Kazalarının Önlenmesi: Koruyucu tedbirlerin alınması, çalışanlara yönelik risk azaltıcı eğitimler verilmesi, iş kazası ve meslek hastalığı kayıtlarının düzenli tutulması.</li>
+        <li>Acil Sağlık Hizmetleri: İşyerinde meydana gelebilecek kazalarda ve acil durumlarda ilk yardım hizmeti sunar ve gerekli durumlarda sağlık kuruluşlarına yönlendirme yapar.</li>
+        <li>Sağlık Eğitimi: Çalışanlara iş sağlığı ve güvenliği, ergonomi, sağlıklı beslenme, stres yönetimi, kronik hastalıklarla yaşam gibi konularda eğitimler verir.</li>
+        <li>İşe Uyum ve Rehabilitasyon: Hastalık veya iş kazası sonrası çalışanların işe dönüş süreçlerine destek olur, fiziksel veya psikolojik rehabilitasyon programlarına katılımlarını teşvik eder.</li>
+        <li>Danışmanlık: Çalışanlara sağlık sorunları, işe bağlı hastalıklar veya genel sağlık konularında danışmanlık yapar ve gerekli durumlarda uygun sağlık kuruluşlarına yönlendirir.</li>
+        <li>Kayıt Tutma ve Raporlama: Çalışan sağlığı verilerini düzenli olarak kaydeder, meslek hastalıkları ve iş kazası raporlarını hazırlar ve ilgili birimlere raporlar.</li>
+        <li>İşyeri Hijyeni: Çalışma ortamının hijyenik koşullarının sağlanmasına, havalandırma, aydınlatma ve temizlik standartlarına uyulmasına destek olur.</li>
+    </ul>
+    <p>
+        Halk sağlığı hemşiresi, hem geniş toplumun sağlık profilini anlamada ve topluma özgü sağlık sorunlarına çözüm bulmada hem de işyerleri gibi özel topluluklarda çalışanların sağlığını koruma ve geliştirmede stratejik bir role sahiptir. Bu iki alan birbiriyle bütünleşerek daha sağlıklı ve üretken bir toplum hedefi için çalışır.
+    </p>
+    ---
+    Toplumu tanıma verileri veya iş sağlığı hemşireliği hakkında başka sorularınız var mı?
+</div>
+               <div class="content-section" id="riskli-gruplarda-rol-content">
+    <h2>Toplumda Riskli Gruplarda Halk Sağlığı Hemşiresinin Rol ve Fonksiyonları</h2>
+    <p>
+        Halk sağlığı hemşireliği, toplumun geneline hizmet sunmakla birlikte, **riskli gruplara** özel önem atfeder. Bu gruplar, çeşitli nedenlerle genel popülasyona göre daha yüksek sağlık sorunları yaşama veya sağlık hizmetlerine erişimde zorluk çekme potansiyeline sahip birey veya topluluklardır. Halk sağlığı hemşiresi, bu grupların ihtiyaçlarını belirleyerek onlara özel, kültürel açıdan duyarlı ve hedefe yönelik müdahaleler geliştirir. Bu, sağlıkta eşitliği sağlamanın temel adımlarından biridir.
+    </p>
+
+    ---
+
+    <h3>Başlıca Riskli Gruplar ve Karşılaştıkları Sorunlar:</h3>
+    <p>Toplumda halk sağlığı hemşiresinin özel olarak odaklandığı başlıca riskli gruplar ve bu grupların karşılaştığı yaygın sorunlar şunlardır:</p>
+    <ul>
+        <li>
+            Yaşlılar: Kronik hastalıkların (diyabet, hipertansiyon, kalp yetmezliği) yaygınlığı, düşmeler, sosyal izolasyon, malnütrisyon (yetersiz beslenme), polifarmasi (çoklu ilaç kullanımı) ve demans gibi bilişsel bozukluklar.
+        </li>
+        <li>
+            Engelliler: Fiziksel ve sosyal çevrede erişilebilirlik sorunları, stigmatizasyon (damgalanma), sürekli rehabilitasyon ihtiyacı ve eşlik eden kronik sağlık sorunları.
+        </li>
+        <li>
+            Göçmenler ve Mülteciler: Dil bariyeri, kültürel uyum sorunları, sağlık hizmetlerine erişim güçlüğü, travma sonrası stres bozukluğu, bulaşıcı hastalık riski ve yoksulluk.
+        </li>
+        <li>
+            Düşük Sosyoekonomik Düzeydeki Bireyler/Aileler: Sağlıksız beslenme alışkanlıkları, hijyen sorunları, yetersiz ve sağlıksız barınma koşulları, sağlık eğitimi eksikliği ve kronik hastalıkların erken tanısındaki gecikmeler.
+        </li>
+        <li>
+            Kronik Hastalığı Olanlar: Hastalık yönetimi zorlukları, ilaç uyumsuzluğu, komplikasyon riski, yaşam kalitesinde düşüş ve sürekli tıbbi takip ihtiyacı.
+        </li>
+        <li>
+            Madde Bağımlıları: Bulaşıcı hastalık riskleri (HIV/AIDS, hepatit), ruhsal sağlık sorunları, sosyal dışlanma, yasal sorunlar ve tedaviye erişim güçlüğü.
+        </li>
+        <li>
+            Evsizler: Barınma, beslenme ve hijyen gibi temel ihtiyaçların karşılanamaması, bulaşıcı ve kronik hastalık riski, ruhsal sağlık sorunları, şiddete maruz kalma.
+        </li>
+        <li>
+            Hamileler ve Bebekler (Özellikle Riskli Gebelikler ve Düşük Doğum Ağırlıklı Bebekler): Yetersiz doğum öncesi ve sonrası bakım, beslenme yetersizliği, anne ve bebek ölümleri riski, gelişimsel sorunlar.
+        </li>
+        <li>
+            HIV/AIDS ve Diğer Cinsel Yolla Bulaşan Hastalıkları Olanlar: Stigmatizasyon, tedaviye uyum zorlukları, ikincil enfeksiyonlar ve gizlilik endişeleri.
+        </li>
+        <li>
+            Ruhsal Sağlık Sorunu Olanlar: Damgalanma, sağlık hizmetlerine erişim eksikliği, tedavi uyumsuzluğu, sosyal izolasyon ve kendine zarar verme riski.
+        </li>
+    </ul>
+
+    ---
+
+    <h3>Halk Sağlığı Hemşiresinin Rol ve Fonksiyonları:</h3>
+    <p>Halk sağlığı hemşiresi, riskli gruplara yönelik çeşitli rol ve fonksiyonlar üstlenir:</p>
+    <ul>
+        <li>
+            İhtiyaç Belirleme: Riskli grupları tanımlar, onların spesifik sağlık ve sosyal ihtiyaçlarını derinlemesine değerlendirir. Bu değerlendirmeler, ev ziyaretleri, toplumsal taramalar ve grup görüşmeleri aracılığıyla yapılabilir.
+        </li>
+        <li>
+            Eğitim ve Danışmanlık: Gruba özel sağlık eğitimleri (örneğin, yaşlılar için düşmelerden korunma egzersizleri, göçmenler için yerel aşı programları hakkında bilgilendirme), risk azaltma stratejileri ve sağlıklı yaşam tarzı değişiklikleri konusunda danışmanlık hizmetleri sunar.
+        </li>
+        <li>
+            Kaynak Yönlendirme ve Erişimi Sağlama: Riskli grupların sağlık hizmetlerine (hastane, aile sağlığı merkezi, rehabilitasyon merkezi), sosyal destek hizmetlerine (barınma, gıda yardımı, psikolojik destek) ve diğer toplumsal kaynaklara (eğitim programları, iş bulma kurumları) erişimini kolaylaştırır.
+        </li>
+        <li>
+            Savunuculuk: Riskli grupların sağlık ve sosyal hakları için savunuculuk yapar, mevcut eşitsizlikleri azaltmak ve politikaların onların lehine geliştirilmesi için çaba gösterir. Bu, yasal ve etik bir sorumluluktur.
+        </li>
+        <li>
+            Vaka Yönetimi: Karmaşık veya çoklu ihtiyaçları olan bireyleri veya aileleri vaka yönetimi yaklaşımıyla takip eder. Multidisipliner ekip üyeleriyle (doktor, sosyal hizmet uzmanı, psikolog vb.) işbirliği yaparak entegre bakım sunar.
+        </li>
+        <li>
+            Toplum Katılımını Teşvik: Riskli grupların kendi sağlık sorunlarının çözümünde aktif rol almalarını sağlar, topluluk temelli programlara katılımlarını teşvik eder. Bu, bireylerin güçlenmesine katkıda bulunur.
+        </li>
+        <li>
+            Kültürel Duyarlılık: Grubun kültürel inançlarına, değerlerine, geleneklerine ve diline saygı göstererek hizmet sunar. İletişimi kültürel bağlama uygun hale getirir.
+        </li>
+        <li>
+            Veri Toplama ve İzleme: Riskli grupların sağlık göstergelerini düzenli olarak izler, toplanan verileri analiz eder ve raporlama yaparak müdahalelerin etkinliğini değerlendirir.
+        </li>
+        <li>
+            Kriz Yönetimi: Riskli grupların karşılaşabileceği kriz durumlarında (afetler, salgınlar, şiddet olayları) hızlı ve etkili müdahale planları yapar ve uygular.
+        </li>
+    </ul>
+    <p>
+        Riskli gruplarla çalışmak, halk sağlığı hemşiresinden derin bir empati, kültürel yetkinlik, esneklik, yaratıcılık ve güçlü problem çözme becerisi gerektirir. Bu yaklaşım, toplumun en kırılgan kesimlerinin sağlığını iyileştirerek genel sağlıkta eşitliğin sağlanmasında hayati bir adımdır.
+    </p>
+    ---
+    Riskli gruplara yönelik başka hangi konularda bilgi almak istersiniz, ya da bu konuda aklınıza takılan başka bir şey var mı?
+</div>
+               <div class="content-section" id="bulasici-hastaliklar-ruh-sagligi-content">
+    <h2>Bulaşıcı Hastalıklarda Halk Sağlığı Hemşiresinin Rolü ve Fonksiyonları / Toplum Ruh Sağlığı Hemşireliği</h2>
+    <p>
+        Halk sağlığı hemşiresinin rolü, toplum sağlığını tehdit eden **bulaşıcı hastalıklarla** mücadele etmekten, bireylerin ve toplumun **ruh sağlığını** korumaya kadar geniş bir yelpazeyi kapsar. Bu iki alan, toplumun genel refahı, istikrarı ve üretkenliği için kritik öneme sahiptir.
+    </p>
+
+    ---
+
+    <h3>Bulaşıcı Hastalıklarda Halk Sağlığı Hemşiresinin Rolü ve Fonksiyonları:</h3>
+    <p>
+        **Bulaşıcı hastalıklar (enfeksiyon hastalıkları)**, mikroorganizmaların (virüs, bakteri, mantar, parazit) neden olduğu ve kişiden kişiye, hayvandan insana veya çevreden insana çeşitli yollarla bulaşabilen hastalıklardır. Halk sağlığı hemşiresi, bu hastalıkların kontrolü ve önlenmesinde merkezi bir role sahiptir; çünkü toplumsal düzeyde koruyucu ve önleyici hizmetlerin en ön saflarında yer alır.
+    </p>
+
+    <h4>Rol ve Sorumluluklar:</h4>
+    <ul>
+        <li>
+            Sürveyans (Gözetim): Hastalıkların ortaya çıkışını, yayılımını ve eğilimlerini (insidans, prevalans) sürekli olarak izler ve değerlendirir. Ulusal ve uluslararası vaka bildirim sistemlerine doğru ve zamanında veri girişi yaparak epidemiyolojik süreçlere katkıda bulunur.
+        </li>
+        <li>
+            Temaslı Takibi: Tanı konmuş bulaşıcı hastalık vakalarının temaslılarını belirler ve izler. Bu sayede hastalığın toplum içindeki yayılımını durdurmaya veya yavaşlatmaya çalışır. Gerekli durumlarda karantina veya izolasyon süreçlerini destekler.
+        </li>
+        <li>
+            Koruma ve Önleme:
+            <ul>
+                <li>Aşılama: Ulusal aşılama programlarını planlar, uygular ve toplumda aşılama oranlarını artırmaya yönelik bilinçlendirme çalışmaları yapar. Aşı reddi gibi konularla mücadele eder.</li>
+                <li>Sağlık Eğitimi: Hijyen (doğru el yıkama teknikleri, gıda hijyeni), güvenli su kullanımı, öksürük ve hapşırık görgü kuralları, cinsel sağlık konularında topluma yaş ve kültürel özelliklerine uygun eğitimler verir.</li>
+                <li>Çevre Kontrolü: Vektör kontrolü (sivrisinek, fare gibi taşıyıcılarla mücadele), sanitasyon (çevre temizliği), atık yönetimi gibi çevresel faktörlere yönelik tedbirlerin alınmasında rol oynar.</li>
+            </ul>
+        </li>
+        <li>
+            Erken Tanı ve Tarama: Risk altındaki popülasyonlarda tarama testleri uygulayarak veya organize ederek bulaşıcı hastalıkları (örn. tüberküloz, hepatit) erken aşamada tespit eder ve zamanında tedaviye yönlendirme yapar.
+        </li>
+        <li>
+            Vaka Yönetimi: Tanı konmuş hastaların bakımı, evde izolasyon veya karantina süreçlerine destek olma, tedaviye uyumun sağlanması ve komplikasyonların önlenmesi konularında aktif rol alır.
+        </li>
+        <li>
+            Kriz ve Salgın Yönetimi: Salgın durumlarında hızlı müdahale ekiplerinde görev alır, filyasyon (kaynak araştırması), halkı doğru bilgilendirme ve panik yönetiminde aktif rol oynar. Acil durum planlarının oluşturulmasına katkı sağlar.
+        </li>
+        <li>
+            Veri Analizi ve Raporlama: Toplanan verileri analiz ederek risk bölgelerini ve gruplarını belirler, yetkili makamlara düzenli raporlar hazırlar ve stratejik kararların alınmasına destek olur.
+        </li>
+    </ul>
+
+    ---
+
+    <h3>Toplum Ruh Sağlığı Hemşireliği:</h3>
+    <p>
+        **Toplum ruh sağlığı hemşireliği**, bireylerin, ailelerin ve toplulukların ruh sağlığını koruma, ruhsal hastalıkları önleme, ruhsal hastalığı olan bireylerin bakımını sağlama ve topluma yeniden uyumlarını destekleme alanında hemşirelik hizmeti sunar. Odak noktası, ruhsal sağlığı hastane ortamından çıkarıp, bireyin yaşadığı ve etkileşimde bulunduğu topluma taşımaktır. Bu yaklaşım, ruhsal hastalığı olan bireylerin sosyal dışlanmasını azaltmayı ve yaşam kalitelerini artırmayı hedefler.
+    </p>
+
+    <h4>Rol ve Fonksiyonlar:</h4>
+    <ul>
+        <li>
+            Ruh Sağlığı Değerlendirmesi: Toplumdaki ruhsal sağlık sorunlarının prevalansını (yaygınlığını) belirler, risk faktörlerini (yoksulluk, şiddet, işsizlik) tanımlar ve toplumun ruhsal sağlık ihtiyaçlarını saptar.
+        </li>
+        <li>
+            Erken Belirti Tanılaması: Depresyon, anksiyete bozuklukları, şizofreni gibi ruhsal hastalıkların erken belirtilerini tanır ve bireyleri uygun ruh sağlığı hizmetlerine (psikiyatrist, psikolog) yönlendirir.
+        </li>
+        <li>
+            Kriz Müdahalesi: Ruhsal kriz yaşayan bireylere (intihar riski, akut psikotik atak, panik atak vb.) ilk müdahaleyi yapar, güvenliklerini sağlar ve acil profesyonel destek hizmetlerine yönlendirme yapar.
+        </li>
+        <li>
+            Ruh Sağlığı Eğitimi: Stres yönetimi, öfke kontrolü, etkili iletişim becerileri, ruhsal hastalıkların belirtileri, tedavi yöntemleri ve baş etme stratejileri hakkında topluma eğitimler verir. Ruhsal hastalıklarla ilgili stigmatizasyonu (damgalanmayı) azaltmaya yönelik bilinçlendirme çalışmaları yapar.
+        </li>
+        <li>
+            Danışmanlık ve Destek: Ruhsal hastalığı olan bireylere ve ailelerine danışmanlık yaparak hastalıklarıyla baş etmelerine, tedaviye uyum sağlamalarına ve yaşam becerilerini geliştirmelerine yardımcı olur. Destek gruplarına yönlendirme yapar.
+        </li>
+        <li>
+            Rehabilitasyon ve Toplumsal Uyum: Ruhsal hastalığı olan bireylerin toplumsal yaşama yeniden entegre olmaları için (iş, eğitim, sosyal beceriler, bağımsız yaşam) destekleyici programlara katılımını teşvik eder ve bu süreçleri koordine eder.
+        </li>
+        <li>
+            Psikofarmakoloji İzlemi: Ruhsal hastalık ilaçlarının yan etkilerini izler, ilaç uyumunu değerlendirir ve gerekli durumlarda hekimle işbirliği yapar.
+        </li>
+        <li>
+            Savunuculuk: Ruhsal hastalığı olan bireylerin haklarını savunur, ayrımcılıkla mücadele eder ve onların kaliteli ruh sağlığı hizmetlerine eşit erişimlerini sağlamak için çalışır.
+        </li>
+        <li>
+            İşbirliği: Psikiyatristler, psikologlar, sosyal hizmet uzmanları ve diğer sağlık profesyonelleri ile multidisipliner bir ekip içinde çalışarak bütüncül bakım sunar.
+        </li>
+    </ul>
+    <p>
+        Bulaşıcı hastalıklarla mücadele ve toplum ruh sağlığı, halk sağlığı hemşiresinin toplumun genel sağlığını ve refahını doğrudan etkileyen, hem halk sağlığı açısından stratejik hem de bireysel yaşam kalitesi açısından insani yönleri güçlü iki önemli görev alanıdır.
+    </p>
+    ---
+    Bulaşıcı hastalıklar veya toplum ruh sağlığı hemşireliği hakkında daha fazla bilgi almak istediğiniz belirli bir konu var mı?
+</div>
+               <div class="content-section" id="yas-donemleri-izlem-content">
+    <h2>Yaş Dönemleri ve Birey İzlemleri</h2>
+    <p>
+        Halk sağlığı hemşireliği, bireyin doğumdan ölüme kadar her yaşam evresinde sağlığını koruma, geliştirme ve hastalıkları önleme misyonunu üstlenir. Bu süreç, farklı yaş dönemlerine özgü fizyolojik, psikolojik ve sosyal ihtiyaçların anlaşılmasını ve buna göre özelleştirilmiş izlem programlarının uygulanmasını gerektirir. Hemşire, her dönemde bireye ve ailesine yönelik kapsamlı destek sunar.
+    </p>
+
+    ---
+
+    <h3>0-12 Ay Bebek İzlemi:</h3>
+    <ul>
+        <li>
+            <strong>Amaç:</strong> Bebeklerin sağlıklı büyüme ve gelişimlerini sağlamak, olası hastalıkları erken tanımak ve önleyici tedbirler almak.
+        </li>
+        <li>
+            <strong>İçerik:</strong> Düzenli büyüme (boy, kilo, baş çevresi) ve gelişim takibi (motor, bilişsel, sosyal beceriler) yapılır. **Beslenme danışmanlığı** (anne sütünün önemi, doğru ek gıdalara geçiş), **aşılama takvimi uygulaması** ve takibi, yenidoğan tarama test sonuçlarının değerlendirilmesi esastır. Ailelere ani bebek ölümü sendromundan korunma, ev kazaları ve temel hijyen konularında eğitim verilir. Ebeveynlere bebekleriyle sağlıklı bağlanma ve doğru bebek bakımı konusunda destek olunur.
+        </li>
+        <li>
+            <strong>Hemşirenin Rolü:</strong> Periyodik izlemleri planlar, uygular, kayıtları titizlikle tutar. Büyüme ve gelişimdeki anormalliklerde erken sevk sağlar ve ebeveynlere güçlü danışmanlık hizmeti sunar.
+        </li>
+    </ul>
+
+    <h3>1-6 Yaş Çocuk İzlemi:</h3>
+    <ul>
+        <li>
+            <strong>Amaç:</strong> Okul öncesi dönem çocuklarının sağlıklı gelişimini desteklemek, bu yaş grubuna özgü çocukluk çağı hastalıklarını önlemek ve erken müdahalede bulunmak.
+        </li>
+        <li>
+            <strong>İçerik:</strong> Büyüme ve gelişim takibine devam edilir (tuvalet eğitimi, dil gelişimi, sosyal beceriler). Sağlıklı beslenme alışkanlıklarının kazandırılması, aşılama programının tamamlanması ve diş sağlığı eğitimi verilir. Kaza ve zehirlenmelerden korunma yolları öğretilir. Oyunun önemi ve sosyal gelişim desteği sağlanır. Aileye disiplin yöntemleri, sınır koyma ve medya kullanımı gibi konularda danışmanlık yapılır.
+        </li>
+        <li>
+            <strong>Hemşirenin Rolü:</strong> Düzenli izlemleri yaparak gelişimsel gecikmeleri tespit eder, ailelere kapsamlı eğitim ve rehberlik sağlar.
+        </li>
+    </ul>
+
+    <h3>7-12 Yaş Okul Çağı Çocuğu İzlemi:</h3>
+    <ul>
+        <li>
+            <strong>Amaç:</strong> Okul dönemindeki çocukların fiziksel ve ruhsal sağlığını desteklemek, akademik başarılarını etkileyebilecek sağlık sorunlarını önlemek.
+        </li>
+        <li>
+            <strong>İçerik:</strong> Büyüme takibi sürdürülür. Sağlıklı beslenme alışkanlıkları (okul kantinlerinde sağlıklı seçimler, atıştırmalıklar), düzenli fiziksel aktivite teşviki ve kişisel hijyen eğitimi önemlidir. Aşı kontrolleri yapılır. Okul fobisi, akran zorbalığı, arkadaş ilişkileri gibi psikososyal konular değerlendirilir. Görme, işitme ve skolyoz gibi önemli taramalar uygulanır.
+        </li>
+        <li>
+            <strong>Hemşirenin Rolü:</strong> Okul sağlığı hizmetleri kapsamında bu izlemleri yapar, öğrencilere ve ailelerine rehberlik eder, öğretmenlerle işbirliği içinde çalışır.
+        </li>
+    </ul>
+
+    <h3>13-24 Yaş Adölesan İzlemi:</h3>
+    <ul>
+        <li>
+            <strong>Amaç:</strong> Ergenlik döneminin getirdiği hızlı fiziksel, hormonal ve psikososyal değişimlere uyumu desteklemek, bu döneme özgü riskli davranışları önlemek.
+        </li>
+        <li>
+            <strong>İçerik:</strong> Büyüme ve ergenlik dönemi değişikliklerinin takibi yapılır. **Cinsel sağlık eğitimi**, madde bağımlılığı, sigara ve alkol kullanımının önlenmesi konuları işlenir. Depresyon, anksiyete gibi ruhsal sorunların tespiti ve yönetimi önemlidir. Akran ilişkileri, okul başarısı ve meslek seçimi konularında danışmanlık sağlanır. Spor yaralanmalarından korunma ve güvenli spor alışkanlıkları teşvik edilir.
+        </li>
+        <li>
+            <strong>Hemşirenin Rolü:</strong> Gençlerle güven ilişkisi kurar, gizliliğe büyük önem vererek danışmanlık yapar. Riskli davranışlarda bulunan veya psikososyal sorunları olan gençleri uygun birimlere yönlendirir.
+        </li>
+    </ul>
+
+    <h3>25-64 Yaş Erişkin Erkek/Kadın İzlemi:</h3>
+    <ul>
+        <li>
+            <strong>Amaç:</strong> Erişkinlik döneminde kronik hastalıkların önlenmesi, sağlıklı yaşam tarzının sürdürülmesi ve erken tanı taramalarına katılımın sağlanması.
+        </li>
+        <li>
+            <strong>İçerik:</strong> Düzenli sağlık kontrolleri (kan basıncı, kan şekeri, kolesterol) yapılır. Kanser taramaları (kadınlar için Pap Smear, mamografi; erkekler için prostat kanseri taraması) teşvik edilir. Sağlıklı beslenme ve düzenli fiziksel aktivite danışmanlığı, stres yönetimi, iş sağlığı konuları ele alınır. Kadınlar için aile planlaması ve menopoz dönemi, erkekler için andropoz dönemi danışmanlığı sunulur. Kronik hastalığı olanların takibi ve hastalık yönetimi eğitimi sağlanır.
+        </li>
+        <li>
+            <strong>Hemşirenin Rolü:</strong> Bireysel risk faktörlerini değerlendirir, kişiye özel sağlık planları oluşturur, düzenli taramalara katılımı teşvik eder ve kronik hastalık yönetiminde sürekli destek olur.
+        </li>
+    </ul>
+
+    <h3>65 Yaş Üstü Yaşlı İzlemi:</h3>
+    <ul>
+        <li>
+            <strong>Amaç:</strong> Yaşlı bireylerin yaşam kalitesini artırmak, bağımsızlıklarını olabildiğince korumak, kronik hastalıkların yönetimini desteklemek ve geriatrik sendromları (düşmeler, malnütrisyon, demans) önlemek.
+        </li>
+        <li>
+            <strong>İçerik:</strong> Düzenli sağlık kontrolleri yapılır. **Düşme risk değerlendirmesi** ve önlenmesi, beslenme durumunun takibi, bilişsel fonksiyonların izlenmesi (demans taraması), polifarmasi (çoklu ilaç kullanımı) yönetimi önemlidir. Sosyal izolasyonun önlenmesi, fiziksel aktiviteye teşvik, ağrı yönetimi ve yaşlılara yönelik aşılamalar (grip, zatürre) bu dönemin önemli konularıdır. Evde bakım ihtiyacının değerlendirilmesi ve planlanması da bu kapsamdadır.
+        </li>
+        <li>
+            <strong>Hemşirenin Rolü:</strong> Bütüncül geriatrik değerlendirme yapar, bakım planlarını bireyselleştirir, aileye ve bakıcılara destek olur ve yaşlı bireylerin yaşam kalitesini artırıcı müdahalelerde bulunur.
+        </li>
+    </ul>
+    <p>
+        Her yaş döneminin kendine özgü ihtiyaçları ve riskleri vardır. Halk sağlığı hemşiresi, bu farklılıkları anlayarak bireyselleştirilmiş ve etkili sağlık hizmeti sunarak toplum sağlığına bütünsel bir katkı sağlar.
+    </p>
+    ---
+    Halk sağlığı hemşireliğinin yaş dönemlerine özel izlemleri hakkında başka merak ettiğiniz bir konu var mı?
+</div>
+
+               <div class="content-section" id="yasli-sagligi-content">
+    <h2>Yaşlı Sağlığı / Yaşlılık Döneminde Halk Sağlığı Hemşiresinin Rol ve Fonksiyonları</h2>
+    <p>
+        Yaşlı nüfusun artmasıyla birlikte, sağlık sistemleri üzerinde yeni sorumluluklar ortaya çıkmaktadır. Bu bağlamda, **geriatri hemşireliği** ve özellikle halk sağlığı alanındaki rolü giderek daha fazla önem kazanmaktadır. **Yaşlı sağlığı**, yaşlanma süreciyle ortaya çıkan fizyolojik, psikolojik ve sosyal değişiklikleri, kronik hastalıkları ve özel bakım ihtiyaçlarını kapsar. Halk sağlığı hemşiresi, yaşlı bireylerin sağlıklı yaşlanmalarını desteklemede ve yaşam kalitelerini artırmada kilit bir role sahiptir.
+    </p>
+
+    ---
+
+    <h3>Yaşlanma Süreci ve Temel Özellikleri:</h3>
+    <p>Yaşlanma, kaçınılmaz ve kompleks bir süreç olup, beraberinde çeşitli değişimleri getirir:</p>
+    <ul>
+        <li>
+            Fizyolojik Değişiklikler: Organ fonksiyonlarında (kalp, akciğer, böbrek vb.) yaşa bağlı doğal bir azalma görülür. Bağışıklık sistemi zayıflar, bu da enfeksiyonlara karşı daha hassas hale gelmelerine neden olur. Kas kütlesinde azalma (**sarkopeni**) ve kemik yoğunluğunda azalma (**osteoporoz**) hareketliliği ve düşme riskini etkiler. Görme ve işitme gibi duyusal fonksiyonlarda da kayıplar yaşanır.
+        </li>
+        <li>
+            Kronik Hastalıkların Yüksek Prevalansı: Yaşlı popülasyonda diyabet, hipertansiyon, kalp yetmezliği, KOAH (Kronik Obstrüktif Akciğer Hastalığı), artrit ve demans gibi kronik hastalıkların aynı anda birden fazla görülmesi (**komorbidite**) oldukça yaygındır.
+        </li>
+        <li>
+            Polifarmasi: Birden fazla kronik hastalığın yönetimi için çok sayıda ilacın aynı anda kullanılmasıdır. Bu durum, ilaç etkileşimleri, yan etki riskleri ve ilaç uyumsuzluğu gibi sorunları beraberinde getirebilir.
+        </li>
+        <li>
+            Geriatrik Sendromlar: Düşmeler, idrar inkontinansı (idrar kaçırma), bası yaraları, deliryum (akut bilinç bulanıklığı), beslenme bozuklukları, uyku bozuklukları gibi yaşlılara özgü, çok faktörlü ve genellikle yaşam kalitesini ciddi şekilde etkileyen sorunlardır.
+        </li>
+        <li>
+            Psikososyal Değişiklikler: Yalnızlık, sosyal izolasyon, eş veya yakın arkadaş kaybı, ekonomik sorunlar, emeklilik sonrası rol kaybı ve depresyon gibi ruhsal ve sosyal zorluklar yaşanabilir.
+        </li>
+        <li>
+            Bilişsel Değişiklikler: Hafıza kaybı ve demans (Alzheimer hastalığı, vasküler demans vb.) gibi bilişsel fonksiyonlarda azalmalar, yaşlılık döneminin önemli bir özelliğidir.
+        </li>
+    </ul>
+
+    ---
+
+    <h3>Yaşlılık Döneminde Halk Sağlığı Hemşiresinin Rol ve Fonksiyonları:</h3>
+    <p>Halk sağlığı hemşiresi, yaşlıların sağlıklı ve kaliteli bir yaşam sürmesi için proaktif ve kapsamlı bir yaklaşım benimser:</p>
+    <ul>
+        <li>
+            Kapsamlı Geriatrik Değerlendirme: Yaşlı bireyin fiziksel durumu, bilişsel fonksiyonları, ruhsal sağlığı, fonksiyonel kapasitesi (günlük yaşam aktivitelerini yapabilme becerisi), beslenme durumu, sosyal destek sistemleri ve yaşadığı çevrenin güvenliği gibi tüm boyutlarda detaylı ve bütüncül bir değerlendirme yapar.
+        </li>
+        <li>
+            Kronik Hastalık Yönetimi: Yaşlıların kronik hastalıklarını daha etkin yönetmelerine yardımcı olur. İlaç yönetimi, uygun diyet, düzenli egzersiz konularında eğitim ve danışmanlık sağlar. Semptom kontrolü ve komplikasyonların önlenmesi için bireyleri destekler.
+        </li>
+        <li>
+            Geriatrik Sendromların Önlenmesi ve Yönetimi:
+            <ul>
+                <li>Düşmelerin Önlenmesi: Yaşlı bireyin yaşadığı ev ortamının düşme riskine karşı güvenliğini değerlendirir (kaygan zeminler, yetersiz aydınlatma). Denge ve kas gücünü artırıcı egzersiz programları önerir, düzenli görme-işitme kontrolünün önemini vurgular.</li>
+                <li>Malnütrisyonun Önlenmesi: Beslenme alışkanlıklarını değerlendirir, yaşa ve sağlık durumuna uygun diyet danışmanlığı sağlar, iştahsızlık veya yutma güçlüğü gibi sorunlara çözümler üretir.</li>
+                <li>İnkontinans Yönetimi: Mesane/bağırsak eğitimi, uygun ürün kullanımı ve hijyen konularında danışmanlık yapar.</li>
+                <li>İlaç Yönetimi: Polifarmasi durumunu izler, ilaçların doğru kullanımı, potansiyel yan etkileri ve ilaç etkileşimleri konusunda yaşlıları ve bakıcılarını bilgilendirir.</li>
+            </ul>
+        </li>
+        <li>
+            Sağlık Eğitimi ve Danışmanlık: Sağlıklı yaşlanma prensipleri, düzenli aşılamalar (grip, pnömokok), fiziksel aktivitenin önemi, ağız sağlığı, cilt bakımı ve hijyen gibi konularda yaşlılara ve bakıcılarına yaşa uygun eğitimler verir.
+        </li>
+        <li>
+            Ruhsal ve Sosyal Destek: Depresyon, anksiyete, yalnızlık gibi ruhsal sorunları erken tanır ve uygun destek hizmetlerine (psikolog, sosyal hizmet uzmanı, destek grupları) yönlendirme yapar. Yaşlıların sosyal aktivitelere ve toplumsal hayata katılımlarını teşvik eder.
+        </li>
+        <li>
+            Evde Bakım Hizmetleri Koordinasyonu: Evde bakım ihtiyacı olan yaşlılar için gerekli hizmetleri (hemşirelik bakımı, fizik tedavi, yemek hizmeti) planlar, koordine eder ve sunar.
+        </li>
+        <li>
+            Bakıcı Eğitimi ve Desteği: Yaşlı bakımı yapan aile üyelerine veya profesyonel bakıcılara fiziksel bakım, ruhsal destek ve tükenmişlik sendromunu önlemeye yönelik eğitim ve psikososyal destek sağlar.
+        </li>
+        <li>
+            Yaşlı İstismarının Önlenmesi: Yaşlı istismarı ve ihmalinin belirtilerini tanıma, şüpheli durumları raporlama ve önleyici tedbirler alma konusunda aktif rol alır.
+        </li>
+        <li>
+            Palyatif ve Terminal Dönem Bakımı: Yaşam sonu dönemde olan yaşlılara ve ailelerine konforlu bakım, semptom yönetimi ve psikososyal destek sağlayarak yaşamın son evresini onurlu bir şekilde geçirmelerine yardımcı olur.
+        </li>
+    </ul>
+    <p>
+        Halk sağlığı hemşiresi, yaşlı bireylerin aktif, bağımsız ve kaliteli bir yaşam sürmelerine yardımcı olmak için hemşirelik bilgisini, derin bir empatiyi ve güçlü iletişim becerilerini bir araya getirir.
+    </p>
+    ---
+    Yaşlı sağlığı veya geriatrik hemşirelik hakkında başka bir konuda bilgi almak ister misiniz?
+</div>
+
+               <div class="content-section" id="kronik-hastalik-yonetimi-evde-bakim-content">
+    <h2>Kronik Hastalıkların Yönetiminde Halk Sağlığı Hemşiresinin Rol ve Sorumlulukları, Olağan Dışı Durumlarda Hemşirelik ve Evde Bakım</h2>
+    <p>
+        Halk sağlığı hemşiresi, toplumun genel sağlık düzeyini etkileyen **kronik hastalıkların yönetiminde**, beklenmedik **olağan dışı durumlarda** ve giderek önemi artan **evde bakım** hizmetlerinde kritik roller üstlenir. Bu üç alan, halk sağlığı hemşiresinin esnekliğini, geniş bilgi birikimini ve toplum odaklı yaklaşımını ortaya koyar.
+    </p>
+
+    ---
+
+    <h3>Kronik Hastalıkların Yönetiminde Halk Sağlığı Hemşiresinin Rol ve Sorumlulukları:</h3>
+    <p>
+        **Kronik hastalıklar**, uzun süre devam eden, genellikle yavaş seyreden ve tam olarak iyileşmeyen durumlardır (örn. diyabet, hipertansiyon, KOAH, kalp yetmezliği, artrit). Bu hastalıkların yönetimi, bireyin yaşam boyu takip, sürekli kendine bakım becerileri ve yaşam tarzı değişikliklerini gerektirir. Halk sağlığı hemşiresi, bu süreçte bireyin en yakın destekçisidir.
+    </p>
+    <ul>
+        <li>
+            <strong>Erken Tanı ve Tarama:</strong> Risk altındaki bireyleri belirleyerek kronik hastalıkların (örn. diyabet için kan şekeri taramaları, hipertansiyon için tansiyon ölçümleri) erken tanısını sağlamak ve böylece hastalığın ilerlemesini yavaşlatmak.
+        </li>
+        <li>
+            <strong>Hasta Eğitimi ve Danışmanlık:</strong>
+            <ul>
+                <li>Hastalığın doğası, semptomları, potansiyel komplikasyonları ve hastalığın birey üzerindeki etkileri hakkında kapsamlı ve anlaşılır bilgi verme.</li>
+                <li>İlaç yönetimi konusunda rehberlik (dozaj, zamanlama, saklama koşulları, olası yan etkiler ve tedaviye uyumun önemi).</li>
+                <li>Sağlıklı yaşam tarzı değişiklikleri (dengeli beslenme, düzenli egzersiz, sigara bırakma, alkol tüketimini sınırlama) konusunda motivasyon ve sürekli destek sağlama.</li>
+                <li>Kendi kendine bakım becerilerini geliştirme konusunda pratik eğitimler verme (örn. diyabetli bireyler için kan şekeri ölçümü, insülin enjeksiyonu, ayak bakımı; KOAH'lı hastalar için nefes egzersizleri, yara bakımı teknikleri).</li>
+            </ul>
+        </li>
+        <li>
+            <strong>Semptom Yönetimi:</strong> Ağrı, yorgunluk, nefes darlığı gibi kronik hastalığa bağlı semptomları değerlendirme ve bu semptomları hafifletmeye veya yönetmeye yönelik stratejiler önerme.
+        </li>
+        <li>
+            <strong>Komplikasyonların Önlenmesi:</strong> Hastalığın ilerlemesini ve körlük, böbrek yetmezliği, kalp krizi, felç gibi ciddi komplikasyonlarını önlemeye yönelik düzenli takip ve proaktif müdahaleler planlama.
+        </li>
+        <li>
+            <strong>Psikososyal Destek:</strong> Kronik hastalığın getirdiği stres, depresyon, anksiyete, öfke gibi ruhsal sorunlarla başa çıkmada bireye ve ailesine destek olma, uygun psikososyal kaynaklara veya ruh sağlığı profesyonellerine yönlendirme.
+        </li>
+        <li>
+            <strong>Tedaviye Uyumun Sağlanması:</strong> Bireyin tedavi planına uyumunu artırmak için motivasyonel görüşmeler yapma, tedaviye uyumun önündeki kişisel, sosyal veya ekonomik engelleri belirleme ve çözüm yolları arama.
+        </li>
+        <li>
+            <strong>Kaynak Yönlendirme:</strong> Destek grupları, diyetisyen, fizyoterapist, sosyal hizmet uzmanı gibi diğer sağlık profesyonelleri veya toplumsal kaynaklara (hasta dernekleri, rehabilitasyon merkezleri) yönlendirme yapma.
+        </li>
+        <li>
+            <strong>İzlem ve Değerlendirme:</strong> Bireyin genel sağlık durumunu, tedaviye yanıtını ve yaşam kalitesini düzenli olarak izleme, kayıt tutma ve bakım planını gerektiğinde güncelleme.
+        </li>
+    </ul>
+
+    ---
+
+    <h3>Olağan Dışı Durumlarda (Afetler, Salgınlar) Halk Sağlığı Hemşireliği:</h3>
+    <p>
+        Halk sağlığı hemşiresi, doğal afetler (deprem, sel, yangın), salgınlar (pandemiler), terör saldırıları veya endüstriyel kazalar gibi **olağan dışı durumlarda** toplum sağlığını korumak ve iyileştirmek için kritik roller üstlenir. Bu durumlar, hızlı düşünme ve etkili koordinasyon gerektirir.
+    </p>
+    <ul>
+        <li>
+            <strong>Hazırlık Aşaması:</strong> Ulusal ve yerel acil durum planlarının geliştirilmesine aktif olarak katılma, toplumun afetlere karşı farkındalığını artırma, temel ilk yardım ve acil durum eğitimleri verme, tahliye planları konusunda bilgilendirme.
+        </li>
+        <li>
+            <strong>Müdahale Aşaması:</strong>
+            <ul>
+                <li>Yaralı ve hasta bakımı, **triyaj** (yaralıları durumlarına göre önceliklendirme) ve tıbbi müdahale.</li>
+                <li>Bulaşıcı hastalıkların yayılımını önleme (hızlı tanı, izolasyon, hijyen önlemleri, aşılamalar, sürveyans).</li>
+                <li>Güvenli su ve gıda temininin sağlanmasına destek olma, sanitasyon ve atık yönetimi konularında rehberlik.</li>
+                <li>Geçici barınma alanlarında (toplanma merkezleri, çadır kentler) temel sağlık hizmeti sunma.</li>
+                <li>**Psikososyal ilk yardım ve destek** sağlama, travma yaşayan bireyleri ve grupları tespit etme.</li>
+                <li>Halk sağlığı verilerinin toplanması, analiz edilmesi ve hızlıca raporlanması.</li>
+            </ul>
+        </li>
+        <li>
+            <strong>İyileşme Aşaması:</strong> Toplumun sağlık hizmetlerine erişiminin yeniden sağlanması, uzun dönemli ruhsal destek ve rehabilitasyon hizmetlerinin koordinasyonu, yeniden yapılanma süreçlerine katkı sağlama.
+        </li>
+        <li>
+            <strong>Koordinasyon:</strong> Diğer acil durum ekipleri (AFAD, Kızılay), sivil toplum kuruluşları, gönüllüler ve yerel yönetimlerle etkili işbirliği yaparak kaynakların verimli kullanılmasını sağlama.
+        </li>
+    </ul>
+
+    ---
+
+    <h3>Evde Bakım:</h3>
+    <p>
+        **Evde bakım**, hastaların kendi doğal ve güvenli ev ortamlarında, profesyonel sağlık hizmeti almasını sağlayan, birey merkezli bir hizmet modelidir. Özellikle yaşlılar, kronik hastalığı olanlar, cerrahi sonrası iyileşme dönemindekiler, engelliler ve palyatif bakım ihtiyacı olan bireyler için giderek daha fazla tercih edilmektedir.
+    </p>
+    <ul>
+        <li>
+            <strong>Değerlendirme:</strong> Hastanın genel sağlık durumunu, tıbbi ihtiyaçlarını, fonksiyonel kapasitesini, yaşadığı ev ortamının bakım için uygunluğunu ve aile/bakıcı kaynaklarını detaylı bir şekilde değerlendirme.
+        </li>
+        <li>
+            <strong>Bakım Planlama ve Uygulama:</strong> Bireyselleştirilmiş, kapsamlı bakım planları oluşturma ve uygulama (yara bakımı, enjeksiyon, sonda bakımı, ilaç takibi, fizyoterapi egzersizleri, kişisel hijyen).
+        </li>
+        <li>
+            <strong>Eğitim ve Danışmanlık:</strong> Hastaya ve birincil bakıcısına hastalığı, uygulanan tedavileri, ilaçları, bakım uygulamalarını, olası komplikasyonları ve acil durum belirtilerini öğretme. Kendi kendine bakım becerilerini geliştirmeleri için rehberlik etme.
+        </li>
+        <li>
+            <strong>Semptom Kontrolü:</strong> Evde yaşanan ağrı, bulantı, yorgunluk gibi semptomların yönetimine yardımcı olma ve yaşam kalitesini artırıcı müdahalelerde bulunma.
+        </li>
+        <li>
+            <strong>Psikososyal Destek:</strong> Hastaya ve aileye hastalığın getirdiği zorluklarla başa çıkmalarında duygusal ve psikolojik destek sağlama.
+        </li>
+        <li>
+            <strong>Kaynak Yönlendirme:</strong> Sosyal hizmetler, beslenme danışmanlığı, fizyoterapi, rehabilitasyon, psikolojik destek gibi ek hizmetlere veya toplumsal kaynaklara yönlendirme yapma.
+        </li>
+        <li>
+            <strong>İzlem ve Raporlama:</strong> Hastanın durumundaki değişiklikleri düzenli olarak izleme, yapılan tüm bakım uygulamalarını ve gözlemleri doğru bir şekilde kayıt altına alma ve ilgili sağlık ekibine (doktor, fizyoterapist vb.) raporlama.
+        </li>
+        <li>
+            <strong>Hijyen ve Güvenlik:</strong> Ev ortamının hijyenini ve hastanın güvenliğini sağlamaya yönelik önerilerde bulunma, düşme riskini azaltıcı düzenlemeler konusunda danışmanlık.
+        </li>
+    </ul>
+    <p>
+        Halk sağlığı hemşiresi, bu geniş spektrumdaki görevleriyle toplumun sağlık ve refahını her koşulda koruma ve geliştirme misyonunu üstlenerek, bireylerin ve toplulukların sağlıklı ve bağımsız bir yaşam sürmelerine katkıda bulunur.
+    </p>
+    ---
+    Kronik hastalık yönetimi, olağan dışı durumlarda hemşirelik veya evde bakım hizmetleri hakkında başka sorularınız var mı?
+</div>
+
+            </div>
+        </main>
+    </div>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+<script src="script.js"></script>
+
+</body>
+</html>

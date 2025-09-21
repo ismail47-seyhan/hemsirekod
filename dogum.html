@@ -1,0 +1,3190 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kadın Doğum Hemşireliği Portalı</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style1.css">
+
+</head>
+<body>
+    <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Menüyü Aç">
+        <i class="fas fa-bars"></i>
+    </button>
+
+    <div class="overlay" id="overlay" aria-hidden="true"></div>
+
+    <div class="container">
+        <aside class="sidebar" id="sidebar">
+            <div class="sidebar-header">
+                <h2><i class="fas fa-baby"></i> DOĞUM VE KADIN SAĞLIĞI</h2>
+            </div>
+            
+            <div class="menu-section">
+                <div class="menu-title" onclick="toggleMenu('konular')">
+                    <i class="fas fa-book-medical"></i>
+                    <span>Konular</span>
+                    <i class="fas fa-chevron-down"></i>
+                </div>
+                <div class="submenu" id="konular-menu">
+                    <div class="submenu-item" onclick="showContent('giris')">Kadın Doğum Sağlığı ve Hastalıkları Hemşireliğine Giriş</div>
+                    <div class="submenu-item" onclick="showContent('fizyoloji-bakim')">Kadın Doğum Sağlığı ve Hastalıkları Hemşireliğinde Fizyoloji ve Bakım</div>
+                    <div class="submenu-item" onclick="showContent('gebelik-fizyolojisi')">Gebeliğin Fizyolojisi ve Gebelikte Annenin Fizyolojisi</div>
+                    <div class="submenu-item" onclick="showContent('dogum-oncesi-bakim')">Doğum Öncesi Bakım ve Riskli Gebelikler</div>
+                    <div class="submenu-item" onclick="showContent('fetal-saglik')">Fetal Sağlığın Değerlendirilmesi</div>
+                    <div class="submenu-item" onclick="showContent('dogum-eylemi')">Doğum Eylemi</div>
+                    <div class="submenu-item" onclick="showContent('dogum-sonrasi-bakim')">Doğum Sonrası Bakım ve Laktasyon</div>
+                    <div class="submenu-item" onclick="showContent('dogum-riskli-durumlar')">Doğum Eyleminde Riskli Durumlar</div>
+                    <div class="submenu-item" onclick="showContent('postpartum-komplikasyonlar')">Postpartum Komplikasyonlar ve Yenidoğan Fizyolojisi ve Bakımı</div>
+                    <div class="submenu-item" onclick="showContent('aile-planlamasi')">Aile Planlaması</div>
+                    <div class="submenu-item" onclick="showContent('ureme-enfeksiyonlari')">Üreme Sistemi Enfeksiyonları</div>
+                    <div class="submenu-item" onclick="showContent('cinsel-yolla-bulasanlar')">Cinsel Yolla Bulaşan Hastalıklar</div>
+                    <div class="submenu-item" onclick="showContent('infertilite')">İnfertilite</div>
+                    <div class="submenu-item" onclick="showContent('ureme-siklus-anomalileri')">Üreme Siklus Anomalileri</div>
+                    <div class="submenu-item" onclick="showContent('jinekolojik-muayene')">Jinekolojik Muayene, Tanı ve Tedavi Yöntemleri</div>
+                    <div class="submenu-item" onclick="showContent('ureme-sistemi-kanserleri')">Üreme Sistemi Kanserleri ve Hemşirelik Bakımı</div>
+                    <div class="submenu-item" onclick="showContent('klimakterik-ileri-yas')">Klimakterik ve İleri Yaş Dönemi Üreme Sağlığı</div>
+                </div>
+            </div>
+        </aside>
+
+        <main class="content">
+            <div class="content-header">
+                <h1>Doğum Ve Kadın Sağlığı Hemşireliği Portalı</h1>
+                <p>Sol menüden bir konu seçerek detaylı bilgilere ulaşabilirsiniz</p><br>
+                 <a href="giriş.html" class="btn btn-primary mt-3">Detaylı ders içeriklerine(PDF) ve videolara ulaşabilirsiniz<br>(Ücretli)</a>
+            </div>
+            
+            <div class="content-body" id="content-display">
+                <div class="welcome-message" id="welcome-content">
+                    <h2>Kadın Doğum Hemşireliğine Hoşgeldiniz</h2>
+                    <p>Bu portalda kadın doğum hemşireliği ile ilgili güncel bilgiler, bakım protokolleri ve vaka çalışmalarına ulaşabilirsiniz. Bilgiler hemşirelik öğrencileri için özel olarak hazırlanmıştır.</p>
+                </div>
+
+               <div class="content-section" id="giris-content">
+    <h2>Kadın Doğum Sağlığı ve Hastalıkları Hemşireliğine Giriş</h2>
+    <p>
+        <strong>Kadın Doğum Sağlığı ve Hastalıkları Hemşireliği</strong>, kadınların 
+        <strong>üreme sağlığı döngüsünün</strong> her aşamasında (ergenlik, üreme çağı, 
+        <strong>gebelik</strong>, <strong>doğum</strong>, <strong>postpartum dönem</strong>, 
+        <strong>menopoz</strong>) ve <strong>yenidoğanların</strong> bakımında 
+        <strong>multidisipliner bir yaklaşımla</strong> önemli bir rol oynayan hayati ve özel bir hemşirelik alanıdır. 
+        Bu alan, kadınların sağlığına bütünsel bir bakış açısıyla yaklaşmayı, teknolojik gelişmelere ayak uydurmayı ve 
+        sürekli değişen sağlık hizmetleri ihtiyaçlarına yanıt vermeyi gerektirir.
+    </p>
+
+    ---
+
+    <h3>Temel Rol ve Sorumluluklar</h3>
+    <p>
+        Kadın doğum hemşireleri, eğitimci, bakım verici, savunucu ve danışman gibi çok yönlü roller üstlenirler. 
+        Başlıca sorumlulukları şunlardır:
+    </p>
+    <ul>
+        <li>
+            <strong>Sağlık Eğitimi ve Danışmanlık:</strong> Kadınlara ve ailelerine 
+            üreme sağlığıyla ilgili kapsamlı bilgi ve rehberlik sağlamak bu rolün temelini oluşturur. 
+            Konular şunları içerir: üreme sağlığı ve hijyen uygulamaları; gebelik öncesi sağlık, aile planlaması 
+            yöntemleri ve doğurganlık farkındalığı; gebelik süreci, beslenme, egzersiz, tehlike belirtileri 
+            ve duygusal değişimler hakkında prenatal eğitim; doğuma hazırlık, doğum eylemi aşamaları, 
+            ağrı yönetimi seçenekleri ve doğum tercihleri; bebek bakımı (özellikle emzirme desteği), 
+            kundaklama, güvenli uyku pozisyonları ve bebek sağlığına dair işaretler; doğum sonrası iyileşme, 
+            kendi kendine bakım, emzirme sorunları ve olası komplikasyonlar (örneğin postpartum depresyon); 
+            menopoz dönemi yönetimi, semptomların hafifletilmesi ve kemik sağlığı konularında danışmanlık; 
+            cinsel yolla bulaşan enfeksiyonların (CYBE) önlenmesi ve testler hakkında bilgilendirme.
+        </li>
+        <li>
+            <strong>Gebelik Öncesi, Sırası ve Sonrası Bakım:</strong> Sağlıklı bir gebelik süreci ve 
+            sorunsuz bir doğum sonrası iyileşme için rehberlik ve doğrudan bakım sunmak esastır: 
+            <strong>gebeli̇k öncesi̇ bakım</strong> (sağlık risklerini değerlendirme, genetik danışmanlık 
+            sağlama ve optimal sağlık durumunu sağlamaya yönelik destek); 
+            <strong>antenatal (Doğum Öncesi) bakım</strong> (düzenli kontroller yapmak, anne ve fetüsün 
+            sağlığını izlemek, yüksek riskli gebelikleri belirlemek ve yönetmek, duygusal destek sağlamak); 
+            <strong>intrapartum (Doğum Eylemi Sırası) bakım</strong> (doğum ilerlemesini takip etmek, 
+            ağrı kesiciler veya indüksiyon için ilaçları uygulamak, sürekli destek sağlamak, doğuma 
+            yardımcı olmak ve fetal distres veya kanama gibi komplikasyonlara hızla müdahale etmek); 
+            <strong>postpartum (Doğum Sonrası) bakım</strong> (annenin fiziksel ve duygusal iyileşmesini 
+            değerlendirmek, emzirmeyi teşvik etmek ve desteklemek, postpartum komplikasyonları izlemek ve 
+            kendi kendine bakım ve yenidoğan bakımı hakkında eğitim vermek).
+        </li>
+        <li>
+            <strong>Doğum Eylemi Yönetimi:</strong> Doğum sırasında hem annenin hem de bebeğin sağlığını 
+            sürekli izlemek, destek olmak ve gerektiğinde müdahale etmek hayati önem taşır: 
+            sürekli izleme (annenin vital bulgularını ve fetal kalp atışlarını takip etmek); ağrı yönetimi 
+            (ağrı seviyelerini değerlendirmek ve uygun ağrı giderme tekniklerini uygulamak); duygusal ve 
+            fiziksel destek (konfor önlemleri sağlamak, cesaret vermek); doğum sırasında yardım (doğum 
+            süreci ve hemen sonrası dönemde sağlık ekibiyle işbirliği yapmak); acil durum müdahalesi 
+            (sıkıntı veya komplikasyon belirtilerini hızla tanımak ve acil durum protokollerini başlatmak).
+        </li>
+        <li>
+            <strong>Yenidoğan Bakımı:</strong> Doğumdan hemen sonra ve yaşamın ilk günlerinde 
+            yenidoğanlara temel ve sürekli bakım sağlamak önemli bir sorumluluktur: 
+            ilk değerlendirme (doğumdan hemen sonra kapsamlı değerlendirmeler yapmak ve vital bulguları 
+            sürekli izlemek); sıcaklığı koruma (yenidoğanın vücut ısısının stabil olduğundan emin olmak ve 
+            anne ile ten tene teması teşvik etmek); beslenmeye yardım (ilk beslenmeyi başlatmaya yardımcı 
+            olmak); distres belirtilerini izleme (yenidoğanda sıkıntı veya konjenital anomali belirtilerini 
+            gözlemlemek); ebeveynleri eğitme (yenidoğan güvenliği, beslenme ve temel bakım konularında 
+            ebeveynleri bilgilendirmek); rutin yenidoğan ilaçları ve taramaları (gerekli ilaçları uygulamak 
+            ve rutin taramaları yapmak).
+        </li>
+        <li>
+            <strong>Jinekolojik Sağlık Hizmetleri:</strong> Gebelik ve doğum dışındaki çeşitli jinekolojik 
+            sağlık ihtiyaçları konusunda kadınlara destek sağlamak da bu hemşirelerin görevidir: 
+            jinekolojik muayeneler ve prosedürler sırasında yardımcı olmak; üreme sistemi bozuklukları, 
+            enfeksiyonlar ve kronik rahatsızlıkları olan kadınlara bakım sağlamak; menstrüel sağlık, 
+            doğum kontrolü ve güvenli cinsel uygulamalar hakkında eğitim vermek; kısırlık tedavisi gören veya 
+            üreme zorlukları yaşayan kadınlara destek olmak; perimenopoz ve menopoz dönemindeki kadınlara 
+            semptom yönetimi ve uygun durumlarda hormon replasman tedavisi hakkında bakım sağlamak.
+        </li>
+        <li>
+            <strong>Psikososyal Destek:</strong> Gebelik, doğum ve ebeveynlik süreçlerinde ortaya 
+            çıkabilecek psikolojik ve sosyal zorluklar konusunda hayati danışmanlık ve destek sunmak: 
+            gebelik ve doğumla ilgili kaygıları ve korkuları gidermek; postpartum depresyon veya anksiyete 
+            yaşayan bireyleri belirlemek ve desteklemek; düşük, ölü doğum veya bebek kaybı yaşayan ailelere 
+            yas danışmanlığı sağlamak; yeni ebeveynliğe uyum sağlayan veya zor teşhislerle başa çıkan 
+            ailelere destek olmak; ev içi şiddet veya istismar gibi hassas konuları ele almak.
+        </li>
+    </ul>
+
+    ---
+
+    <h3>Etik İlkeler ve Yasal Sorumluluklar</h3>
+    <p>
+        Hasta mahremiyeti, bilgilendirilmiş onam, kültürel duyarlılık ve profesyonel sınırlar kadın doğum 
+        hemşireliğinde büyük önem taşır. Bu hemşireler için temel etik ve yasal sorumluluklar şunlardır:
+    </p>
+    <ul>
+        <li>
+            <strong>Hasta Mahremiyeti:</strong> Hasta bilgilerinin en katı şekilde gizliliğini korumak, 
+            güveni ve mahremiyeti sağlamak.
+        </li>
+        <li>
+            <strong>Bilgilendirilmiş Onam:</strong> Hastaların bakım seçeneklerini, risklerini ve faydalarını 
+            tam olarak anladıklarından emin olmak ve prosedürler ve tedaviler için gönüllü onaylarını almak.
+        </li>
+        <li>
+            <strong>Kültürel Duyarlılık:</strong> Çeşitli kültürlerden gelen hastaların inançlarına, 
+            değerlerine ve uygulamalarına saygı duyan kültürel açıdan yetkin bakım sağlamak. 
+            Bu, mahremiyet, doğum uygulamaları ve aile katılımına ilişkin tercihleri anlamayı içerir.
+        </li>
+        <li>
+            <strong>Profesyonel Sınırlar:</strong> Tedavi edici ve saygılı bir ilişki sağlamak için 
+            hastalarla net ve uygun profesyonel sınırlar korumak.
+        </li>
+        <li>
+            <strong>Savunuculuk:</strong> Hastaların haklarının korunmasını ve sağlık sistemi içinde 
+            seslerinin duyulmasını sağlamak için hasta adına hareket etmek.
+        </li>
+        <li>
+            <strong>Kanıta Dayalı Uygulama:</strong> En etkili ve güvenli müdahaleleri sağlamak için 
+            en son araştırmaları ve en iyi uygulamaları klinik bakıma entegre etmek.
+        </li>
+        <li>
+            <strong>Yasal Sorumluluk:</strong> Hasta güvenliğini sağlamak ve yasal sorunlardan kaçınmak 
+            için ilgili tüm sağlık yasalarına, düzenlemelerine ve profesyonel uygulama standartlarına uymak. 
+            Bu, doğru dokümantasyon ve raporlamayı da içerir.
+        </li>
+    </ul>
+    <p>
+        Kadın doğum hemşireliği, sürekli gelişen bir alandır ve bu hemşireler, kadın sağlığının ve 
+        yeni yaşamların en hassas anlarında kritik bir destek ve uzmanlık sunarlar.
+    </p>
+</div>
+                
+                <div class="content-section" id="fizyoloji-bakim-content">
+    <h2>Kadın Doğum Sağlığı ve Hastalıkları Hemşireliğinde Fizyoloji ve Bakım</h2>
+    <p>
+        Kadın doğum hemşireliğinde başarılı ve güvenli bir bakım sağlayabilmek için, 
+        kadın üreme sisteminin karmaşık fizyolojik yapısını ve işleyişini derinlemesine anlamak 
+        mutlak suretle esastır. Bu bilgi, hem normal süreçlerin desteklenmesinde hem de 
+        potansiyel komplikasyonların erken tanınması ve yönetilmesinde hemşirelere rehberlik eder.
+    </p>
+
+    ---
+
+    <h3>Kadın Üreme Sisteminin Fizyolojisi:</h3>
+    <p>
+        Kadın üreme sistemi, kompleks hormonal etkileşimler ve anatomik yapılarla 
+        işleyen dinamik bir bütündür. Hemşirelerin bu bileşenleri iyi bilmesi gerekir:
+    </p>
+    <ul>
+        <li>
+            <strong>Adet Döngüsü:</strong> Bu döngü, kadın üreme sağlığının temelini oluşturur ve 
+            ortalama 28 gün sürer. Beyinden gelen sinyallerle düzenlenir ve başlıca dört hormonun 
+            (GnRH, FSH, LH, östrojen, progesteron) karmaşık etkileşimleriyle yönetilir. 
+            Döngü şu fazlardan oluşur:
+            <ul>
+                <li>
+                    <strong>Foliküler Faz:</strong> Adet kanamasının başlamasıyla başlayan bu fazda, 
+                    beyinden salgılanan FSH (Folikül Uyarıcı Hormon) etkisiyle yumurtalıklarda foliküller 
+                    gelişmeye başlar. Gelişen foliküllerden biri baskın hale gelir ve östrojen üretir.
+                </li>
+                <li>
+                    <strong>Ovulasyon (Yumurtlama):</strong> Östrojen seviyesindeki ani yükseliş, 
+                    beyinden LH (Luteinize Edici Hormon) salınımını tetikler. LH'nin pik yapmasıyla 
+                    baskın folikül çatlar ve yumurta fallop tüpüne atılır. Bu, genellikle döngünün 
+                    ortalama 14. gününde gerçekleşir.
+                </li>
+                <li>
+                    <strong>Luteal Faz:</strong> Yumurtlamadan sonra, çatlayan folikül korpus luteuma 
+                    dönüşür ve yoğun bir şekilde progesteron salgılar. Progesteron, rahmin iç zarını 
+                    (endometrium) olası bir gebeliğe hazırlamak için kalınlaştırır ve kanlanmasını artırır. 
+                    Gebelik oluşmazsa korpus luteum bozulur, progesteron seviyeleri düşer ve adet kanaması başlar.
+                </li>
+            </ul>
+        </li>
+        <li>
+            <strong>Fertilizasyon (Döllenme):</strong> Cinsel ilişki sonrası vajinadan rahime ulaşan 
+            spermlerin, fallop tüplerinde yumurta ile karşılaşması ve tek bir spermin yumurtayı 
+            döllemesi sürecidir. Bu birleşme sonucu <strong>zigot</strong> adı verilen tek hücreli bir yapı oluşur.
+        </li>
+        <li>
+            <strong>İmplantasyon (Yerleşme):</strong> Döllenmiş yumurta (zigot), fallop tüpü boyunca 
+            rahime doğru ilerlerken hızla bölünerek bir hücre kümesi (blastokist) haline gelir. 
+            Yaklaşık 6-10 gün sonra, bu blastokist, rahmin iç duvarına (endometrium) tutunur ve 
+            yerleşir. Bu süreç, başarılı bir gebeliğin başlaması için kritik bir adımdır.
+        </li>
+        <li>
+            <strong>Endokrin Sistem (Gebelik ve Laktasyondaki Hormonlar):</strong> Gebelik ve emzirme 
+            sırasında hormonlar vücutta büyük değişikliklere yol açar:
+            <ul>
+                <li>
+                    <strong>hCG (Human Koryonik Gonadotropin):</strong> İmplantasyondan sonra salgılanır, 
+                    gebelik testlerinin temelini oluşturur ve korpus luteumun progesteron üretmeye devam etmesini sağlar.
+                </li>
+                <li>
+                    <strong>Progesteron:</strong> Gebeliği sürdürmede anahtar hormondur, rahmin kasılmasını 
+                    engeller ve endometriumun devamlılığını sağlar.
+                </li>
+                <li>
+                    <strong>Östrojen:</strong> Rahim ve meme gelişimini destekler, kan akışını artırır.
+                </li>
+                <li>
+                    <strong>Prolaktin:</strong> Hipofiz bezinden salgılanır, süt üretimini başlatır ve sürdürür.
+                </li>
+                <li>
+                    <strong>Oksitosin:</strong> Doğum sırasında rahim kasılmalarını tetikler ve doğumdan sonra 
+                    süt salınımını (let-down refleksi) sağlar.
+                </li>
+            </ul>
+        </li>
+        <li>
+            <strong>Anatomik Yapılar:</strong> Kadın üreme sistemini oluşturan temel organların yapıları ve işlevleri:
+            <ul>
+                <li>
+                    <strong>Uterus (Rahim):</strong> Gebeliğin geliştiği kaslı, armut şeklinde bir organdır.
+                </li>
+                <li>
+                    <strong>Overler (Yumurtalıklar):</strong> Yumurtaların üretildiği ve östrojen, progesteron 
+                    gibi hormonların salgılandığı bezlerdir.
+                </li>
+                <li>
+                    <strong>Fallop Tüpleri:</strong> Yumurtalıklar ile rahim arasında yumurtaların ve döllenmenin 
+                    gerçekleştiği kanallardır.
+                </li>
+                <li>
+                    <strong>Vajina:</strong> Cinsel ilişki, doğum ve adet kanamasının dışarı atıldığı kaslı bir kanaldır.
+                </li>
+                <li>
+                    <strong>Dış Genital Organlar (Vulva):</strong> Labia majora, labia minora, klitoris ve 
+                    vajinal açıklığı içeren dış üreme yapılarıdır.
+                </li>
+            </ul>
+        </li>
+    </ul>
+
+    ---
+
+    <h3>Hemşirelik Bakımının Fizyolojik Temelleri:</h3>
+    <p>
+        Kadın doğum hemşireleri, fizyolojik bilgi birikimlerini hasta bakımına doğrudan yansıtırlar:
+    </p>
+    <ul>
+        <li>
+            <strong>Fizyolojik Değişiklikleri Anlama ve Değerlendirme:</strong> Gebelik, doğum ve 
+            postpartum dönemde kadın vücudunda meydana gelen normal fizyolojik değişiklikleri (kardiyovasküler, 
+            solunum, renal, hematolojik, gastrointestinal sistemdeki değişiklikler gibi) bilmek ve bunlara 
+            uygun bakım planları oluşturmak. Örneğin, gebelikte artan kan hacmine ve kalp debisine göre 
+            bireyselleştirilmiş takip yapmak.
+        </li>
+        <li>
+            <strong>Normal Değerleri Bilme ve Sapmaları Ayırt Etme:</strong> Vital bulgular (tansiyon, nabız, 
+            solunum, ateş), laboratuvar değerleri (hemoglobin, idrar tahlili vb.) ve fetal monitörizasyon 
+            sonuçları (fetal kalp atım paternleri) gibi normal fizyolojik parametreleri ayırt edebilmek, 
+            bu sayede anormal durumları hızla tespit etmek.
+        </li>
+        <li>
+            <strong>Komplikasyonları Erken Tanıma ve Müdahale:</strong> Fizyolojik sapmaları erken dönemde 
+            fark ederek (örneğin, gebelik tansiyonu, plasental dekolman, postpartum kanama belirtileri) 
+            olası komplikasyonlara karşı hızlı ve etkili müdahale edebilmek. Bu, hasta güvenliği için kritik öneme sahiptir.
+        </li>
+        <li>
+            <strong>Farmakoloji Bilgisi ve Güvenli İlaç Uygulaması:</strong> Üreme sağlığı ile ilgili 
+            ilaçların (örneğin, doğum kontrol hapları, demir takviyeleri, oksitosin gibi uterotonikler, 
+            erken doğum kasılmalarını durduran tokolitikler, enfeksiyon ilaçları) fizyolojik etkilerini, 
+            dozlarını, yan etkilerini ve kontrendikasyonlarını bilerek güvenli ilaç uygulaması yapmak. 
+            İlaçların anne ve fetüs üzerindeki potansiyel etkilerini değerlendirmek.
+        </li>
+        <li>
+            <strong>Beslenme ve Yaşam Tarzı Danışmanlığı:</strong> Kadın üreme sağlığı üzerindeki beslenme, 
+            egzersiz ve diğer yaşam tarzı faktörlerinin fizyolojik etkilerini anlayarak, 
+            bu konularda bilimsel temellere dayalı danışmanlık sağlamak. 
+            Örneğin, gebelikte folik asit takviyesinin nöral tüp defektlerini önlemedeki rolü.
+        </li>
+    </ul>
+</div>
+
+               <div class="content-section" id="gebelik-fizyolojisi-content">
+    <h2>Gebeliğin Fizyolojisi ve Gebelikte Annenin Fizyolojisi</h2>
+    <p>
+        <strong>Gebelik</strong>, kadın vücudunda yaklaşık <strong>40 hafta (280 gün)</strong> süren, 
+        fetüsün büyümesini ve gelişimini desteklemek, annenin sağlığını korumak ve doğuma hazırlanmak 
+        amacıyla kapsamlı ve uyumlu fizyolojik değişikliklerin meydana geldiği benzersiz bir süreçtir. 
+        Bu değişiklikler, annenin vücudunun yeni bir yaşama ev sahipliği yapma yeteneğini optimize eder.
+    </p>
+
+    ---
+
+    <h3>Gebelikte Kardiyovasküler Sistem Değişiklikleri:</h3>
+    <p>
+        Kardiyovasküler sistem, gebeliğin getirdiği artan talepleri karşılamak için önemli uyumlar gösterir:
+    </p>
+    <ul>
+        <li>
+            <strong>Kan Hacmi Artışı:</strong> Gebeliğin sonuna doğru, kan plazma hacminde <strong>%40-50</strong> oranında, 
+            eritrosit (kırmızı kan hücresi) kütlesinde ise <strong>%20-30</strong> oranında bir artış gözlenir. 
+            Bu artış, fetüse yeterli besin ve oksijen taşınmasını sağlamak, placentanın perfüzyonunu artırmak 
+            ve doğum sırasındaki kan kaybına karşı anneyi korumak içindir.
+        </li>
+        <li>
+            <strong>Kardiyak Output (Kalp Debisi) Artışı:</strong> Kalbin her atımda pompaladığı kan miktarının 
+            (stroke volüm) ve kalp atım hızının artmasıyla kardiyak output <strong>%30-50</strong> oranında artar. 
+            Bu artış, gebeliğin erken dönemlerinde başlar ve ikinci trimesterde zirveye ulaşır. 
+            Bu durum, uterus ve plasenta gibi yeni oluşan yapıların kan ihtiyacını karşılar.
+        </li>
+        <li>
+            <strong>Kan Basıncı:</strong> Genellikle ikinci trimesterde sistemik vasküler direncin azalması 
+            nedeniyle kan basıncında hafif bir düşüş (5-10 mmHg) meydana gelir. Bu düşüş, özellikle 
+            diastolik kan basıncında daha belirgindir. Üçüncü trimesterde ise kan basıncı genellikle 
+            gebelik öncesi seviyelere döner. Anormal yükselmeler preeklampsi gibi ciddi durumların işareti olabilir.
+        </li>
+        <li>
+            <strong>Fizyolojik Anemi (Dilüsyonel Anemi):</strong> Plazma hacmindeki artış, eritrosit 
+            kütlesindeki artıştan daha fazla olduğu için, kanın "seyrelmesi" sonucu hemoglobin ve 
+            hematokrit değerlerinde nispi bir düşüş görülür. Bu durum, çoğu zaman "fizyolojik anemi" 
+            olarak adlandırılır ve normal kabul edilir. Ancak demir takviyesi genellikle bu durumu 
+            desteklemek için önerilir.
+        </li>
+        <li>
+            <strong>Varisler ve Hemoroidler:</strong> Büyüyen uterustan kaynaklanan pelvik damarlara 
+            baskı ve artan kan hacmi, bacaklarda varislere ve rektumda hemoroidlere yatkınlığı artırabilir.
+        </li>
+    </ul>
+
+    ---
+
+    <h3>Gebelikte Solunum Sistemi Değişiklikleri:</h3>
+    <p>
+        Gebelikte solunum sistemi, fetüsün oksijen ihtiyacını karşılamak ve annenin metabolik yükünü 
+        dengelemek için uyum sağlar:
+    </p>
+    <ul>
+        <li>
+            <strong>Diyafragma Yükselmesi:</strong> Büyüyen uterus, diyafragmayı yaklaşık 4-5 cm yukarı 
+            doğru iter. Bu durum, akciğerlerin total kapasitesini hafifçe azaltabilir, ancak kompansatuar 
+            mekanizmalar devreye girer.
+        </li>
+        <li>
+            <strong>Solunum Hızı ve Derinliği:</strong> Solunum hızı genellikle önemli ölçüde artmazken, 
+            solunum derinliği (tidal volüm) <strong>%30-40</strong> oranında artar. Bu durum, her nefeste 
+            daha fazla hava alınmasını sağlayarak oksijen alımını optimize eder.
+        </li>
+        <li>
+            <strong>Hiperventilasyon:</strong> Progesteron hormonunun solunum merkezini uyarması sonucunda 
+            hafif bir <strong>hiperventilasyon</strong> oluşur. Bu, annenin kanındaki karbondioksit (CO2) 
+            seviyesini düşürür ve fetüsten anneye CO2 geçişini kolaylaştırarak fetal karbondioksit 
+            atılımına yardımcı olur. Bu durum, gebelerin bazen nefes darlığı hissetmesine neden olabilir.
+        </li>
+        <li>
+            <strong>Nazal Konjesyon:</strong> Artan östrojen seviyeleri, nazal mukozanın şişmesine ve 
+            burun tıkanıklığına (gebelik riniti) neden olabilir.
+        </li>
+    </ul>
+
+    ---
+
+    <h3>Gebelikte Gastrointestinal Sistem Değişiklikleri:</h3>
+    <p>
+        Hormonal değişimler ve büyüyen uterusun mekanik etkisi, gastrointestinal sistemde yaygın 
+        şikayetlere yol açar:
+    </p>
+    <ul>
+        <li>
+            <strong>Bulantı ve Kusma (Sabah Hastalığı):</strong> Gebeliğin erken dönemlerinde (ilk trimester) 
+            yaygın olarak görülür ve yüksek <strong>hCG</strong> seviyeleri ile hormonal değişimlere bağlıdır. 
+            Genellikle sabahları daha belirgin olsa da günün her saatinde ortaya çıkabilir.
+        </li>
+        <li>
+            <strong>Gastroözofageal Reflü (Mide Ekşimesi):</strong> Progesteronun özofagus alt sfinkterini 
+            gevşetmesi ve büyüyen uterusun mideye baskı yapması nedeniyle mide içeriğinin yemek borusuna 
+            geri kaçması sık görülür.
+        </li>
+        <li>
+            <strong>Kabızlık:</strong> Artan progesteron seviyeleri bağırsak hareketlerini (peristalsis) 
+            yavaşlatır ve büyüyen uterus bağırsaklar üzerinde baskı yapar, bu da kabızlığa yol açar. 
+            Ayrıca demir takviyeleri de kabızlığı artırabilir.
+        </li>
+        <li>
+            <strong>Safra Kesesi Fonksiyonları:</strong> Safra kesesi motilitesi azalabilir, bu da 
+            safra taşları oluşum riskini artırabilir.
+        </li>
+    </ul>
+
+    ---
+
+    <h3>Gebelikte Üriner Sistem Değişiklikleri:</h3>
+    <p>
+        Böbrekler ve idrar yolları, artan metabolik atıkları temizlemek için daha yoğun çalışır:
+    </p>
+    <ul>
+        <li>
+            <strong>Böbrek Kan Akımı ve GFR (Glomerüler Filtrasyon Hızı) Artışı:</strong> Gebeliğin 
+            erken dönemlerinden itibaren böbreklere giden kan akımı ve GFR <strong>%50'ye kadar</strong> artar. 
+            Bu, hem annenin hem de fetüsün metabolik atık ürünlerinin daha etkin bir şekilde 
+            filtre edilmesini ve atılmasını sağlar.
+        </li>
+        <li>
+            <strong>Mesane Kapasitesinde Azalma ve Sık İdrara Çıkma:</strong> Gebeliğin erken ve ileri 
+            dönemlerinde büyüyen uterusun mesane üzerine yaptığı baskı nedeniyle mesanenin kapasitesi azalır 
+            ve kadınlar daha sık idrara çıkma ihtiyacı hissederler.
+        </li>
+        <li>
+            <strong>İdrar Yolu Enfeksiyonları (İYE) Riski:</strong> Progesteronun üreterler üzerinde 
+            gevşetici etkisi ve büyüyen uterusun üreterlere basısı nedeniyle idrar akışı yavaşlayabilir 
+            (staz). Bu durum, idrar yolu enfeksiyonları riskini artırır.
+        </li>
+    </ul>
+
+    ---
+
+    <h3>Gebelikte Endokrin Sistem Değişiklikleri:</h3>
+    <p>
+        Plasenta, gebeliği sürdüren ve annenin endokrin sisteminde büyük değişimlere yol açan 
+        geçici ama çok önemli bir organdır:
+    </p>
+    <ul>
+        <li>
+            <strong>Plasenta:</strong> Gebeliğin devamı ve fetüsün gelişimi için hayati öneme sahip 
+            çeşitli hormonlar üretir:
+            <ul>
+                <li>
+                    <strong>Östrojen ve Progesteron:</strong> Bu hormonlar, gebeliğin sürdürülmesini, 
+                    uterusun büyümesini, meme gelişimini ve laktasyona hazırlığı sağlar.
+                </li>
+                <li>
+                    <strong>hCG (Human Koryonik Gonadotropin):</strong> Gebelik testlerinin pozitif 
+                    çıkmasına neden olan hormondur ve korpus luteumun progesteron üretimine devam etmesini sağlar.
+                </li>
+                <li>
+                    <strong>hPL (İnsan Plasental Laktojen):</strong> Annenin metabolizmasını etkileyerek 
+                    fetüse daha fazla glikoz ve protein sağlamaya yardımcı olur. İnsülin direncine neden olabilir.
+                </li>
+            </ul>
+        </li>
+        <li>
+            <strong>Tiroid Bezi:</strong> Gebelikte tiroid bezi büyüyebilir ve tiroid hormon seviyeleri 
+            (T3, T4) artar. Bu artış, fetüsün nörolojik gelişimi için önemlidir.
+        </li>
+        <li>
+            <strong>Adrenal Bezler:</strong> Kortizol ve aldosteron gibi adrenal hormon seviyeleri artar. 
+            Kortizol, fetal akciğer gelişimine yardımcı olurken, aldosteron sıvı dengesi ve kan basıncının 
+            düzenlenmesinde rol oynar.
+        </li>
+        <li>
+            <strong>Pankreas:</strong> Gebelikte insülin direnci artar ve pankreas daha fazla insülin 
+            üreterek bu duruma uyum sağlamaya çalışır. Bazı kadınlarda gebelik diyabeti gelişebilir.
+        </li>
+    </ul>
+
+    ---
+
+    <h3>Gebelikte Kas-İskelet Sistemi Değişiklikleri:</h3>
+    <p>
+        Büyüyen uterus ve hormonal etkiler, kas-iskelet sistemi üzerinde önemli değişikliklere yol açar:
+    </p>
+    <ul>
+        <li>
+            <strong>Postür Değişiklikleri ve Bel Ağrısı:</strong> Artan karın ağırlığı nedeniyle ağırlık 
+            merkezi öne kayar. Bunu dengelemek için kadınlar, omurgada belirgin bir bel çukurlaşması 
+            (<strong>lordoz</strong>) geliştirirler. Bu durum, bel ve sırt ağrılarına neden olabilir.
+        </li>
+        <li>
+            <strong>Eklem Gevşekliği:</strong> <strong>Relaksin</strong> hormonunun etkisiyle özellikle 
+            pelvis bölgesindeki eklemler ve bağlar gevşer. Bu gevşeme, doğum kanalının doğuma hazırlanmasına 
+            yardımcı olur ancak eklemlerde instabiliteye ve ağrıya yol açabilir.
+        </li>
+        <li>
+            <strong>Bacak Krampları:</strong> Gebelikte sık görülen bir şikayettir, genellikle kalsiyum ve 
+            magnezyum eksikliği veya artan uterus baskısıyla ilişkilidir.
+        </li>
+    </ul>
+
+    ---
+
+    <h3>Gebelikte Cilt Değişiklikleri:</h3>
+    <p>
+        Hormonal değişimler ve ciltteki gerilme, çeşitli cilt belirtilerine neden olabilir:
+    </p>
+    <ul>
+        <li>
+            <strong>Linea Nigra:</strong> Göbek deliğinden kasık kemiğine kadar uzanan karın orta hattında 
+            koyu kahverengi bir çizginin oluşmasıdır. Melanin pigmentasyonundaki artışa bağlıdır.
+        </li>
+        <li>
+            <strong>Chloasma (Gebelik Maskesi / Melasma):</strong> Yüzde, özellikle alın, yanaklar ve üst dudak 
+            çevresinde düzensiz, kahverengi lekelerin oluşmasıdır. Güneş ışığıyla daha belirgin hale gelir.
+        </li>
+        <li>
+            <strong>Stria Gravidarum (Çatlaklar):</strong> Cildin gerilmesi ve elastik liflerdeki yırtılmalar 
+            sonucu karın, göğüs, uyluk ve kalça bölgelerinde pembe-mor renkli çizgiler olarak ortaya çıkar. 
+            Doğumdan sonra gümüşi beyaza dönerler.
+        </li>
+        <li>
+            <strong>Spider Angiomalar (Örümcek Damarlar):</strong> Özellikle yüzde, boyunda ve kollarda 
+            küçük, kırmızı, örümcek ağına benzeyen damarlanmalar görülebilir.
+        </li>
+    </ul>
+
+    ---
+
+    <h3>Hemşirelik Yaklaşımı:</h3>
+    <p>
+        Kadın doğum hemşirelerinin gebelikteki bu kapsamlı fizyolojik değişiklikleri bilmesi ve yönetmesi 
+        kritiktir. Hemşireler:
+    </p>
+    <ul>
+        <li>
+            Bu fizyolojik değişikliklerin <strong>normal ve beklenen durumlar</strong> olduğunu anne adayına açıklayarak 
+            kaygısını gidermelidir.
+        </li>
+        <li>
+            Bulantı için küçük, sık öğünler; kabızlık için lifli gıdalar ve yeterli sıvı alımı; 
+            bel ağrısı için doğru duruş ve egzersiz gibi <strong>rahatlatıcı önlemler</strong> ve 
+            yaşam tarzı düzenlemeleri önermelidir.
+        </li>
+        <li>
+            Normal belirtiler ile preeklampsi, şiddetli anemi, gestasyonel diyabet gibi 
+            <strong>anormal belirtileri ayırt etmeyi</strong> ve ne zaman bir sağlık profesyoneline başvurulması gerektiğini 
+            anne adayına öğretmelidir.
+        </li>
+        <li>
+            Düzenli prenatal kontrollerde bu değişiklikleri izlemeli ve sapmaları erken fark ederek 
+            uygun müdahaleleri planlamalıdır.
+        </li>
+        <li>
+            Anne adayının gebelik süresince kendini iyi ve güvende hissetmesini sağlamak için 
+            <strong>bütünsel bir destek</strong> sunmalıdır.
+        </li>
+    </ul>
+</div>
+
+                <div class="content-section" id="dogum-oncesi-bakim-content">
+    <h2>Doğum Öncesi Bakım ve Riskli Gebelikler</h2>
+    <p>
+        <strong>Doğum öncesi bakım (antenatal bakım)</strong>, gebelik süresince annenin ve fetüsün sağlığını 
+        optimize etmeyi, potansiyel riskleri erken saptayarak yönetmeyi ve gebeliğin güvenli bir şekilde 
+        ilerlemesini sağlamayı amaçlayan düzenli sağlık kontrolleri ve kapsamlı eğitimleri kapsar. 
+        Bu bakım, sağlıklı bir gebelik deneyimi ve olumlu doğum sonuçları için temeldir.
+    </p>
+
+    ---
+
+    <h3>Doğum Öncesi Bakımın Amaçları:</h3>
+    <p>Doğum öncesi bakımın temel hedefleri şunlardır:</p>
+    <ul>
+        <li>
+            <strong>Annenin ve Fetüsün Sağlığını Korumak ve Geliştirmek:</strong> Optimal beslenme, 
+            yaşam tarzı önerileri ve gerekli tıbbi müdahalelerle gebeliğin sağlıklı ilerlemesini sağlamak.
+        </li>
+        <li>
+            <strong>Gebelik ve Doğumla İlgili Potansiyel Riskleri Erken Saptamak ve Yönetmek:</strong> 
+            Komplikasyonları (örn. preeklampsi, gestasyonel diyabet) mümkün olan en erken aşamada 
+            tanımlamak ve uygun tedavi veya yönetim stratejilerini başlatmak.
+        </li>
+        <li>
+            <strong>Anneyi ve Aileyi Doğuma, Ebeveynliğe ve Yenidoğan Bakımına Hazırlamak:</strong> 
+            Fiziksel, psikolojik ve sosyal olarak anne ve babayı yeni rollere adaptasyon konusunda 
+            desteklemek.
+        </li>
+        <li>
+            <strong>Sağlıklı Yaşam Tarzı Alışkanlıklarını Teşvik Etmek:</strong> Gebelik öncesinden 
+            başlayarak sağlıklı beslenme, düzenli egzersiz, sigara ve alkol gibi zararlı maddelerden 
+            uzak durma konularında danışmanlık sağlamak.
+        </li>
+    </ul>
+
+    ---
+
+    <h3>Rutin Doğum Öncesi Bakım Bileşenleri:</h3>
+    <p>Sağlıklı bir gebelikte standart olarak uygulanan bakım faaliyetleri şunları içerir:</p>
+    <ul>
+        <li>
+            <strong>İlk Muayene (İlk Trimester - Genellikle 6-10. Haftalar Arası):</strong> Bu, en kapsamlı 
+            ziyarettir ve gebeliğin temelini oluşturur.
+            <ul>
+                <li>
+                    <strong>Kapsamlı Öykü Alımı:</strong> Annenin tıbbi geçmişi (geçirilmiş hastalıklar, 
+                    ameliyatlar), obstetrik öyküsü (önceki gebelikler, doğumlar, düşükler), aile öyküsü 
+                    (kalıtsal hastalıklar) ve sosyoekonomik durumu detaylı olarak değerlendirilir.
+                </li>
+                <li>
+                    <strong>Fizik Muayene:</strong> Genel sistemik muayene, jinekolojik muayene (Pap smear, 
+                    enfeksiyon taraması gerekirse), meme muayenesi yapılır.
+                </li>
+                <li>
+                    <strong>Laboratuvar Testleri:</strong>
+                    <ul>
+                        <li><strong>Kan Grubu ve Rh Faktörü:</strong> Rh uyuşmazlığı riskini belirlemek için.</li>
+                        <li><strong>Tam Kan Sayımı (Hemogram):</strong> Anemi taraması ve trombosit sayımı için.</li>
+                        <li><strong>İdrar Tahlili ve Kültürü:</strong> İdrar yolu enfeksiyonları ve proteinüri (preeklampsi belirtisi) taraması.</li>
+                        <li><strong>Enfeksiyon Taramaları:</strong> HBsAg (Hepatit B), Anti-HCV (Hepatit C), 
+                            HIV, Rubella (Kızamıkçık), VDRL/RPR (Sifiliz) gibi enfeksiyonlar taranır.</li>
+                        <li><strong>Kan Şekeri:</strong> Başlangıç kan şekeri seviyesi değerlendirilir.</li>
+                    </ul>
+                </li>
+                <li>
+                    <strong>Gebelik Yaşı Tahmini ve EDD (Beklenen Doğum Tarihi) Hesaplaması:</strong> 
+                    Son adet tarihine göre veya erken gebelik ultrasonu ile yapılır.
+                </li>
+            </ul>
+        </li>
+        <li>
+            <strong>Takip Ziyaretleri:</strong> Ziyaret sıklığı gebelik haftasına ve risk faktörlerine göre değişir.
+            <ul>
+                <li>İlk 28 haftaya kadar genellikle ayda bir.</li>
+                <li>28-36 haftalar arasında iki haftada bir.</li>
+                <li>36 haftadan sonra haftalık olarak yapılır.</li>
+                <li>Her ziyarette rutin olarak: Anne kilo takibi, kan basıncı ölçümü, idrar analizi 
+                    (protein ve glikoz), fetal kalp sesleri dinlenmesi, fundus yüksekliği ölçümü 
+                    (uterus büyümesinin takibi), ve ödem kontrolü yapılır.</li>
+            </ul>
+        </li>
+        <li>
+            <strong>Eğitim ve Danışmanlık:</strong> Her ziyarette anne adayına ve ailesine güncel ve 
+            ihtiyaca yönelik bilgiler sunulur:
+            <ul>
+                <li>Beslenme önerileri, takviye kullanımı (folik asit, demir).</li>
+                <li>Uygun egzersiz ve uyku düzeni.</li>
+                <li>Cinsel aktivite ve güvenlik.</li>
+                <li><strong>Tehlike belirtileri:</strong> Vaginal kanama, su gelmesi, şiddetli karın ağrısı, 
+                    baş ağrısı, görme bozuklukları, fetal hareketlerin azalması gibi durumlarda acil 
+                    tıbbi yardım arayışının önemi.</li>
+                <li>Doğum eylemi belirtileri (gerçek kasılmalar, nişan gelmesi).</li>
+                <li>Yenidoğan bakımı, emzirme ve ebeveynliğe hazırlık.</li>
+            </ul>
+        </li>
+        <li>
+            <strong>Tarama Testleri:</strong> Belirli gebelik haftalarında yapılan özel testler:
+            <ul>
+                <li><strong>Ultrasonografiler:</strong> Gebelik yaşını belirlemek, fetal gelişimi 
+                    izlemek, anomali taraması yapmak (11-14. ve 18-22. haftalar).</li>
+                <li><strong>Down Sendromu Taramaları:</strong> İkili, üçlü, dörtlü testler veya 
+                    Non-invaziv Prenatal Tarama Testi (NIPT) ile fetal anöploidi riski değerlendirilir.</li>
+                <li><strong>Gebelik Diyabeti Taraması (OGTT - Oral Glukoz Tolerans Testi):</strong> 
+                    Genellikle 24-28. haftalar arasında yapılır.</li>
+            </ul>
+        </li>
+        <li>
+            <strong>Aşılar:</strong> Gebelikte annenin ve yenidoğanın korunması için önerilen aşılar:
+            <ul>
+                <li><strong>Tdap (Tetanoz-Difteri-Boğmaca):</strong> Genellikle 27-36. haftalar arasında 
+                    yapılması önerilir, yenidoğanı boğmacaya karşı korur.</li>
+                <li>Grip aşısı (grip sezonunda).</li>
+                <li>Gerektiğinde diğer aşılar (örn. Hepatit B).</li>
+            </ul>
+        </li>
+    </ul>
+
+    ---
+
+    <h3>Riskli Gebelikler ve Hemşirelik Yaklaşımı:</h3>
+    <p>
+        <strong>Riskli gebelikler</strong>, anne veya fetüs için olumsuz sonuçlar doğurma potansiyeli 
+        olan durumlardır. Bu gebeliklerde daha sıkı takip ve özel bakım gereklidir. Hemşire, 
+        bu gebeliklerin yönetiminde kilit bir rol oynar.
+    </p>
+    <ul>
+        <li>
+            <strong>Gestasyonel Diyabet (GDM):</strong> Gebelikte ortaya çıkan diyabet türüdür.
+            <ul>
+                <li><strong>Hemşirelik Yaklaşımı:</strong> Kan şekeri kontrolünün önemi hakkında eğitim, 
+                    diyet danışmanlığı (tıbbi beslenme terapisti ile işbirliği), kan şekeri takibi 
+                    eğitimi, insülin kullanımı gerekiyorsa enjeksiyon teknikleri eğitimi, 
+                    fetal büyüme ve refah takibi (ultrason, NST). Doğum sonrası risklerin yönetimi.</li>
+            </ul>
+        </li>
+        <li>
+            <strong>Preeklampsi:</strong> Gebeliğin ikinci yarısında yüksek tansiyon ve proteinüri ile karakterize durum.
+            <ul>
+                <li><strong>Hemşirelik Yaklaşımı:</strong> Sıkı kan basıncı takibi, semptomların izlenmesi 
+                    (şiddetli baş ağrısı, görme bozukluğu, epigastrik ağrı, yüz ve ellerde şişlik), 
+                    idrarda protein takibi, yatak istirahati ve doğum zamanlaması hakkında bilgi ve hazırlık. 
+                    Hasta ve aileye durumun ciddiyeti ve yönetim planı hakkında açık iletişim.</li>
+            </ul>
+        </li>
+        <li>
+            <strong>Plasenta Previa/Dekolman:</strong> Plasentanın rahim ağzını kapatması (previa) veya 
+            doğumdan önce rahim duvarından ayrılması (dekolman).
+            <ul>
+                <li><strong>Hemşirelik Yaklaşımı:</strong> Vaginal kanamanın takibi (miktar, renk, özellik), 
+                    annenin vital bulgularının sıkı takibi, yatak istirahati önerileri, fetal izlem (NST), 
+                    acıle müdahale (kan transfüzyonu, acil sezaryen) için hazırlık ve psikolojik destek.</li>
+            </ul>
+        </li>
+        <li>
+            <strong>Erken Membran Rüptürü (ERM - Suyun Erken Gelmesi):</strong> Doğum eylemi başlamadan 
+            önce amniyon zarının yırtılması.
+            <ul>
+                <li><strong>Hemşirelik Yaklaşımı:</strong> Enfeksiyon riski takibi (ateş, kötü kokulu akıntı), 
+                    fetal akciğer maturasyonunu hızlandırmak için annenin steroidler hakkında bilgilendirilmesi, 
+                    yatak istirahati ve fetal izlem. Hijyen eğitimleri.</li>
+            </ul>
+        </li>
+        <li>
+            <strong>Çoğul Gebelikler (İkiz, Üçüz vb.):</strong> Birden fazla fetüsün gebeliği.
+            <ul>
+                <li><strong>Hemşirelik Yaklaşımı:</strong> Daha sık kontroller, erken doğum belirtileri 
+                    hakkında eğitim, artan beslenme ve dinlenme gereksinimleri hakkında danışmanlık, 
+                    komplikasyonlar için yakın takip (örn. gebelik tansiyonu, gebelik diyabeti, 
+                    plasenta problemleri).</li>
+            </ul>
+        </li>
+        <li>
+            <strong>İntrauterin Gelişme Kısıtlılığı (IUGR):</strong> Fetüsün beklenen hızda büyümemesi.
+            <ul>
+                <li><strong>Hemşirelik Yaklaşımı:</strong> Fetal büyüme takibi için ultrason takibinin önemi, 
+                    fetal iyilik hali testleri (non-stres test (NST), biyofizik profil (BFP)) hakkında bilgilendirme, 
+                    annenin beslenme ve dinlenmesinin optimize edilmesi.</li>
+            </ul>
+        </li>
+        <li>
+            <strong>Kronik Hastalıklar (Hipertansiyon, Diyabet, Otoimmün Hastalıklar vb.):</strong> 
+            Gebelikten önce var olan kronik sağlık sorunları.
+            <ul>
+                <li><strong>Hemşirelik Yaklaşımı:</strong> Hastalığın gebelik üzerindeki potansiyel etkisi 
+                    hakkında kapsamlı eğitim, ilaç yönetimi ve uyumu konusunda destek, hastalığın kontrol 
+                    altında tutulması için yakın takip ve uzmanlarla işbirliği.</li>
+            </ul>
+        </li>
+        <li>
+            <strong>Sosyoekonomik Riskler:</strong> Yetersiz beslenme, madde bağımlılığı, ev içi şiddet, 
+            yetersiz sosyal destek gibi durumlar.
+            <ul>
+                <li><strong>Hemşirelik Yaklaşımı:</strong> Hassas bir yaklaşımla bireysel ihtiyaçların 
+                    belirlenmesi, uygun sosyal destek hizmetlerine ve kaynaklara (psikolojik danışmanlık, 
+                    beslenme programları, şiddet destek hatları) yönlendirme.</li>
+            </ul>
+        </li>
+    </ul>
+
+    ---
+
+    <h3>Hemşirenin Rolü:</h3>
+    <p>
+        Riskli gebeliklerde hemşire, annenin ve ailenin eğitimi, semptomların izlenmesi, tedaviye 
+        uyumun sağlanması, psikososyal destek ve multidisipliner ekip ile işbirliği yaparak hayati 
+        bir rol oynar. Bu durumlar için özel bakım planları geliştirir ve aileyi tüm süreç boyunca 
+        bilgilendirerek güçlendirir.
+    </p>
+</div>
+
+               <div class="content-section" id="fetal-saglik-content">
+    <h2>Fetal Sağlığın Değerlendirilmesi</h2>
+    <p>
+        <strong>Fetal sağlığın değerlendirilmesi</strong>, gebelik boyunca fetüsün iyilik halini izlemek, 
+        gelişimini takip etmek ve potansiyel riskleri veya komplikasyonları erken saptamak için 
+        kullanılan çeşitli yöntemleri kapsar. Bu süreç, özellikle **riskli gebeliklerde** (gestasyonel diyabet, 
+        hipertansiyon, çoğul gebelikler vb.) hayati öneme sahiptir, çünkü fetüsün sağlığı hakkında 
+        zamanında bilgi sağlayarak uygun müdahalelerin yapılabilmesine olanak tanır.
+    </p>
+
+    ---
+
+    <h3>Rutin Fetal Değerlendirme Yöntemleri:</h3>
+    <p>
+        Bu yöntemler, genellikle her prenatal takip ziyaretinde veya annenin evde uygulayabileceği 
+        basit ve invaziv olmayan izlemlerdir.
+    </p>
+    <ul>
+        <li>
+            <strong>Fetal Hareket Sayımı (Kick Counts):</strong> Annenin belirli bir sürede hissettiği 
+            fetal hareket sayısını kaydetmesidir. Bu, fetüsün oksijenlenme durumunun ve genel iyilik halinin 
+            basit bir göstergesidir. Genellikle, anneden günde belirli bir zaman diliminde (örneğin, yemek sonrası) 
+            10 hareketin 2 saat içinde hissedilmesi beklenir. Daha az hareket algılanması durumunda, 
+            annenin doktoruyla iletişime geçmesi önerilir.
+        </li>
+        <li>
+            <strong>Fundus Yüksekliği Ölçümü:</strong> Uterusun üst kısmının (fundus) pubik simfizden (leğen 
+            kemiğinin ön birleşimi) olan uzaklığının santimetre cinsinden ölçülmesidir. Bu ölçüm, gebelik 
+            haftasıyla (yaklaşık 20. haftadan sonra) korelasyon gösterir (örneğin, 28. haftada fundus yüksekliği 
+            yaklaşık 28 cm olmalıdır). Gebelik haftasına göre beklenen büyümeyi değerlendirmede kullanılır ve 
+            sapmalar (çok küçük veya çok büyük fundus) ileri değerlendirme gerektirebilir.
+        </li>
+        <li>
+            <strong>Fetal Kalp Seslerinin Dinlenmesi:</strong> Prenatal kontroller sırasında **Doppler** cihazı 
+            kullanılarak fetal kalp seslerinin düzenli olarak dinlenmesidir. Bu, fetüsün canlılığını 
+            doğrular ve kalp atım hızının normal sınırlar içinde olup olmadığını (genellikle 110-160 atım/dakika) 
+            değerlendirmeye yardımcı olur.
+        </li>
+    </ul>
+
+    ---
+
+    <h3>Gelişmiş Fetal Değerlendirme Yöntemleri:</h3>
+    <p>
+        Bu yöntemler, daha detaylı bilgi sağlamak veya rutin izlemlerde anormallik saptandığında kullanılır.
+    </p>
+    <ul>
+        <li>
+            <strong>Ultrasonografi (USG):</strong> Ses dalgalarını kullanarak fetüsün, plasentanın ve 
+            amnion sıvısının görüntülerini oluşturur. Çeşitli amaçlarla kullanılır:
+            <ul>
+                <li>
+                    <strong>Erken Gebelik USG'si (6-10. Haftalar):</strong> Gebeliğin doğrulanması, 
+                    gebelik haftasının ve beklenen doğum tarihinin (EDD) belirlenmesi, gebeliğin tekil/çoğul 
+                    olup olmadığının tespiti, plasenta yerleşiminin değerlendirilmesi ve dış gebelik gibi 
+                    patolojilerin saptanması.
+                </li>
+                <li>
+                    <strong>Detaylı Anatomi USG'si (Ayrıntılı Ultrason - 18-22 Haftalar):</strong> Fetüsün 
+                    tüm organ sistemlerinin (kalp, beyin, böbrekler, omurga vb.) ayrıntılı incelenmesi, 
+                    doğumsal anomali taraması ve potansiyel yapısal sorunların tespiti.
+                </li>
+                <li>
+                    <strong>Büyüme USG'si (Üçüncü Trimester):</strong> Fetal büyümenin takibi, amnion sıvısı 
+                    miktarının değerlendirilmesi (oligohidramnios veya polihidramnios), plasenta fonksiyonunun 
+                    izlenmesi ve fetal ağırlık tahmini. Özellikle IUGR (intrauterin gelişme kısıtlılığı) 
+                    şüphesi olan durumlarda önemlidir.
+                </li>
+            </ul>
+        </li>
+        <li>
+            <strong>Non-Stres Test (NST):</strong> Fetüsün hareketleri ile birlikte kalp atım hızındaki 
+            değişikliklerin kaydedilmesidir. Fetüs hareket ettiğinde kalp hızının hızlanması (akselerasyon) 
+            beklenir. "Reaktif NST", fetüsün iyi olduğunu ve yeterince oksijenlendiğini gösterir. 
+            "Non-reaktif NST" ise daha ileri testler (örneğin Biyofizik Profil) gerektirebilir.
+        </li>
+        <li>
+            <strong>Kontraksiyon Stres Testi (CST):</strong> Uterus kontraksiyonlarına (doğal veya ilaçla 
+            uyarılan) fetal kalp atım hızının yanıtının değerlendirilmesidir. Fetüsün oksijen rezervini 
+            değerlendirir. Genellikle NST non-reaktif olduğunda veya yüksek riskli durumlarda yapılır. 
+            Pozitif CST (kontraksiyonlarla kalp atışında düşüş) fetal distres işaretidir.
+        </li>
+        <li>
+            <strong>Biyofizik Profil (BFP):</strong> Fetüsün kapsamlı bir değerlendirmesidir ve genellikle 
+            ultrason ile NST'nin bir kombinasyonudur. Beş farklı parametre değerlendirilir ve her birine 
+            0 veya 2 puan verilir, toplam 10 üzerinden değerlendirilir:
+            <ul>
+                <li>Non-Stres Test (NST)</li>
+                <li>Fetal Solunum Hareketleri</li>
+                <li>Fetal Vücut Hareketleri</li>
+                <li>Fetal Tonus (kas gerginliği)</li>
+                <li>Amnion Sıvısı Miktarı</li>
+            </ul>
+            Yüksek skorlar (8-10) fetüsün iyi olduğunu gösterirken, düşük skorlar (≤4) fetal distres veya 
+            hipoksi belirtisi olabilir ve acil müdahale gerektirebilir.
+        </li>
+        <li>
+            <strong>Doppler Ultrasonografi:</strong> Fetal kan akımını (özellikle umbilikal arter, 
+            orta serebral arter gibi damarlarda) değerlendirerek plasenta fonksiyonu ve fetal iyilik 
+            hali hakkında ayrıntılı bilgi sağlar. Özellikle intrauterin gelişme kısıtlılığı (IUGR), 
+            hipertansiyon veya diyabet gibi plasental yetmezlikle ilişkili durumlarda kullanılır. 
+            Anormal doppler akımları, fetüsün streste olduğunu gösterebilir.
+        </li>
+        <li>
+            <strong>Amniyosentez:</strong> Annenin karın duvarından girilerek amniyon sıvısından 
+            (fetüsü çevreleyen sıvı) örnek alınması işlemidir. Genellikle 15-20. haftalar arasında 
+            yapılır. Fetal kromozomal anormallikleri (örn. Down Sendromu), genetik hastalıkları veya 
+            fetal akciğer maturasyonunu değerlendirmek için kullanılır. İnvaziv bir yöntem olup, 
+            düşük riski taşır.
+        </li>
+        <li>
+            <strong>Koryon Villus Biyopsisi (CVS):</strong> Plasentadan küçük bir doku örneği alınması 
+            işlemidir. Genellikle 10-13. haftalar arasında yapılır ve amniyosentezden daha erken genetik 
+            test imkanı sunar. Kromozomal anormallikler veya genetik hastalıkların tanısı için kullanılır. 
+            Amniyosentez gibi invazivdir ve belirli riskleri vardır.
+        </li>
+    </ul>
+
+    ---
+
+    <h3>Hemşirenin Rolü:</h3>
+    <p>
+        Fetal sağlığın değerlendirilmesi sürecinde hemşirenin rolü çok boyutludur:
+    </p>
+    <ul>
+        <li>
+            <strong>Bilgilendirme ve Eğitim:</strong> Uygulanacak testler (amaçları, nasıl yapıldıkları, 
+            riskleri ve faydaları) hakkında anne adayını ve aileyi detaylı ve anlaşılır bir dille bilgilendirir. 
+            Özellikle evde fetal hareket sayımı gibi basit izlem yöntemlerinin doğru ve düzenli 
+            uygulanmasını sağlar ve sonuçların nasıl yorumlanacağını öğretir.
+        </li>
+        <li>
+            <strong>Destek ve Uygulama:</strong> Testlerin uygulanması sırasında anneye fiziksel ve 
+            duygusal destek sağlar (örneğin, NST sırasında pozisyonlama, rahatlama teknikleri). 
+            Bazı testlerin (örneğin Doppler) uygulanmasında aktif rol alabilir.
+        </li>
+        <li>
+            <strong>Sonuçların Açıklanması ve Danışmanlık:</strong> Test sonuçlarını doktorla işbirliği 
+            içinde anneye ve aileye açıklar, normal veya anormal sonuçların ne anlama geldiğini izah eder. 
+            Olası anormallikler durumunda (örneğin, genetik bir sorun tespit edildiğinde) anneye ve 
+            aileye **psikososyal destek** sağlar, kaygılarını yönetmelerine yardımcı olur ve gerekli 
+            kaynaklara (genetik danışmanlık, psikolog) yönlendirme yapar.
+        </li>
+        <li>
+            <strong>İzlem ve Koordinasyon:</strong> Test sonuçlarına göre belirlenen takip planına uyulmasını 
+            sağlar, diğer sağlık profesyonelleriyle (doktor, genetik uzmanı, sosyal hizmet uzmanı) işbirliği 
+            yaparak bakımın koordinasyonunu sağlar.
+        </li>
+    </ul>
+    <p>
+        Bu yöntemlerin doğru ve zamanında uygulanması, fetal distresin erken tanınmasına, 
+        uygun müdahalelerin yapılmasına ve sağlıklı gebelik sonuçlarının elde edilmesine önemli katkı sağlar.
+    </p>
+</div>
+
+               <div class="content-section" id="dogum-eylemi-content">
+    <h2>Doğum Eylemi</h2>
+    <p>
+        <strong>Doğum eylemi (vajinal doğum)</strong>, fetüsün uterus (rahim) dışına atılması süreci olup, 
+        genellikle üç ana evreden oluşur. Bu süreç, bir dizi fizyolojik değişiklikle karakterize olup, 
+        her evrenin kendine özgü dinamikleri ve yönetim yaklaşımları bulunur.
+    </p>
+
+    ---
+
+    <h3>Doğum Eyleminin Başlangıcı ve Belirtileri:</h3>
+    <p>Doğum eyleminin başladığını gösteren veya yakın olduğunu işaret eden belirtiler şunlardır:</p>
+    <ul>
+        <li>
+            <strong>Nişan Gelmesi (Kanlı Akıntı):</strong> Rahim ağzını gebelik boyunca kapatan mukus tıpacının 
+            kanla karışık (pembe veya hafif kahverengi) olarak vajinadan gelmesidir. Serviksin incelmesi 
+            (effasman) ve hafifçe açılmasıyla ilişkilidir. Genellikle doğum eyleminden birkaç gün önce veya 
+            doğum eyleminin başlangıcında görülür.
+        </li>
+        <li>
+            <strong>Su Kesesinin Açılması (Membran Rüptürü):</strong> Amniyotik kesenin yırtılması ve 
+            içindeki amniyotik sıvının vajinadan boşalmasıdır. Bu durum, aniden bir şelale gibi gelebileceği 
+            gibi, yavaş yavaş sızıntı şeklinde de olabilir. Su kesesinin açılması, doğum eyleminin başlaması 
+            için önemli bir işaret olup, enfeksiyon riskinin artması nedeniyle tıbbi değerlendirme gerektirir.
+        </li>
+        <li>
+            <strong>Düzenli Uterus Kasılmaları (Gerçek Doğum Kasılmaları):</strong> Rahim kaslarının ritmik 
+            ve giderek daha güçlü, daha sık ve daha uzun süreli kasılmalarıdır. Dinlenmekle geçmezler ve 
+            zamanla yoğunlukları artar. Bu kasılmalar, serviksin açılmasına ve incelmesine neden olur. 
+            Braxton Hicks kasılmalarından (düzensiz, ağrısız "antrenman" kasılmaları) farklıdır.
+        </li>
+        <li>
+            <strong>Servikal Değişiklikler:</strong> Doğum eyleminin en kesin belirtisidir. Serviksin 
+            (rahim ağzı) **incelmesi (effasman)** ve **açılması (dilatasyon)** başlar. Effasman yüzde 
+            (örneğin %50, %100 effasman), dilatasyon ise santimetre (cm) cinsinden ifade edilir.
+        </li>
+        <li>
+            <strong>Sırt Ağrısı:</strong> Özellikle bel bölgesinde, kasılmalarla birlikte artan veya 
+            sürekli hissedilen ağrı.
+        </li>
+    </ul>
+
+    ---
+
+    <h3>Doğum Eyleminin Evreleri:</h3>
+    <p>Doğum eylemi, geleneksel olarak üç evrede incelenir:</p>
+
+    <h4>Birinci Evre (Servikal Dilatasyon Evresi):</h4>
+    <p>
+        Bu evre, düzenli kasılmaların başlamasından serviksin tam açıklığa (<strong>10 cm</strong>) 
+        ulaşmasına kadar geçen süredir. Genellikle en uzun evredir ve kendi içinde üç faza ayrılır:
+    </p>
+    <ul>
+        <li>
+            <strong>Latent Faz (Gizli Evre):</strong> Serviksin 0 cm'den yaklaşık 6 cm'ye kadar 
+            dilate olduğu dönemdir. Kasılmalar daha hafif, nispeten düzensiz ve aralıklıdır. 
+            Anne genellikle bu evrede heyecanlı, konuşkan ve evde kalmayı tercih edebilir. 
+            Bu faz saatler veya bazen günler sürebilir.
+            <ul>
+                <li><strong>Hemşirelik Bakımı:</strong> Annenin konforunu sağlamak, dinlenmeye teşvik etmek, 
+                    sıvı alımını desteklemek, kasılmaları ve fetal kalp seslerini aralıklı izlemek, 
+                    anksiyeteyi azaltmak için eğitim ve rahatlama teknikleri sunmak.</li>
+            </ul>
+        </li>
+        <li>
+            <strong>Aktif Faz:</strong> Serviksin 6 cm'den 10 cm'ye (tam açıklığa) ulaştığı evredir. 
+            Kasılmalar daha güçlü, düzenli (her 2-5 dakikada bir), daha uzun (45-60 saniye) ve daha sıktır. 
+            Anne bu fazda daha odaklanmış, genellikle konuşmaya isteksizdir ve ağrı yönetimine daha fazla 
+            ihtiyaç duyar.
+            <ul>
+                <li><strong>Hemşirelik Bakımı:</strong> Sürekli maternal ve fetal monitörizasyon, 
+                    ağrı yönetimi yöntemlerinin uygulanması (epidural, analjezikler), pozisyon değişikliklerine 
+                    yardımcı olmak, mesanenin boşaltıldığından emin olmak, anneyi cesaretlendirmek ve hidrasyonu sağlamak.</li>
+            </ul>
+        </li>
+        <li>
+            <strong>Geçiş Fazı:</strong> Genellikle aktif fazın son kısmı (8-10 cm dilatasyon) olarak kabul edilir. 
+            En yoğun ve zorlu evredir. Kasılmalar çok güçlü ve neredeyse kesintisizdir (her 1-2 dakikada bir, 
+            60-90 saniye sürer). Anne bu evrede titreme, bulantı, kusma, bacak krampları, huzursuzluk, 
+            baskı hissi ve "itme" isteği gibi belirtiler yaşayabilir.
+            <ul>
+                <li><strong>Hemşirelik Bakımı:</strong> Annenin rahatlatılması, derin nefes alma tekniklerine 
+                    odaklanmaya yardımcı olmak, itme isteği oluştuğunda erken itmeyi önlemek (serviks tam açılana kadar), 
+                    sürekli destek ve cesaretlendirme.</li>
+            </ul>
+        </li>
+    </ul>
+
+    <h4>İkinci Evre (İtme Evresi):</h4>
+    <p>
+        Serviks tam açıldıktan (10 cm dilatasyon) fetüsün doğmasına kadar geçen süredir. 
+        Bu evre, ilk doğum yapan kadınlarda ortalama 2-3 saat, daha önce doğum yapmış kadınlarda 
+        ise 1-2 saat sürebilir (epidural anestezi bu süreyi uzatabilir).
+    </p>
+    <ul>
+        <li>Annenin uterus kasılmalarıyla birlikte aktif olarak **itme çabaları** başlar.</li>
+        <li>Fetüsün doğum kanalı boyunca ilerlemesi (iniş) ve rotasyonları izlenir.</li>
+        <li>Perine yırtılmalarını önlemek veya yönetmek amacıyla epizyotomi (perine kesisi) gibi 
+            müdahaleler bu evrede doktor kararıyla yapılabilir.</li>
+        <li>Fetal başın crowning (taçlanma) ve doğum anı bu evrededir.</li>
+        <li>
+            <strong>Hemşirelik Bakımı:</strong> Anneyi etkili itme teknikleri konusunda yönlendirmek, 
+            pozisyon değişikliklerini desteklemek (dik pozisyonlar, çömelme), fetal distres belirtileri 
+            için sürekli izlem (fetal kalp atışı), perinal destek sağlamak, annenin gücünü korumasına 
+            yardımcı olmak ve doğum anında ekibe destek olmak.
+        </li>
+    </ul>
+
+    <h4>Üçüncü Evre (Plasenta Çıkış Evresi):</h4>
+    <p>
+        Fetüsün doğmasından **plasentanın atılmasına** kadar geçen kısa süredir. Genellikle 5 ila 30 dakika sürer.
+    </p>
+    <ul>
+        <li>Fetüsün doğumundan sonra uterus kasılmaları yeniden başlar ve plasentanın rahim duvarından 
+            ayrılmasını sağlar.</li>
+        <li>Ayrılan plasenta, doğum kanalına doğru itilir ve vajinadan atılır.</li>
+        <li>Plasenta atıldıktan sonra uterusun kasılması (kontraksiyon) devam etmeli, böylece kan damarları 
+            sıkışarak aşırı kanama (postpartum hemoraji) önlenir.</li>
+        <li>
+            <strong>Hemşirelik Bakımı:</strong> Plasenta ayrılma belirtilerini (uterusun yükselmesi, 
+            vajinal kanama artışı, kordonda uzama) izlemek, plasentanın tam olarak atıldığından emin olmak 
+            (bütünlüğünü kontrol etmek), postpartum kanamayı önlemek için fundusu (rahim tepe noktası) 
+            masaj yapmak ve uterus kasılmasını takip etmek, annenin vital bulgularını izlemek. 
+            Emzirmeyi başlatmayı desteklemek (oksitosin salınımını artırır).
+        </li>
+    </ul>
+
+    ---
+
+    <h3>Dördüncü Evre (Doğum Sonrası Erken İyileşme Evresi):</h3>
+    <p>
+        Bu evre, plasentanın atılmasından sonraki ilk 1-4 saati kapsar. 
+        Aslında doğum eyleminin bir parçası olmamakla birlikte, anne ve bebek için kritik bir gözlem ve iyileşme dönemidir.
+    </p>
+    <ul>
+        <li>
+            <strong>Hemşirelik Bakımı:</strong> Annenin vital bulgularını (kan basıncı, nabız, solunum, ateş) 
+            her 15 dakikada bir kontrol etmek, uterusun tonusu ve fundus yüksekliğini değerlendirmek, 
+            vajinal kanama miktarını (loşi) ve rengini takip etmek, perinenin durumunu kontrol etmek 
+            (ödem, hematom), mesane doluluğunu izlemek ve ilk idrar çıkışını sağlamak. 
+            Bebekle annenin ten tene temasını ve ilk emzirmeyi teşvik etmek. Anne ve bebeğin genel durumunu 
+            ve adaptasyonunu yakından izlemek.
+        </li>
+    </ul>
+
+    ---
+
+    <h3>Hemşirenin Doğum Eyleminde Rolü:</h3>
+    <p>
+        Kadın doğum hemşiresi, doğum eylemi boyunca anneye kesintisiz, bilgili ve empatik bir bakım sağlar.
+    </p>
+    <ul>
+        <li>
+            <strong>Annenin Desteklenmesi:</strong> Annenin fiziksel konforunu sağlamak (pozisyon değişikliği, 
+            sıcak/soğuk kompres, masaj, hijyen), duygusal destek ve moral vermek, endişelerini gidermek ve 
+            sürekli bilgilendirme yaparak sürece katılımını sağlamak.
+        </li>
+        <li>
+            <strong>Fetal İzlem:</strong> Fetal kalp atım hızını düzenli olarak takip etmek (aralıklı oskültasyon 
+            veya sürekli elektronik fetal monitörizasyon ile). Anormal fetal kalp atım paternlerini tanımak 
+            ve hızla raporlamak.
+        </li>
+        <li>
+            <strong>Maternal İzlem:</strong> Annenin vital bulgularını, kasılma takibini (sıklık, süre, 
+            şiddet), servikal dilatasyon ve effasman değerlendirmesini, idrar çıkışını, sıvı alımını ve 
+            genel durumunu sürekli izlemek.
+        </li>
+        <li>
+            <strong>Ağrı Yönetimi:</strong> Annenin ağrısını değerlendirmek, non-farmakolojik yöntemler 
+            (nefes egzersizleri, gevşeme teknikleri, pozisyon değişiklikleri, hidroterapi, masaj, 
+            aromaterapi) ve farmakolojik yöntemler (analjezikler, epidural anestezi) hakkında bilgi 
+            vermek ve uygulanmalarında destek olmak.
+        </li>
+        <li>
+            <strong>Komplikasyonları Erken Tanıma ve Yönetim:</strong> Fetal distres, postpartum kanama, 
+            anormal kasılma paternleri, plasenta ayrılması, kordon sarkması gibi potansiyel 
+            komplikasyonları erken tanımak, uygun acil müdahalelere yardımcı olmak ve durumu derhal 
+            doktora raporlamak.
+        </li>
+        <li>
+            <strong>Eğitim:</strong> Anneye doğum eylemi süreci, nefes alma teknikleri, itme stratejileri 
+            ve doğum sonrası beklentiler hakkında kesintisiz eğitim vermek.
+        </li>
+        <li>
+            <strong>İletişim ve İşbirliği:</strong> Hasta ile, aile üyeleri ile ve multidisipliner sağlık 
+            ekibi ile etkili iletişim kurmak ve işbirliği yapmak.
+        </li>
+    </ul>
+    <p>
+        Doğum eylemi, hem anne hem de bebek için yoğun ve dönüştürücü bir deneyimdir. 
+        Hemşirenin uzmanlığı ve desteği, bu sürecin güvenli ve olumlu geçmesinde hayati rol oynar.
+    </p>
+</div>
+
+                <div class="content-section" id="dogum-sonrasi-bakim-content">
+    <h2>Doğum Sonrası Bakım ve Laktasyon</h2>
+    <p>
+        <strong>Doğum sonrası (postpartum) dönem</strong>, plasentanın atılmasından hemen sonra başlayan ve 
+        annenin üreme organlarının gebelik öncesi durumuna dönmesiyle (invazyon) tamamlanan kritik bir süreçtir. 
+        Bu dönem, genellikle 6 hafta sürer, ancak annenin fiziksel ve psikolojik iyileşmesi daha uzun zaman alabilir. 
+        Bu süreçte, <strong>laktasyon</strong> yani anne sütünün üretimi ve salgılanması da annenin ve bebeğin 
+        sağlığı için büyük önem taşır.
+    </p>
+
+    ---
+
+    <h3>Doğum Sonrası Dönemde Fizyolojik Değişiklikler:</h3>
+    <p>
+        Postpartum dönemde annenin vücudu, gebelikteki değişiklikleri geri döndürmek ve emzirmeye 
+        hazırlanmak için bir dizi uyum sürecinden geçer:
+    </p>
+    <ul>
+        <li>
+            <strong>Uterus İnvazyonu (Uterusun Eski Haline Dönmesi):</strong> Doğumdan sonra uterus, 
+            plasentanın ayrıldığı bölgeden kanamayı durdurmak ve eski boyutuna dönmek için güçlü bir şekilde 
+            kasılır. Fundus (rahmin tepe noktası) yüksekliği ve kıvamı düzenli olarak değerlendirilir. 
+            Doğumdan hemen sonra göbek deliği seviyesindedir ve günde yaklaşık 1 cm kadar aşağı iner. 
+            Yaklaşık 6 hafta içinde pelvis içine geri çekilir.
+        </li>
+        <li>
+            <strong>Lohi (Lochia):</strong> Postpartum vajinal akıntıdır ve uterusun iyileşme sürecini 
+            yansıtır. Rengi ve miktarı zamanla değişir:
+            <ul>
+                <li>
+                    <strong>Lohia Rubra:</strong> İlk 3-4 gün, parlak kırmızı, yoğun kan ve doku parçaları içerir.
+                </li>
+                <li>
+                    <strong>Lohia Seroza:</strong> 4-10. günler arası, pembe veya kahverengi, daha az kanlı.
+                </li>
+                <li>
+                    <strong>Lohia Alba:</strong> 10. günden 2-6. haftalara kadar, beyaz veya sarımsı beyaz, 
+                    mukus ve lökosit içerir.
+                </li>
+            </ul>
+            Lohi miktarı, rengi ve kokusu enfeksiyon veya kanama gibi komplikasyonlar açısından takip edilmelidir.
+        </li>
+        <li>
+            <strong>Perineal İyileşme:</strong> Eğer vajinal doğumda epizyotomi (doğum kanalının genişletilmesi 
+            için yapılan kesi) veya doğal laserasyonlar (yırtıklar) oluşmuşsa, bu bölgenin iyileşmesi ve 
+            ağrı yönetimi önemlidir. Ödem, hematom, ağrı ve enfeksiyon belirtileri açısından değerlendirilir.
+        </li>
+        <li>
+            <strong>Kardiyovasküler Sistem:</strong> Doğum sonrası kan hacmi yavaş yavaş azalır, ancak 
+            gebelikte oluşan değişiklikler nedeniyle kan pıhtılaşma riski (tromboemboli) ilk haftalarda artar. 
+            Vital bulgular (kan basıncı, nabız, solunum) kademeli olarak normale döner.
+        </li>
+        <li>
+            <strong>Üriner Sistem:</strong> Doğum sonrası ilk birkaç saatte mesane dolgunluğu hissedilemeyebilir 
+            (mesane distansiyonu riski), bu da idrar retansiyonuna ve uterusun kasılmasını engelleyerek 
+            kanamaya yol açabilir. Sık idrara çıkma teşvik edilir.
+        </li>
+        <li>
+            <strong>Gastrointestinal Sistem:</strong> Bağırsak hareketleri normale döner ancak progesteronun 
+            etkisi ve doğum sonrası ağrı kesicilerin kullanımı nedeniyle kabızlık eğilimi devam edebilir.
+        </li>
+        <li>
+            <strong>Meme Değişiklikleri:</strong> Doğumdan sonra ilk birkaç gün kolostrum (ilk süt) üretilir. 
+            Daha sonra, prolaktin hormonunun etkisiyle süt üretimi artar ve memelerde dolgunluk, sertlik ve 
+            hassasiyet (süt inmesi) görülebilir.
+        </li>
+    </ul>
+
+    ---
+
+    <h3>Doğum Sonrası Bakımın Esasları:</h3>
+    <p>Hemşireler, postpartum dönemde annenin hızlı ve sağlıklı iyileşmesini sağlamak için kapsamlı bakım sunar:</p>
+    <ul>
+        <li>
+            <strong>Kanama Kontrolü:</strong> Postpartum kanama (PPK) doğum sonrası en sık görülen 
+            komplikasyonlardan biridir. Uterus fundusu, her 15 dakikada bir (ilk saatlerde) palpe edilerek 
+            sertliği ve yüksekliği değerlendirilir. Loşinin miktarı ve rengi takip edilir. Uterus atonisini 
+            (gevşek uterus) önlemek için fundus masajı yapılır ve oksitosin gibi uterotonik ilaçlar uygulanır.
+        </li>
+        <li>
+            <strong>Ağrı Yönetimi:</strong> Perineal ağrı (epizyotomi veya laserasyon nedeniyle), 
+            uterus kramp ağrıları (artçı ağrılar) ve meme dolgunluğu için uygun analjezi (ağrı kesiciler) 
+            ve non-farmakolojik yöntemler (buz uygulaması, oturma banyoları) sağlanır.
+        </li>
+        <li>
+            <strong>Enfeksiyon Önleme:</strong> Perine hijyenine (önden arkaya temizlik), el yıkamaya 
+            ve tüm bakımlarda aseptik tekniklere sıkı sıkıya dikkat edilir. Ateş, kötü kokulu akıntı gibi 
+            enfeksiyon belirtileri izlenir.
+        </li>
+        <li>
+            <strong>Mobilizasyon:</strong> Erken mobilizasyon (mümkün olan en kısa sürede ayağa kalkma ve 
+            yürüme), tromboemboli (kan pıhtısı oluşumu) riskini azaltır, bağırsak hareketlerini teşvik eder 
+            ve iyileşmeyi hızlandırır.
+        </li>
+        <li>
+            <strong>Beslenme ve Hidrasyon:</strong> Yeterli beslenme (özellikle emziren anneler için ek kalori) 
+            ve yeterli sıvı alımının teşviki, annenin enerji düzeyini korumasına ve süt üretimini desteklemesine 
+            yardımcı olur.
+        </li>
+        <li>
+            <strong>Psikososyal Destek:</strong> Annenin yeni role uyumu, duygusal değişimler (baby blues), 
+            anksiyete ve postpartum depresyon belirtileri açısından yakından izlenir. Destek gruplarına 
+            yönlendirme ve psikolojik danışmanlık hizmetleri sağlanır.
+        </li>
+        <li>
+            <strong>Eğitim:</strong> Anneye evde kendi kendine bakım, perine bakımı, meme bakımı, 
+            laktasyonun yönetimi, yenidoğan bakımı (bebek banyosu, bez değişimi, güvenli uyku) ve 
+            hangi tehlike belirtilerinde sağlık kuruluşuna başvurması gerektiği hakkında kapsamlı eğitim verilir.
+        </li>
+    </ul>
+
+    ---
+
+    <h3>Laktasyon (Emzirme):</h3>
+    <p>
+        Emzirme, annenin ve bebeğin sağlığı için sayısız fayda sunan doğal bir süreçtir.
+    </p>
+    <ul>
+        <li>
+            <strong>Süt Üretimi ve Salgılanması Mekanizması:</strong>
+            <ul>
+                <li>
+                    <strong>Prolaktin:</strong> Hipofiz bezinden salgılanan bu hormon, süt bezlerinde 
+                    süt üretimini (laktogenez) başlatır ve sürdürür. Bebeğin emme hareketi prolaktin 
+                    salgısını artırır.
+                </li>
+                <li>
+                    <strong>Oksitosin:</strong> Yine hipofiz bezinden salgılanır ve "let-down refleksi" 
+                    olarak bilinen sütün memeden akışını sağlayan kasılmaları tetikler. Bu hormon aynı 
+                    zamanda uterusun kasılmasını sağlayarak postpartum kanama riskini azaltır.
+                </li>
+            </ul>
+        </li>
+        <li>
+            <strong>Emzirmenin Faydaları:</strong>
+            <ul>
+                <li>
+                    <strong>Bebek İçin:</strong> Optimal beslenme (kolostrum, antikorlar, vitaminler), 
+                    bağışıklık sistemi desteği (enfeksiyonlara karşı koruma), sindirim sağlığı, 
+                    alerji riskinde azalma, bilişsel gelişimde artış.
+                </li>
+                <li>
+                    <strong>Anne İçin:</strong> Uterusun daha hızlı invazyonuna yardımcı olma, 
+                    postpartum kanama riskini azaltma, gebelik öncesi kiloya dönme sürecini hızlandırma, 
+                    anne-bebek bağını güçlendirme, bazı kanser risklerinde (meme ve yumurtalık) azalma.
+                </li>
+            </ul>
+        </li>
+        <li>
+            <strong>Başarılı Emzirme İçin Hemşirelik Yaklaşımları:</strong>
+            <ul>
+                <li>
+                    <strong>Erken Başlama:</strong> Doğumdan hemen sonra (ilk yarım-bir saat içinde) 
+                    annenin ve bebeğin ten tene temasını (skin-to-skin contact) teşvik etmek ve ilk 
+                    emzirmenin başlatılmasına yardımcı olmak.
+                </li>
+                <li>
+                    <strong>Doğru Pozisyon ve Tutuş:</strong> Bebeğin memeyi doğru bir şekilde kavraması 
+                    (meme ucu ve areolanın büyük bir kısmını ağzına alması) için annelere rehberlik etmek. 
+                    Bu, hem bebeğin etkili beslenmesini sağlar hem de anne meme ucu ağrısını önler.
+                </li>
+                <li>
+                    <strong>Sık Emzirme:</strong> Bebeğin açlık belirtilerine göre (talebe bağlı) 
+                    sık emzirmenin teşvik edilmesi (genellikle ilk haftalarda 2-3 saatte bir veya 
+                    günde 8-12 kez), süt üretimini artırır.
+                </li>
+                <li>
+                    <strong>Meme Bakımı:</strong> Meme ucu çatlakları, meme dolgunluğu ve mastit gibi 
+                    sorunlara karşı önleyici ve tedavi edici yaklaşımlar (doğru emzirme pozisyonu, 
+                    ılık/soğuk kompres, masaj).
+                </li>
+                <li>
+                    <strong>Yeterli Beslenme ve Sıvı Alımı:</strong> Annenin süt üretimini desteklemek 
+                    için yeterli ve dengeli beslenmesini ve bol sıvı almasını teşvik etmek.
+                </li>
+                <li>
+                    <strong>Destek ve Güven Verme:</strong> Annenin emzirme sürecinde karşılaşabileceği 
+                    zorluklarda (süt yetersizliği endişesi, ağrılı emzirme) cesaretlendirme, 
+                    bilgi ve moral desteği sağlamak.
+                </li>
+            </ul>
+        </li>
+        <li>
+            <strong>Laktasyonda Ortak Sorunlar:</strong>
+            <ul>
+                <li><strong>Meme Ucu Çatlakları ve Ağrısı:</strong> Genellikle yanlış emzirme pozisyonu ve tutuşundan kaynaklanır.</li>
+                <li><strong>Meme Dolgunluğu (Engorgement):</strong> Süt miktarının çok fazla olması ve/veya 
+                    bebeğin yeterince emmemesi nedeniyle memelerin şişmesi ve ağrıması.</li>
+                <li><strong>Mastit:</strong> Memede iltihaplanma, genellikle sütün kanallarda birikmesi ve 
+                    enfeksiyon gelişmesiyle ortaya çıkar. Ateş, ağrı, kızarıklık ve şişlik ile karakterizedir.</li>
+                <li><strong>Süt Yetersizliği Algısı:</strong> Annenin sütünün yeterli olmadığını düşünmesi. 
+                    Bu durum sıklıkla yanlış değerlendirme veya bilgi eksikliğinden kaynaklanır.</li>
+                <li><strong>Tıkalı Süt Kanalları:</strong> Memede ağrılı, sert kitleler şeklinde kendini gösterir.</li>
+            </ul>
+        </li>
+    </ul>
+    <p>
+        Hemşireler, postpartum dönemde annelerin fiziksel ve duygusal iyilik hallerini destekleyerek, 
+        laktasyon konusunda uzman rehberlik sunarak ve ortaya çıkan sorunlara çözüm bularak 
+        sağlıklı bir başlangıç yapmalarına yardımcı olurlar.
+    </p>
+</div>
+
+               <div class="content-section" id="dogum-riskli-durumlar-content">
+    <h2>Doğum Eyleminde Riskli Durumlar</h2>
+    <p>
+        Doğum eylemi genellikle doğal ve fizyolojik bir süreç olsa da, bazen annenin veya fetüsün 
+        sağlığını tehdit edebilecek çeşitli **riskli durumlar** ortaya çıkabilir. Bu durumlar, 
+        doğumun ilerleyişini etkileyebilir, acil müdahale gerektirebilir ve hem anne hem de bebek 
+        için olumsuz sonuçlar doğurabilir. Hemşire, bu tür durumları **erken tanıma** ve **uygun müdahalede bulunma** konusunda kritik bir role sahiptir, çünkü hızlı ve doğru yanıt, hayat kurtarıcı olabilir.
+    </p>
+
+    ---
+
+    <h3>Yaygın Riskli Durumlar:</h3>
+    <p>Doğum eyleminde karşılaşılabilecek başlıca riskli durumlar ve hemşirelik yaklaşımları şunlardır:</p>
+
+    <ul>
+        <li>
+            <strong>Disfonksiyonel Doğum Eylemi (Distosi):</strong> Doğum eyleminin ilerlememesi veya 
+            yavaşlaması durumudur. Normal doğum ilerlemesi için gerekli olan faktörlerdeki (güç, yol, yolcu, 
+            psikoloji, pozisyon) anormalliklerden kaynaklanır.
+            <ul>
+                <li>
+                    <strong>Nedenleri:</strong>
+                    <ul>
+                        <li><strong>Güç (Power):</strong> Uterin kasılmaların yetersizliği (hipotonik disfonksiyon) 
+                            veya aşırı ağrılı ancak etkisiz kasılmalar (hipertonik disfonksiyon).</li>
+                        <li><strong>Yol (Passage):</strong> Anormal pelvik yapılar (dar pelvis).</li>
+                        <li><strong>Yolcu (Passenger):</strong> Fetüsle ilgili sorunlar (büyük bebek - makrozomi, 
+                            anormal prezentasyon - makat geliş, omuz distosisi, ikizler, konjenital anomaliler).</li>
+                        <li><strong>Psikoloji (Psyche):</strong> Annenin yoğun anksiyetesi ve korkusu.</li>
+                        <li><strong>Pozisyon (Position):</strong> Annenin doğum pozisyonu.</li>
+                    </ul>
+                </li>
+                <li>
+                    <strong>Hemşirelik Girişimleri:</strong> Annenin doğum pozisyonunu değiştirmesine yardımcı olmak 
+                    (yürüyüş, çömelme, dört ayak pozisyonu), yeterli hidrasyon sağlamak, dinlenmeye teşvik etmek, 
+                    doktor istemine göre oksitosin uygulaması ve fetal/maternal yanıtta monitörizasyon, 
+                    psikolojik destek ve cesaretlendirme.</li>
+            </ul>
+        </li>
+
+        <li>
+            <strong>Fetal Distres (Fetal Yetersizlik):</strong> Fetüsün oksijenasyonunun bozulduğunu 
+            gösteren bir durumdur. Genellikle fetal kalp atım hızı (FHR) paternlerindeki anormalliklerle 
+            (geç deselerasyonlar, şiddetli ve uzun süreli değişkenlik kaybı, bradikardi - yavaş kalp atışı) 
+            tanımlanır.
+            <ul>
+                <li>
+                    <strong>Nedenleri:</strong> Plasental yetmezlik (oksijen/besin transferinde bozukluk), 
+                    umbilikal kordon basısı (kordonun sıkışması), maternal hipotansiyon (annenin düşük tansiyonu), 
+                    annenin ateşi veya enfeksiyon.</li>
+                <li>
+                    <strong>Hemşirelik Girişimleri:</strong> **Acil müdahale** gerektirir. Anneyi hemen 
+                    sol yan pozisyona çevirmek (uterus üzerindeki vena kava basısını azaltmak için), 
+                    maske ile oksijen uygulamak (8-10 L/dk), IV sıvı infüzyon hızını artırmak, 
+                    durumu derhal doktora bildirmek ve acil doğum (genellikle sezaryen) için hazırlık yapmak.</li>
+            </ul>
+        </li>
+
+        <li>
+            <strong>Plasenta Previa:</strong> Plasentanın uterusun alt segmentine yerleşmesi ve serviksi 
+            (rahim ağzı) kısmen veya tamamen kapatması durumudur.
+            <ul>
+                <li>
+                    <strong>Belirti:</strong> Genellikle **ağrısız, parlak kırmızı vajinal kanama** ile karakterizedir, 
+                    özellikle gebeliğin ikinci veya üçüncü trimesterinde görülür.</li>
+                <li>
+                    <strong>Hemşirelik Girişimleri:</strong> Kanamanın miktarını ve özelliklerini sıkıca takip etmek, 
+                    fetal kalp atışını ve vital bulguları sürekli izlemek, yatak istirahati sağlamak, **kesinlikle vajinal muayene yapmaktan kaçınmak** (kanamayı artırabilir), 
+                    acil kan transfüzyonu ve sezaryen için hazırlık yapmak.</li>
+            </ul>
+        </li>
+
+        <li>
+            <strong>Plasenta Dekolmanı (Abruptio Placentae):</strong> Normal yerleşmiş plasentanın doğumdan 
+            önce uterus duvarından kısmen veya tamamen ayrılmasıdır. Hayati tehlike arz eden bir durumdur.
+            <ul>
+                <li>
+                    <strong>Belirti:</strong> Ani başlangıçlı, **şiddetli karın ağrısı**, uterin hassasiyet 
+                    (rahime dokununca ağrı), vajinal kanama (kanama dışarı akmayıp rahim içinde birikebilir), 
+                    hızlı ilerleyen şok belirtileri (düşük tansiyon, hızlı nabız) ve fetal distres.</li>
+                <li>
+                    <strong>Hemşirelik Girişimleri:</strong> Fetal ve maternal vital bulguların (özellikle tansiyon, nabız) 
+                    sıkı takibi, kanamanın miktarının ve özelliklerinin değerlendirilmesi, şok belirtileri açısından 
+                    yakın izlem, geniş lümenli IV yol açmak, kan ve kan ürünleri için hazırlık yapmak, 
+                    acil doğum (genellikle sezaryen) için hazırlık ve psikolojik destek.</li>
+            </ul>
+        </li>
+
+        <li>
+            <strong>Kordon Sarkması (Kordon Prolapsusu):</strong> Umbilikal kordonun (göbek kordonu) 
+            fetüsün presenting kısmından (doğum kanalında önde gelen kısım, genellikle baş) önce serviksten 
+            veya vajinadan sarkması durumudur. Kordonun sıkışması, fetüse giden oksijen akışını keser ve 
+            **acil bir durumdur**.
+            <ul>
+                <li>
+                    <strong>Acil Durum:</strong> Kordonun sıkışması nedeniyle fetal oksijenasyon hızla bozulur, 
+                    fetal bradikardi (kalp atışının aniden yavaşlaması) tipik bir bulgudur.</li>
+                <li>
+                    <strong>Hemşirelik Girişimleri:</strong> Kordon sarkması tespit edildiğinde, **hızla steril eldivenli bir elle fetal başı yukarı doğru iterek kordona olan baskıyı azaltmak**, anneyi trendelenburg pozisyonuna veya diz-göğüs pozisyonuna getirmek, 
+                    oksijen uygulaması başlatmak, durumu derhal doktora bildirmek ve acil sezaryen için tüm hazırlıkları yapmak. 
+                    Anneye sakin bir şekilde durumu açıklamak ve moral destek sağlamak.</li>
+            </ul>
+        </li>
+
+        <li>
+            <strong>Amniyon Sıvısı Embolisi (AFE):</strong> Nadir fakat ölümcül bir komplikasyondur. 
+            Amniyon sıvısı, fetal hücreler, fetal saç, verniks kazeoza gibi partiküllerin maternal dolaşıma 
+            girerek akut solunum yetmezliği, kardiyovasküler kollaps, şok ve yaygın damar içi pıhtılaşmaya (DIC) 
+            neden olmasıdır.
+            <ul>
+                <li>
+                    <strong>Hemşirelik Girişimleri:</strong> **Acil resüsitasyon (ABC - havayolu, solunum, dolaşım) 
+                    protokollerini uygulamak**, vital bulguların sıkı takibi, damar yolu açma, oksijen 
+                    uygulaması, hızlıca doktora haber verme ve destekleyici tedavi (sıvı, kan ürünleri) 
+                    için hazırlık.</li>
+            </ul>
+        </li>
+
+        <li>
+            <strong>Uterus Rüptürü (Rahim Yırtılması):</strong> Uterus duvarının doğum eylemi sırasında 
+            yırtılmasıdır. Eski sezaryen skarı olan annelerde en sık görülür.
+            <ul>
+                <li>
+                    <strong>Risk Faktörleri:</strong> Önceki sezaryen skar, uterus anomalileri, çok sayıda 
+                    doğum yapmış olmak, oksitosin ile aşırı stimulasyon.</li>
+                <li>
+                    <strong>Belirti:</strong> Ani, şiddetli karın ağrısı, FHR'de anormallikler (özellikle bradikardi), 
+                    vajinal kanama, uterin kontraksiyonların durması, annede şok belirtileri.</li>
+                <li>
+                    <strong>Hemşirelik Girişimleri:</strong> Durumu hızla tanımak, acil cerrahi (laparotomi) 
+                    için hazırlık yapmak, vital bulguların ve kanamanın sıkı takibi, IV sıvı ve kan ürünleri 
+                    için damar yolu açmak, annenin ve bebeğin durumunu stabilize etmeye çalışmak.</li>
+            </ul>
+        </li>
+
+        <li>
+            <strong>Perineal Laserasyonlar ve Epizyotomi Komplikasyonları:</strong> Doğum sırasında 
+            perinede (vajina ile anüs arası bölge) oluşan yırtıklar veya epizyotomi kesilerinin 
+            doğum sonrası dönemde komplikasyonları.
+            <ul>
+                <li>
+                    <strong>Belirti:</strong> Şiddetli ağrı, ödem, hematom, enfeksiyon belirtileri (kızarıklık, 
+                    sıcaklık, kötü koku, akıntı, ateş), iyileşmede gecikme.</li>
+                <li>
+                    <strong>Hemşirelik Girişimleri:</strong> Perine bakımı konusunda annenin eğitimi (hijyen, buz 
+                    uygulaması, oturma banyoları), ağrı yönetimi (analjezikler), enfeksiyon belirtileri 
+                    açısından düzenli izlem ve erken raporlama.</li>
+            </ul>
+        </li>
+    </ul>
+
+    ---
+
+    <h3>Hemşirenin Genel Yaklaşımı:</h3>
+    <p>
+        Doğum eylemindeki riskli durumlarda hemşirenin rolü çok yönlü ve kritiktir:
+    </p>
+    <ul>
+        <li>
+            <strong>Hızlı Değerlendirme:</strong> Annenin ve fetüsün durumundaki değişiklikleri sürekli 
+            izleyerek anormal bulguları ve potansiyel riskli durumları hızla tanıma.
+        </li>
+        <li>
+            <strong>Acil Müdahale Başlatma:</strong> Gerekli durumlarda doktor gelmeden önce standart 
+            protokollere göre ilk acil müdahaleleri başlatma (örneğin, oksijen, pozisyon değişikliği, IV sıvı).
+        </li>
+        <li>
+            <strong>Doktoru Bilgilendirme:</strong> Durumu, gözlemleri ve uygulanan müdahaleleri anında 
+            ve açık bir şekilde doktora raporlama.
+        </li>
+        <li>
+            <strong>Ekibi Koordine Etme:</strong> Gerekirse diğer sağlık profesyonellerini (anestezist, 
+            yenidoğan ekibi) çağırma ve ekip üyeleri arasında iletişimi sağlama.
+        </li>
+        <li>
+            <strong>Anneye ve Aileye Destek:</strong> Kriz anında anne ve ailesine sakinleştirici, güven 
+            verici ve bilgilendirici bir yaklaşımla psikolojik destek sağlama. Yapılan müdahaleler 
+            hakkında kısa ve net bilgiler verme.
+        </li>
+        <li>
+            <strong>Dokümantasyon:</strong> Tüm gözlemleri, müdahaleleri, annenin ve fetüsün yanıtlarını 
+            eksiksiz ve doğru bir şekilde kaydetme.
+        </li>
+    </ul>
+    <p>
+        Bu bilgilerle, hemşireler doğum eylemi sırasında oluşabilecek riskli durumları etkin bir şekilde 
+        yönetebilir ve anne ile bebeğin güvenliğini sağlayabilirler.
+    </p>
+</div>
+
+                <div class="content-section" id="postpartum-komplikasyonlar-content">
+    <h2>Postpartum Komplikasyonlar ve Yenidoğan Fizyolojisi ve Bakımı</h2>
+    <p>
+        <strong>Postpartum dönem</strong>, annenin doğum sonrası iyileşme sürecini kapsarken, 
+        bu süreçte çeşitli komplikasyonlar ortaya çıkabilir. Aynı zamanda, <strong>yenidoğanın</strong> 
+        rahim dışındaki yaşama uyum sağlaması ve sağlıklı gelişimi için dikkatli ve özel bir bakıma 
+        ihtiyacı vardır. Hemşireler, bu iki alanda da kritik bir rol oynar.
+    </p>
+
+    ---
+
+    <h3>Postpartum Komplikasyonlar:</h3>
+    <p>Doğum sonrası dönemde annenin sağlığını tehdit edebilecek yaygın komplikasyonlar şunlardır:</p>
+    <ul>
+        <li>
+            <strong>Postpartum Hemoraji (PPH - Doğum Sonrası Kanaması):</strong> 
+            Doğum sonrası dönemde annenin hayatını tehdit edebilen ciddi bir kan kaybıdır.
+            <ul>
+                <li>
+                    <strong>Tanım:</strong> Vajinal doğum sonrası 500 mL veya sezaryen doğum sonrası 
+                    1000 mL'den fazla kan kaybı olarak tanımlanır. Genellikle doğum sonrası ilk 24 saat 
+                    (erken PPH) içinde görülse de, 6 haftaya kadar herhangi bir zamanda (geç PPH) 
+                    meydana gelebilir.
+                </li>
+                <li>
+                    <strong>Nedenleri:</strong> En sık neden, uterusun yeterince kasılamaması 
+                    yani **uterus atonisi**dir. Diğer nedenler arasında plasentanın küçük bir parçasının 
+                    rahimde kalması (plasenta retansiyonu), servikal veya vajinal laserasyonlar (yırtıklar), 
+                    ve annedeki pıhtılaşma bozuklukları sayılabilir.
+                </li>
+                <li>
+                    <strong>Hemşirelik Girişimleri:</strong>
+                    <ul>
+                        <li><strong>Fundus Masajı:</strong> Uterusun sertleşmesini ve kasılmasını sağlamak için düzenli ve etkili fundus masajı yapılır.</li>
+                        <li><strong>Vital Bulgular Takibi:</strong> Kan basıncı, nabız, solunum ve bilinç düzeyi gibi vital bulgular yakından izlenir.</li>
+                        <li><strong>Sıvı ve Kan Ürünleri Replasmanı:</strong> Geniş lümenli IV yol açılarak hızlıca kristaloid sıvılar ve gerekiyorsa kan veya kan ürünleri uygulanır.</li>
+                        <li><strong>Mesane Takibi:</strong> Dolu mesane uterusun kasılmasını engelleyebileceğinden, mesane boşluğunun sağlanması ve idrar çıkışının takibi yapılır.</li>
+                        <li><strong>Uterotonik İlaçlar:</strong> Doktor istemine göre oksitosin, methergin gibi uterusun kasılmasını sağlayan ilaçlar uygulanır ve yan etkileri izlenir.</li>
+                    </ul>
+                </li>
+            </ul>
+        </li>
+        <li>
+            <strong>Enfeksiyonlar (Puerperal Enfeksiyonlar):</strong> Doğum sonrası dönemde annenin 
+            bağışıklık sisteminin zayıflaması ve doğum kanalındaki açıklıklar nedeniyle enfeksiyon riski artar.
+            <ul>
+                <li>
+                    <strong>Endometrit:</strong> Uterus içi tabakasının (endometriyum) enfeksiyonudur. 
+                    Genellikle ateş, alt karın hassasiyeti, kötü kokulu lohiya (vajinal akıntı) ile seyreder.
+                </li>
+                <li>
+                    <strong>Yara Enfeksiyonları:</strong> Epizyotomi, perineal laserasyon veya sezaryen 
+                    kesi yerinde kızarıklık, şişlik, ağrı, sıcaklık ve akıntı belirtileri görülebilir.
+                </li>
+                <li>
+                    <strong>Mastit:</strong> Meme dokusunun enfeksiyonudur. Emziren annelerde süt kanallarının 
+                    tıkanmasıyla başlar ve ağrı, kızarıklık, şişlik, ateş, üşüme gibi belirtilerle kendini gösterir.
+                </li>
+            </ul>
+            <strong>Hemşirelik Girişimleri:</strong> Ateş ve enfeksiyon belirtileri (lokal veya sistemik) 
+            yakından takip edilir. Anneler hijyen (özellikle perine ve el yıkama) konusunda eğitilir. 
+            Doktor istemine göre antibiyotik uygulanır ve yan etkileri izlenir. Ağrı yönetimi sağlanır. 
+            Mastit durumunda, memenin boşaltılması (emzirme veya sağma) ve uygun pozisyon ile emzirmeye 
+            devam etme teşvik edilir.
+        </li>
+        <li>
+            <strong>Tromboembolik Hastalıklar (DVT - Derin Ven Trombozu, PE - Pulmoner Emboli):</strong> 
+            Kan pıhtılarının damarlarda oluşması ve potansiyel olarak akciğerlere ulaşarak hayatı tehdit 
+            etmesidir. Gebelik ve postpartum dönem, artan pıhtılaşma eğilimi nedeniyle risklidir.
+            <ul>
+                <li>
+                    <strong>Risk Faktörleri:</strong> Sezaryen doğum, obezite, ileri maternal yaş, 
+                    varis, uzun süreli yatak istirahati.
+                </li>
+                <li>
+                    <strong>Hemşirelik Girişimleri:</strong> Erken mobilizasyon ve yatak içinde bacak egzersizleri 
+                    teşvik edilir. Yeterli hidrasyon sağlanır. Baldırda ağrı, kızarıklık, şişlik (DVT belirtileri) 
+                    ve nefes darlığı, göğüs ağrısı (PE belirtileri) açısından yakından takip edilir.</li>
+            </ul>
+        </li>
+        <li>
+            <strong>Postpartum Depresyon (PPD):</strong> Doğum sonrası annenin yaşadığı duygusal 
+            dalgalanmalardan (baby blues) farklı, daha ciddi ve kalıcı bir duygudurum bozukluğudur.
+            <ul>
+                <li>
+                    <strong>Belirti:</strong> Genellikle doğum sonrası 2 hafta içinde başlar ve 2 haftadan 
+                    uzun sürer. Aşırı üzüntü, umutsuzluk, anhedoni (eskiden zevk alınan aktivitelerden 
+                    zevk alamama), iştah ve uyku sorunları, enerji eksikliği, suçluluk duygusu, bebekle 
+                    bağ kurmada zorluk ve intihar düşünceleri içerebilir.
+                </li>
+                <li>
+                    <strong>Hemşirelik Girişimleri:</strong> Annenin PPD risk faktörlerini değerlendirme 
+                    (depresyon öyküsü, sosyal destek eksikliği). Belirtileri izleme ve anne ile ailesini 
+                    bu konuda bilgilendirme. Anneye ve aileye psikososyal destek sağlama, ihtiyaç halinde 
+                    psikiyatrik konsültasyona ve destek gruplarına yönlendirme.
+                </li>
+            </ul>
+        </li>
+    </ul>
+
+    ---
+
+    <h3>Yenidoğan Fizyolojisi ve Bakımı:</h3>
+    <p>
+        Yenidoğan, anne karnındaki ortamdan dış dünyaya adapte olmak için büyük fizyolojik değişiklikler 
+        geçirir ve özel bir bakıma ihtiyaç duyar.
+    </p>
+    <ul>
+        <li>
+            <strong>Fizyolojik Uyum:</strong>
+            <ul>
+                <li>
+                    <strong>Solunum:</strong> Doğum sonrası ilk nefesle birlikte akciğerler dolar ve 
+                    fetal dolaşım paterni (pulmoner vasküler direncin düşmesi, foramen ovale ve duktus 
+                    arteriyozusun kapanması) yetişkin tipine döner.
+                </li>
+                <li>
+                    <strong>Dolaşım:</strong> Kalp atım hızı ve kan basıncı stabilize olur.
+                </li>
+                <li>
+                    <strong>Termoregülasyon:</strong> Yenidoğanlar ısı kaybına eğilimlidir (büyük yüzey alanı, 
+                    az yağ dokusu). Vücut ısısını korumak kritik öneme sahiptir.
+                </li>
+                <li>
+                    <strong>Glikoz Dengesi:</strong> Anne karnındaki sürekli glikoz desteği kesildiğinde, 
+                    yenidoğanın kendi glikoz üretimini başlatması gerekir. Hipoglisemi riski vardır.
+                </li>
+                <li>
+                    <strong>Sindirim ve Boşaltım:</strong> İlk dışkı (mekonyum) atılır. Beslenmeyle 
+                    birlikte sindirim sistemi aktivitesi başlar.
+                </li>
+            </ul>
+        </li>
+        <li>
+            <strong>Yenidoğan Değerlendirmesi:</strong>
+            <ul>
+                <li>
+                    <strong>APGAR Skoru:</strong> Doğumdan 1 ve 5 dakika sonra yapılan hızlı bir 
+                    değerlendirmedir. Bebeğin genel durumu hakkında anında bilgi verir ve resüsitasyon 
+                    ihtiyacını belirlemeye yardımcı olur.
+                    <ul>
+                        <li>A: Appearance (Cilt rengi)</li>
+                        <li>P: Pulse (Kalp atım hızı)</li>
+                        <li>G: Grimace (Refleks uyarılabilirliği)</li>
+                        <li>A: Activity (Kas tonusu)</li>
+                        <li>R: Respiration (Solunum)</li>
+                    </ul>
+                </li>
+                <li>
+                    <strong>Fizik Muayene:</strong> Genel görünüm, vital bulgular (kalp hızı, solunum, 
+                    vücut ısısı), antropometrik ölçümler (kilo, boy, baş çevresi), ve tüm sistemlerin 
+                    (nörolojik, kardiyovasküler, gastrointestinal vb.) detaylı muayenesi yapılır.
+                </li>
+            </ul>
+        </li>
+        <li>
+            <strong>Rutin Yenidoğan Bakımı:</strong>
+            <ul>
+                <li>
+                    <strong>Havayolu Açıklığı ve Solunum:</strong> Bebeğin havayolunun açık olduğundan emin olunur, 
+                    gerekirse aspire edilir. Pozisyonlama ile solunum kolaylaştırılır.
+                </li>
+                <li>
+                    <strong>Termoregülasyon:</strong> Hipotermiyi önlemek için bebek hemen doğum sonrası kurulanır, 
+                    kundaklanır, anne ile ten tene temas sağlanır ve ısıtılmış ortamda tutulur.
+                </li>
+                <li>
+                    <strong>Göz Bakımı:</strong> Doğum kanalından geçiş sırasında bulaşabilecek gonore ve klamidya 
+                    gibi enfeksiyonlara karşı koruyucu göz damlası (profilaksi) uygulanır.
+                </li>
+                <li>
+                    <strong>Kord Bakımı:</strong> Göbek kordonu hijyeni sağlanır ve enfeksiyon belirtileri (kızarıklık, 
+                    akıntı, kötü koku) açısından takip edilir. Kordonun kuruması ve düşmesi beklenir.
+                </li>
+                <li>
+                    <strong>Vitamin K Enjeksiyonu:</strong> Yenidoğanlarda kanama bozukluklarını (hemorajik hastalık) 
+                    önlemek için doğum sonrası rutin olarak kas içine Vitamin K enjeksiyonu yapılır.
+                </li>
+                <li>
+                    <strong>Tarama Testleri:</strong> Metabolik ve genetik hastalıkların erken tanısı için 
+                    (örneğin, Fenilketonüri - PKU, hipotiroidi) topuk kanı testi, işitme taraması ve kalça 
+                    çıkığı taraması gibi testler yapılır.
+                </li>
+                <li>
+                    <strong>Beslenme:</strong> Emzirmenin doğumdan hemen sonra başlatılması teşvik edilir ve 
+                    doğru emzirme teknikleri konusunda annelere eğitim verilir. Anne sütü yokluğunda veya 
+                    yetersizliğinde formül mama seçenekleri hakkında bilgi verilir.
+                </li>
+                <li>
+                    <strong>Güvenlik:</strong> Bebeğin kimliklendirilmesi (bileklikler), düşmelerden koruma, 
+                    güvenli uyku pozisyonu (sırt üstü yatırma) ve boğulma riskini azaltma gibi güvenlik 
+                    önlemleri öğretilir ve uygulanır.
+                </li>
+            </ul>
+        </li>
+    </ul>
+
+    ---
+
+    <h3>Hemşirenin Rolü:</h3>
+    <p>
+        Postpartum dönemde hemşire, annenin ve bebeğin vital bulgularını ve genel durumunu sürekli izler, 
+        potansiyel komplikasyonlara karşı tetikte olur, erken tanı ve müdahale için bilgi ve becerilerini kullanır. 
+        Aynı zamanda, anneye ve aileye postpartum iyileşme, yenidoğan bakımı, emzirme ve potansiyel tehlike 
+        belirtileri hakkında kapsamlı eğitim ve psikososyal destek sağlar. Hemşire, annenin ve bebeğin 
+        sağlıklı bir başlangıç yapması ve yeni aileye uyum sağlaması için temel bir köprü görevi görür.
+    </p>
+</div>
+
+                <div class="content-section" id="aile-planlamasi-content">
+    <h2>Aile Planlaması</h2>
+    <p>
+        <strong>Aile planlaması</strong>, bireylerin ve çiftlerin istedikleri zaman çocuk sahibi olmalarını veya 
+        gebeliği ertelemelerini/önlemelerini sağlamak amacıyla bilgi, yöntem ve hizmetlere erişimini 
+        ifade eder. Bu, üreme sağlığı kararlarının desteklenmesinde ve toplum sağlığının iyileştirilmesinde 
+        önemli bir hemşirelik alanıdır. Aile planlaması, yalnızca gebelikten korunmayı değil, aynı zamanda 
+        istenilen gebeliklerin planlanmasını ve sağlıklı bir aile yapısının oluşturulmasını da kapsar.
+    </p>
+
+    ---
+
+    <h3>Aile Planlamasının Önemi:</h3>
+    <p>Aile planlaması, bireysel ve toplumsal düzeyde birçok fayda sağlar:</p>
+    <ul>
+        <li>
+            <strong>Kadın Sağlığı:</strong> İstenmeyen gebelikleri önleyerek ve gebelikler arası yeterli 
+            aralığı sağlayarak **maternal morbidite (hastalık) ve mortaliteyi (ölüm)** oranlarını önemli ölçüde azaltır. 
+            Tekrarlayan ve yakın aralıklı gebeliklerin getirdiği riskleri minimize eder.
+        </li>
+        <li>
+            <strong>Çocuk Sağlığı:</strong> Doğum aralığını uzatarak (ideal olarak 2-5 yıl) ve doğum sayısını 
+            kontrol ederek çocukların daha sağlıklı büyümesine, gelişmesine ve daha iyi beslenmesine olanak tanır. 
+            Kardeşler arası rekabetin azalması, her çocuğa daha fazla ilgi gösterilmesini sağlar.
+        </li>
+        <li>
+            <strong>Sosyal ve Ekonomik Faydalar:</strong> Ailelerin ve toplumların kaynaklarını daha iyi 
+            yönetmelerine, eğitim düzeylerini artırmalarına ve ekonomik olarak daha güçlü olmalarına 
+            destek olur. Daha küçük aileler, çocuklara daha iyi eğitim ve sağlık hizmeti sunabilir.
+        </li>
+        <li>
+            <strong>Bireysel Haklar ve Otonomi:</strong> Bireylerin kendi üreme sağlıkları üzerinde bilgiye dayalı 
+            kararlar verme ve bu kararları uygulama haklarını güvence altına alır. Bu, kadınların toplumsal 
+            katılımını ve cinsiyet eşitliğini de destekler.
+        </li>
+    </ul>
+
+    ---
+
+    <h3>Kontrasepsiyon Yöntemleri:</h3>
+    <p>Gebelikten korunmak için çeşitli kontrasepsiyon yöntemleri mevcuttur. Bu yöntemler, etkinlikleri, 
+        kullanım kolaylıkları, yan etkileri ve geri dönüşümlülükleri açısından farklılık gösterir.
+    </p>
+    <ul>
+        <li>
+            <strong>Uzun Etkili Geri Dönüşümlü Kontrasepsiyon Yöntemleri (LARCs - Long-Acting Reversible Contraceptives):</strong> 
+            En etkili yöntemlerdendir ve bir kez uygulandığında uzun süre koruma sağlar. Kullanıcı hatası 
+            riski düşüktür.
+            <ul>
+                <li>
+                    <strong>İmplantlar:</strong> Deri altına (genellikle kolun iç tarafına) yerleştirilen küçük, 
+                    esnek çubuklardır. Progesteron hormonu salgılayarak 3-5 yıl süreyle gebeliği önlerler.
+                </li>
+                <li>
+                    <strong>Rahim İçi Araçlar (RİA / Spiral):</strong> Uterusun içine yerleştirilen küçük T şeklindeki 
+                    araçlardır.
+                    <ul>
+                        <li><strong>Hormonlu RİA (Levonorgestrel-RİA):</strong> Progesteron hormonu salgılayarak 
+                            3-5 yıl (bazı tipleri 8 yıla kadar) etkili olabilir ve adet kanamasını azaltabilir.</li>
+                        <li><strong>Bakırlı RİA:</strong> Hormon içermez, bakır iyonları salgılayarak spermlerin 
+                            hareketini ve yumurtanın döllenmesini engeller. Yaklaşık 10 yıl etkili olabilir.</li>
+                    </ul>
+                </li>
+            </ul>
+        </li>
+        <li>
+            <strong>Hormonal Yöntemler:</strong> Hormon içererek ovulasyonu (yumurtlama) baskılar, servikal 
+            mukusu kalınlaştırır ve/veya rahim içini gebelik için uygunsuz hale getirir.
+            <ul>
+                <li>
+                    <strong>Kombine Oral Kontraseptifler (Doğum Kontrol Hapları):</strong> Östrojen ve progesteron 
+                    hormonlarını içerir. Her gün düzenli alınmalıdır.
+                </li>
+                <li>
+                    <strong>Sadece Progesteron İçeren Haplar (Mini Haplar):</strong> Emziren anneler için uygundur, 
+                    çünkü süt üretimini etkilemezler. Her gün aynı saatte alınmaları önemlidir.
+                </li>
+                <li>
+                    <strong>Enjeksiyonlar (Depo-Provera):</strong> Her 3 ayda bir kas içine yapılan progesteron 
+                    enjeksiyonlarıdır.
+                </li>
+                <li>
+                    <strong>Vajinal Halkalar (NuvaRing):</strong> Vajinaya yerleştirilen esnek bir halkadır. 
+                    3 hafta boyunca hormon salgılayıp bir hafta ara verilerek kullanılır.
+                </li>
+                <li>
+                    <strong>Transdermal Bantlar (Doğum Kontrol Bandı):</strong> Cilde yapıştırılan hormonal 
+                    bantlardır. Haftada bir değiştirilir.
+                </li>
+            </ul>
+        </li>
+        <li>
+            <strong>Bariyer Yöntemleri:</strong> Spermlerin rahme ulaşmasını fiziksel olarak engeller. Cinsel 
+            yolla bulaşan hastalıklardan korunmada da etkili olabilirler.
+            <ul>
+                <li>
+                    <strong>Kondom (Erkek/Kadın):</strong> Tek kullanımlık lateks veya poliüretan kılıflardır. 
+                    **Cinsel yolla bulaşan hastalıklara (CYBH)** karşı da koruma sağlayan tek kontrasepsiyon 
+                    yöntemidir.
+                </li>
+                <li>
+                    <strong>Diyafram ve Servikal Kap:</strong> Vajinaya yerleştirilen, spermicid ile birlikte 
+                    kullanılan bariyerlerdir. Her ilişkiden önce yerleştirilmesi gerekir.
+                </li>
+            </ul>
+        </li>
+        <li>
+            <strong>Doğal Yöntemler (Fertilite Farkındalık Yöntemleri):</strong> Kadının adet döngüsünü, 
+            vücut ısısını veya servikal mukus özelliklerini takip ederek fertil (doğurgan) günleri belirlemeye dayanır. 
+            Yöntem hatası riski yüksektir ve düzenli takip gerektirir.
+            <ul>
+                <li>
+                    <strong>Takvim Yöntemi (Ritm Yöntemi):</strong> Adet döngüsünün uzunluğuna göre doğurgan günlerin hesaplanması.
+                </li>
+                <li>
+                    <strong>Bazal Vücut Isısı Yöntemi:</strong> Ovulasyon sonrası vücut ısısında görülen küçük 
+                    artışı takip etme.
+                </li>
+                <li>
+                    <strong>Servikal Mukus Yöntemi (Billings Yöntemi):</strong> Servikal mukusun miktar ve 
+                    kıvamındaki değişiklikleri izleme.
+                </li>
+                <li>
+                    <strong>Laktasyonel Amenore Yöntemi (LAM):</strong> Doğum sonrası ilk 6 ay boyunca bebeği 
+                    **sadece ve tam emziren** annelerde, adet kanaması başlamadığı sürece doğal bir korunma yöntemidir. 
+                    Etkinliği düşüktür ve ek yöntem gerektirir.
+                </li>
+            </ul>
+        </li>
+        <li>
+            <strong>Kalıcı Yöntemler (Sterilizasyon):</strong> Geri dönüşü olmayan, cerrahi kontrasepsiyon 
+            yöntemleridir. Aile tamamlandığında tercih edilir.
+            <ul>
+                <li>
+                    <strong>Vazektomi (Erkek Sterilizasyonu):</strong> Erkekte spermlerin testislerden penise 
+                    taşınmasını sağlayan tüplerin (vas deferens) kesilmesi veya bağlanmasıdır. Lokal anestezi 
+                    ile yapılabilen basit bir işlemdir.
+                </li>
+                <li>
+                    <strong>Tübal Ligasyon (Kadın Sterilizasyonu):</strong> Kadında fallop tüplerinin (yumurtaların 
+                    rahme ulaştığı tüpler) bağlanması veya kesilmesi işlemidir. Cerrahi bir operasyon gerektirir.
+                </li>
+            </ul>
+        </li>
+        <li>
+            <strong>Acil Kontrasepsiyon (Ertesi Gün Hapı):</strong> Korunmasız cinsel ilişkiden sonra veya 
+            kontrasepsiyon yönteminin başarısız olduğu durumlarda (örneğin, kondom yırtılması) gebeliği önlemek 
+            için kullanılır. İlişkiden sonra mümkün olan en kısa sürede (genellikle 72-120 saat içinde) alınmalıdır. 
+            Rutin bir doğum kontrol yöntemi değildir.
+        </li>
+    </ul>
+
+    ---
+
+    <h3>Hemşirenin Aile Planlamasındaki Rolü:</h3>
+    <p>Hemşireler, aile planlaması hizmetlerinin sunulmasında merkezi bir konumdadır:</p>
+    <ul>
+        <li>
+            <strong>Danışmanlık:</strong> Bireylerin ve çiftlerin üreme hedeflerini, yaşam tarzlarını, 
+            sağlık durumlarını ve kişisel tercihlerini değerlendirerek kendileri için en uygun 
+            kontrasepsiyon yöntemini seçmelerine yardımcı olur. Bu, aktif dinleme ve yargılamadan uzak 
+            bir yaklaşım gerektirir.
+        </li>
+        <li>
+            <strong>Eğitim:</strong> Her kontrasepsiyon yönteminin etkinlik oranları, potansiyel yan etkileri, 
+            nasıl kullanılacağı, faydaları ve riskleri hakkında detaylı ve doğru bilgi sağlar. Ayrıca, 
+            **Cinsel Yolla Bulaşan Hastalıklardan (CYBH)** korunma yolları konusunda da eğitim verir.
+        </li>
+        <li>
+            <strong>Uygulama ve Takip:</strong> Seçilen yöntemin (örneğin, oral kontraseptif kullanımı, 
+            enjeksiyon uygulaması) doğru bir şekilde uygulanmasını sağlar ve yan etkiler veya 
+            komplikasyonlar açısından düzenli takip yapar. Gerekirse yöntemin değiştirilmesi konusunda 
+            rehberlik eder.
+        </li>
+        <li>
+            <strong>Dezavantajlı Gruplara Ulaşım:</strong> Gençler, ergenler, düşük gelirli bireyler, 
+            engelli bireyler veya kırsal bölgelerde yaşayanlar gibi özel ihtiyaçları olan ve aile 
+            planlaması hizmetlerine erişimi kısıtlı olabilen gruplara ulaşmak için proaktif davranır.
+        </li>
+        <li>
+            <strong>Kültürel Duyarlılık:</strong> Bireylerin ve ailelerin kültürel, dini inançlarına ve 
+            değer yargılarına saygı göstererek danışmanlık yapar. Bilginin bu hassasiyetler çerçevesinde 
+            sunulmasını sağlar.
+        </li>
+        <li>
+            <strong>Kaynaklara Yönlendirme:</strong> İhtiyaç duyulduğunda, bireyleri daha ileri tıbbi 
+            değerlendirme veya özel danışmanlık hizmetleri için ilgili sağlık profesyonellerine 
+            (doktor, sosyal hizmet uzmanı) yönlendirir.
+        </li>
+    </ul>
+    <p>
+        Aile planlaması, bireylerin kendi geleceklerini planlamaları, sağlıklarını korumaları ve 
+        istedikleri sayıda çocuk sahibi olmaları için temel bir insan hakkıdır. Hemşireler, bu 
+        hakkın güvence altına alınmasında önemli bir köprü görevi üstlenirler.
+    </p>
+</div>
+
+               <div class="content-section" id="ureme-enfeksiyonlari-content">
+    <h2>Üreme Sistemi Enfeksiyonları</h2>
+    <p>
+        <strong>Üreme sistemi enfeksiyonları (ÜSE)</strong>, kadın ve erkek üreme organlarını etkileyen, 
+        çoğunlukla mikroorganizmalar (bakteri, virüs, mantar, parazit) tarafından oluşturulan enfeksiyonlardır. 
+        Bu enfeksiyonlar, **cinsel yolla bulaşabileceği gibi (CYBH)**, kişisel hijyen eksikliği, 
+        bağışıklık sisteminin zayıflaması veya normal floranın bozulması gibi başka nedenlerle de ortaya çıkabilir. 
+        Erken tanı ve tedavi, ciddi komplikasyonların önlenmesi açısından hayati öneme sahiptir.
+    </p>
+
+    ---
+
+    <h3>Kadınlarda Sık Görülen ÜSE'ler:</h3>
+    <ul>
+        <li>
+            <strong>Vajinit:</strong> Vajinanın iltihabıdır ve en yaygın jinekolojik şikayetlerden biridir.
+            <ul>
+                <li>
+                    <strong>Bakteriyel Vajinoz (BV):</strong> Vajinal floranın doğal dengesinin bozulmasıyla, 
+                    özellikle <em class="text-emphasis">Gardnerella vaginalis</em> gibi anaerobik bakterilerin 
+                    aşırı üremesi sonucu oluşur.
+                    <ul>
+                        <li><strong>Belirti:</strong> Genellikle gri-beyaz, ince kıvamlı, özellikle cinsel 
+                            ilişki sonrası kötüleşen "balık kokulu" akıntı ile karakterizedir.</li>
+                    </ul>
+                </li>
+                <li>
+                    <strong>Kandidiyazis (Vajinal Mantar Enfeksiyonu):</strong> En sık <em class="text-emphasis">Candida albicans</em> 
+                    adlı maya mantarı tarafından gâyedilen bir enfeksiyondur.
+                    <ul>
+                        <li><strong>Belirti:</strong> Yoğun kaşıntı, yanma, kızarıklık, ağrı ve 
+                            "peynirimsi" veya "süt kesiği" görünümünde beyaz, koyu kıvamlı akıntı.</li>
+                    </ul>
+                </li>
+                <li>
+                    <strong>Trikomoniyazis:</strong> <em class="text-emphasis">Trichomonas vaginalis</em> adlı 
+                    tek hücreli bir parazit tarafından gâyedilen bir CYBH'dir.
+                    <ul>
+                        <li><strong>Belirti:</strong> Bol miktarda, köpüklü, yeşilimsi-sarı veya gri 
+                            akıntı, şiddetli kaşıntı, yanma, ağrı ve kötü koku. Erkeklerde genellikle 
+                            belirti vermez.</li>
+                    </ul>
+                </li>
+            </ul>
+        </li>
+        <li>
+            <strong>Servisit:</strong> Serviksin (rahim ağzı) iltihabıdır. Genellikle <em class="text-emphasis">Klamidya trachomatis</em> 
+            veya <em class="text-emphasis">Neisseria gonorrhoeae</em> gibi CYBH ajanları ile ilişkilidir.
+            <ul>
+                <li><strong>Belirti:</strong> Vajinal akıntı (mukopürülan), pelvik ağrı, cinsel ilişki 
+                    sırasında ağrı veya ilişki sonrası kanama. Bazen asemptomatik seyredebilir.</li>
+            </ul>
+        </li>
+        <li>
+            <strong>Pelvik İnflamatuar Hastalık (PID):</strong> Üst genital sistemin (uterus, fallop tüpleri, 
+            overler ve çevre dokular) enfeksiyonudur. Tedavi edilmezse ciddi komplikasyonlara (kronik pelvik 
+            ağrı, infertilite, dış gebelik riski) yol açabilir. Genellikle CYBH'lerin (özellikle klamidya ve gonore) 
+            yükselmesiyle oluşur.
+            <ul>
+                <li><strong>Belirti:</strong> Alt karın ağrısı (genellikle bilateral), ateş, titreme, 
+                    kötü kokulu vajinal akıntı, adet düzensizlikleri, cinsel ilişki sırasında veya 
+                    sonrasında ağrı.</li>
+            </ul>
+        </li>
+        <li>
+            <strong>İdrar Yolu Enfeksiyonları (İYE):</strong> Üriner sistemin (mesane, böbrekler, üretra) 
+            bakteri kaynaklı enfeksiyonlarıdır. Kadınlarda kısa üretra nedeniyle daha sık görülür. Gebelikte 
+            hormonal değişiklikler ve mesane basısı nedeniyle risk artar.
+            <ul>
+                <li><strong>Belirti:</strong> Sık idrara çıkma isteği, idrar yaparken yanma ve ağrı (dizüri), 
+                    kasık veya alt karın ağrısı, bulanık veya kötü kokulu idrar, bazen ateş ve sırt ağrısı 
+                    (böbrek enfeksiyonu).</li>
+            </ul>
+        </li>
+    </ul>
+
+    ---
+
+    <h3>Erkeklerde Sık Görülen ÜSE'ler:</h3>
+    <ul>
+        <li>
+            <strong>Üretrit:</strong> Üretranın (idrar ve meninin dışarı atıldığı kanal) iltihabıdır. 
+            Genellikle <em class="text-emphasis">Klamidya</em> veya <em class="text-emphasis">Gonore</em> gibi CYBH ile ilişkilidir.
+            <ul>
+                <li><strong>Belirti:</strong> İdrar yaparken yanma, penisten akıntı (berrak veya pürülan), 
+                    kaşıntı veya rahatsızlık hissi.</li>
+            </ul>
+        </li>
+        <li>
+            <strong>Epididimit/Orşit:</strong> Epididimis (testis arkasındaki sperm depolayan yapı) veya 
+            testisin iltihabıdır. Cinsel yolla bulaşan enfeksiyonlar veya idrar yolu enfeksiyonları 
+            sonucu gelişebilir.
+            <ul>
+                <li><strong>Belirti:</strong> Skrotal (testis torbası) ağrı, şişlik, hassasiyet, ateş, 
+                    idrar yaparken yanma.</li>
+            </ul>
+        </li>
+        <li>
+            <strong>Prostatit:</strong> Prostat bezinin iltihabıdır. Akut veya kronik seyredebilir.
+            <ul>
+                <li><strong>Belirti:</strong> Pelvis veya kasıkta ağrı, idrar yaparken ağrı veya zorlanma, 
+                    sık idrara çıkma, ateş (akut formda).</li>
+            </ul>
+        </li>
+    </ul>
+
+    ---
+
+    <h3>Genel Belirtiler ve Tanı:</h3>
+    <ul>
+        <li>
+            <strong>Genel Belirtiler:</strong> Üreme sistemi enfeksiyonları türüne göre değişmekle birlikte, 
+            ortak belirtiler şunlardır:
+            <ul>
+                <li>Vajinal/üretral akıntıda değişiklik (miktar, renk, koku, kıvam)</li>
+                <li>Genital bölgede kaşıntı, yanma, kızarıklık, şişlik</li>
+                <li>İdrar yaparken ağrı veya yanma (dizüri)</li>
+                <li>Kasık veya pelvik (alt karın) ağrı</li>
+                <li>Cinsel ilişki sırasında veya sonrasında ağrı (disparoni)</li>
+                <li>Ateş, titreme, halsizlik (sistemik enfeksiyon belirtileri)</li>
+                <li>Genital bölgede lezyonlar, yaralar veya siğiller (özellikle viral CYBH'lerde)</li>
+            </ul>
+        </li>
+        <li>
+            <strong>Tanı:</strong> Doğru tanı, etkili tedavi için kritik öneme sahiptir.
+            <ul>
+                <li><strong>Fizik Muayene:</strong> Genital bölgenin ve ilgili organların değerlendirilmesi.</li>
+                <li><strong>Mikroskopik İnceleme (Islak Preparat):</strong> Vajinal akıntı örneğinin 
+                    mikroskop altında incelenmesi (mantar hifleri, Trichomonas, clue hücreleri).</li>
+                <li><strong>Kültür Testleri:</strong> Bakteri veya mantar üremesini belirlemek için akıntı, 
+                    idrar veya doku örneklerinin laboratuvarda ekilmesi.</li>
+                <li><strong>PCR (Polimeraz Zincir Reaksiyonu) Testleri:</strong> Mikroorganizmaların genetik 
+                    materyalini tespit ederek hızlı ve hassas tanı sağlar (özellikle Klamidya, Gonore, Herpes, HPV).</li>
+                <li><strong>Kan Testleri:</strong> Bazı CYBH'ler (örneğin Sifiliz, HIV) veya sistemik enfeksiyon 
+                    belirteçleri için yapılır.</li>
+            </ul>
+        </li>
+    </ul>
+
+    ---
+
+    <h3>Hemşirenin Rolü:</h3>
+    <p>Hemşireler, üreme sistemi enfeksiyonlarının önlenmesi, tanısı, tedavisi ve yönetimi konularında 
+        önemli sorumluluklara sahiptir:
+    </p>
+    <ul>
+        <li>
+            <strong>Eğitim ve Danışmanlık:</strong>
+            <ul>
+                <li>Enfeksiyonların nedenleri, belirtileri ve bulaşma yolları hakkında bilgi verme.</li>
+                <li>Güvenli cinsel ilişki uygulamaları (kondom kullanımı, partner sayısı), kişisel hijyen 
+                    önemi (özellikle genital bölge temizliği, dar ve sentetik iç çamaşırlarından kaçınma) 
+                    konusunda kapsamlı eğitim sağlama.</li>
+                <li>Tedaviye uyumun önemi ve erken bırakmanın riskleri hakkında bilgilendirme.</li>
+            </ul>
+        </li>
+        <li>
+            <strong>Tarama ve Erken Tanı:</strong>
+            <ul>
+                <li>Risk gruplarını (birden fazla partneri olanlar, korunmasız cinsel ilişki yaşayanlar) belirleme ve düzenli tarama testlerinin (Pap Smear, CYBH testleri) önemini açıklama.</li>
+                <li>Bireyleri belirtiler ortaya çıktığında vakit kaybetmeden sağlık kuruluşuna başvurmaya teşvik etme.</li>
+            </ul>
+        </li>
+        <li>
+            <strong>İlaç Yönetimi:</strong>
+            <ul>
+                <li>Antibiyotik, antifungal veya antiviral ilaçların doğru dozda, doğru sürede ve düzenli 
+                    kullanımı hakkında hasta eğitimi.</li>
+                <li>İlaçların olası yan etkilerini izleme ve hastanın yan etkilerle başa çıkmasına yardımcı olma.</li>
+            </ul>
+        </li>
+        <li>
+            <strong>Hijyen Danışmanlığı:</strong> Genital bölgenin doğru şekilde temizlenmesi, duş almaktan kaçınılması 
+            (vajinal duşun zararları), pamuklu iç çamaşırı tercih edilmesi gibi hijyen uygulamaları hakkında bilgi verme.
+        </li>
+        <li>
+            <strong>Psikososyal Destek:</strong> ÜSE tanısı alan bireylerin yaşayabileceği stigma, utanç, 
+            anksiyete veya depresyon gibi duygusal zorluklarla başa çıkmalarına destek olma. Gizliliğin 
+            önemini vurgulama.
+        </li>
+        <li>
+            <strong>Partner Tedavisi ve Takip:</strong> Cinsel yolla bulaşan enfeksiyonlarda, yeniden enfeksiyonu 
+            önlemek ve bulaş zincirini kırmak için cinsel partnerlerin de tedavi edilmesi gerektiği konusunda 
+            danışmanlık yapma ve takibini sağlama.
+        </li>
+        <li>
+            <strong>Komplikasyonların Önlenmesi:</strong> Tedavi edilmeyen ÜSE'lerin neden olabileceği ciddi 
+            komplikasyonlar (PID, infertilite, kronik ağrı, dış gebelik, fetal/yenidoğan enfeksiyonları) 
+            hakkında bilgilendirme.
+        </li>
+    </ul>
+    <p>
+        Üreme sistemi enfeksiyonları, hem bireysel sağlık hem de halk sağlığı açısından önemli bir konudur. 
+        Hemşireler, bu alandaki bilgi ve becerileriyle toplumun üreme sağlığını koruma ve iyileştirme 
+        misyonunu üstlenirler.
+    </p>
+</div>
+
+               <div class="content-section" id="cinsel-yolla-bulasanlar-content">
+    <h2>Cinsel Yolla Bulaşan Hastalıklar (CYBH)</h2>
+    <p>
+        **Cinsel yolla bulaşan hastalıklar (CYBH)**, cinsel temas (vajinal, anal veya oral) yoluyla 
+        kişiden kişiye geçen enfeksiyonlardır. Bu hastalıklar, bakteriler, virüsler, mantarlar veya 
+        parazitler tarafından gâyedilebilir. CYBH'ler, erken teşhis ve tedavi edilmediklerinde ciddi 
+        sağlık sorunlarına, **infertiliteye (kısırlık)**, kronik ağrılara ve gebelik komplikasyonlarına 
+        yol açabilir. Ayrıca, bazı CYBH'ler HIV bulaş riskini artırabilir.
+    </p>
+
+    ---
+
+    <h3>En Sık Görülen CYBH'ler:</h3>
+    <p>Yaygın CYBH'ler ve temel özellikleri şunlardır:</p>
+    <ul>
+        <li>
+            <strong>Klamidya:</strong>
+            <ul>
+                <li>
+                    **Etken:** <em class="text-emphasis">Chlamydia trachomatis</em> bakterisi.
+                </li>
+                <li>
+                    **Belirtiler:** Genellikle **asemptomatik (belirti vermez)** seyreder, bu da hastalığın 
+                    yayılmasını kolaylaştırır. Kadınlarda vajinal akıntı, idrar yaparken yanma, karın ağrısı 
+                    görülebilir. Erkeklerde üretral akıntı, idrar yaparken ağrı veya testislerde ağrı olabilir. 
+                    Tedavi edilmezse kadınlarda **Pelvik İnflamatuar Hastalık (PID)**, kronik pelvik ağrı, 
+                    dış gebelik ve infertiliteye; erkeklerde ise epididimit (testis enfeksiyonu) ve 
+                    infertiliteye yol açabilir.
+                </li>
+            </ul>
+        </li>
+        <li>
+            <strong>Gonore (Bel Soğukluğu):</strong>
+            <ul>
+                <li>
+                    **Etken:** <em class="text-emphasis">Neisseria gonorrhoeae</em> bakterisi.
+                </li>
+                <li>
+                    **Belirtiler:** Kadınlarda çoğunlukla asemptomatiktir veya hafif vajinal akıntı, idrar 
+                    yaparken yanma görülebilir. Erkeklerde daha belirgin olarak ağrılı idrar, penisten 
+                    sarı-yeşil **pürülan (irinli) akıntı** ve testis ağrısı sık görülür. Tedavi edilmezse 
+                    klamidyaya benzer şekilde PID, infertilite, eklem enfeksiyonları ve yaygın sistemik enfeksiyonlara neden olabilir.
+                </li>
+            </ul>
+        </li>
+        <li>
+            <strong>Sifiliz (Frengi):</strong>
+            <ul>
+                <li>
+                    **Etken:** <em class="text-emphasis">Treponema pallidum</em> bakterisi.
+                </li>
+                <li>
+                    **Evreler:** Sifiliz, tedavi edilmezse farklı evrelerde ilerler:
+                    <ul>
+                        <li>
+                            **Primer Sifiliz:** Enfeksiyon bölgesinde genellikle **ağrısız, yuvarlak bir ülser** (şankr) oluşur. Bu şankr genellikle 3-6 hafta içinde kendiliğinden iyileşir, ancak 
+                            enfeksiyon vücutta kalır.
+                        </li>
+                        <li>
+                            **Sekonder Sifiliz:** Şankr iyileştikten haftalar veya aylar sonra deride döküntüler 
+                            (avuç içleri ve ayak tabanları dahil), lenf bezlerinde şişlik (lenfadenopati), 
+                            ateş, halsizlik gibi yaygın belirtiler ortaya çıkar.
+                        </li>
+                        <li>
+                            **Latent Sifiliz:** Belirti görülmeyen asemptomatik bir dönemdir. Yıllarca sürebilir.
+                        </li>
+                        <li>
+                            **Tersiyer Sifiliz:** Tedavi edilmemiş vakaların yaklaşık %15'inde görülen, ciddi 
+                            organ hasarına yol açan son evredir. Kalp, beyin (nörosifiliz), sinir sistemi, 
+                            gözler ve diğer organlarda kalıcı hasarlar oluşabilir.
+                        </li>
+                    </ul>
+                </li>
+            </ul>
+        </li>
+        <li>
+            <strong>Herpes Genitalis (Genital Uçuk):</strong>
+            <ul>
+                <li>
+                    **Etken:** Herpes simplex virüsü (HSV-1 ve HSV-2).
+                </li>
+                <li>
+                    **Belirtiler:** Genital bölgede (veya ağız çevresinde) küme halinde, ağrılı, içi sıvı dolu 
+                    **veziküller (kabarcıklar)** oluşur ve bunlar patlayarak ülserlere (açık yaralar) dönüşür. 
+                    Ateş, kasıkta lenf bezlerinde şişlik eşlik edebilir. Virüs vücutta kalıcıdır ve stres, 
+                    hastalık gibi durumlar tetiklediğinde tekrarlayan ataklara neden olabilir. Tamamen tedavi 
+                    edilemez, ancak antiviral ilaçlarla semptomlar ve atakların sıklığı yönetilebilir.
+                </li>
+            </ul>
+        </li>
+        <li>
+            <strong>İnsan Papilloma Virüsü (HPV) ve Genital Siğiller:</strong>
+            <ul>
+                <li>
+                    **Etken:** İnsan Papilloma Virüsü (HPV). HPV'nin 200'den fazla tipi vardır.
+                </li>
+                <li>
+                    **Belirtiler:** Bazı HPV tipleri genital bölgede **siğillere** neden olurken (kondilom), 
+                    özellikle yüksek riskli tipleri (HPV-16, HPV-18) serviks, vajina, vulva, anüs, penis ve 
+                    boğaz kanserlerine yol açabilir. Genital siğillerin tedavisi olsa da, virüs vücutta kalır. 
+                    **HPV aşısı** ile yüksek riskli tiplere ve siğillere karşı korunmak mümkündür.
+                </li>
+            </ul>
+        </li>
+        <li>
+            <strong>HIV/AIDS:</strong>
+            <ul>
+                <li>
+                    **Etken:** İnsan İmmün Yetmezlik Virüsü (HIV).
+                </li>
+                <li>
+                    **Etki:** Virüs, vücudun bağışıklık sistemini hedef alır ve zamanla zayıflatır. Bağışıklık 
+                    sistemi yeterince zayıfladığında, AIDS (Edinilmiş İmmün Yetmezlik Sendromu) gelişir ve 
+                    birey fırsatçı enfeksiyonlara ve kanserlere karşı savunmasız hale gelir. HIV'in kalıcı bir 
+                    tedavisi yoktur, ancak **antiretroviral tedavi (ART)** ile virüsün çoğalması kontrol altına 
+                    alınarak hastalığın ilerlemesi yavaşlatılabilir ve bireyin yaşam kalitesi artırılabilir.
+                </li>
+            </ul>
+        </li>
+        <li>
+            <strong>Hepatit B (HBV):</strong>
+            <ul>
+                <li>
+                    **Etken:** Hepatit B virüsü.
+                </li>
+                <li>
+                    **Etki:** Karaciğerin iltihaplanmasına neden olan viral bir enfeksiyondur. Cinsel temasın 
+                    yanı sıra kan ve vücut sıvıları yoluyla da bulaşır. Akut enfeksiyon çoğu kişide kendiliğinden 
+                    geçerken, bazılarında kronikleşerek karaciğer sirozu ve karaciğer kanserine yol açabilir. 
+                    **Hepatit B aşısı** ile korunmak mümkündür.
+                </li>
+            </ul>
+        </li>
+    </ul>
+
+    ---
+
+    <h3>Hemşirenin Rolü:</h3>
+    <p>Hemşireler, CYBH'lerin önlenmesi, erken tanısı, tedavisi ve yönetimi konusunda hayati bir rol oynar:</p>
+    <ul>
+        <li>
+            **Tarama ve Danışmanlık:** Cinsel olarak aktif bireyleri, özellikle risk faktörleri 
+            (birden fazla partner, korunmasız cinsel ilişki öyküsü) taşıyanları, CYBH taramaları 
+            konusunda bilgilendirir ve düzenli testler yaptırmaları için cesaretlendirir. Test 
+            sonuçları ve anlamları hakkında danışmanlık sağlar.
+        </li>
+        <li>
+            **Eğitim:** En önemli rollerden biridir. Güvenli cinsel ilişki pratikleri (her cinsel 
+            ilişkide ve doğru bir şekilde **kondom kullanımı**), partner sayısının azaltılması, 
+            düzenli taramaların önemi ve aşıların (HPV, Hepatit B) faydaları hakkında detaylı ve 
+            anlaşılır eğitim verir. Riskli davranışlar hakkında açık ve yargılayıcı olmayan bir iletişim kurar.
+        </li>
+        <li>
+            **Erken Tanı ve Tedaviye Yönlendirme:** CYBH belirtilerini tanıma ve herhangi bir 
+            şüphe durumunda gecikmeden tıbbi yardım alma konusunda bireyleri bilgilendirir. 
+            Doğru teşhis ve tedavinin önemini vurgular.
+        </li>
+        <li>
+            **Gizlilik ve Hassasiyet:** CYBH tanısı alan bireylerin mahremiyetine azami özen gösterir 
+            ve yargılayıcı olmayan, destekleyici bir ortam sunar. Bu, bireylerin sağlık hizmetlerine 
+            erişimini kolaylaştırır.
+        </li>
+        <li>
+            **Partner Bildirimi ve Tedavisi:** CYBH teşhisi konulan bireylere, cinsel partnerlerini 
+            bilgilendirme ve onların da test ve tedavi almalarını teşvik etme konusunda danışmanlık 
+            yapar. Bu, enfeksiyon zincirinin kırılması için kritik öneme sahiptir.
+        </li>
+        <li>
+            **Psikososyal Destek:** CYBH teşhisinin getirdiği utanç, anksiyete, depresyon veya 
+            endişe gibi duygusal zorluklarla başa çıkmada bireylere destek olur. Gerekirse psikolojik 
+            danışmanlık veya destek gruplarına yönlendirme yapar.
+        </li>
+        <li>
+            **Gebelik ve CYBH:** Gebe kadınlarda CYBH taramalarının önemini vurgular ve enfeksiyonların 
+            fetüs veya yenidoğan üzerindeki potansiyel etkileri (örneğin, konjenital sifiliz, neonatal 
+            gonore/klamidya) ve önlenmesi gereken durumlar hakkında bilgi verir.
+        </li>
+        <li>
+            **Komplikasyonların Önlenmesi:** Tedavi edilmeyen CYBH'lerin yol açabileceği uzun vadeli 
+            komplikasyonlar (infertilite, kronik ağrı, kanserler, organ hasarı) hakkında farkındalık 
+            yaratır.
+        </li>
+    </ul>
+    <p>
+        CYBH'lerle mücadelede bilinçlendirme, korunma ve erken müdahale temeldir. Hemşireler, bu 
+        sürecin her aşamasında aktif rol alarak toplum sağlığının korunmasına önemli katkılar sağlarlar.
+    </p>
+</div>
+
+                <div class="content-section" id="infertilite-content">
+    <h2>İnfertilite</h2>
+    <p>
+        **İnfertilite (kısırlık)**, çiftlerin düzenli ve korunmasız cinsel ilişkiye rağmen 
+        **12 ay veya daha uzun süre boyunca gebelik elde edememesi** durumudur. Eğer kadın 35 yaş ve üzerindeyse, 
+        bu süre 6 ay olarak değerlendirilebilir. İnfertilite, yalnızca kadın veya yalnızca erkek kaynaklı 
+        olabileceği gibi, her iki partnerden kaynaklanan faktörler veya açıklanamayan nedenlerle de ortaya çıkabilir.
+    </p>
+
+    ---
+
+    <h3>İnfertilitenin Nedenleri:</h3>
+    <p>İnfertiliteye yol açan faktörler genellikle kadın ve erkek kaynaklı olarak sınıflandırılır:</p>
+    <h4>Kadın Faktörleri (%40-50):</h4>
+    <p>Kadın infertilitesinin en yaygın nedenleri şunlardır:</p>
+    <ul>
+        <li>
+            **Ovulasyon (Yumurtlama) Bozuklukları:** Yumurtalıkların düzenli olarak yumurta bırakmaması veya 
+            hiç yumurta üretmemesi durumudur.
+            <ul>
+                <li>**Polikistik Over Sendromu (PCOS):** Hormonal dengesizlikler nedeniyle düzensiz veya 
+                    hiç ovulasyon olmaması.</li>
+                <li>**Hipotalamik Disfonksiyon:** Beyindeki hipotalamusun hormon üretimini etkileyen sorunlar 
+                    (aşırı egzersiz, yeme bozuklukları, stres).</li>
+                <li>**Erken Menopoz (Primer Over Yetmezliği):** 40 yaşından önce yumurtalıkların fonksiyonlarını 
+                    yitirmesi.</li>
+                <li>**Tiroid Bozuklukları:** Tiroid bezinin aşırı veya yetersiz çalışması.</li>
+            </ul>
+        </li>
+        <li>
+            **Tubal Faktörler:** Fallop tüplerinin tıkanması veya hasar görmesi, spermin yumurtaya ulaşmasını 
+            veya döllenmiş yumurtanın rahme ilerlemesini engeller.
+            <ul>
+                <li>**Pelvik İnflamatuar Hastalık (PID):** Cinsel yolla bulaşan enfeksiyonlar (klamidya, gonore) 
+                    nedeniyle tüplerde oluşan hasar.</li>
+                <li>**Endometriozis:** Rahim içini döşeyen dokunun rahim dışında büyümesi, tüpleri tıkayabilir.</li>
+                <li>**Pelvik Cerrahi Öyküsü:** Karın içi ameliyatlar sonrası oluşan yapışıklıklar (adezyonlar).</li>
+            </ul>
+        </li>
+        <li>
+            **Uterin (Rahim) Faktörler:** Rahimdeki yapısal anormallikler veya iyi huylu tümörler gebeliği 
+            engelleyebilir veya düşüklere neden olabilir.
+            <ul>
+                <li>**Uterus Anomalileri:** Doğuştan gelen rahim şekil bozuklukları (septum uterus, bicornuate uterus).</li>
+                <li>**Fibroidler (Miyomlar):** Rahimde oluşan iyi huylu kas tümörleri.</li>
+                <li>**Asherman Sendromu:** Rahim içinde oluşan yapışıklıklar (enfeksiyon veya cerrahi sonrası).</li>
+            </ul>
+        </li>
+        <li>
+            **Servikal (Rahim Ağzı) Faktörler:** Rahim ağzı mukusunun spermin rahme geçişini engellemesi.
+        </li>
+        <li>
+            **Endometriozis:** Rahim iç tabakasının (endometriyum) rahim dışında (yumurtalıklar, tüpler, bağırsaklar) 
+            büyümesi. Ağrıya neden olmasının yanı sıra, üreme organlarının yapısını bozarak infertiliteye yol açabilir.
+        </li>
+        <li>
+            **Yaş:** Kadınlarda doğurganlık, özellikle **35 yaşından sonra** önemli ölçüde azalır. 
+            Yumurta sayısı ve kalitesi yaşla birlikte düşer.
+        </li>
+    </ul>
+
+    <h4>Erkek Faktörleri (%30-40):</h4>
+    <p>Erkek infertilitesinin başlıca nedenleri şunlardır:</p>
+    <ul>
+        <li>
+            **Sperm Anomalileri:** Spermlerin sayısı, hareketliliği veya yapısındaki sorunlar.
+            <ul>
+                <li>**Düşük Sperm Sayısı (Oligozoospermi):** Yeterli sayıda sperm üretilememesi.</li>
+                <li>**Düşük Hareketlilik (Astenozoospermi):** Spermlerin yeterince hareketli olmaması.</li>
+                <li>**Anormal Morfoloji (Teratozoospermi):** Spermlerin şekil bozuklukları.</li>
+                <li>**Hiç Sperm Olmaması (Azoospermi):** Semende hiç sperm bulunmaması.</li>
+            </ul>
+        </li>
+        <li>
+            **Varikosel:** Testislerdeki toplardamarların anormal şekilde genişlemesi. Bu durum, testislerde 
+            ısı artışına neden olarak sperm üretimini olumsuz etkileyebilir.
+        </li>
+        <li>
+            **Obstrüksiyonlar (Tıkanıklıklar):** Spermlerin taşınmasını sağlayan kanallardaki tıkanıklıklar 
+            (enfeksiyonlar, cerrahi veya doğuştan olabilir).
+        </li>
+        <li>
+            **Hormonal Dengesizlikler:** Testosteron, FSH ve LH gibi hormonların yetersiz üretimi sperm 
+            üretimini etkileyebilir.
+        </li>
+        <li>
+            **Genetik Faktörler:** Klinefelter sendromu gibi kromozom anomalileri veya Y kromozomu mikrodelesyonları 
+            sperm üretimini bozabilir.
+        </li>
+        <li>
+            **Yaşam Tarzı Faktörleri:** Sigara, alkol, uyuşturucu madde kullanımı, obezite, aşırı sıcak 
+            ortamlara (sauna, sıcak banyo) maruziyet, bazı ilaçlar ve çevresel toksinler sperm kalitesini 
+            etkileyebilir.
+        </li>
+    </ul>
+
+    <h4>Açıklanamayan İnfertilite (%10-20):</h4>
+    <p>
+        Bazı çiftlerde, tüm detaylı araştırmalara rağmen hem kadında hem de erkekte infertiliteye neden olabilecek 
+        belirgin bir faktör bulunamayabilir. Bu durum **açıklanamayan infertilite** olarak adlandırılır.
+    </p>
+
+    ---
+
+    <h3>Tanı Yöntemleri:</h3>
+    <p>İnfertilite tanısı, hem kadın hem de erkek partnerin kapsamlı bir şekilde değerlendirilmesini gerektirir:</p>
+    <ul>
+        <li>
+            **Kadınlarda:**
+            <ul>
+                <li>**Kan Testleri:** Hormon düzeylerini (FSH, LH, Estradiol, Prolaktin, Tiroid hormonları, AMH) 
+                    değerlendirmek için yapılır.</li>
+                <li>**Ultrasonografi:** Yumurtalıkları, rahim ve tüpleri değerlendirmek, ovulasyonu takip etmek, 
+                    kistleri veya fibroidleri tespit etmek için kullanılır.</li>
+                <li>**Histerosalpingografi (HSG):** Rahim boşluğunun ve fallop tüplerinin açık olup olmadığını 
+                    değerlendirmek için X-ışını altında yapılan bir testtir.</li>
+                <li>**Laparoskopi:** Daha invaziv bir yöntemdir. Karın bölgesinde küçük bir kesi ile kamera 
+                    yerleştirilerek üreme organları doğrudan incelenir, endometriozis veya yapışıklıklar tespit 
+                    edilip tedavi edilebilir.</li>
+            </ul>
+        </li>
+        <li>
+            **Erkeklerde:**
+            <ul>
+                <li>**Sperm Analizi (Spermiyogram):** Semen örneğinin laboratuvarda sperm sayısı, hareketliliği, 
+                    morfolojisi ve diğer özellikleri açısından incelenmesi.</li>
+                <li>**Hormonal Testler:** Testosteron, FSH, LH gibi hormon düzeyleri.</li>
+                <li>**Genetik Testler:** Şüpheli durumlarda kromozom analizleri veya genetik taramalar.</li>
+            </ul>
+        </li>
+    </ul>
+
+    ---
+
+    <h3>Tedavi Seçenekleri:</h3>
+    <p>İnfertilite tedavisi, altta yatan nedene ve çiftin tercihlerine göre kişiselleştirilir:</p>
+    <ul>
+        <li>
+            **Yaşam Tarzı Değişiklikleri:** Sağlıklı bir yaşam tarzı, doğurganlığı olumlu etkileyebilir. 
+            Sağlıklı beslenme, düzenli egzersiz, ideal kiloyu koruma, stresten kaçınma, sigara ve alkol 
+            kullanımını bırakma bu değişiklikler arasındadır.
+        </li>
+        <li>
+            **İlaç Tedavisi:** Özellikle ovulasyon bozukluğu olan kadınlarda kullanılır.
+            <ul>
+                <li>**Ovulasyonu Uyarıcı İlaçlar:** Klomifen sitrat veya gonadotropinler gibi ilaçlar, 
+                    yumurtalıkların yumurta üretmesini uyarır.</li>
+            </ul>
+        </li>
+        <li>
+            **Cerrahi Tedaviler:** Yapısal sorunları düzeltmek için uygulanabilir.
+            <ul>
+                <li>Fallop tüplerindeki tıkanıklıkların açılması veya hasarlı dokuların onarılması.</li>
+                <li>Endometriozis lezyonlarının veya rahimdeki fibroidlerin cerrahi olarak çıkarılması.</li>
+                <li>Erkeklerde varikosel onarımı.</li>
+            </ul>
+        </li>
+        <li>
+            **Yardımcı Üreme Teknikleri (YÜT):** En gelişmiş tedavi yöntemleridir ve doğal yollarla 
+            gebelik elde edemeyen çiftler için umut kaynağıdır.
+            <ul>
+                <li>
+                    **İntrauterin İnseminasyon (IUI - Aşılama):** Hazırlanmış (yıkanmış ve konsantre edilmiş) 
+                    spermlerin, ovulasyon zamanına yakın bir dönemde doğrudan rahim içine verilmesi.
+                </li>
+                <li>
+                    **İn Vitro Fertilizasyon (IVF - Tüp Bebek):** Kadından alınan yumurtaların laboratuvar 
+                    ortamında (vücut dışında) spermle döllenmesi ve elde edilen embriyonun rahme transfer 
+                    edilmesi.
+                </li>
+                <li>
+                    **İntrasitoplazmik Sperm Enjeksiyonu (ICSI):** IVF'nin özel bir türüdür. Tek bir spermin, 
+                    özel bir iğne yardımıyla doğrudan yumurtanın sitoplazmasına enjekte edilmesi işlemidir. 
+                    Özellikle şiddetli erkek faktörü infertilitesi olan durumlarda kullanılır.
+                </li>
+            </ul>
+        </li>
+    </ul>
+
+    ---
+
+    <h3>Hemşirenin Rolü:</h3>
+    <p>İnfertilite sürecinde hemşireler, çiftlere multidisipliner bir yaklaşımla kapsamlı destek sağlar:</p>
+    <ul>
+        <li>
+            **Eğitim ve Danışmanlık:** Çiftleri infertilite nedenleri, mevcut tanı yöntemleri ve tedavi 
+            seçenekleri hakkında anlaşılır bir dille bilgilendirir. Her yöntemin başarı şansları, riskleri 
+            ve olası yan etkileri hakkında detaylı bilgi verir.
+        </li>
+        <li>
+            **Duygusal Destek:** İnfertilite tanısı ve tedavi süreci, çiftler için yoğun duygusal stres, 
+            hayal kırıklığı, umutsuzluk, suçluluk ve kaygıya neden olabilir. Hemşire, bu zorlu süreçte 
+            çiftlere psikososyal destek sağlar, duygusal olarak başa çıkmalarına yardımcı olur ve 
+            gerektiğinde profesyonel destek gruplarına veya psikologlara yönlendirir.
+        </li>
+        <li>
+            **Tedavi Sürecinde Rehberlik:** İlaçların doğru kullanımı, kendi kendine enjeksiyon teknikleri, 
+            tedavi takvimleri ve randevular (ultrason, kan testleri) konusunda çiftlere pratik rehberlik eder. 
+            Olası komplikasyon belirtileri hakkında bilgi verir.
+        </li>
+        <li>
+            **Randevuların Koordinasyonu:** Tedavi sürecinde gerekli olan testler, muayeneler ve prosedürler 
+            için çiftlere rehberlik eder, randevuların düzenlenmesine yardımcı olur ve zaman çizelgelerini 
+            açıklar.
+        </li>
+        <li>
+            **Sağlıklı Yaşam Tarzı Danışmanlığı:** Beslenme alışkanlıkları, egzersiz, kilo yönetimi, stres 
+            azaltma teknikleri (meditasyon, yoga) ve sigara/alkol gibi zararlı alışkanlıklardan kaçınma 
+            konusunda çiftlere bilgi ve teşvik sağlar.
+        </li>
+        <li>
+            **Etik Konular:** Yardımcı üreme teknikleriyle ilişkili (örneğin, embriyo dondurma, donör kullanımı) 
+            veya diğer karmaşık etik konular hakkında çiftlere bilgi ve destek sağlayarak, onların bilinçli 
+            kararlar almasına yardımcı olur.
+        </li>
+    </ul>
+    <p>
+        İnfertilite, hem fiziksel hem de duygusal olarak zorlayıcı bir süreç olabilir. Hemşireler, 
+        çiftlere bu yolculukta güvenilir bir rehber ve destekçi olarak, umutlarını korumalarına ve 
+        bilinçli kararlar almalarına yardımcı olurlar.
+    </p>
+</div>
+
+               <div class="content-section" id="ureme-siklus-anomalileri-content">
+    <h2>Üreme Siklus Anomalileri</h2>
+    <p>
+        **Üreme siklus anomalileri**, kadınların adet döngüsünün normal düzeninden sapmalarını ifade eder. 
+        Normal bir adet döngüsü genellikle 21 ila 35 gün sürer ve kanama süresi 2 ila 7 gündür. 
+        Bu döngüdeki herhangi bir düzensizlik veya anormallik, hormonal dengesizlikler, yapısal anormallikler, 
+        genetik faktörler veya yaşam tarzı seçimleri gibi çeşitli nedenlerden kaynaklanabilir. 
+        Bu durumlar, kadınların yaşam kalitesini önemli ölçüde etkileyebilir ve bazen daha ciddi 
+        sağlık sorunlarının bir işareti olabilir.
+    </p>
+
+    ---
+
+    <h3>Yaygın Üreme Siklus Anomalileri:</h3>
+    <p>Adet döngüsünde görülen başlıca anormallikler şunlardır:</p>
+    <ul>
+        <li>
+            Amenore: Adet görmeme durumudur.
+            <ul>
+                <li>
+                    Primer Amenore: 16 yaşına kadar (veya sekonder cinsiyet karakterleri gelişmişse 14 yaşına kadar) hiç adet görmemiş olma durumudur. Genetik bozukluklar, yapısal anomaliler veya hormonal yetersizlikler neden olabilir.
+                </li>
+                <li>
+                    Sekonder Amenore: Daha önce düzenli adet görmüş bir kadında, gebelik durumu dışında, 3 veya daha fazla adet döngüsü boyunca (veya 6 aydan uzun süre) adet görmemesi durumudur.
+                </li>
+                <li>
+                    Nedenleri: En sık neden **gebeliktir**. Diğer nedenler arasında **Polikistik Over Sendromu (PCOS)**, tiroid bozuklukları, hipotalamik disfonksiyon (stres, aşırı egzersiz, aşırı kilo kaybı), prematüre over yetmezliği (erken menopoz) ve bazı ilaçlar bulunur.
+                </li>
+            </ul>
+        </li>
+        <li>
+            Oligomenore: Adet döngülerinin 35 günden uzun sürmesi (seyrek adet görme) durumudur. Genellikle ovulasyon düzensizlikleriyle ilişkilidir.
+        </li>
+        <li>
+            Polimenore: Adet döngülerinin 21 günden kısa sürmesi (sık adet görme) durumudur. Bu da genellikle ovulasyon düzensizliklerinden kaynaklanır.
+        </li>
+        <li>
+            Menoraji (Hipermenore): Adet kanamasının miktarca aşırı olması (genellikle 80 ml'den fazla) veya sürece uzun (7 günden fazla) olması durumudur. Uterin fibroidler, adenomyozis, pıhtılaşma bozuklukları veya hormonal dengesizlikler neden olabilir.
+        </li>
+        <li>
+            Metroraji: Adetler arası düzensiz kanama veya lekelenme durumudur. Hormonal dalgalanmalar, polip, miyom, enfeksiyonlar veya bazı kontraseptifler neden olabilir.
+        </li>
+        <li>
+            Menometroraji: Hem aşırı ve uzun süreli kanama (menoraji) hem de adetler arası düzensiz kanamanın (metroraji) bir arada görüldüğü durumdur. Genellikle daha ciddi bir altta yatan nedeni işaret edebilir.
+        </li>
+        <li>
+            Dismenore (Ağrılı Adet Görme): Adet döneminde şiddetli karın krampları veya pelvik ağrı yaşanmasıdır.
+            <ul>
+                <li>
+                 Primer Dismenore:Altta yatan herhangi bir pelvik patoloji olmaksızın ağrılı adet görmedir. Genellikle rahim tarafından salgılanan prostaglandinler adı verilen kimyasalların aşırı üretimi nedeniyle oluşur. Genç kadınlarda sık görülür.
+                </li>
+                <li>
+                    Sekonder Dismenore: Altta yatan bir pelvik patolojiye (örneğin, **endometriozis**, uterin fibroidler, **Pelvik İnflamatuar Hastalık (PID)**, adenomyozis) bağlı ağrılı adet görmedir. Genellikle 25 yaşından sonra başlar ve zamanla kötüleşebilir.
+                </li>
+            </ul>
+        </li>
+        <li>
+            Premenstrüel Sendrom (PMS) ve Premenstrüel Disforik Bozukluk (PMDD): Adet öncesi dönemde (genellikle ovulasyondan adet kanamasına kadar olan luteal fazda) ortaya çıkan fiziksel, duygusal ve davranışsal semptomlardır. PMS daha hafifken, **PMDD** semptomların daha şiddetli olduğu, günlük yaşamı önemli ölçüde etkileyen ve depresyon, anksiyete, sinirlilik gibi ruh hali değişikliklerinin belirgin olduğu bir durumdur.
+        </li>
+    </ul>
+
+    ---
+
+    <h3>Tanı ve Yönetim:</h3>
+    <p>Üreme siklus anomalilerinin tanısı ve yönetimi, bireysel duruma ve semptomlara göre değişir:</p>
+    <ul>
+        <li>
+            Öykü ve Fizik Muayene: Detaylı bir adet döngüsü öyküsü (başlangıç yaşı, düzenlilik, süre, kanama miktarı, ağrı, ilişkili semptomlar), tıbbi öykü (geçmiş hastalıklar, cerrahiler, ilaç kullanımı) ve pelvik muayene yapılır.
+        </li>
+        <li>
+            Laboratuvar Testleri:
+            <ul>
+                <li>Hormon Düzeyleri: FSH, LH, Prolaktin, Tiroid hormonları, Estradiol gibi hormonların kan düzeyleri ölçülerek hormonal dengesizlikler değerlendirilir.</li>
+                <li>Tam Kan Sayımı: Özellikle aşırı kanaması olan kadınlarda anemiyi (kansızlık) tespit etmek için yapılır.</li>
+                <li>Gebelik Testi: Amenore durumunda gebeliğin ekarte edilmesi için ilk adımdır.</li>
+            </ul>
+        </li>
+        <li>
+            Görüntüleme Yöntemleri:
+            <ul>
+                <li>Pelvik Ultrasonografi: Rahim, yumurtalıklar ve tüplerin yapısal sorunlarını (kistler, fibroidler, polip) değerlendirmek için kullanılır.</li>
+                <li>Histeroskopi: Rahim boşluğunun kamera ile doğrudan incelenmesi.</li>
+                <li>Laparoskopi: Karın boşluğunun kamera ile incelenmesi (endometriozis, yapışıklıklar).</li>
+            </ul>
+        </li>
+        <li>
+            Tedavi: Altta yatan nedene yöneliktir.
+            <ul>
+                <li>Hormonal Tedaviler: Doğum kontrol hapları (oral kontraseptifler), progesteron takviyeleri veya diğer hormonal ilaçlar, adet döngüsünü düzenlemek veya kanamayı kontrol altına almak için kullanılabilir.</li>
+                <li>NSAID'ler (Non-Steroidal Anti-İnflamatuar İlaçlar): Ağrılı adetler (dismenore) ve yoğun kanamayı hafifletmek için kullanılır.</li>
+                <li>Yaşam Tarzı Değişiklikleri: Dengeli beslenme, düzenli egzersiz, ideal kiloyu koruma ve stres yönetimi (yoga, meditasyon) adet döngüsü düzensizlikleri ve PMS semptomları üzerinde olumlu etki yapabilir.</li>
+                <li>Cerrahi: Fibroidler, polipler, endometriozis lezyonları veya yapısal anomalilerin düzeltilmesi için cerrahi müdahale gerekebilir.</li>
+            </ul>
+        </li>
+    </ul>
+
+    ---
+
+    <h3>Hemşirenin Rolü:</h3>
+    <p>Hemşireler, üreme siklus anomalileri olan kadınlara multidisipliner bir yaklaşımla önemli destek sağlar:</p>
+    <ul>
+        <li>
+            Kapsamlı Öykü Alma: Hastanın adet siklusunun başlangıcı, süresi, sıklığı, kanama miktarı, ağrı düzeyi ve ilişkili diğer semptomlar hakkında detaylı bilgi toplar. Bu, doğru tanıya ulaşmak için temeldir.
+        </li>
+        <li>
+            Eğitim ve Danışmanlık:
+            <ul>
+                <li>Normal adet döngüsü fizyolojisi ve anormalliklerin nedenleri hakkında anlaşılır bir dille bilgi verir.</li>
+                <li>Semptomları yönetmek ve yaşam kalitesini artırmak için **yaşam tarzı değişiklikleri** (dengeli diyet, düzenli egzersiz, stres azaltma teknikleri) hakkında pratik öneriler sunar.</li>
+                <li>Ağrı yönetimi teknikleri (sıcak uygulama, gevşeme egzersizleri, over-the-counter ağrı kesiciler) hakkında bilgi verir.</li>
+                <li>Reçeteli ilaç tedavileri (doğum kontrol hapları, hormon tedavileri, NSAID'ler) hakkında bilgi, doğru kullanım şekilleri, olası yan etkiler ve takip planları konusunda hasta eğitimi sağlar.</li>
+            </ul>
+        </li>
+        <li>
+            Psikososyal Destek: Üreme siklus anomalilerinin neden olduğu kaygı, stres, irritabilite, yorgunluk veya depresyon gibi duygusal ve psikolojik zorluklarla başa çıkmada kadınlara empatiyle yaklaşır ve destek olur. Gerekirse destek gruplarına veya ruh sağlığı uzmanlarına yönlendirme yapar.
+        </li>
+        <li>
+            Kayıt Tutma Teşviki: Hastayı adet döngüsü günlüğü tutma konusunda teşvik eder. Bu günlükler, semptomların ve kanama paternlerinin takip edilmesine, tedavi etkinliğinin değerlendirilmesine ve doktora doğru bilgi verilmesine yardımcı olur.
+        </li>
+        <li>
+            Komplikasyonların Önlenmesi: Özellikle ağır kanaması olan kadınlarda gelişebilecek **anemi** gibi potansiyel komplikasyonlar hakkında bilgilendirme yapar ve demir takviyeleri veya diyet değişiklikleri gibi önleyici stratejiler hakkında danışmanlık sağlar.
+        </li>
+    </ul>
+    <p>
+        Üreme siklus anomalileri olan kadınların kapsamlı bir yaklaşımla desteklenmesi, hem fiziksel sağlıklarını 
+        iyileştirmek hem de yaşam kalitelerini artırmak için kritik öneme sahiptir.
+    </p>
+</div>
+
+                <div class="content-section" id="jinekolojik-muayene-content">
+    <h2>Jinekolojik Muayene, Tanı ve Tedavi Yöntemleri</h2>
+    <p>
+        **Jinekolojik muayene**, kadın üreme organlarının (vulva, vajina, serviks, uterus, fallop tüpleri ve overler) 
+        sağlığını değerlendirmek, hastalıkları erken tanımak ve tedavi etmek için yapılan önemli bir tıbbi 
+        prosedürdür. Düzenli jinekolojik kontroller, kadın sağlığının korunmasında ve birçok hastalığın 
+        (örneğin, servikal kanser, enfeksiyonlar) erken aşamada teşhis edilmesinde hayati rol oynar. Bu süreçte 
+        çeşitli tanı ve tedavi yöntemleri kullanılır.
+    </p>
+
+    ---
+
+    <h3>Jinekolojik Muayene:</h3>
+    <p>Jinekolojik muayene, kadının üreme sağlığını değerlendirmek için yapılan bir dizi adımdan oluşur:</p>
+    <ul>
+        <li>
+            Amaç: Genel üreme sağlığı kontrolü, adet düzensizlikleri, pelvik ağrı, akıntı gibi şikayetlerin 
+            değerlendirilmesi, cinsel yolla bulaşan hastalıkların (CYBH) taranması ve **servikal kanser** gibi 
+            ciddi hastalıkların erken tanısı.
+        </li>
+        <li>
+            Bileşenleri:
+            <ul>
+                <li>
+                    Öykü Alma: Hemşire veya doktor, hastanın **adet öyküsünü** (başlangıç yaşı, düzenliliği, 
+                    süresi, kanama miktarı, ağrı), **cinsel öyküsünü** (aktif olup olmadığı, partner sayısı, 
+                    korunma yöntemleri), **gebelik öyküsünü** (geçmiş gebelikler, doğumlar, düşükler), aile öyküsünü 
+                    (ailesel hastalıklar) ve mevcut şikayetlerini detaylı olarak alır.
+                </li>
+                <li>
+                    Dış Genital Muayene: Vulva (dış genital bölge) gözle incelenerek kızarıklık, şişlik, 
+                    lezyonlar, siğiller, ülserler veya diğer anormallikler aranır.
+                </li>
+                <li>
+                    Spekulum Muayenesi: Doktor, vajinayı nazikçe açmak için bir **spekulum** (metal veya 
+                    plastik bir alet) kullanır. Bu sayede vajina duvarları ve **serviks (rahim ağzı)** görsel 
+                    olarak incelenir. Bu aşamada **Pap Smear (servikal kanser taraması)** testi için hücre 
+                    örneği ve vajinal enfeksiyonları (bakteriyel vajinoz, mantar, trikomoniyazis) belirlemek 
+                    için **vajinal kültürler** alınabilir.
+                </li>
+                <li>
+                    Bimanuel Muayene: Spekulum çıkarıldıktan sonra, doktor bir elinin parmaklarını vajinaya 
+                    yerleştirirken diğer elini hastanın karın bölgesi üzerinden kullanır. Bu iki elin yardımıyla 
+                    **rahim, overler (yumurtalıklar)** ve **fallop tüpleri** palpe (elle muayene) edilir. Bu muayene, 
+                    organların boyutu, şekli, pozisyonu, hassasiyeti ve olası kitlelerin varlığı hakkında bilgi verir.
+                </li>
+                <li>
+                    Rektovajinal Muayene: Bazı durumlarda (örneğin, bağırsak veya rektumla ilgili şikayetler, 
+                    endometriozis şüphesi) rektum ve vajinanın birlikte muayenesi gerekebilir.
+                </li>
+            </ul>
+        </li>
+        <li>
+        Hazırlık: Hastanın rahatlamasını sağlamak, muayene prosedürü hakkında açık ve anlaşılır bilgi 
+            vermek ve **mahremiyetini** tam olarak sağlamak önemlidir. Hastanın idrar kesesinin boş olması önerilir.
+        </li>
+    </ul>
+
+    ---
+
+    <h3>Jinekolojik Tanı Yöntemleri:</h3>
+    <p>Jinekolojik muayeneyi takiben veya şikayetlere yönelik olarak çeşitli tanı yöntemleri kullanılabilir:</p>
+    <ul>
+        <li>
+            Pap Smear (Servikal Sitoloji): Servikal kanser veya kanser öncesi hücre değişikliklerini 
+            taramak için serviks yüzeyinden ve kanalından hücre örneği alınır. Düzenli yapılması servikal 
+            kanserin erken tanısı için kritik öneme sahiptir.
+        </li>
+        <li>
+            Kolposkopi ve Biyopsi: Anormal Pap Smear sonuçları veya serviks üzerinde şüpheli bir alan 
+            tespit edildiğinde yapılır. Kolposkop adı verilen bir mikroskop ile serviks büyütülerek incelenir 
+            ve şüpheli alanlardan **biyopsi (doku örneği)** alınarak patolojik incelemeye gönderilir.
+        </li>
+        <li>
+            Vajinal Kültürler: Vajinal akıntı, kaşıntı veya koku gibi enfeksiyon belirtileri olduğunda, 
+            akıntıdan örnek alınarak vajinal enfeksiyonların (bakteriyel vajinoz, mantar, trikomoniyazis, 
+            klamidya, gonore) etkeni belirlenir.
+        </li>
+        <li>
+            Endometrial Biyopsi: Uterusun (rahim) iç zarından (endometrium) küçük bir doku örneği alınmasıdır. 
+            Anormal uterin kanama nedenlerini araştırmak veya endometrial kanser tanısı koymak için kullanılır.
+        </li>
+        <li>
+            Ultrasonografi (Pelvik USG): Ses dalgaları kullanılarak uterus, overler ve diğer pelvik organların 
+            görüntülenmesidir. Hem **transvajinal** (vajina içinden) hem de **transabdominal** (karın üzerinden) 
+            yöntemlerle yapılabilir. Kistler, fibroidler, polip, gebelik ve diğer yapısal anormalliklerin 
+            tespitinde yaygın olarak kullanılır.
+        </li>
+        <li>
+            Histerosalpingografi (HSG): Özellikle **infertilite** değerlendirmesinde kullanılan bir X-ışını 
+            testidir. Rahim içine kontrast madde verilerek fallop tüplerinin açık olup olmadığı ve rahmin şekli 
+            görüntülenir.
+        </li>
+        <li>
+            Histeroskopi: Uterusun içini doğrudan görmek için ince, ışıklı bir cihazın (histeroskop) vajina 
+            ve serviksten uterusa sokulmasıdır. Rahim içi poliplerin, fibroidlerin veya yapışıklıkların tanısı 
+            ve aynı seansta çıkarılması için kullanılır.
+        </li>
+        <li>
+            Laparoskopi: Genel anestezi altında, karın içine küçük kesilerle girilerek karın ve pelvik 
+            organların doğrudan görüntülenmesi ve aynı zamanda cerrahi işlem yapılmasıdır. **Endometriozis**, 
+            over kistleri, adezyonlar (yapışıklıklar) ve açıklanamayan infertilite nedenlerini araştırmak ve 
+            tedavi etmek için kullanılır.
+        </li>
+    </ul>
+
+    ---
+
+    <h3>Jinekolojik Tedavi Yöntemleri:</h3>
+    <p>Jinekolojik rahatsızlıkların tedavisi, tanının türüne ve şiddetine göre değişir:</p>
+    <ul>
+        <li>
+            İlaç Tedavisi:
+            <ul>
+                <li>Enfeksiyonlar için **antibiyotikler** (bakteriyel enfeksiyonlar için) veya **antifungal ilaçlar** (mantar enfeksiyonları için).</li>
+                <li>Hormonal dengesizlikler (adet düzensizlikleri, PCOS) için **hormon tedavisi** (doğum kontrol hapları, progesteron).</li>
+                <li>Ağrı yönetimi için **analjezikler** (ağrı kesiciler), NSAID'ler.</li>
+            </ul>
+        </li>
+        <li>
+            Cerrahi Tedaviler:
+            <ul>
+                <li>
+                    Histerektomi: Rahmin cerrahi olarak çıkarılması ameliyatıdır. Genellikle büyük fibroidler, 
+                    endometrial veya servikal kanser, şiddetli ve kontrol altına alınamayan kanama gibi durumlarda uygulanır.
+                </li>
+                <li>
+                    Miyomektomi: Rahmin korunarak sadece fibroidlerin (miyomların) çıkarılması işlemidir. 
+                    Gebelik planlayan kadınlarda tercih edilebilir.
+                </li>
+                <li>
+                    Ooferektomi/Salpenjektomi: Overlerin (ooferektomi) veya fallop tüplerinin (salpenjektomi) 
+                    tekli veya ikili olarak çıkarılması. Kistler, ektopik gebelik veya kanser şüphesi gibi 
+                    durumlarda gerekebilir.
+                </li>
+                <li>
+                    Polipektomi: Rahim içindeki veya serviksteki iyi huylu polip adı verilen büyümelerin 
+                    çıkarılması.
+                </li>
+                <li>
+                    LEEP (Loop Electrosurgical Excision Procedure) veya Konizasyon: Servikal displazi (kanser 
+                    öncesi hücre değişiklikleri) tedavisinde, serviksin anormal hücre içeren kısmının çıkarılması.
+                </li>
+            </ul>
+        </li>
+        <li>
+            Yaşam Tarzı Değişiklikleri: Bazı jinekolojik durumların (örneğin, PCOS, PMS) yönetiminde diyet, 
+            düzenli egzersiz, stres yönetimi ve sağlıklı kilo kontrolü önemli rol oynar.
+        </li>
+    </ul>
+
+    ---
+
+    <h3>Hemşirenin Rolü:</h3>
+    <p>Hemşireler, jinekolojik muayene, tanı ve tedavi süreçlerinde kadınların deneyimini olumlu yönde 
+        etkileyen kritik bir rol oynar:
+    </p>
+    <ul>
+        <li>
+            Bilgilendirme ve Psikolojik Destek: Muayene veya prosedür öncesinde hastayı adım adım 
+            bilgilendirir, sorularını yanıtlar ve endişelerini gidermek için psikolojik destek sağlar. 
+            Mahremiyetin ve gizliliğin tam olarak sağlandığından emin olur.
+        </li>
+        <li>
+            Muayene Sırasında Destek: Hastanın fiziksel rahatlığını temin eder (pozisyon, sıcaklık, 
+            örtünme). Muayene sırasında talimatlara uymasına yardımcı olur ve gevşemesini teşvik eder.
+        </li>
+        <li>
+            Numune Yönetimi: Pap Smear, vajinal kültürler veya biyopsi örneklerinin doğru teknikle 
+            alınmasını, uygun şekilde etiketlenmesini ve laboratuvara gönderilmesini sağlar.
+        </li>
+        <li>
+            Tanı Sonuçları ve Tedavi Planı Açıklaması: Laboratuvar veya görüntüleme sonuçlarını 
+            hastaya anlaşılır bir dille açıklar, tedavi planını detaylandırır, ilaçların kullanımı, 
+            olası yan etkileri ve takip randevuları hakkında bilgi verir.
+        </li>
+        <li>
+            Tedaviye Uyumun Teşviki: Hastanın tedavi planına düzenli olarak uyumunu teşvik eder ve 
+            herhangi bir yan etki veya sorun durumunda ne yapması gerektiği konusunda danışmanlık sağlar.
+        </li>
+        <li>
+            Cerrahi Sonrası Bakım: Jinekolojik cerrahi geçiren hastalarda ameliyat sonrası ağrı yönetimi, 
+            yara bakımı, enfeksiyon belirtileri hakkında eğitim ve komplikasyonların izlenmesi gibi önemli 
+            bakım girişimlerini üstlenir.
+        </li>
+    </ul>
+    <p>
+        Hemşirenin empatik yaklaşımı, bilgilendirici rolü ve profesyonel bakımı, kadınların jinekolojik 
+        sağlık hizmetlerine daha rahat erişmelerini ve tedavi süreçlerini daha başarılı bir şekilde 
+        tamamlamalarını sağlar.
+    </p>
+</div>
+
+               <div class="content-section" id="ureme-sistemi-kanserleri-content">
+    <h2>Üreme Sistemi Kanserleri ve Hemşirelik Bakımı</h2>
+    <p>
+        Kadın üreme sistemi kanserleri, kadın sağlığı için ciddi tehdit oluşturan önemli hastalıklardandır. 
+        Bu kanserler, rahim ağzı (serviks), rahim iç zarı (endometrium), yumurtalıklar (over), vajina ve 
+        vulva gibi üreme organlarında ortaya çıkabilir. **Erken tanı** ve teşhisin ardından sunulan **kapsamlı hemşirelik bakımı**, 
+        tedavi sonuçlarını iyileştirmek, hastaların yaşam kalitesini artırmak ve tedavi sürecinin getirdiği 
+        zorluklarla başa çıkmalarına yardımcı olmak için kritik öneme sahiptir.
+    </p>
+
+    ---
+
+    <h3>Başlıca Üreme Sistemi Kanserleri:</h3>
+    <p>Kadın üreme sisteminde görülen başlıca kanser türleri şunlardır:</p>
+    <ul>
+        <li>
+            Serviks Kanseri (Rahim Ağzı Kanseri):
+            <ul>
+                <li>
+                    Neden: Neredeyse tüm serviks kanseri vakaları, **Human Papilloma Virüsü (HPV)** enfeksiyonu ile ilişkilidir. HPV, cinsel yolla bulaşan yaygın bir virüstür.
+                </li>
+                <li>
+                    Tarama: **Pap Smear testi (servikal sitoloji)** ve HPV testi, serviks kanseri veya kanser öncesi lezyonların erken tespitinde kullanılan başlıca tarama yöntemleridir. Düzenli tarama, hastalığın ilerlemeden yakalanmasını sağlar.
+                </li>
+                <li>
+                    Belirtiler: Erken evrede genellikle belirti vermez. İlerleyen dönemlerde **anormal vajinal kanama** (adet dönemleri arasında veya menopoz sonrası), **ilişki sonrası kanama**, kötü kokulu vajinal akıntı ve pelvik ağrı görülebilir.
+                </li>
+                <li>
+                    Tedavi: Hastalığın evresine göre cerrahi (konizasyon - rahim ağzının koni şeklinde çıkarılması, histerektomi - rahmin alınması), radyoterapi (ışın tedavisi) ve kemoterapi uygulanabilir.
+                </li>
+            </ul>
+        </li>
+        <li>
+            Endometrium Kanseri (Rahim İç Zarı Kanseri):
+            <ul>
+                <li>
+                    Risk Faktörleri: Yüksek östrojen seviyelerine uzun süre maruz kalma (obezite, diyabet, erken menarş/geç menopoz), tamoksifen kullanımı (meme kanseri tedavisinde kullanılan bir ilaç), infertilite ve ailesel sendromlar (Lynch sendromu).
+                </li>
+                <li>
+                    Belirtiler: En sık belirti, **menopoz sonrası vajinal kanamadır**. Menopoz öncesi dönemde ise adetler arası anormal kanama veya adet kanamalarının miktar ve süresinde artış görülebilir.
+                </li>
+                <li>
+                    Tanı: Genellikle **endometrial biyopsi** ile konur.
+                </li>
+                <li>
+                    Tedavi: Temel tedavi cerrahidir; genellikle **histerektomi (rahmin alınması)** ve bilateral salpingo-ooferektomi (her iki yumurtalık ve fallop tüplerinin alınması) yapılır. İleri evrelerde radyoterapi ve kemoterapi de tedaviye eklenebilir.
+                </li>
+            </ul>
+        </li>
+        <li>
+            Over Kanseri (Yumurtalık Kanseri):
+            <ul>
+                <li>
+                    Risk Faktörleri: Aile öyküsü (özellikle anne veya kız kardeşlerde), BRCA1/BRCA2 gibi gen mutasyonları, infertilite öyküsü, endometriozis ve hiç doğum yapmamış olmak.
+                </li>
+                <li>
+                    Belirtiler: Erken evrede genellikle **asemptomatik (belirti vermez)** veya çok belirsiz belirtilerle seyreder. Bu nedenle **"sessiz katil"** olarak bilinir ve genellikle ileri evrelerde teşhis edilir. Yaygın belirtiler arasında karın şişliği, erken doyma, pelvik rahatsızlık, karın ağrısı, sık idrara çıkma ve sindirim sorunları bulunur.
+                </li>
+                <li>
+                    Tanı: Pelvik muayene, transvajinal ultrasonografi, bilgisayarlı tomografi (CT) veya manyetik rezonans görüntüleme (MRI) gibi görüntüleme testleri, **CA-125** gibi tümör belirteci kan testleri ve kesin tanı için **cerrahi eksplorasyon (karın açılıp incelenmesi) ve biyopsi** kullanılır.
+                </li>
+                <li>
+                    Tedavi: Temel tedavi **sitoredüktif cerrahi (tümör dokusunun mümkün olduğunca çıkarılması)** ve ardından kemoterapidir. Hedefe yönelik tedaviler de kullanılmaktadır.
+                </li>
+            </ul>
+        </li>
+        <li>
+            Vajina ve Vulva Kanseri:
+            <ul>
+                <li>
+                    Daha nadir görülen kanser türleridir. Genellikle **HPV enfeksiyonu**, kronik irritasyon veya sigara kullanımı ile ilişkilidir.
+                </li>
+                <li>
+                    Belirtiler: Genital bölgede **kitle, lezyon, yara, kronik kaşıntı, kanama** veya ağrı olabilir.
+                </li>
+                <li>
+                    Tedavi: Genellikle cerrahi, radyoterapi ve/veya kemoterapi kombinasyonu kullanılır.
+                </li>
+            </ul>
+        </li>
+        <li>
+            Gestasyonel Trofoblastik Hastalık (GTN):
+            <ul>
+                <li>
+                    Gebelikle ilişkili, nadir görülen bir tümör grubudur. Mol gebelikler (üzüm gebeliği) ve koryokarsinom gibi durumları içerir.
+                </li>
+                <li>
+                    Belirtiler:Aşırı bulantı/kusma, anormal vajinal kanama, anormal uterus büyümesi ve yüksek beta-hCG seviyeleri.
+                </li>
+                <li>
+                    Tedavi: Küretaj (rahim içinden doku temizlenmesi) ve yüksek başarı oranına sahip kemoterapi kullanılır.
+                </li>
+            </ul>
+        </li>
+    </ul>
+
+    ---
+
+    <h3>Hemşirelik Bakımı ve Yönetimi:</h3>
+    <p>Üreme sistemi kanserlerinde hemşirelik bakımı, tanıdan tedaviye ve takibe kadar uzanan geniş bir yelpazeyi kapsar:</p>
+    <ul>
+        <li>
+            Tarama ve Önleme: Hemşireler, kadınları **Pap Smear testleri** gibi düzenli tarama testlerinin önemine dair eğitir. HPV aşısı hakkında bilgi vererek rahim ağzı kanserinden korunma yollarını açıklar. Ayrıca, kanser risk faktörleri (sigara, obezite) konusunda danışmanlık sağlar.
+        </li>
+        <li>
+            Belirti Yönetimi: Kanser teşhisi ve tedavisi (kemoterapi, radyoterapi, cerrahi) çeşitli fiziksel yan etkilere neden olabilir. Hemşireler bu semptomların yönetiminde kilit rol oynar:
+            <ul>
+                <li>Ağrı Yönetimi: Kanser ve tedaviye bağlı ağrıların değerlendirilmesi ve uygun analjeziklerle veya non-farmakolojik yöntemlerle kontrol altına alınması.</li>
+                <li>Bulantı/Kusma Yönetimi: Kemoterapiye bağlı bulantı ve kusmanın önlenmesi veya hafifletilmesi için antiemetik ilaçların uygulanması ve diyet önerileri.</li>
+                <li>Yorgunluk Yönetimi: Hastaların kanser ve tedaviden kaynaklanan yorgunlukla başa çıkmalarına yardımcı olacak stratejiler (yeterli dinlenme, enerji tasarrufu teknikleri, hafif egzersiz).</li>
+                <li>Cilt Bakımı: Radyoterapiye bağlı cilt reaksiyonlarının (kızarıklık, kuruluk, tahriş) bakımı ve cilt bütünlüğünün korunması.</li>
+                <li>Diğer semptomlar: İştahsızlık, ishal/kabızlık, saç dökülmesi, enfeksiyon riski yönetimi.</li>
+            </ul>
+        </li>
+        <li>
+            Psikososyal Destek: Kanser teşhisi ve tedavisi, hastalar ve aileleri için yoğun kaygı, korku, depresyon ve umutsuzluk yaratabilir.
+            <ul>
+                <li>Teşhisin ve tedavinin getirdiği duygusal zorluklarla başa çıkmada destek olma, aktif dinleme ve empati gösterme.</li>
+                <li>Beden imajı değişiklikleri (histerektomi, saç dökülmesi) ile ilgili danışmanlık ve adaptasyona yardımcı olma.</li>
+                <li>Cinsel sağlık danışmanlığı: Tedavinin cinsel yaşam üzerindeki potansiyel etkileri hakkında bilgi verme ve çözüm yolları sunma.</li>
+                <li>Gerekirse psikolog, psikiyatrist veya destek gruplarına yönlendirme.</li>
+            </ul>
+        </li>
+        <li>
+            Hasta Eğitimi: Tedavi süreci, ilaçlar, olası yan etkiler, evde bakım (yara bakımı, beslenme), hijyen ve takip kontrollerinin önemi hakkında kapsamlı, anlaşılır ve tekrarlayıcı bilgi verme. Hastaların kendi bakımlarına katılımlarını teşvik etme.
+        </li>
+        <li>
+            Fertilite Korunması: Özellikle genç hastalarda, kanser tedavisinin fertilite (doğurganlık) üzerindeki potansiyel etkileri hakkında bilgi verme ve yumurta/embriyo dondurma gibi fertilite koruyucu seçenekleri tartışma konusunda yönlendirme yapma.
+        </li>
+        <li>
+            Palyatif Bakım: İleri evre kanser hastaları için semptom kontrolü, ağrı yönetimi, yaşam kalitesini artırma ve hasta ile ailesine psikososyal destek sağlamaya odaklanan bütüncül bir bakım yaklaşımı sunma.
+        </li>
+        <li>
+            Multidisipliner İşbirliği: Hemşireler, onkologlar, radyasyon onkologları, patologlar, cerrahlar, psikologlar, sosyal hizmet uzmanları ve diyetisyenler gibi farklı sağlık profesyonelleri ile yakın işbirliği içinde çalışarak hastanın bütüncül bakımını koordine eder.
+        </li>
+    </ul>
+    <p>
+        Üreme sistemi kanserleriyle mücadelede hemşireler, sadece fiziksel bakımı değil, aynı zamanda 
+        hastaların ve ailelerinin duygusal ve sosyal ihtiyaçlarını da karşılayarak tedavi sürecinin 
+        her aşamasında temel bir destekleyici rol üstlenirler.
+    </p>
+</div>
+
+               <div class="content-section" id="klimakterik-ileri-yas-content">
+    <h2>Klimakterik ve İleri Yaş Dönemi Üreme Sağlığı</h2>
+    <p>
+        **Klimakterik dönem**, kadınların üreme yıllarından **menopoza** geçiş sürecini kapsayan, 
+        hormonal, fiziksel ve psikolojik değişimlerin yaşandığı bir süreçtir. 
+        **İleri yaş dönemi** ise menopoz sonrası yaşamı ve bu dönemdeki kadınların 
+        üreme sağlığına yönelik özel ihtiyaçlarını ve karşılaşabilecekleri sağlık sorunlarını ifade eder. 
+        Bu dönemler, kadın sağlığı için önemli değişiklikleri ve dikkat edilmesi gereken noktaları içerir.
+    </p>
+
+    ---
+
+    <h3>Klimakterik Dönem ve Menopoz:</h3>
+    <ul>
+        <li>
+            Klimakterik Tanımı: Adet döngüsündeki düzensizliklerle başlayan ve menopozdan sonra da devam 
+            eden, kadın vücudunun üreme kapasitesini yavaş yavaş yitirmesiyle ilişkili fizyolojik ve psikolojik 
+            değişimleri içeren geniş bir geçiş dönemidir.
+        </li>
+        <li>
+            Menopoz Tanımı: Bir kadının, art arda **12 ay boyunca kesintisiz adet görmemesi** durumudur. 
+            Bu durum, yumurtalıkların (overlerin) **östrojen ve progesteron üretimini kalıcı olarak durdurması** sonucunda gerçekleşir. Türkiye'de menopozun ortalama yaşı 51 civarındadır.
+        </li>
+        <li>
+            Perimenopoz: Klimakterik dönemin en belirgin kısmıdır. Menopozdan önceki (genellikle 4-8 yıl süren) 
+            ve menopozun ilk yılını içeren dönemdir. Bu süreçte hormonal dalgalanmalar (özellikle östrojen seviyelerinde 
+            düzensiz düşüşler) en belirgin şekilde yaşanır ve semptomlar en yoğun hissedilir.
+        </li>
+        <li>
+            Semptomlar: Menopozal geçişin neden olduğu östrojen eksikliği, çeşitli semptomlara yol açar:
+            <ul>
+                <li>
+                    Vazomotor Semptomlar: En bilinenleri **sıcak basmaları** (aniden gelen yoğun ısı hissi) 
+                    ve **gece terlemeleridir**. Bu durumlar uyku kalitesini ciddi şekilde etkileyebilir.
+                </li>
+                <li>
+                    Psikolojik Semptomlar: Hormonal dalgalanmalar nedeniyle **duygusal dalgalanmalar, irritabilite 
+                    (alınganlık), anksiyete, depresyon, konsantrasyon güçlüğü ve uyku bozuklukları** görülebilir.
+                </li>
+                <li>
+                    Vajinal ve Üriner Atrofi (Genitoüriner Sendrom): Östrojen eksikliği vajina dokusunun 
+                    incelmesine, kurumasına ve elastikiyetini kaybetmesine neden olur. Bu da **vajinal kuruluk, 
+                    ağrılı cinsel ilişki (disparoni)**, tekrarlayan idrar yolu enfeksiyonları ve **idrar inkontinansı 
+                    (idrar kaçırma)** gibi üriner şikayetlere yol açabilir.
+                </li>
+                <li>
+                    Kemik Sağlığı: Östrojenin kemik yoğunluğunu koruyucu etkisi azaldığı için, menopoz 
+                    sonrası dönemde **kemik yoğunluğunda azalma (osteopeni)** ve ardından **osteoporoz 
+                    (kemik erimesi)** riski önemli ölçüde artar. Bu durum, kemik kırıklarına yatkınlığı artırır.
+                </li>
+                <li>
+                    Kardiyovasküler Risk: Östrojenin kalp-damar sistemi üzerindeki koruyucu etkisinin 
+                    azalmasıyla birlikte, menopoz sonrası kadınlarda **kalp hastalığı ve inme riski** artar.
+                </li>
+            </ul>
+        </li>
+    </ul>
+
+    ---
+
+    <h3>İleri Yaş Dönemi Üreme Sağlığı Sorunları:</h3>
+    <p>Menopoz sonrası ileri yaş döneminde kadınların karşılaşabileceği özel üreme sağlığı sorunları şunlardır:</p>
+    <ul>
+        <li>
+            Osteoporoz: Menopoz sonrası kemik kaybı hızlanır ve ileri yaşlarda **kemik kırıklarına** (özellikle kalça, omurga ve el bileği kırıkları) yatkınlık artar. Tanı için **kemik dansitometri (DEXA)** tarama testi kullanılır.
+        </li>
+        <li>
+            Kardiyovasküler Hastalıklar: Menopozla birlikte kalp hastalığı riski artmaya devam eder. 
+            **Hipertansiyon (yüksek tansiyon)**, **koroner arter hastalığı** ve kolesterol yüksekliği gibi 
+            durumlar daha sık görülür.
+        </li>
+        <li>
+            Üriner İnkontinans (İdrar Kaçırma): Vajinal atrofi, pelvik taban kaslarının zayıflaması 
+            ve yaşlanma ile birlikte **stres inkontinans** (öksürme, hapşırma ile idrar kaçırma) ve 
+            **sıkışma inkontinansı** (ani ve yoğun idrar yapma isteği ile idrar kaçırma) daha yaygın hale gelir.
+        </li>
+        <li>
+            Genital Prolapsus (Organ Sarkması): Pelvik taban kaslarının ve bağ dokularının zayıflaması 
+            sonucu **uterusun (rahim), mesanenin (idrar torbası) veya rektumun (kalın bağırsağın son kısmı)** vajinadan aşağı doğru sarkmasıdır.
+        </li>
+        <li>
+            Üreme Sistemi Kanserleri: Yaşla birlikte **endometrium (rahim iç zarı) kanseri, over (yumurtalık) 
+            kanseri, serviks (rahim ağzı) kanseri, vajina ve vulva kanserleri** riski artar. Bu nedenle düzenli 
+            kontrollerin önemi devam eder.
+        </li>
+        <li>
+            Cinsel İşlev Bozuklukları: Vajinal kuruluk, ağrılı cinsel ilişki, östrojen eksikliğine bağlı 
+            **libido (cinsel istek) azalması** gibi sorunlar cinsel yaşam kalitesini olumsuz etkileyebilir.
+        </li>
+    </ul>
+
+    ---
+
+    <h3>Hemşirelik Bakımı ve Yönetimi:</h3>
+    <p>Klimakterik ve ileri yaş dönemindeki kadınlara yönelik hemşirelik bakımı, semptom yönetimi, 
+        sağlık eğitimi ve psikososyal desteği kapsar:</p>
+    <ul>
+        <li>
+            Semptom Yönetimi:
+            <ul>
+                <li>
+                    Sıcak Basmaları: Kadınlara **yaşam tarzı değişiklikleri** (katmanlı giyinme, 
+                    sıcak içeceklerden, baharatlı yiyeceklerden ve stresten kaçınma), bitkisel takviyelerin 
+                    kullanımı ve **Hormon Replasman Tedavisi (HRT)** seçenekleri hakkında bilgi verir.
+                </li>
+                <li>
+                    Vajinal Kuruluk: Vajinal nemlendiriciler, kayganlaştırıcılar ve gerektiğinde 
+                    lokal östrojen tedavisi hakkında danışmanlık sağlar.
+                </li>
+                <li>
+                    Uyku Sorunları: Uyku hijyeni (düzenli uyku saatleri, karanlık ve serin oda), 
+                    gevşeme teknikleri ve kafein/alkol kısıtlaması konusunda eğitim verir.
+                </li>
+            </ul>
+        </li>
+        <li>
+            Sağlık Eğitimi ve Önleme:
+            <ul>
+                <li>
+                    Osteoporoz: Kalsiyum ve D vitamini açısından zengin beslenme, takviyelerin önemi, 
+                    düzenli **ağırlık taşıyan egzersizler** (yürüyüş, dans) ve düzenli **kemik yoğunluğu taramaları** (DEXA) konusunda bilgi verir.
+                </li>
+                <li>
+                    Kardiyovasküler Sağlık: Düzenli egzersiz, **sağlıklı ve dengeli beslenme**, kan basıncı 
+                    ve kolesterol düzeylerinin takibi, sigara ve alkol bırakma konusunda danışmanlık yapar.
+                </li>
+                <li>
+                    Kanser Taramaları: Kadınları düzenli jinekolojik kontroller, **Pap Smear testleri** (doktorun önerisi doğrultusunda), **meme kanseri taraması (mamografi)** ve diğer uygun taramalar 
+                    konusunda bilgilendirir.
+                </li>
+                <li>
+                    Pelvik Taban Egzersizleri (Kegel Egzersizleri): Üriner inkontinans ve pelvik organ prolapsusunu 
+                    önlemek veya hafifletmek için bu egzersizlerin doğru yapılışı hakkında eğitim verir.
+                </li>
+            </ul>
+        </li>
+        <li>
+            Psikososyal Destek: Menopozun getirdiği duygusal değişimler (ruh hali dalgalanmaları, anksiyete, depresyon), 
+            beden imajı algısı ve cinsel yaşamdaki değişiklikler hakkında açık iletişim kurar, empati gösterir ve gerektiğinde 
+            profesyonel destek (psikolog, destek grupları) almalarını önerir.
+        </li>
+        <li>
+            Güvenli Cinsellik: İleri yaşta da cinsel sağlığın önemini vurgular ve cinsel yolla bulaşan 
+            hastalıklar hakkında farkındalık oluşturur, korunma yöntemleri hakkında bilgi verir.
+        </li>
+        <li>
+            Geriatrik Değerlendirme: Genel sağlık durumunu değerlendirir; düşme riski, beslenme durumu, 
+            bilişsel fonksiyon ve polifarmasi (çoklu ilaç kullanımı) gibi geriatrik konulara dikkat eder ve 
+            gerekirse ilgili uzmanlara yönlendirir.
+        </li>
+    </ul>
+    <p>
+        Klimakterik ve ileri yaş dönemi, kadınlar için yaşamın doğal bir parçasıdır. 
+        Hemşireler, bu süreçte kadınların karşılaşabileceği zorlukları anlamaları, 
+        sağlıklarını proaktif bir şekilde yönetmeleri ve yaşam kalitelerini korumaları 
+        için kapsamlı bir destek sunarak önemli bir köprü görevi görürler.
+    </p>
+</div>
+
+            </div>
+        </main>
+    </div>
+ <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+<script src="script.js"></script>
+</body>
+</html>

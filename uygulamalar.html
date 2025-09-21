@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hemşire Uygulamaları - Asistanınız</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        :root {
+            --primary-color: #4361ee;
+            --primary-light: #4895ef;
+            --secondary-color: #3f37c9;
+            --dark-color: #1a1a2e;
+            --light-color: #f8f9fa;
+            --success-color: #4cc9f0;
+            --warning-color: #f72585;
+            --card-bg: #ffffff;
+            --text-dark: #2b2d42;
+            --text-light: #8d99ae;
+            --shadow-sm: 0 1px 3px rgba(0,0,0,0.12);
+            --shadow-md: 0 4px 6px rgba(0,0,0,0.1);
+            --shadow-lg: 0 10px 15px rgba(0,0,0,0.1);
+            --border-radius: 16px;
+            --transition: all 0.3s cubic-bezier(0.25, 0.8, 0.25, 1);
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Poppins', sans-serif;
+            background-color: #f5f7fa;
+            color: var(--text-dark);
+            line-height: 1.6;
+            min-height: 100vh;
+            padding: 2rem 1rem;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 1rem;
+        }
+
+        header {
+            text-align: center;
+            margin-bottom: 3rem;
+        }
+
+        .logo {
+            display: inline-flex;
+            align-items: center;
+            margin-bottom: 1rem;
+            color: var(--primary-color);
+            font-size: 1.5rem;
+            font-weight: 700;
+        }
+
+        .logo i {
+            margin-right: 0.75rem;
+            font-size: 2rem;
+        }
+
+        h1 {
+            font-size: 2.5rem;
+            font-weight: 700;
+            margin-bottom: 1rem;
+            background: linear-gradient(45deg, var(--primary-color), var(--warning-color));
+            -webkit-background-clip: text;
+            background-clip: text;
+            color: transparent;
+        }
+
+        .subtitle {
+            font-size: 1.1rem;
+            color: var(--text-light);
+            max-width: 700px;
+            margin: 0 auto 2rem;
+        }
+
+        .apps-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+            gap: 2rem;
+            margin-bottom: 3rem;
+        }
+
+        .app-card {
+            background: linear-gradient(135deg, #ffffff, #f0f4ff);
+            border-radius: var(--border-radius);
+            box-shadow: 0 10px 25px rgba(67, 97, 238, 0.1);
+            overflow: hidden;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            text-decoration: none;
+            color: inherit;
+            display: block;
+            position: relative;
+            border: 1px solid #e0e7ff;
+        }
+
+        .app-card:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 12px 30px rgba(67, 97, 238, 0.2);
+        }
+
+        .app-card::before {
+            content: "";
+            position: absolute;
+            top: -50%;
+            left: -50%;
+            width: 200%;
+            height: 200%;
+            background: radial-gradient(circle at center, rgba(255,255,255,0.2), transparent 70%);
+            transform: rotate(25deg);
+            pointer-events: none;
+            transition: opacity 0.3s ease;
+            opacity: 0;
+        }
+
+        .app-card:hover::before {
+            opacity: 1;
+            animation: shimmer 1.2s linear infinite;
+        }
+
+        @keyframes shimmer {
+            0% { transform: translateX(-100%) rotate(25deg); }
+            100% { transform: translateX(100%) rotate(25deg); }
+        }
+
+        .app-icon {
+            height: 130px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            /* Arka plan rengi orijinal haliyle bırakıldı */
+            background: linear-gradient(135deg, var(--primary-light), var(--primary-color));
+            box-shadow: inset 0 0 15px rgba(255, 255, 255, 0.2);
+            transition: background 0.4s ease;
+        }
+
+        /* Sadece ikonların iç rengini ayarlıyoruz */
+        .app-icon i {
+            font-size: 3.5rem; /* İkon boyutu orijinaliyle aynı */
+            transition: color 0.3s ease; /* Renk değişimi için yumuşak geçiş */
+        }
+
+        .app-icon .fa-pills {
+            color: #8A2BE2; /* Mor: İlaç Hesaplama */
+        }
+        .app-icon .fa-heartbeat {
+            color: #FF4D6D; /* Canlı Pembe: Vital Takip */
+        }
+        .app-icon .fa-clipboard-list {
+            color: #28A745; /* Yeşil: Hemşire Notları */
+        }
+        .app-icon .fa-calendar-check {
+            color: #FD7E14; /* Turuncu: Randevu Takip */
+        }
+        .app-icon .fa-book-medical {
+            color: #00BFA5; /* Turkuaz: Bilgi Bankası */
+        }
+        .app-icon .fa-first-aid {
+            color: #DC3545; /* Kırmızı: Acil Rehber */
+        }
+        
+        /* Hover durumunda ikonların rengini hafifçe değiştir */
+        .app-card:hover .app-icon i {
+            filter: brightness(1.2); /* İkonu biraz parlaklaştır */
+        }
+        .app-card:hover .app-icon .fa-pills { color: #A020F0; }
+        .app-card:hover .app-icon .fa-heartbeat { color: #C70039; }
+        .app-card:hover .app-icon .fa-clipboard-list { color: #196F3D; }
+        .app-card:hover .app-icon .fa-calendar-check { color: #E67E22; }
+        .app-card:hover .app-icon .fa-book-medical { color: #008080; }
+        .app-card:hover .app-icon .fa-first-aid { color: #B22222; }
+
+        .app-content {
+            padding: 1.5rem;
+        }
+
+        .app-content h3 {
+            font-size: 1.4rem;
+            margin-bottom: 0.5rem;
+            color: var(--dark-color);
+        }
+
+        .app-content p {
+            color: var(--text-light);
+            font-size: 0.95rem;
+            margin-bottom: 1rem;
+        }
+
+        .app-badge {
+            display: inline-block;
+            padding: 0.35rem 0.85rem;
+            background: linear-gradient(135deg, var(--success-color), var(--primary-color));
+            color: white;
+            border-radius: 50px;
+            font-size: 0.75rem;
+            font-weight: 600;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+
+        footer {
+            text-align: center;
+            padding: 2rem 0;
+            color: var(--text-light);
+            font-size: 0.9rem;
+        }
+
+        @media (max-width: 768px) {
+            h1 {
+                font-size: 2rem;
+            }
+
+            .subtitle {
+                font-size: 1rem;
+            }
+
+            .apps-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <div class="logo">
+                <i class="fas fa-user-nurse"></i>
+                <span>Hemşire Asistanı</span>
+            </div>
+            <h1>Akıllı Uygulamalarla İşinizi Kolaylaştırın</h1>
+            <p class="subtitle">Profesyonel hemşirelik uygulamaları ile hasta bakımınızı en üst seviyeye çıkarın. Güvenilir, hızlı ve kullanımı kolay araçlar.</p>
+        </header>
+
+        <div class="apps-grid">
+            <a href="dosy.html" class="app-card">
+                <div class="app-icon">
+                    <i class="fas fa-pills"></i>
+                </div>
+                <div class="app-content">
+                    <h3>İlaç Hesaplama</h3>
+                    <p>Dozaj, seyreltme ve infüzyon hızı hesaplamalarını kolayca yapın. Hata riskini minimize edin.</p>
+                    <span class="app-badge">Yeni</span>
+                </div>
+            </a>
+
+            <a href="vitaltakibi.html" class="app-card">
+                <div class="app-icon">
+                    <i class="fas fa-heartbeat"></i>
+                </div>
+                <div class="app-content">
+                    <h3>Vital Takip</h3>
+                    <p>Hasta vital bulgularını kaydedin, grafiklerle takip edin ve anormallikleri tespit edin.</p>
+                    <span class="app-badge">Popüler</span>
+                </div>
+            </a>
+
+            <a href="hemsire-notlari.html" class="app-card">
+                <div class="app-icon">
+                    <i class="fas fa-clipboard-list"></i>
+                </div>
+                <div class="app-content">
+                    <h3>Hemşire Notları</h3>
+                    <p>Dijital hemşirelik notları ile hasta gözlemlerinizi sistematik şekilde kaydedin.</p>
+                </div>
+            </a>
+
+            <a href="randevu-takip.html" class="app-card">
+                <div class="app-icon">
+                    <i class="fas fa-calendar-check"></i>
+                </div>
+                <div class="app-content">
+                    <h3>Randevu Takip</h3>
+                    <p>Hasta randevularını ve ilaç saatlerini düzenleyin, hatırlatıcılar oluşturun.</p>
+                </div>
+            </a>
+
+            <a href="bilgibankası.html" class="app-card">
+                <div class="app-icon">
+                    <i class="fas fa-book-medical"></i>
+                </div>
+                <div class="app-content">
+                    <h3>Bilgi Bankası</h3>
+                    <p>Hastalıklar, semptomlar ve tedavi protokolleri hakkında güncel bilgiler.</p>
+                    <span class="app-badge">Güncellendi</span>
+                </div>
+            </a>
+
+            <a href="acil-mudahale-rehberi.html" class="app-card">
+                <div class="app-icon">
+                    <i class="fas fa-first-aid"></i>
+                </div>
+                <div class="app-content">
+                    <h3>Acil Rehber</h3>
+                    <p>Acil durum protokolleri ve adım adım müdahale rehberleri.</p>
+                </div>
+            </a>
+        </div>
+
+        <footer>
+            <p>&copy; 2023 Hemşire Asistanı. Tüm hakları saklıdır.</p>
+        </footer>
+    </div>
+</body>
+</html>

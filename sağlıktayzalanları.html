@@ -1,0 +1,444 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sağlıkta Yapay Zeka Portalı </title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="icon" type="image/png" href="icondhl.jpg">
+    <link rel="stylesheet" href="style1.css">
+</head>
+<body>
+    <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Menüyü Aç">
+        <i class="fas fa-bars"></i>
+    </button>
+
+    <div class="overlay" id="overlay" aria-hidden="true"></div>
+
+    <div class="container">
+        <aside class="sidebar" id="sidebar">
+            <div class="sidebar-header">
+                <h2><i class="fas fa-brain"></i> SAĞLIKTA YAPAY ZEKA PORTALI</h2>
+            </div>
+            
+            <div class="menu-section">
+                <div class="menu-title" onclick="toggleMenu('konular')">
+                    <i class="fas fa-book-medical"></i>
+                    <span>Konular</span>
+                    <i class="fas fa-chevron-down"></i>
+                </div>
+                <div class="submenu" id="konular-menu">
+                    <div class="submenu-item" onclick="showContent('ai-giris')">Yapay Zekanın Sağlıkta Rolü</div>
+                    <div class="submenu-item" onclick="showContent('tibbi-goruntuleme')">Tıbbi Görüntüleme ve Tanı</div>
+                    <div class="submenu-item" onclick="showContent('hastalik-tahmini')">Hastalık Tahmini ve Erken Teşhis</div>
+                    <div class="submenu-item" onclick="showContent('robotik-cerrahi')">Robotik Cerrahi ve Otomasyon</div>
+                    <div class="submenu-item" onclick="showContent('hasta-takip')">Hasta Takip ve Yönetimi</div>
+                    <div class="submenu-item" onclick="showContent('ilac-gelistirme')">İlaç Geliştirme ve Klinik Denemeler</div>
+                    <div class="submenu-item" onclick="showContent('esk-veri-analitigi')">Elektronik Sağlık Kayıtları (ESK) ve Veri Analitiği</div>
+                    <div class="submenu-item" onclick="showContent('gelecek-ai')">Gelecekte Sağlıkta Yapay Zeka</div>
+                    
+                </div>
+            </div>
+        </aside>
+
+        <main class="content">
+            <div class="content-header">
+                <h1>Sağlıkta Yapay Zeka Portalı</h1>
+                <p>Bu portal, sağlık profesyonelleri için Yapay Zeka'nın sağlık alanındaki uygulamalarını, temel kavramlarını ve Python kod örneklerini sunar. İçerikler, anlaşılır açıklamalar ve görselleştirmelerle desteklenmiştir.</p><br>
+                 <a href="giriş.html" class="btn btn-primary mt-3">Detaylı ders içeriklerine(PDF) ve videolara ulaşabilirsiniz<br>(Ücretli)</a>
+            </div>
+            
+            <div class="content-body" id="content-display">
+                <div class="welcome-message" id="welcome-content">
+                    <h2>Sağlıkta Yapay Zeka Portalına Hoş Geldiniz!</h2>
+                    <p>Bu portal, sağlık sektöründe Yapay Zeka'nın (YZ) dönüşümsel gücünü keşfetmeniz için hazırlanmıştır. Soldaki menüden konuları seçerek, YZ'nin teşhisten tedaviye, ilaç geliştirmeden hasta yönetimine kadar geniş bir yelpazede nasıl kullanıldığını öğrenin. Bilgilerinizi pratik Python kod örnekleriyle pekiştirin.</p>
+                </div>
+
+                <div class="content-section" id="ai-giris-content">
+                    <h2>Yapay Zekanın Sağlıkta Rolü</h2>
+                    <p>Yapay Zeka (YZ), sağlık sektöründe devrim niteliğinde yenilikler sunarak, teşhis süreçlerini hızlandırmakta, tedavi yöntemlerini kişiselleştirmekte ve operasyonel verimliliği artırmaktadır. YZ, büyük veri setlerini analiz etme, örüntüleri tanıma ve tahminlerde bulunma yeteneği sayesinde sağlık profesyonellerine daha bilinçli kararlar alma imkanı tanır.</p>
+
+                    <h3>Temel Rolleri:</h3>
+                    <ul>
+                        <li><i class="fas fa-stethoscope"></i> Hızlı ve Doğru Teşhis:Görüntüleme verilerini (MR, BT, X-ray) analiz ederek kanser, pnömoni gibi hastalıkların erken aşamada tespitini sağlar.</li>
+                        <li><i class="fas fa-pills"></i> Kişiselleştirilmiş Tedavi:Hastanın genetik yapısı, yaşam tarzı ve tıbbi geçmişi gibi faktörlere dayanarak en uygun tedavi planlarını önerir.</li>
+                        <li><i class="fas fa-robot"></i> Robotik Cerrahi ve Otomasyon: Cerrahide hassasiyeti artırır, tekrarlayan görevleri otomatikleştirerek insan hatalarını azaltır.</li>
+                        <li><i class="fas fa-chart-line"></i> İlaç Geliştirme ve Keşif: Yeni ilaç adaylarını hızla belirler, klinik deneme süreçlerini optimize eder.</li>
+                        <li><i class="fas fa-file-medical"></i> Veri Analizi ve Yönetimi:Elektronik sağlık kayıtlarından (ESK) elde edilen verileri analiz ederek trendleri ve risk faktörlerini ortaya çıkarır.</li>
+                    </ul>
+
+                    <h3>Neden Önemli?</h3>
+                    <p>Sağlık sistemleri artan maliyetler, yaşlanan nüfus ve kronik hastalık yükü gibi zorluklarla karşı karşıyadır. YZ, bu zorlukların üstesinden gelmede güçlü bir araç olarak, daha erişilebilir, verimli ve hasta odaklı bir sağlık hizmeti sunma potansiyeli taşır.</p>
+
+                    <h4>Python ile Temel Bir Örnek:</h4>
+                    <p>Basit bir Python kodu ile hastalık semptomlarına göre olası bir durumu tahmin edebiliriz. Bu, YZ'nin temel sınıflandırma yeteneğini gösterir.</p>
+                    <pre><code class="language-python">
+<span class="code-comment"># Basit bir semptom-hastalık ilişkilendirme örneği (eğitim verisi yok, sadece kural tabanlı)</span>
+
+<span class="code-variable">semptomlar</span> = {
+    <span class="code-string">"ateş"</span>: [<span class="code-string">"grip"</span>, <span class="code-string">"enfeksiyon"</span>],
+    <span class="code-string">"öksürük"</span>: [<span class="code-string">"grip"</span>, <span class="code-string">"soğuk algınlığı"</span>],
+    <span class="code-string">"baş ağrısı"</span>: [<span class="code-string">"grip"</span>, <span class="code-string">"migren"</span>],
+    <span class="code-string">"nefes darlığı"</span>: [<span class="code-string">"astım"</span>, <span class="code-string">"pnömoni"</span>]
+}
+
+<span class="code-function">def</span> <span class="code-function">olasi_hastalik_tahmin_et</span>(<span class="code-variable">girilen_semptomlar</span>):
+    <span class="code-variable">olasi_hastaliklar</span> = {}
+    <span class="code-keyword">for</span> <span class="code-variable">semptom</span> <span class="code-keyword">in</span> <span class="code-variable">girilen_semptomlar</span>:
+        <span class="code-keyword">if</span> <span class="code-variable">semptom</span> <span class="code-keyword">in</span> <span class="code-variable">semptomlar</span>:
+            <span class="code-keyword">for</span> <span class="code-variable">hastalik</span> <span class="code-keyword">in</span> <span class="code-variable">semptomlar</span>[<span class="code-variable">semptom</span>]:
+                <span class="code-variable">olasi_hastaliklar</span>[<span class="code-variable">hastalik</span>] = <span class="code-variable">olasi_hastaliklar</span>.<span class="code-function">get</span>(<span class="code-variable">hastalik</span>, <span class="code-number">0</span>) + <span class="code-number">1</span>
+    
+    <span class="code-keyword">if</span> <span class="code-variable">olasi_hastaliklar</span>:
+        <span class="code-variable">en_olasi</span> = <span class="code-function">max</span>(<span class="code-variable">olasi_hastaliklar</span>, <span class="code-keyword">key</span>=<span class="code-variable">olasi_hastaliklar</span>.<span class="code-function">get</span>)
+        <span class="code-keyword">return</span> <span class="code-string">f"Girilen semptomlara göre en olası hastalık: {en_olasi}"</span>
+    <span class="code-keyword">else</span>:
+        <span class="code-keyword">return</span> <span class="code-string">"Belirtilen semptomlarla eşleşen bir hastalık bulunamadı."</span>
+
+<span class="code-comment"># Kullanıcıdan semptom girişi alalım</span>
+<span class="code-variable">kullanici_semptomlari</span> = input(<span class="code-string">"Semptomlarınızı virgülle ayırarak giriniz (örn: ateş,öksürük): "</span>).split(<span class="code-string">','</span>)
+<span class="code-variable">kullanici_semptomlari</span> = [<span class="code-variable">s</span>.<span class="code-function">strip</span>().<span class="code-function">lower</span>() <span class="code-keyword">for</span> <span class="code-variable">s</span> <span class="code-keyword">in</span> <span class="code-variable">kullanici_semptomlari</span>]
+
+<span class="code-comment"># Tahmin yapalım</span>
+<span class="code-variable">tahmin_sonucu</span> = <span class="code-function">olasi_hastalik_tahmin_et</span>(<span class="code-variable">kullanici_semptomlari</span>)
+<span class="code-function">print</span>(<span class="code-variable">tahmin_sonucu</span>)
+                    </code></pre>
+                </div>
+
+                <div class="content-section" id="tibbi-goruntuleme-content">
+                    <h2>Tıbbi Görüntüleme ve Tanı</h2>
+                    <p>Yapay Zeka, tıbbi görüntüleme alanında (MR, BT, X-ray, ultrason, patoloji slaytları) insan gözünden çok daha hızlı ve çoğu zaman daha doğru bir şekilde anormallikleri tespit etme yeteneğine sahiptir. Özellikle derin öğrenme (Deep Learning) modelleri, bu alanda çığır açmıştır.</p>
+                    <h3>Uygulama Alanları:</h3>
+                    <ul>
+                        <li><i class="fas fa-lungs"></i> Kanser Tespiti:Akciğer nodülleri, meme kanseri, cilt kanseri gibi durumların erken evre tespiti.</li>
+                        <li><i class="fas fa-brain"></i> Nörolojik Hastalıklar: MR görüntülerinden Alzheimer, Parkinson, inme gibi hastalıkların teşhisi.</li>
+                        <li><i class="fas fa-heartbeat"></i> Kardiyovasküler Hastalıklar: Kalp ve damar yapılarındaki anormalliklerin analizi.</li>
+                        <li><i class="fas fa-microscope"></i> Patoloji:Dijital patoloji slaytlarının otomatik analizi ve sınıflandırılması.</li>
+                    </ul>
+                    <h3>Python ile Görüntü İşleme Örneği (Basit OpenCV Kullanımı):</h3>
+                    <p>Aşağıdaki örnek, bir görüntüyü yükleyip basit bir eşikleme (thresholding) işlemi yaparak belirli pikselleri vurgulamanın temelini gösterir. Gerçek YZ tabanlı görüntü analizi çok daha karmaşıktır ve büyük veri setleri üzerinde eğitim gerektirir.</p>
+                    <pre><code class="language-python">
+<span class="code-keyword">import</span> <span class="code-builtin">cv2</span>
+<span class="code-keyword">import</span> <span class="code-builtin">numpy</span> <span class="code-keyword">as</span> <span class="code-builtin">np</span>
+<span class="code-keyword">from</span> <span class="code-builtin">matplotlib</span> <span class="code-keyword">import</span> <span class="code-builtin">pyplot</span> <span class="code-keyword">as</span> <span class="code-builtin">plt</span>
+
+<span class="code-comment"># Örnek bir gri tonlamalı görüntü oluşturma (gerçekte dosya okunur)</span>
+<span class="code-variable">img_data</span> = <span class="code-builtin">np</span>.<span class="code-function">array</span>([
+    [<span class="code-number">10</span>, <span class="code-number">20</span>, <span class="code-number">30</span>, <span class="code-number">200</span>, <span class="code-number">210</span>],
+    [<span class="code-number">40</span>, <span class="code-number">50</span>, <span class="code-number">60</span>, <span class="code-number">220</span>, <span class="code-number">230</span>],
+    [<span class="code-number">70</span>, <span class="code-number">80</span>, <span class="code-number">90</span>, <span class="code-number">240</span>, <span class="code-number">250</span>]
+], dtype=<span class="code-builtin">np</span>.<span class="code-function">uint8</span>)
+
+<span class="code-comment"># Görüntüye dönüştür</span>
+<span class="code-variable">img</span> = <span class="code-builtin">img_data</span>
+
+<span class="code-comment"># Basit eşikleme (thresholding)</span>
+<span class="code-comment"># 100 üzerindeki pikselleri beyaz (255), altındakileri siyah (0) yap</span>
+<span class="code-variable">ret</span>, <span class="code-variable">thresh1</span> = <span class="code-builtin">cv2</span>.<span class="code-function">threshold</span>(<span class="code-variable">img</span>, <span class="code-number">100</span>, <span class="code-number">255</span>, <span class="code-builtin">cv2</span>.<span class="code-function">THRESH_BINARY</span>)
+
+<span class="code-function">print</span>(<span class="code-string">"Orijinal Görüntü (Piksel Değerleri):\n"</span>, <span class="code-variable">img</span>)
+<span class="code-function">print</span>(<span class="code-string">"\nEşiklenmiş Görüntü (Piksel Değerleri):\n"</span>, <span class="code-variable">thresh1</span>)
+
+
+                    </code></pre>
+                </div>
+
+                <div class="content-section" id="hastalik-tahmini-content">
+                    <h2>Hastalık Tahmini ve Erken Teşhis</h2>
+                    <p>Yapay Zeka, geniş tıbbi veri setlerini (hasta geçmişi, genetik veriler, laboratuvar sonuçları, yaşam tarzı bilgileri) analiz ederek hastalıkların erken evrede tahmin edilmesine ve teşhis edilmesine yardımcı olur. Bu, özellikle kronik hastalıklar ve kanser gibi durumlarda erken müdahale imkanı sunarak tedavi başarısını artırır.</p>
+                    <h3>Kullanılan Yöntemler:</h3>
+                    <ul>
+                        <li><i class="fas fa-chart-pie"></i> Makine Öğrenmesi Modelleri:Karar ağaçları, Destek Vektör Makineleri (SVM), Lojistik Regresyon ve Random Forest gibi algoritmalar.</li>
+                        <li><i class="fas fa-chart-bar"></i> Derin Öğrenme Modelleri:Yapay sinir ağları, özellikle karmaşık ve yüksek boyutlu veriler için etkilidir.</li>
+                        <li><i class="fas fa-database"></i> Büyük Veri Analizi: Geniş hasta kohortlarından elde edilen verilerle risk faktörlerinin belirlenmesi.</li>
+                    </ul>
+                    <h3>Python ile Basit Bir Hastalık Tahmini Örneği (Lojistik Regresyon):</h3>
+                    <p>Aşağıdaki örnek, hastaların yaş, kolesterol ve kan basıncı gibi özelliklerine göre kalp hastalığı riskini tahmin eden basit bir Lojistik Regresyon modelini simüle eder. Gerçek uygulamalarda çok daha fazla veri ve özellik kullanılır.</p>
+                    <pre><code class="language-python">
+<span class="code-keyword">import</span> <span class="code-builtin">pandas</span> <span class="code-keyword">as</span> <span class="code-builtin">pd</span>
+<span class="code-keyword">from</span> <span class="code-builtin">sklearn.model_selection</span> <span class="code-keyword">import</span> <span class="code-builtin">train_test_split</span>
+<span class="code-keyword">from</span> <span class="code-builtin">sklearn.linear_model</span> <span class="code-keyword">import</span> <span class="code-builtin">LogisticRegression</span>
+<span class="code-keyword">from</span> <span class="code-builtin">sklearn.metrics</span> <span class="code-keyword">import</span> <span class="code-builtin">accuracy_score</span>
+
+<span class="code-comment"># Örnek veri seti oluşturma (gerçekte bir CSV'den okunur)</span>
+<span class="code-variable">data</span> = {
+    <span class="code-string">'Yaş'</span>: [<span class="code-number">45</span>, <span class="code-number">60</span>, <span class="code-number">52</span>, <span class="code-number">38</span>, <span class="code-number">70</span>, <span class="code-number">49</span>, <span class="code-number">65</span>, <span class="code-number">55</span>, <span class="code-number">42</span>, <span class="code-number">68</span>],
+    <span class="code-string">'Kolesterol'</span>: [<span class="code-number">200</span>, <span class="code-number">240</span>, <span class="code-number">210</span>, <span class="code-number">180</span>, <span class="code-number">280</span>, <span class="code-number">195</span>, <span class="code-number">260</span>, <span class="code-number">205</span>, <span class="code-number">170</span>, <span class="code-number">275</span>],
+    <span class="code-string">'KanBasinci'</span>: [<span class="code-number">120</span>, <span class="code-number">140</span>, <span class="code-number">130</span>, <span class="code-number">110</span>, <span class="code-number">160</span>, <span class="code-number">115</span>, <span class="code-number">150</span>, <span class="code-number">125</span>, <span class="code-number">105</span>, <span class="code-number">155</span>],
+    <span class="code-string">'KalpHastaligi'</span>: [<span class="code-number">0</span>, <span class="code-number">1</span>, <span class="code-number">0</span>, <span class="code-number">0</span>, <span class="code-number">1</span>, <span class="code-number">0</span>, <span class="code-number">1</span>, <span class="code-number">0</span>, <span class="code-number">0</span>, <span class="code-number">1</span>] <span class="code-comment"># 0: Yok, 1: Var</span>
+}
+<span class="code-variable">df</span> = <span class="code-builtin">pd</span>.<span class="code-function">DataFrame</span>(<span class="code-variable">data</span>)
+
+<span class="code-comment"># Özellikler (X) ve Hedef Değişken (y)</span>
+<span class="code-variable">X</span> = <span class="code-variable">df</span>[[<span class="code-string">'Yaş'</span>, <span class="code-string">'Kolesterol'</span>, <span class="code-string">'KanBasinci'</span>]]
+<span class="code-variable">y</span> = <span class="code-variable">df</span>[<span class="code-string">'KalpHastaligi'</span>]
+
+<span class="code-comment"># Veriyi eğitim ve test setlerine ayırma</span>
+<span class="code-variable">X_train</span>, <span class="code-variable">X_test</span>, <span class="code-variable">y_train</span>, <span class="code-variable">y_test</span> = <span class="code-builtin">train_test_split</span>(<span class="code-variable">X</span>, <span class="code-variable">y</span>, <span class="code-builtin">test_size</span>=<span class="code-number">0.3</span>, <span class="code-builtin">random_state</span>=<span class="code-number">42</span>)
+
+<span class="code-comment"># Lojistik Regresyon modelini oluşturma ve eğitme</span>
+<span class="code-variable">model</span> = <span class="code-builtin">LogisticRegression</span>()
+<span class="code-variable">model</span>.<span class="code-function">fit</span>(<span class="code-variable">X_train</span>, <span class="code-variable">y_train</span>)
+
+<span class="code-comment"># Tahmin yapma</span>
+<span class="code-variable">y_pred</span> = <span class="code-variable">model</span>.<span class="code-function">predict</span>(<span class="code-variable">X_test</span>)
+
+<span class="code-comment"># Modelin performansını değerlendirme</span>
+<span class="code-variable">accuracy</span> = <span class="code-builtin">accuracy_score</span>(<span class="code-variable">y_test</span>, <span class="code-variable">y_pred</span>)
+<span class="code-function">print</span>(<span class="code-string">f"Model Doğruluğu: {accuracy:.2f}"</span>)
+
+<span class="code-comment"># Yeni bir hasta için tahmin yapalım</span>
+<span class="code-variable">yeni_hasta</span> = <span class="code-builtin">pd</span>.<span class="code-function">DataFrame</span>([[<span class="code-number">58</span>, <span class="code-number">230</span>, <span class="code-number">135</span>]], columns=[<span class="code-string">'Yaş'</span>, <span class="code-string">'Kolesterol'</span>, <span class="code-string">'KanBasinci'</span>])
+<span class="code-variable">tahmin</span> = <span class="code-variable">model</span>.<span class="code-function">predict</span>(<span class="code-variable">yeni_hasta</span>)
+
+<span class="code-keyword">if</span> <span class="code-variable">tahmin</span>[<span class="code-number">0</span>] == <span class="code-number">1</span>:
+    <span class="code-function">print</span>(<span class="code-string">"\nYeni hasta için kalp hastalığı riski: Yüksek"</span>)
+<span class="code-keyword">else</span>:
+    <span class="code-function">print</span>(<span class="code-string">"\nYeni hasta için kalp hastalığı riski: Düşük"</span>)
+                    </code></pre>
+                </div>
+
+                <div class="content-section" id="robotik-cerrahi-content">
+                    <h2>Robotik Cerrahi ve Otomasyon</h2>
+                    <p>Robotik cerrahi sistemler ve otomasyon teknolojileri, cerrahi operasyonlarda insan yeteneklerini aşan bir hassasiyet ve kontrol sağlayarak, minimal invaziv prosedürlerin gelişimini hızlandırmıştır. Bu teknolojiler, cerrahların daha karmaşık işlemleri daha az hata payıyla gerçekleştirmesine olanak tanır.</p>
+                    <h3>Avantajları:</h3>
+                    <ul>
+                        <li><i class="fas fa-cut"></i> Artırılmış Hassasiyet: Mikro-hareketleri filtreleyerek ve titremeyi azaltarak cerrahi alanda daha ince işlemler sağlar.</li>
+                        <li><i class="fas fa-eye"></i> Geliştirilmiş Görselleştirme: Üç boyutlu, yüksek çözünürlüklü görüntülerle cerrahi alanı büyütür.</li>
+                        <li><i class="fas fa-hand-holding-medical"></i> Daha Hızlı İyileşme: Minimal invaziv yaklaşımlar sayesinde hastalar daha kısa sürede iyileşir ve hastanede kalış süreleri azalır.</li>
+                        <li><i class="fas fa-sync-alt"></i> Tekrarlayan Görevlerin Otomasyonu: Sterilizasyon, ilaç dozlama gibi rutin görevlerde otomasyon kullanımı.</li>
+                    </ul>
+                    <h3>Python ile Basit Robot Kontrol Simülasyonu (Konsept):</h3>
+                    <p>Gerçek bir robot kontrolü karmaşık donanım entegrasyonu gerektirir. Aşağıdaki Python kodu, bir robotik kolun basit bir komut dizisini nasıl takip edebileceğine dair kavramsal bir örnektir.</p>
+                    <pre><code class="language-python">
+<span class="code-comment"># Bu, gerçek bir robot kontrolü değil, sadece bir konsept simülasyonudur.</span>
+<span class="code-comment"># Gerçek robot kontrolü için özel kütüphaneler ve donanım entegrasyonu gerekir.</span>
+
+<span class="code-function">def</span> <span class="code-function">robotik_kol_hareket_et</span>(<span class="code-variable">x</span>, <span class="code-variable">y</span>, <span class="code-variable">z</span>, <span class="code-variable">hiz</span>=<span class="code-string">"orta"</span>):
+    <span class="code-function">print</span>(<span class="code-string">f"Robotik kol ({hiz} hızında) şu konuma hareket ediyor: X={x}, Y={y}, Z={z}"</span>)
+    <span class="code-comment"># Burada robotun motorlarını kontrol eden gerçek kodlar olurdu.</span>
+    <span class="code-function">print</span>(<span class="code-string">"Hedefe ulaşıldı."</span>)
+
+<span class="code-function">def</span> <span class="code-function">robotik_kol_tut</span>():
+    <span class="code-function">print</span>(<span class="code-string">"Robotik kol nesneyi tutuyor..."</span>)
+    <span class="code-comment"># Kavrama mekanizmasını etkinleştirme kodu</span>
+    <span class="code-function">print</span>(<span class="code-string">"Nesne başarıyla tutuldu."</span>)
+
+<span class="code-function">def</span> <span class="code-function">robotik_kol_birak</span>():
+    <span class="code-function">print</span>(<span class="code-string">"Robotik kol nesneyi bırakıyor..."</span>)
+    <span class="code-comment"># Kavrama mekanizmasını devre dışı bırakma kodu</span>
+    <span class="code-function">print</span>(<span class="code-string">"Nesne bırakıldı."</span>)
+
+<span class="code-comment"># Bir cerrahi senaryo simülasyonu</span>
+<span class="code-function">print</span>(<span class="code-string">"--- Cerrahi Prosedür Başlıyor ---"</span>)
+<span class="code-function">robotik_kol_hareket_et</span>(<span class="code-number">10.5</span>, <span class="code-number">5.2</span>, <span class="code-number">3.1</span>, <span class="code-string">"yavaş"</span>) <span class="code-comment"># Kesim bölgesine yaklaşma</span>
+<span class="code-function">robotik_kol_tut</span>() <span class="code-comment"># Cerrahi aleti tutma</span>
+<span class="code-function">robotik_kol_hareket_et</span>(<span class="code-number">10.6</span>, <span class="code-number">5.3</span>, <span class="code-number">3.0</span>, <span class="code-string">"çok yavaş"</span>) <span class="code-comment"># Hassas kesim hareketi</span>
+<span class="code-function">print</span>(<span class="code-string">"Kesim işlemi tamamlandı."</span>)
+<span class="code-function">robotik_kol_birak</span>() <span class="code-comment"># Aleti bırakma</span>
+<span class="code-function">robotik_kol_hareket_et</span>(<span class="code-number">0</span>, <span class="code-number">0</span>, <span class="code-number">0</span>) <span class="code-comment"># Başlangıç konumuna dönme</span>
+<span class="code-function">print</span>(<span class="code-string">"--- Cerrahi Prosedür Tamamlandı ---"</span>)
+                    </code></pre>
+                </div>
+
+                <div class="content-section" id="hasta-takip-content">
+                    <h2>Hasta Takip ve Yönetimi</h2>
+                    <p>Yapay Zeka destekli sistemler, hastaların durumunu sürekli izleyerek, potansiyel riskleri belirleyerek ve tedavi süreçlerini optimize ederek hasta takip ve yönetimini önemli ölçüde iyileştirir. Giyilebilir teknolojiler, uzaktan izleme cihazları ve mobil uygulamalar, bu alandaki YZ uygulamalarını besleyen önemli veri kaynaklarıdır.</p>
+                    <h3>Faydaları:</h3>
+                    <ul>
+                        <li><i class="fas fa-heart-rate"></i> Sürekli İzleme:Kronik hastalığı olan veya ameliyat sonrası iyileşme sürecindeki hastaların yaşamsal belirtilerini (kalp atış hızı, kan basıncı, uyku düzeni) sürekli takip etme.</li>
+                        <li><i class="fas fa-bell"></i> Erken Uyarı Sistemleri: Durum kötüleşmeden önce doktorlara ve hastalara potansiyel sorunlar hakkında bildirimler gönderme.</li>
+                        <li><i class="fas fa-user-md"></i> Tedaviye Uyum: Hastaların ilaçlarını düzenli almalarını hatırlatma ve tedavi planlarına uyumlarını izleme.</li>
+                        <li><i class="fas fa-calendar-check"></i> Randevu ve Kaynak Yönetimi: Hastanelerdeki randevuları, yatak doluluk oranlarını ve personel dağıtımını optimize etme.</li>
+                    </ul>
+                    <h3>Python ile Basit Hasta Veri Analizi (Pandas Kullanımı):</h3>
+                    <p>Aşağıdaki örnek, örnek hasta verilerini analiz ederek, belirli bir kriteri (örneğin, yüksek tansiyon) olan hastaları bulmayı gösterir. Bu tür analizler, daha karmaşık YZ modellerinin temelini oluşturur.</p>
+                    <pre><code class="language-python">
+<span class="code-keyword">import</span> <span class="code-builtin">pandas</span> <span class="code-keyword">as</span> <span class="code-builtin">pd</span>
+
+<span class="code-comment"># Örnek hasta verileri</span>
+<span class="code-variable">data</span> = {
+    <span class="code-string">'HastaID'</span>: [<span class="code-number">101</span>, <span class="code-number">102</span>, <span class="code-number">103</span>, <span class="code-number">104</span>, <span class="code-number">105</span>],
+    <span class="code-string">'Ad'</span>: [<span class="code-string">'Ayşe'</span>, <span class="code-string">'Mehmet'</span>, <span class="code-string">'Fatma'</span>, <span class="code-string">'Ali'</span>, <span class="code-string">'Zeynep'</span>],
+    <span class="code-string">'Yaş'</span>: [<span class="code-number">45</span>, <span class="code-number">62</span>, <span class="code-number">30</span>, <span class="code-number">70</span>, <span class="code-number">55</span>],
+    <span class="code-string">'KanBasinci_Sistolik'</span>: [<span class="code-number">120</span>, <span class="code-number">150</span>, <span class="code-number">110</span>, <span class="code-number">165</span>, <span class="code-number">135</span>],
+    <span class="code-string">'KanBasinci_Diyastolik'</span>: [<span class="code-number">80</span>, <span class="code-number">95</span>, <span class="code-number">70</span>, <span class="code-number">100</span>, <span class="code-number">88</span>],
+    <span class="code-string">'Durum'</span>: [<span class="code-string">'Stabil'</span>, <span class="code-string">'Hipertansiyon'</span>, <span class="code-string">'Stabil'</span>, <span class="code-string">'Hipertansiyon'</span>, <span class="code-string">'Stabil'</span>]
+}
+<span class="code-variable">df_hastalar</span> = <span class="code-builtin">pd</span>.<span class="code-function">DataFrame</span>(<span class="code-variable">data</span>)
+
+<span class="code-function">print</span>(<span class="code-string">"Tüm Hasta Verileri:\n"</span>)
+<span class="code-function">print</span>(<span class="code-variable">df_hastalar</span>)
+
+<span class="code-comment"># Yüksek tansiyonlu hastaları filtreleme (Sistolik > 140 veya Diyastolik > 90)</span>
+<span class="code-variable">yuksek_tansiyonlu_hastalar</span> = <span class="code-variable">df_hastalar</span>[
+    (<span class="code-variable">df_hastalar</span>[<span class="code-string">'KanBasinci_Sistolik'</span>] > <span class="code-number">140</span>) |
+    (<span class="code-variable">df_hastalar</span>[<span class="code-string">'KanBasinci_Diyastolik'</span>] > <span class="code-number">90</span>)
+]
+
+<span class="code-function">print</span>(<span class="code-string">"\nYüksek Tansiyonlu Hastalar:\n"</span>)
+<span class="code-function">print</span>(<span class="code-variable">yuksek_tansiyonlu_hastalar</span>)
+
+<span class="code-comment"># Ortalama yaş hesaplama</span>
+<span class="code-variable">ortalama_yas</span> = <span class="code-variable">df_hastalar</span>[<span class="code-string">'Yaş'</span>].<span class="code-function">mean</span>()
+<span class="code-function">print</span>(<span class="code-string">f"\nHastaların ortalama yaşı: {ortalama_yas:.2f}"</span>)
+                    </code></pre>
+                </div>
+
+                <div class="content-section" id="ilac-gelistirme-content">
+                    <h2>İlaç Geliştirme ve Klinik Denemeler</h2>
+                    <p>Yapay Zeka, ilaç keşif süreçlerini hızlandırarak, potansiyel ilaç adaylarını milyarlarca molekül arasından belirleyerek ve klinik denemelerin tasarımını ve analizini optimize ederek farmasötik endüstrisinde büyük bir değişim yaratmaktadır. Bu, hem maliyetleri düşürür hem de yeni tedavilerin hastalara daha hızlı ulaşmasını sağlar.</p>
+                    <h3>YZ'nin Katkıları:</h3>
+                    <ul>
+                        <li><i class="fas fa-flask"></i> Molekül Keşfi:Yeni bileşiklerin tasarlanması ve potansiyel terapötik hedeflerle etkileşimlerinin tahmin edilmesi.</li>
+                        <li><i class="fas fa-dna"></i> Biyobelirteç Tanımlama: Hastalık seyrini veya tedaviye yanıtı tahmin eden biyobelirteçlerin keşfi.</li>
+                        <li><i class="fas fa-user-friends"></i> Klinik Deneme Optimizasyonu: Doğru hastaların seçimi, deneme tasarımlarının iyileştirilmesi ve sonuçların daha hızlı analiz edilmesi.</li>
+                        <li><i class="fas fa-chart-line"></i> kan Etki Tahmini: İlaçların olası yan etkilerini erken aşamada tahmin etme.</li>
+                    </ul>
+                    <h3>Python ile Basit İlaç Etkileşim Simülasyonu (Konsept):</h3>
+                    <p>Aşağıdaki kod, iki ilacın olası etkileşimlerini basit bir kural tabanlı sistemle simüle eder. Gerçek ilaç etkileşimi analizleri çok daha karmaşık ve veri yoğunlukludur.</p>
+                    <pre><code class="language-python">
+<span class="code-comment"># Basit bir ilaç etkileşim simülasyonu (sadece konsept amaçlı)</span>
+
+<span class="code-variable">ilac_ozellikleri</span> = {
+    <span class="code-string">"İlaç A"</span>: {<span class="code-string">"kategori"</span>: <span class="code-string">"antibiyotik"</span>, <span class="code-string">"metabolizma"</span>: <span class="code-string">"karaciğer"</span>},
+    <span class="code-string">"İlaç B"</span>: {<span class="code-string">"kategori"</span>: <span class="code-string">"antikoagülan"</span>, <span class="code-string">"metabolizma"</span>: <span class="code-string">"böbrek"</span>},
+    <span class="code-string">"İlaç C"</span>: {<span class="code-string">"kategori"</span>: <span class="code-string">"antihistaminik"</span>, <span class="code-string">"metabolizma"</span>: <span class="code-string">"karaciğer"</span>},
+    <span class="code-string">"İlaç D"</span>: {<span class="code-string">"kategori"</span>: <span class="code-string">"ağrı kesici"</span>, <span class="code-string">"metabolizma"</span>: <span class="code-string">"karaciğer"</span>}
+}
+
+<span class="code-function">def</span> <span class="code-function">ilac_etkilesim_kontrolu</span>(<span class="code-variable">ilac1_adi</span>, <span class="code-variable">ilac2_adi</span>):
+    <span class="code-variable">ilac1</span> = <span class="code-variable">ilac_ozellikleri</span>.<span class="code-function">get</span>(<span class="code-variable">ilac1_adi</span>)
+    <span class="code-variable">ilac2</span> = <span class="code-variable">ilac_ozellikleri</span>.<span class="code-function">get</span>(<span class="code-variable">ilac2_adi</span>)
+
+    <span class="code-keyword">if</span> <span class="code-variable">ilac1</span> <span class="code-keyword">is</span> <span class="code-keyword">None</span> <span class="code-keyword">or</span> <span class="code-variable">ilac2</span> <span class="code-keyword">is</span> <span class="code-keyword">None</span>:
+        <span class="code-keyword">return</span> <span class="code-string">"Belirtilen ilaçlardan biri veya ikisi bulunamadı."</span>
+
+    <span class="code-variable">etkilesimler</span> = []
+
+    <span class="code-comment"># Metabolizma yolu etkileşimi</span>
+    <span class="code-keyword">if</span> <span class="code-variable">ilac1</span>[<span class="code-string">"metabolizma"</span>] == <span class="code-variable">ilac2</span>[<span class="code-string">"metabolizma"</span>] <span class="code-keyword">and</span> <span class="code-variable">ilac1</span>[<span class="code-string">"metabolizma"</span>] == <span class="code-string">"karaciğer"</span>:
+        <span class="code-variable">etkilesimler</span>.<span class="code-function">append</span>(<span class="code-string">"Karaciğerde rekabetçi metabolizma riski."</span>)
+    
+    <span class="code-comment"># Spesifik kategori etkileşimleri</span>
+    <span class="code-keyword">if</span> (<span class="code-variable">ilac1</span>[<span class="code-string">"kategori"</span>] == <span class="code-string">"antibiyotik"</span> <span class="code-keyword">and</span> <span class="code-variable">ilac2</span>[<span class="code-string">"kategori"</span>] == <span class="code-string">"antikoagülan"</span>) <span class="code-keyword">or</span> \
+       (<span class="code-variable">ilac2</span>[<span class="code-string">"kategori"</span>] == <span class="code-string">"antibiyotik"</span> <span class="code-keyword">and</span> <span class="code-variable">ilac1</span>[<span class="code-string">"kategori"</span>] == <span class="code-string">"antikoagülan"</span>):
+        <span class="code-variable">etkilesimler</span>.<span class="code-function">append</span>(<span class="code-string">"Kan sulandırıcı etkisini artırma riski."</span>)
+
+    <span class="code-keyword">if</span> <span class="code-variable">etkilesimler</span>:
+        <span class="code-keyword">return</span> <span class="code-string">f"{ilac1_adi} ve {ilac2_adi} arasındaki olası etkileşimler:\n"</span> + <span class="code-string">"\n"</span>.<span class="code-function">join</span>(<span class="code-variable">etkilesimler</span>)
+    <span class="code-keyword">else</span>:
+        <span class="code-keyword">return</span> <span class="code-string">"Bu iki ilaç arasında bilinen önemli bir etkileşim bulunamadı (basit model)."</span>
+
+<span class="code-comment"># Örnek kullanım</span>
+<span class="code-function">print</span>(<span class="code-function">ilac_etkilesim_kontrolu</span>(<span class="code-string">"İlaç A"</span>, <span class="code-string">"İlaç C"</span>))
+<span class="code-function">print</span>(<span class="code-string">"\n"</span>)
+<span class="code-function">print</span>(<span class="code-function">ilac_etkilesim_kontrolu</span>(<span class="code-string">"İlaç A"</span>, <span class="code-string">"İlaç B"</span>))
+<span class="code-function">print</span>(<span class="code-string">"\n"</span>)
+<span class="code-function">print</span>(<span class="code-function">ilac_etkilesim_kontrolu</span>(<span class="code-string">"İlaç C"</span>, <span class="code-string">"İlaç D"</span>))
+                    </code></pre>
+                </div>
+
+                <div class="content-section" id="esk-veri-analitigi-content">
+                    <h2>Elektronik Sağlık Kayıtları (ESK) ve Veri Analitiği</h2>
+                    <p>Elektronik Sağlık Kayıtları (ESK), hastaların tıbbi geçmişlerini dijital ortamda tutan kapsamlı sistemlerdir. Yapay Zeka ve veri analitiği, bu büyük ve karmaşık veri setlerinden değerli içgörüler elde etmeyi sağlar. ESK'lar, YZ modellerinin eğitilmesi, hastalık eğilimlerinin belirlenmesi, halk sağlığı stratejilerinin geliştirilmesi ve operasyonel verimliliğin artırılması için temel bir kaynaktır.</p>
+                    <h3>ESK Veri Analitiğinin Faydaları:</h3>
+                    <ul>
+                        <li><i class="fas fa-chart-area"></i> Trend Analizi:Belirli hastalıkların veya tedavi yanıtlarının zaman içindeki değişimlerini izleme.</li>
+                        <li><i class="fas fa-exclamation-triangle"></i> Risk Belirleme: Bireysel veya popülasyon bazında hastalık risk faktörlerini tespit etme.</li>
+                        <li><i class="fas fa-hands-helping"></i> Tedavi Optimizasyonu: Hangi tedavilerin belirli hasta gruplarında en etkili olduğunu belirleme.</li>
+                        <li><i class="fas fa-hospital"></i> Operasyonel Verimlilik: Hastane iş akışlarını, kaynak tahsisini ve maliyetleri optimize etme.</li>
+                    </ul>
+                    <h3>Python ile ESK Verilerinden Temel İçgörüler (Pandas):</h3>
+                    <p>Aşağıdaki örnek, basit bir ESK veri setinden yaşa göre ortalama kan basıncını ve belirli bir hastalıktaki yaş dağılımını analiz eder.</p>
+                    <pre><code class="language-python">
+<span class="code-keyword">import</span> <span class="code-builtin">pandas</span> <span class="code-keyword">as</span> <span class="code-builtin">pd</span>
+
+<span class="code-comment"># Örnek ESK verileri</span>
+<span class="code-variable">esk_data</span> = {
+    <span class="code-string">'HastaID'</span>: [<span class="code-number">1</span>, <span class="code-number">2</span>, <span class="code-number">3</span>, <span class="code-number">4</span>, <span class="code-number">5</span>, <span class="code-number">6</span>, <span class="code-number">7</span>, <span class="code-number">8</span>, <span class="code-number">9</span>, <span class="code-number">10</span>],
+    <span class="code-string">'Yaş'</span>: [<span class="code-number">30</span>, <span class="code-number">55</span>, <span class="code-number">42</span>, <span class="code-number">68</span>, <span class="code-number">25</span>, <span class="code-number">70</span>, <span class="code-number">38</span>, <span class="code-number">60</span>, <span class="code-number">49</span>, <span class="code-number">53</span>],
+    <span class="code-string">'Cinsiyet'</span>: [<span class="code-string">'Kadın'</span>, <span class="code-string">'Erkek'</span>, <span class="code-string">'Kadın'</span>, <span class="code-string">'Erkek'</span>, <span class="code-string">'Kadın'</span>, <span class="code-string">'Erkek'</span>, <span class="code-string">'Kadın'</span>, <span class="code-string">'Erkek'</span>, <span class="code-string">'Kadın'</span>, <span class="code-string">'Erkek'</span>],
+    <span class="code-string">'Hastalık'</span>: [<span class="code-string">'Grip'</span>, <span class="code-string">'Hipertansiyon'</span>, <span class="code-string">'Grip'</span>, <span class="code-string">'Diyabet'</span>, <span class="code-string">'Yok'</span>, <span class="code-string">'Hipertansiyon'</span>, <span class="code-string">'Yok'</span>, <span class="code-string">'Diyabet'</span>, <span class="code-string">'Grip'</span>, <span class="code-string">'Hipertansiyon'</span>],
+    <span class="code-string">'KanBasinci_Sistolik'</span>: [<span class="code-number">120</span>, <span class="code-number">150</span>, <span class="code-number">125</span>, <span class="code-number">160</span>, <span class="code-number">115</span>, <span class="code-number">145</span>, <span class="code-number">118</span>, <span class="code-number">155</span>, <span class="code-number">130</span>, <span class="code-number">140</span>]
+}
+<span class="code-variable">df_esk</span> = <span class="code-builtin">pd</span>.<span class="code-function">DataFrame</span>(<span class="code-variable">esk_data</span>)
+
+<span class="code-function">print</span>(<span class="code-string">"Elektronik Sağlık Kayıtları Verileri:\n"</span>)
+<span class="code-function">print</span>(<span class="code-variable">df_esk</span>)
+
+<span class="code-comment"># Yaşa göre ortalama sistolik kan basıncı</span>
+<span class="code-variable">ortalama_kan_basinci_yas</span> = <span class="code-variable">df_esk</span>.<span class="code-function">groupby</span>(<span class="code-string">'Yaş'</span>)[<span class="code-string">'KanBasinci_Sistolik'</span>].<span class="code-function">mean</span>()
+<span class="code-function">print</span>(<span class="code-string">"\nYaşa Göre Ortalama Sistolik Kan Basıncı:\n"</span>)
+<span class="code-function">print</span>(<span class="code-variable">ortalama_kan_basinci_yas</span>)
+
+<span class="code-comment"># Hipertansiyon hastalarının yaş dağılımı</span>
+<span class="code-variable">hipertansiyon_hastalari</span> = <span class="code-variable">df_esk</span>[<span class="code-variable">df_esk</span>[<span class="code-string">'Hastalık'</span>] == <span class="code-string">'Hipertansiyon'</span>]
+<span class="code-function">print</span>(<span class="code-string">"\nHipertansiyon Hastalarının Yaş Dağılımı:\n"</span>)
+<span class="code-function">print</span>(<span class="code-variable">hipertansiyon_hastalari</span>[<span class="code-string">'Yaş'</span>].<span class="code-function">describe</span>())
+
+<span class="code-comment"># Cinsiyete göre hastalık sayıları</span>
+<span class="code-variable">cinsiyet_hastalik_sayisi</span> = <span class="code-variable">df_esk</span>.<span class="code-function">groupby</span>([<span class="code-string">'Cinsiyet'</span>, <span class="code-string">'Hastalık'</span>]).<span class="code-function">size</span>().<span class="code-function">unstack</span>(<span class="code-builtin">fill_value</span>=<span class="code-number">0</span>)
+<span class="code-function">print</span>(<span class="code-string">"\nCinsiyete Göre Hastalık Sayıları:\n"</span>)
+<span class="code-function">print</span>(<span class="code-variable">cinsiyet_hastalik_sayisi</span>)
+                    </code></pre>
+                </div>
+
+                <div class="content-section" id="gelecek-ai-content">
+                    <h2>Gelecekte Sağlıkta Yapay Zeka</h2>
+                    <p>Yapay Zeka'nın sağlık üzerindeki etkisi giderek artacak ve gelecekte sağlık hizmetlerinin sunumunu ve yönetimini temelden dönüştürecektir. İnovasyonlar, daha doğru teşhislerden, kişiselleştirilmiş tedavilere, önleyici tıbbın gelişmesinden, sağlık sistemlerinin verimliliğine kadar geniş bir yelpazeyi kapsayacaktır.</p>
+                    <h3>Beklenen Gelişmeler:</h3>
+                    <ul>
+                        <li><i class="fas fa-dna"></i> Hassas Tıp ve Genomik: Bireysel genetik yapıya dayalı daha hedefe yönelik tedaviler.</li>
+                        <li><i class="fas fa-diagnoses"></i> Tahminsel Analiz: Hastalıkların ortaya çıkmadan çok önce tahmin edilmesi ve önleyici müdahalelerin yapılması.</li>
+                        <li><i class="fas fa-medkit"></i> Sanal Sağlık Asistanları:Hastalara sürekli rehberlik ve destek sunan YZ tabanlı sohbet robotları ve sanal asistanlar.</li>
+                        <li><i class="fas fa-robot"></i> Otonom Cerrahi Robotlar: Tamamen otonom veya yarı otonom cerrahi sistemlerin yaygınlaşması.</li>
+                        <li><i class="fas fa-handshake"></i> Sağlık Eşitsizliğinin Azaltılması: YZ'nin uzak ve erişimi kısıtlı bölgelere uzman sağlık hizmetleri ulaştırma potansiyeli.</li>
+                    </ul>
+                    <p>Gelecekteki YZ uygulamaları etik, yasal ve sosyal zorlukları da beraberinde getirecektir. Bu teknolojilerin sorumlu ve adil bir şekilde geliştirilmesi ve uygulanması büyük önem taşımaktadır.</p>
+                    <h4>Python ile Gelecek Senaryosu Simülasyonu (Metin Üretimi):</h4>
+                    <p>Aşağıdaki basit örnek, gelecekteki bir YZ asistanının hastaya nasıl kişiselleştirilmiş sağlık tavsiyeleri verebileceğine dair konsept bir metin üretimi yapar. Gerçek sistemler çok daha sofistike NLP (Doğal Dil İşleme) modelleri kullanır.</p>
+                    <pre><code class="language-python">
+<span class="code-comment"># Basit bir gelecek YZ sağlık asistanı simülasyonu</span>
+
+<span class="code-function">def</span> <span class="code-function">gelecek_saglik_tavsiyesi</span>(<span class="code-variable">hasta_adi</span>, <span class="code-variable">yas</span>, <span class="code-variable">risk_faktoru</span>, <span class="code-variable">hedef_hastalik</span>=<span class="code-keyword">None</span>):
+    <span class="code-variable">mesaj</span> = <span class="code-string">f"Merhaba {hasta_adi}, gelecekteki sağlık durumunuz için size özel bir analiz hazırladık.\n"</span>
+    <span class="code-variable">mesaj</span> += <span class="code-string">f"Yaşınız: {yas}\n"</span>
+    
+    <span class="code-keyword">if</span> <span class="code-variable">risk_faktoru</span> == <span class="code-string">"yüksek"</span>:
+        <span class="code-variable">mesaj</span> += <span class="code-string">"Mevcut analizlerimize göre, bazı sağlık riskleriniz yüksek görünüyor.\n"</span>
+        <span class="code-keyword">if</span> <span class="code-variable">hedef_hastalik</span>:
+            <span class="code-variable">mesaj</span> += <span class="code-string">f"Özellikle {hedef_hastalik} geliştirme riskiniz bulunmaktadır.\n"</span>
+            <span class="code-variable">mesaj</span> += <span class="code-string">"Bu riski azaltmak için aşağıdaki kişiselleştirilmiş önerilere dikkat ediniz:\n"</span>
+            <span class="code-variable">mesaj</span> += <span class="code-string">"- Düzenli egzersiz yapın (haftada en az 150 dakika orta yoğunlukta).\n"</span>
+            <span class="code-variable">mesaj</span> += <span class="code-string">"- Dengeli ve sağlıklı beslenin, işlenmiş gıdalardan kaçının.\n"</span>
+            <span class="code-string">" - Yeterli uyku alın (günde 7-9 saat).\n"</span>
+            <span class="code-string">"- Stres yönetimi tekniklerini uygulayın.\n"</span>
+            <span class="code-variable">mesaj</span> += <span class="code-string">"- Belirlenen periyotlarda doktor kontrolünden geçmeyi ihmal etmeyin."</span>
+        <span class="code-keyword">else</span>:
+            <span class="code-variable">mesaj</span> += <span class="code-string">"Daha detaylı bilgi için lütfen kişisel sağlık uzmanınızla görüşün."</span>
+    <span class="code-keyword">elif</span> <span class="code-variable">risk_faktoru</span> == <span class="code-string">"düşük"</span>:
+        <span class="code-variable">mesaj</span> += <span class="code-string">"Genel sağlık durumunuz iyi görünüyor ve düşük risk faktörlerine sahipsiniz.\n"</span>
+        <span class="code-variable">mesaj</span> += <span class="code-string">"Mevcut sağlıklı yaşam tarzınızı sürdürmeye devam edin ve rutin kontrollerinizi aksatmayın."</span>
+    <span class="code-keyword">else</span>:
+        <span class="code-variable">mesaj</span> += <span class="code-string">"Sağlık risk faktörleriniz hakkında daha fazla bilgi almak için ek veriler gerekmektedir."</span>
+    
+    <span class="code-keyword">return</span> <span class="code-variable">mesaj</span>
+
+<span class="code-comment"># Örnek kullanım</span>
+<span class="code-function">print</span>(<span class="code-function">gelecek_saglik_tavsiyesi</span>(<span class="code-string">"Elif Yılmaz"</span>, <span class="code-number">40</span>, <span class="code-string">"yüksek"</span>, <span class="code-string">"Tip 2 Diyabet"</span>))
+<span class="code-function">print</span>(<span class="code-string">"\n"</span>)
+<span class="code-function">print</span>(<span class="code-function">gelecek_saglik_tavsiyesi</span>(<span class="code-string">"Can Demir"</span>, <span class="code-number">30</span>, <span class="code-string">"düşük"</span>))
+                    </code></pre>
+                </div>
+
+                
+
+            </div>
+        </main>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+<script src="script.js"></script>
+</body>
+</html>

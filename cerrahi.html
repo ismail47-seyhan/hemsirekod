@@ -1,0 +1,1318 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cerrahi Hemşireliği Portalı</title> <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style1.css">
+</head>
+<body>
+    <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Menüyü Aç">
+        <i class="fas fa-bars"></i>
+    </button>
+
+    <div class="overlay" id="overlay" aria-hidden="true"></div>
+
+    <div class="container">
+        <aside class="sidebar" id="sidebar">
+            <div class="sidebar-header">
+                <h2><i class="fas fa-hospital"></i> CERRAHİ HEMŞİRELİĞİ</h2> </div>
+            
+            <div class="menu-section">
+                <div class="menu-title" onclick="toggleMenu('konular')">
+                    <i class="fas fa-book-medical"></i>
+                    <span>Konular</span>
+                    <i class="fas fa-chevron-down"></i>
+                </div>
+                <div class="submenu" id="konular-menu">
+                    <div class="submenu-item" onclick="showContent('cerrahi-tarihce')">Cerrahi Hemşireliğinin Tarihçesi ve Temel Kavramlar</div>
+                    <div class="submenu-item" onclick="showContent('homeostazis')">Homeostaz ve Stres</div> <div class="submenu-item" onclick="showContent('sivi-elektrolit-dengesi')">Cerrahide Sıvı-Elektrolit Dengesi</div>
+                    <div class="submenu-item" onclick="showContent('yara-bakimi')">Yara ve Hemşirelik Bakımı</div>
+                    <div class="submenu-item" onclick="showContent('cerrahi-enfeksiyonlar')">Cerrahi Enfeksiyonlar ve Önlenmesi</div>
+                    <div class="submenu-item" onclick="showContent('asepsi')">Asepsi ve Aseptik Yöntemler</div>
+                    <div class="submenu-item" onclick="showContent('perioperatif-bakim')">Perioperatif Hemşirelik Bakımı</div>
+                    <div class="submenu-item" onclick="showContent('solunum-cerrahisi')">Solunum Sisteminin Cerrahi Hastalıkları ve Hemşirelik Bakımı</div>
+                    <div class="submenu-item" onclick="showContent('sindirim-cerrahisi')">Sindirim Sisteminin Cerrahi Hastalıkları ve Hemşirelik Bakımı</div>
+                    <div class="submenu-item" onclick="showContent('ortopedi')">Ortopedi Hastalıkları ve Hemşirelik Bakımı</div>
+                    <div class="submenu-item" onclick="showContent('sinir-cerrahisi')">Sinir Sisteminin Cerrahi Hastalıkları ve Hemşirelik Bakımı</div>
+                    <div class="submenu-item" onclick="showContent('kalp-damar-cerrahisi')">Kalp-Damar Sisteminin Cerrahi Hastalıkları ve Hemşirelik Bakımı</div>
+                    <div class="submenu-item" onclick="showContent('urogenital-cerrahisi')">Ürogenital Sistem Hastalıkları Cerrahisi ve Hemşirelik Bakımı</div>
+                    <div class="submenu-item" onclick="showContent('kbb')">Kulak-Burun-Boğaz Hastalıkları ve Hemşirelik Bakımı</div>
+                    <div class="submenu-item" onclick="showContent('endokrin-cerrahisi')">Endokrin Sistemin Cerrahi Hastalıkları ve Hemşirelik Bakımı</div>
+                    <div class="submenu-item" onclick="showContent('goz-hastaliklari')">Göz Hastalıkları ve Hemşirelik Bakımı</div>
+                    <div class="submenu-item" onclick="showContent('transplantasyon')">Transplantasyon ve Hemşirelik Bakımı</div>
+                    <div class="submenu-item" onclick="showContent('plastik-rekonstrüktif')">Plastik ve Rekonstrüktif Cerrahi Geçiren Hastanın Hemşirelik Bakımı</div>
+                    <div class="submenu-item" onclick="showContent('yanik')">Yanık ve Hemşirelik Bakımı</div>
+                    <div class="submenu-item" onclick="showContent('meme-hastaliklari')">Meme Hastalıkları Cerrahisi ve Hemşirelik Bakımı</div>
+                    <div class="submenu-item" onclick="showContent('cerrahide-agri')">Cerrahide Ağrı ve Hemşirelik Bakımı</div>
+                </div>
+            </div>
+        </aside>
+
+        <main class="content">
+            <div class="content-header">
+                <h1>Cerrahi Hemşireliği Portalı</h1> <p>Sol menüden bir konu seçerek detaylı bilgilere ulaşabilirsiniz.<p><br>
+                    <a href="giriş.html" class="btn btn-primary mt-3">Detaylı ders içeriklerine(PDF) ve videolara ulaşabilirsiniz (Ücretli)</a>
+            </div>
+            
+            <div class="content-body" id="content-display">
+                <div class="welcome-message" id="welcome-content">
+                    <h2>Cerrahi Hemşireliğine Hoşgeldiniz</h2> <p>Bu portalda cerrahi hemşireliği ile ilgili güncel bilgiler, bakım protokolleri ve vaka çalışmalarına ulaşabilirsiniz.</p>
+                </div>
+
+                <div class="content-section" id="cerrahi-tarihce-content"> <h2>Cerrahi Hemşireliğinin Tarihçesi ve Temel Kavramlar</h2> <p>Cerrahi hemşireliğinin temelini oluşturan kavram ve kuramlar, hasta bakımının bilimsel temellerini oluşturur.</p>
+                    
+                    <h3>Temel Kavramlar:</h3>
+                    <ul>
+                        <li><strong>Sağlık ve Hastalık:</strong> Sağlık, sadece hastalığın olmayışı değil; fiziksel, ruhsal ve sosyal yönden tam bir iyilik halidir. Hastalık, organizmanın normal işlevlerinin bozulmasıdır.</li>
+                        <li><strong>Homeostaz:</strong> Vücudun iç dengesini koruma yeteneğidir. Cerrahi hastalarda bu denge bozulur; tedaviler, homeostazın yeniden sağlanmasına yöneliktir.</li> <li><strong>Akut ve Kronik Hastalıklar:</strong> Akut Hastalık: Ani başlangıçlı, genellikle kısa süreli hastalıklardır. Kronik Hastalık: Süreğen, yaşam boyu devam edebilen ya da uzun süreli izlem gerektiren hastalıklardır (örnek: diyabet, KOAH).</li>
+                        <li><strong>Tanı (Teşhis):</strong> Hastalığın adlandırılması sürecidir. Hastanın şikayetleri, öyküsü, fizik muayene ve laboratuvar/test sonuçları dikkate alınarak yapılır.</li>
+                        <li><strong>Tedavi:</strong> Hastalığın ortadan kaldırılması, kontrol altına alınması ya da semptomlarının hafifletilmesini amaçlayan tıbbi girişimlerdir.</li>
+                        <li><strong>Komorbidite:</strong> Bir kişide aynı anda birden fazla hastalığın bulunması durumudur. Özellikle yaşlı hastalarda yaygındır.</li>
+                        <li><strong>Remisyon ve Relaps:</strong> Remisyon: Hastalık belirtilerinin kaybolması ya da azalması. Relaps: Hastalık belirtilerinin yeniden ortaya çıkmasıdır.</li>
+                        <li><strong>Hasta Merkezli Bakım:</strong> Hastanın bireysel ihtiyaçlarına odaklanan bakım modeli</li>
+                        <li><strong>Kanıta Dayalı Uygulamalar:</strong> Bilimsel kanıtlara dayalı hemşirelik girişimleri</li>
+                        <li><strong>Hasta Eğitimi:</strong> Hastanın kendi kendine bakım becerilerini geliştirmeye yönelik eğitimler</li>
+                    </ul>
+                    
+                    <h3>Temel Kuramlar:</h3>
+                    <ul>
+                        <li><strong>Biyomedikal Kuram:</strong> Hastalığı, vücuttaki fiziksel ve biyolojik bozukluk olarak görür. Tanı ve tedaviye odaklanır. Modern tıbbın en yaygın kullanılan kuramıdır.</li>
+                        <li><strong>Biyo-Psiko-Sosyal Model:</strong> Hastalığın sadece biyolojik değil; psikolojik ve sosyal faktörlerle de şekillendiğini savunur. Kronik hastalık yönetiminde çok önemlidir.</li>
+                        <li><strong>Sağlık-Süreklilik Modeli:</strong> Sağlık ve hastalık bir spektrum olarak değerlendirilir. Her birey bu spektrumun bir noktasında yer alır ve amaç, bireyin sağlığa daha yakın bir konuma taşınmasıdır.</li>
+                        <li><strong>Orem'in Öz Bakım Kuramı:</strong> Hastanın kendi kendine bakım gereksinimlerini ve hemşirenin bu süreçteki rolünü açıklar</li>
+                        <li><strong>Roy'un Uyum Modeli:</strong> Hastanın değişen koşullara uyum sürecini ele alır</li>
+                        <li><strong>Neuman'ın Sistem Modeli:</strong> Hastayı çevresel stres faktörlerine karşı savunma mekanizmalarıyla birlikte ele alır</li>
+                    </ul>
+                </div>
+                
+                <div class="content-section" id="homeostazis-content">
+                    <h2>Homeostaz: Vücudun İç Dengesi</h2>
+                    <p>Vücudumuz, karmaşık bir orkestra gibi sürekli olarak uyum içinde çalışır. Bu uyumun anahtarı ise **homeostaz** kavramıdır. Homeostaz, vücudumuzun iç ortamını sabit ve dengeli tutma yeteneğidir. Dışarıdaki koşullar ne kadar değişirse değişsin, içimizdeki dengeyi korumak hayati önem taşır.</p>
+
+                    <h3>Homeostaz Neden Bu Kadar Önemli?</h3>
+                    <p>Her hücremizin, dokumuzun ve organımızın optimum düzeyde çalışabilmesi için belirli bir sıcaklık, pH seviyesi, su ve elektrolit dengesi gibi ideal koşullara ihtiyacı vardır. Homeostaz, bu ideal koşulların sürdürülmesini sağlar. Bu denge bozulduğunda, hücreler işlevlerini yapamaz hale gelir ve hastalıklar ortaya çıkar.</p>
+                    <p>Hemşireler olarak, hastaların vücutlarındaki bu dengeyi anlamak ve değerlendirmek, etkili bakım sağlayabilmek için kritik öneme sahiptir. Ateş, dehidrasyon, elektrolit dengesizlikleri gibi durumlar homeostazın bozulduğunun açık işaretleridir.</p>
+
+                    <h3>Homeostatik Düzenleme Nasıl Çalışır?</h3>
+                    <p>Vücudumuz, homeostazı sürdürmek için sürekli bir geri bildirim mekanizması kullanır. Bu sistem üç ana bileşenden oluşur:</p>
+                    <ul>
+                        <li><strong>Reseptörler (Algılayıcılar):</strong> Vücudun içindeki ve dışındaki değişiklikleri algılayan sensörlerdir. Örneğin, derimizdeki ısı reseptörleri sıcaklık değişimlerini algılar.</li>
+                        <li><strong>Kontrol Merkezi (Entegre Edici Merkez):</strong> Reseptörlerden gelen bilgiyi işler ve uygun yanıtı belirler. Beyin ve omurilik genellikle kontrol merkezi olarak görev yapar.</li>
+                        <li><strong>Efektörler (Yanıtlayıcılar):</strong> Kontrol merkezinden gelen talimatlara göre yanıt veren organlar veya yapılar. Örneğin, ter bezleri terleyerek vücut ısısını düşürür.</li>
+                    </ul>
+                    <p>Bu sistem genellikle **negatif geri bildirim döngüsü** ile çalışır. Negatif geri bildirimde, orijinal uyarıcıyı azaltmak veya tersine çevirmek için bir yanıt üretilir. Bu, homeostazın en yaygın düzenleme şeklidir.</p>
+                    <p><strong>Örnek:</strong> Vücut sıcaklığınız yükseldiğinde (uyarıcı), derinizdeki reseptörler bunu algılar. Beyniniz (kontrol merkezi) ter bezlerine (efektörler) terlemelerini söyler ve kan damarları genişler. Terleme ve kan damarlarının genişlemesi vücut ısınızı düşürür (yanıt), böylece orijinal uyarıcı azalır ve denge yeniden sağlanır.</p>
+                    <p>Daha nadir olarak, **pozitif geri bildirim döngüsü** de homeostazda rol oynar. Pozitif geri bildirim, orijinal uyarıcıyı artırarak veya güçlendirerek devam eden bir süreçtir. Bu genellikle hızlı ve kısa süreli olaylarda görülür.</p>
+                    <p><strong>Örnek:</strong> Doğum sırasında rahim kasılmaları pozitif geri bildirime örnektir. Bebeğin başının rahim ağzına baskı yapması (uyarıcı), oksitosin salgılanmasını tetikler. Oksitosin, kasılmaları daha da güçlendirir (yanıt), bu da daha fazla oksitosin salgılanmasına yol açar, ta ki doğum gerçekleşene kadar.</p>
+
+                    <h3>Homeostazı Etkileyen Faktörler</h3>
+                    <p>Homeostaz, birçok iç ve dış faktörden etkilenebilir:</p>
+                    <ul>
+                        <li><strong>Yaş:</strong> Yaşlandıkça vücudun homeostatik mekanizmaları zayıflayabilir.</li>
+                        <li><strong>Hastalıklar:</strong> Diyabet, hipertansiyon gibi kronik hastalıklar homeostazı bozabilir. Cerrahi girişimler ve travmalar da homeostatik dengede ciddi değişikliklere yol açar.</li> <li><strong>Beslenme:</strong> Yetersiz veya dengesiz beslenme, elektrolit ve besin dengesini etkileyebilir.</li>
+                        <li><strong>Stres:</strong> Fiziksel veya psikolojik stres, hormon seviyelerini değiştirerek homeostazı etkileyebilir. Cerrahi, vücut için büyük bir stres faktörüdür.</li> <li><strong>İlaçlar:</strong> Bazı ilaçlar, vücudun normal fizyolojik süreçlerini etkileyerek homeostazı değiştirebilir.</li>
+                        <li><strong>Çevresel Faktörler:</strong> Aşırı sıcaklık, nem veya yükseklik gibi çevresel koşullar vücudun uyum sağlamasını gerektirir.</li>
+                    </ul>
+
+                    <h3>Hemşirelikte Homeostazın Önemi</h3>
+                    <p>Hemşireler olarak, hastaların homeostazını sürdürmelerine yardımcı olmak temel görevlerimizden biridir. Bu, aşağıdaki durumları kapsar:</p>
+                    <ul>
+                        <li><strong>Vücut Sıcaklığının İzlenmesi:</strong> Ateş veya hipotermi gibi durumları tanıma ve müdahale etme. Özellikle cerrahi hastalarında ameliyat öncesi, sırası ve sonrası vücut ısısı takibi kritiktir.</li> <li><strong>Sıvı ve Elektrolit Dengesinin Yönetimi:</strong> Dehidrasyon, ödem veya elektrolit dengesizliklerini değerlendirme ve düzeltme. Cerrahi sonrası ve travma hastalarında sıvı-elektrolit dengesizlikleri sık görülür.</li> <li><strong>Kan Basıncının Kontrolü:</strong> Hipertansiyon veya hipotansiyon gibi durumları yönetme. Anestezi ve cerrahi sırasında kan basıncı dalgalanmaları önemlidir.</li> <li><strong>Kan Şekerinin İzlenmesi:</strong> Diyabetik hastalarda kan şekeri seviyelerini kontrol altında tutma. Cerrahi stres, kan şekerini etkileyebilir.</li> <li><strong>Asit-Baz Dengesinin Korunması:</strong> Solunum ve metabolik asidoz/alkaloz durumlarını anlama ve müdahale etme. Büyük cerrahilerde asit-baz dengesi bozulabilir.</li> <li><strong>Ağrı Yönetimi:</strong> Şiddetli ağrının vücudun fizyolojik dengesini bozabileceğini bilerek uygun ağrı kesici tedavisi uygulama.</li>
+                    </ul>
+                    <p>Homeostazın bozulması, hastanın durumunun kötüleşmesine veya ciddi komplikasyonlara yol açabilir. Bu nedenle, homeostaz prensiplerini derinlemesine anlamak ve klinik uygulamalara yansıtmak, hemşirelik bakımının kalitesini artırır ve hasta güvenliğini sağlar.</p>
+                </div>
+                
+                <div class="content-section" id="sivi-elektrolit-dengesi-content"> <h2>Cerrahide Sıvı-Elektrolit Dengesi</h2> <p>Vücut sıvılarının ve elektrolitlerin dengesi, hücresel fonksiyonlar ve genel sağlık için hayati öneme sahiptir. Cerrahi hastalarında sıvı ve elektrolit dengesi bozuklukları sık görülen ve ciddi komplikasyonlara yol açabilen durumlardır. Bu bölümde cerrahi hastalarda sıvı-elektrolit dengesizlikleri, nedenleri, belirtileri ve hemşirelik yaklaşımları ele alınacaktır.</p>
+                    <h3>Sıvı Kompartımanları ve Elektrolitler:</h3>
+                    <ul>
+                        <li><strong>Hücre İçi Sıvı (İntrasellüler Sıvı - İCS):</strong> Vücut ağırlığının yaklaşık %40'ı. Temel elektrolitler potasyum (K+), fosfat (PO43-) ve magnezyum (Mg2+).</li>
+                        <li><strong>Hücre Dışı Sıvı (Ekstrasellüler Sıvı - EKS):</strong> Vücut ağırlığının yaklaşık %20'si. Temel elektrolitler sodyum (Na+), klorür (Cl-) ve bikarbonat (HCO3-). EKS, interstisyel sıvı (hücreler arası) ve intravasküler sıvı (kan plazması) olarak ayrılır.</li>
+                    </ul>
+                    <h3>Sıvı ve Elektrolit Dengesizlikleri:</h3>
+                    <h4>Sıvı Hacim Bozuklukları:</h4>
+                    <ul>
+                        <li><strong>Hipovolemi (Sıvı Hacim Açığı):</strong> Vücuttan sıvı kaybı (kanama, kusma, ishal, yanıklar, aşırı terleme) sonucu oluşur. Belirtiler: Taşikardi, hipotansiyon, azalmış idrar çıkışı, kuru mukozalar, cilt turgorunda azalma. Hemşirelik yaklaşımları: IV sıvı replasmanı, vital bulgu takibi, idrar çıkışı takibi.</li>
+                        <li><strong>Hipervolemi (Sıvı Hacim Fazlalığı):</strong> Aşırı sıvı alımı veya böbrek yetmezliği, kalp yetmezliği gibi durumlar sonucu oluşur. Belirtiler: Ödem, dispne, raller, artmış kan basıncı, kilo alımı. Hemşirelik yaklaşımları: Sıvı kısıtlaması, diüretik uygulaması, solunum desteği, kilo takibi.</li>
+                    </ul>
+                    <h4>Elektrolit Dengesizlikleri:</h4>
+                    <ul>
+                        <li><strong>Sodyum (Na+):</strong>
+                            <ul>
+                                <li><strong>Hiponatremi (<135 mEq/L):</strong> Su fazlalığı veya sodyum kaybı. Belirtiler: Nörolojik semptomlar (konfüzyon, nöbet), mide bulantısı, kusma. Hemşirelik yaklaşımları: Sıvı kısıtlaması, sodyum replasmanı.</li>
+                                <li><strong>Hipernatremi (>145 mEq/L):</strong> Su kaybı veya aşırı sodyum alımı. Belirtiler: Susuzluk, dehidrasyon belirtileri, nörolojik semptomlar. Hemşirelik yaklaşımları: Hipotonik sıvı replasmanı, su alımının teşviki.</li>
+                            </ul>
+                        </li>
+                        <li><strong>Potasyum (K+):</strong>
+                            <ul>
+                                <li><strong>Hipokalemi (<3.5 mEq/L):</strong> Diyare, kusma, diüretik kullanımı. Belirtiler: Kas zayıflığı, kardiyak aritmiler, kramp. Hemşirelik yaklaşımları: Oral/IV potasyum replasmanı, kalp ritmi takibi.</li>
+                                <li><strong>Hiperkalemi (>5.0 mEq/L):</strong> Böbrek yetmezliği, doku hasarı. Belirtiler: Kardiyak aritmiler, kas güçsüzlüğü, parestezi. Hemşirelik yaklaşımları: Diüretikler, insülin/glukoz, kalsiyum glukonat uygulaması, diyaliz.</li>
+                            </ul>
+                        </li>
+                        <li><strong>Kalsiyum (Ca2+):</strong>
+                            <ul>
+                                <li><strong>Hipokalsemi (<8.5 mg/dL):</strong> Paratiroid disfonksiyonu, D vitamini eksikliği. Belirtiler: Tetani, nöbetler, Trousseau/Chvostek belirtileri. Hemşirelik yaklaşımları: Kalsiyum replasmanı, nöbet önlemleri.</li>
+                                <li><strong>Hiperkalsemi (>10.5 mg/dL):</strong> Hiperparatiroidizm, malignite. Belirtiler: Yorgunluk, konfüzyon, bulantı, kusma. Hemşirelik yaklaşımları: Sıvı replasmanı, diüretikler, bifosfonatlar.</li>
+                            </ul>
+                        </li>
+                    </ul>
+                    <h3>Cerrahi Hastalarda Özel Durumlar:</h3>
+                    <ul>
+                        <li><strong>Preoperatif Dönem:</strong> Dehidrasyon, elektrolit dengesizlikleri ameliyat öncesi düzeltilmelidir.</li>
+                        <li><strong>İntraoperatif Dönem:</strong> Kan kaybı, üçüncü boşluk kayıpları, anesteziye bağlı sıvı değişimleri.</li>
+                        <li><strong>Postoperatif Dönem:</strong> Ameliyat sonrası kanama, drenajlar, kusma, ileus gibi durumlar sıvı-elektrolit dengesini bozabilir.</li>
+                        <li><strong>Yanık Hastaları:</strong> Büyük miktarda sıvı ve elektrolit kaybı riski.</li>
+                        <li><strong>Gastrointestinal Fistüller:</strong> Ciddi sıvı ve elektrolit kayıplarına yol açar.</li>
+                    </ul>
+                    <h3>Hemşirelik Girişimleri:</h3>
+                    <ul>
+                        <li>Vital bulgu takibi (tansiyon, nabız, solunum, kapiller geri dolum).</li>
+                        <li>Sıvı alım/çıkış takibi (I/O dengesi): Saatlik idrar çıkışı, drenaj miktarları.</li>
+                        <li>Günlük kilo takibi.</li>
+                        <li>Laboratuvar değerlerinin (elektrolitler, BUN, kreatinin, hematokrit) izlenmesi.</li>
+                        <li>Cilt turgoru, mukozaların değerlendirilmesi.</li>
+                        <li>Ödem varlığının değerlendirilmesi.</li>
+                        <li>Hastanın bilinç durumu ve nörolojik durumunun takibi.</li>
+                        <li>Doktor istemine göre intravenöz sıvı ve elektrolit replasmanlarının doğru hızda ve miktarda uygulanması.</li>
+                        <li>Oral sıvı alımının teşvik edilmesi veya kısıtlanması.</li>
+                        <li>Hasta ve ailesine sıvı-elektrolit dengesinin önemi, belirtiler ve tedavi hakkında eğitim verilmesi.</li>
+                        <li>Potansiyel komplikasyonlara karşı dikkatli olma ve erken müdahale.</li>
+                    </ul>
+                    <p>Sıvı-elektrolit dengesi, cerrahi hemşireliğinin temel taşlarından biridir. Hemşireler, bu dengeyi yakından takip ederek ve uygun müdahaleleri zamanında yaparak hastaların iyileşme süreçlerine önemli katkı sağlarlar.</p>
+                </div>
+                
+                <div class="content-section" id="yara-bakimi-content"> <h2>Yara ve Hemşirelik Bakımı</h2>
+                    <p>Yara bakımı, cerrahi hemşireliğinde en temel ve önemli uygulamalardan biridir. Bu bölümde yara iyileşme süreci, yara tipleri, yara değerlendirmesi ve hemşirelik yaklaşımları detaylandırılacaktır.</p>
+                    <h3>Yara İyileşme Süreci:</h3>
+                    <p>Yara iyileşmesi, vücudun hasar görmüş dokuyu onarma ve yeniden yapılandırma sürecidir. Genellikle dört ana evrede incelenir:</p>
+                    <ol>
+                        <li><strong>Hemostaz Evresi:</strong> Yaralanma anında başlar. Kan damarları daralır (vazokonstriksiyon) ve pıhtılaşma faktörleri aktive olarak kanamanın durmasını sağlar.</li>
+                        <li><strong>Enflamasyon (İltihaplanma) Evresi:</strong> Yaralanmadan hemen sonra başlar ve birkaç gün sürer. Vücut, hasarlı bölgeyi temizlemek ve onarım sürecini başlatmak için immün hücreleri (nötrofiller, makrofajlar) bölgeye gönderir. Kızarıklık, ısı, şişlik ve ağrı gibi belirtiler görülür.</li>
+                        <li><strong>Proliferasyon (Üreme/Granülasyon) Evresi:</strong> Yaralanmadan 2-3 gün sonra başlar ve haftalarca sürebilir. Yeni kan damarları (anjiyogenez) oluşur, fibroblastlar kolajen sentezler ve granülasyon dokusu adı verilen kırmızı, granüllü bir doku oluşur. Yara kenarları içeri doğru çekilir (kontraksiyon).</li>
+                        <li><strong>Remodeling (Yeniden Şekillenme) veya Maturasyon (Olgunlaşma) Evresi:</strong> Haftalar, aylar, hatta yıllarca sürebilir. Oluşan kolajen lifleri güçlenir ve yeniden düzenlenir, yaranın gücü artar. Yara izi küçülür, solar ve daha az belirgin hale gelir. Ancak iyileşen doku asla orijinal doku kadar güçlü olmaz (genellikle %80'e kadar).</li>
+                    </ol>
+                    <h3>Yara Tipleri:</h3>
+                    <ul>
+                        <li><strong>Akut Yaralar:</strong> Cerrahi insizyonlar, travmatik yaralar (kesikler, yırtıklar). Düzenli ve beklenen bir iyileşme süreci gösterirler.</li>
+                        <li><strong>Kronik Yaralar:</strong> Basınç ülserleri (yatak yaraları), diyabetik ayak ülserleri, venöz ülserler. İyileşme süreci uzamış veya durmuş yaralardır. Enfeksiyon, dolaşım sorunları gibi faktörler iyileşmeyi engeller.</li>
+                        <li><strong>Yara Kapanma Şekilleri:</strong>
+                            <ul>
+                                <li><strong>Primer İyileşme (Birincil Niyet):</strong> Temiz, düzgün kenarlı yaralar (cerrahi insizyonlar) dikiş, zımba veya bantlarla kapatılır. Hızlı iyileşir, minimal skar bırakır.</li>
+                                <li><strong>Sekonder İyileşme (İkincil Niyet):</strong> Geniş doku kaybı olan, enfekte veya kirli yaralar açık bırakılarak granülasyon ve kontraksiyon ile iyileşir. Daha uzun sürer, daha büyük skar bırakır.</li>
+                                <li><strong>Tersiyer İyileşme (Üçüncül Niyet / Gecikmiş Primer Kapanma):</strong> Yara başlangıçta açık bırakılır (enfeksiyon riski nedeniyle), temizlendikten sonra birkaç gün sonra cerrahi olarak kapatılır.</li>
+                            </ul>
+                        </li>
+                    </ul>
+                    <h3>Yara Değerlendirmesi:</h3>
+                    <p>Yara bakımı için doğru değerlendirme şarttır. Değerlendirme şunları içermelidir:</p>
+                    <ul>
+                        <li><strong>Yara Lokalizasyonu:</strong> Vücuttaki yeri.</li>
+                        <li><strong>Boyutu:</strong> Uzunluk, genişlik, derinlik ölçüleri.</li>
+                        <li><strong>Yara Yatağının Durumu:</strong>
+                            <ul>
+                                <li><strong>Renk:</strong> Kırmızı (granülasyon), sarı (slough), siyah (nekrotik/eskar).</li>
+                                <li><strong>Doku Tipi:</strong> Granülasyon, epitel, nekrotik, slough.</li>
+                                <li><strong>Eksüda (Akıntı):</strong> Miktar (yok, az, orta, çok), tip (seröz, serosanjinöz, pürülan), renk, koku.</li>
+                            </ul>
+                        </li>
+                        <li><strong>Yara Kenarları ve Çevresi:</strong> Macerasyon (ıslanma), kızarıklık, ödem, ağrı, sıcaklık.</li>
+                        <li><strong>Enfeksiyon Belirtileri:</strong> Artan ağrı, kızarıklık, şişlik, sıcaklık, kötü koku, pürülan akıntı, ateş.</li>
+                        <li><strong>Ağrı Düzeyi:</strong> Hastanın ağrıyı değerlendirmesi.</li>
+                    </ul>
+                    <h3>Hemşirelik Bakım Girişimleri:</h3>
+                    <ul>
+                        <li><strong>Yara Temizliği:</strong> Doktor istemine veya protokollere uygun olarak steril salin veya antiseptik solüsyonlarla yara temizliği. Kontaminasyonu önlemek için aseptik tekniklere uyum.</li>
+                        <li><strong>Pansuman Uygulaması:</strong> Yara tipine ve evresine uygun pansuman malzemesi seçimi (nemli yara ortamı sağlayan, eksüdayı emen, enfeksiyonu önleyen vb.). Pansuman değişim sıklığının belirlenmesi.</li>
+                        <li><strong>Debridman:</strong> Nekrotik dokuların uzaklaştırılması (mekanik, enzimatik, otolitik, cerrahi).</li>
+                        <li><strong>Enfeksiyon Kontrolü:</strong> Aseptik tekniklere kesinlikle uyulması, el hijyeni, enfeksiyon belirtileri açısından yaranın düzenli takibi, gerekirse kültür alınması ve antibiyotik tedavisine destek.</li>
+                        <li><strong>Ağrı Yönetimi:</strong> Pansuman değişimi öncesi ağrı kesici uygulaması, pozisyonlama.</li>
+                        <li><strong>Beslenme Desteği:</strong> Yara iyileşmesi için protein, vitamin (C, A), mineral (çinko) açısından zengin beslenme. Gerekirse beslenme desteği (oral, enteral, parenteral).</li>
+                        <li><strong>Kan Şekeri Kontrolü:</strong> Diyabetik hastalarda kan şekeri kontrolü, yara iyileşmesi için esastır.</li>
+                        <li><strong>Basınç Azaltma:</strong> Basınç ülseri riskini önlemek veya yönetmek için pozisyon değişimi, özel yataklar ve minderler kullanma.</li>
+                        <li><strong>Hasta Eğitimi:</strong> Yara bakımı teknikleri, enfeksiyon belirtileri, beslenme ve yaşam tarzı değişiklikleri hakkında hasta ve ailesine detaylı eğitim.</li>
+                        <li><strong>Dokümantasyon:</strong> Yara durumunun, yapılan bakımların, hastanın yanıtının ve planların detaylı ve düzenli bir şekilde kaydedilmesi.</li>
+                    </ul>
+                    <p>Etkili yara bakımı, cerrahi hastalarının iyileşme sürecini hızlandırır, enfeksiyon riskini azaltır ve hastanın yaşam kalitesini artırır. Hemşireler, bu süreçte multidisipliner ekibin önemli bir parçasıdır.</p>
+                </div>
+
+                <div class="content-section" id="cerrahi-enfeksiyonlar-content"> <h2>Cerrahi Enfeksiyonlar ve Önlenmesi</h2>
+                    <p>Cerrahi enfeksiyonlar, ameliyat sonrası en sık görülen komplikasyonlardan olup, hasta morbidite ve mortalitesini önemli ölçüde artırır. Bu bölümde cerrahi enfeksiyonların türleri, risk faktörleri, belirtileri ve önlenmesine yönelik hemşirelik yaklaşımları ele alınacaktır.</p>
+                    <h3>Cerrahi Enfeksiyon Tipleri:</h3>
+                    <ul>
+                        <li><strong>Cerrahi Alan Enfeksiyonları (CAE):</strong> Ameliyat sonrası kesi bölgesinde veya daha derin dokularda gelişen enfeksiyonlardır.
+                            <ul>
+                                <li><strong>Yüzeyel İnsizyonel CAE:</strong> Deri ve cilt altı dokuyu etkiler.</li>
+                                <li><strong>Derin İnsizyonel CAE:</strong> Fasya ve kas tabakalarını etkiler.</li>
+                                <li><strong>Organ/Boşluk CAE:</strong> Ameliyat edilen organ veya vücut boşluğunda gelişir.</li>
+                            </ul>
+                        </li>
+                        <li><strong>Diğer Hastane Kaynaklı Enfeksiyonlar (HAİ):</strong> Cerrahi hastalarında görülebilen diğer enfeksiyonlar:
+                            <ul>
+                                <li>Üriner Sistem Enfeksiyonları (İdrar sondası ilişkili)</li>
+                                <li>Ventilatör İlişkili Pnömoni (VAP)</li>
+                                <li>Santral Kateter İlişkili Kan Dolaşımı Enfeksiyonları (CLABSI)</li>
+                                <li>Clostridium difficile ilişkili ishal (CDAD)</li>
+                            </ul>
+                        </li>
+                    </ul>
+                    <h3>Risk Faktörleri:</h3>
+                    <ul>
+                        <li><strong>Hasta İlişkili Faktörler:</strong> İleri yaş, obezite, diyabet, malnütrisyon, immünosüpresyon, sigara kullanımı, eşlik eden kronik hastalıklar.</li>
+                        <li><strong>Cerrahi İlişkili Faktörler:</strong> Ameliyatın aciliyeti, süresi, kan kaybı, geniş cerrahi alan, yabancı cisim implantasyonu, yetersiz hemostaz, uygunsuz antibiyotik profilaksisi.</li>
+                        <li><strong>Hastaneye Bağlı Faktörler:</strong> Zayıf el hijyeni, yetersiz sterilizasyon/dezenfeksiyon, uzun hastanede kalış süresi, yoğun bakım ünitesinde yatış.</li>
+                    </ul>
+                    <h3>Belirtiler:</h3>
+                    <p>Cerrahi enfeksiyon belirtileri, enfeksiyonun türüne ve şiddetine göre değişir, ancak genel olarak şunları içerir:</p>
+                    <ul>
+                        <li><strong>Lokal Belirtiler (CAE için):</strong> Kızarıklık (rubor), ısı artışı (calor), şişlik (tümör), ağrı (dolor), fonksiyon kaybı (functio laesa), pürülan akıntı.</li>
+                        <li><strong>Sistemik Belirtiler:</strong> Ateş, titreme, taşikardi, hipotansiyon, lökositoz (kan tahlilinde beyaz küre artışı), genel durum bozukluğu.</li>
+                    </ul>
+                    <h3>Hemşirelikte Enfeksiyon Önleme ve Kontrol Girişimleri:</h3>
+                    <p>Hemşireler, cerrahi enfeksiyonların önlenmesinde kritik bir role sahiptir. Girişimler hem preoperatif, hem intraoperatif hem de postoperatif dönemi kapsar.</p>
+                    <h4>Preoperatif Dönem:</h4>
+                    <ul>
+                        <li><strong>Hasta Eğitimi:</strong> Ameliyat öncesi duş, tüy temizliği (gerekliyse ve traşsız), sigara bırakma, beslenme optimizasyonu hakkında bilgilendirme.</li>
+                        <li><strong>Hijyen:</strong> Hastanın ameliyat öncesi antiseptik solüsyonla banyo yapmasını sağlama.</li>
+                        <li><strong>Cilt Hazırlığı:</strong> Ameliyat bölgesinin uygun antiseptik solüsyonlarla temizlenmesi ve kurulanması.</li>
+                        <li><strong>Kronik Hastalık Yönetimi:</strong> Diyabetli hastalarda kan şekeri kontrolünün sağlanması.</li>
+                    </ul>
+                    <h4>İntraoperatif Dönem:</h4>
+                    <ul>
+                        <li><strong>Asepsi ve Steril Teknik:</strong> Cerrahi ekibin steril giysiler giymesi, steril eldiven ve aletlerin kullanılması, steril alanın korunması.</li>
+                        <li><strong>El Hijyeni:</strong> Cerrahi el yıkamanın ve alkol bazlı el antiseptiklerinin doğru ve etkili kullanımı.</li>
+                        <li><strong>Cerrahi Maske ve Bone Kullanımı:</strong> Ağız ve burun salgılarının yayılmasını engellemek.</li>
+                        <li><strong>Ameliyathane Ortam Kontrolü:</strong> Hava kalitesinin, sıcaklığın ve nemin uygun düzeyde tutulması.</li>
+                        <li><strong>Antibiyotik Profilaksisi:</strong> Doktor istemine göre cerrahi öncesi uygun antibiyotiğin zamanında ve doğru dozda uygulanmasının sağlanması.</li>
+                        <li><strong>Kan Kaybının Azaltılması:</strong> İyi hemostazın sağlanması.</li>
+                        <li><strong>Vücut Isısının Yönetimi:</strong> Hipoterminin önlenmesi, çünkü hipotermi immün fonksiyonları bozabilir.</li>
+                    </ul>
+                    <h4>Postoperatif Dönem:</h4>
+                    <ul>
+                        <li><strong>Yara Bakımı:</strong> Steril pansuman teknikleri, yaranın düzenli kontrolü, enfeksiyon belirtileri açısından izlem.</li>
+                        <li><strong>El Hijyeni:</strong> Hasta bakımı öncesi ve sonrası, pansuman değişimleri gibi her uygulamada el hijyenine kesinlikle uyulması.</li>
+                        <li><strong>Dren ve Kateter Bakımı:</strong> İdrar sondası, santral venöz kateterler, cerrahi drenler gibi invaziv cihazların bakımı ve enfeksiyon önleme protokollerine uyum. Gereksiz kateterlerin erken çıkarılması.</li>
+                        <li><strong>Solunum Egzersizleri:</strong> Derin nefes alma ve öksürme egzersizleri ile atelektazi ve pnömoni önlenmesi.</li>
+                        <li><strong>Erken Mobilizasyon:</strong> Kan dolaşımını artırarak enfeksiyon riskini azaltır.</li>
+                        <li><strong>Beslenme Desteği:</strong> Yeterli beslenme, bağışıklık sistemini destekler.</li>
+                        <li><strong>Kan Şekeri Kontrolü:</strong> Hiperglisemi, enfeksiyon riskini artırır.</li>
+                        <li><strong>Hasta ve Ailesi Eğitimi:</strong> Enfeksiyon belirtileri ve evde yara bakımı hakkında bilgilendirme.</li>
+                        <li><strong>Antibiyotik Kullanımı:</strong> Gereksiz antibiyotik kullanımından kaçınma ve antibiyotik direncinin önlenmesine katkı.</li>
+                    </ul>
+                    <p>Cerrahi enfeksiyonların önlenmesi, hemşirelerin her aşamada titizlikle görevlerini yerine getirmesini gerektiren bir ekip işidir. Standardize edilmiş protokollerin uygulanması ve sürekli eğitim, enfeksiyon oranlarının düşürülmesinde anahtar rol oynar.</p>
+                </div>
+
+                <div class="content-section" id="asepsi-content"> <h2>Asepsi ve Aseptik Yöntemler</h2>
+                    <p>Asepsi, mikroorganizmaların bir bölgeye girişini veya çoğalmasını önleyerek enfeksiyonu engellemeyi amaçlayan yöntemler bütünüdür. Cerrahi hemşireliğinde aseptik teknikler, hastaların enfeksiyon riskini minimize etmek için hayati öneme sahiptir. Bu bölümde asepsi kavramı, çeşitleri ve aseptik yöntemler detaylı olarak incelenecektir.</p>
+                    <h3>Asepsi Nedir?</h3>
+                    <p><strong>Asepsi</strong>, patojen mikroorganizmaların bulunmadığı veya üremesinin engellendiği bir durumun sağlanmasıdır. Bu, enfeksiyonların yayılmasını önlemek için kullanılan tüm uygulamaları kapsar.</p>
+                    <h3>Asepsi Çeşitleri:</h3>
+                    <ul>
+                        <li><strong>Tıbbi Asepsi (Temiz Teknik):</strong> Mikroorganizmaların sayısını azaltmayı ve yayılmasını önlemeyi amaçlar. El yıkama, eldiven giyme, dekontaminasyon gibi rutin uygulamaları içerir. Kontamine alanlardan mikroorganizmaların yayılmasını engellemek için kullanılır.</li>
+                        <li><strong>Cerrahi Asepsi (Steril Teknik):</strong> Mikroorganizmaların tamamen ortadan kaldırılmasını veya steril bir alana girişlerinin engellenmesini amaçlar. Ameliyathaneler, invaziv girişimler (kateter takma, yara bakımı) gibi durumlarda uygulanır. Steril eldiven, önlük, örtü ve alet kullanımı bu kapsamdadır.</li>
+                    </ul>
+                    <h3>Aseptik Yöntemlerin Temel Prensipleri:</h3>
+                    <ul>
+                        <li><strong>Steril Alanın Korunması:</strong> Yalnızca steril malzemeler steril alana girebilir. Steril bir nesne kontamine bir nesneye dokunursa kontamine olur.</li>
+                        <li><strong>Sıvıların Kontaminasyonu:</strong> Sıvılar, steril olmayan yüzeylere nüfuz ettiklerinde (örneğin ıslanan bir örtü) veya üzerine damladıklarında kontaminasyona yol açabilir.</li>
+                        <li><strong>Steril Olmayan Nesnelerden Uzak Durma:</strong> Steril alanın üzerinden steril olmayan hiçbir nesne geçirilmemelidir.</li>
+                        <li><strong>Kenar ve Uç Kısımların Kontaminasyonu:</strong> Bir steril paketin kenarları veya bir steril örtünün kenarları genellikle steril kabul edilmez.</li>
+                        <li><strong>Görsel Kontrol:</strong> Steril paketlerin bütünlüğü ve son kullanma tarihleri kontrol edilmelidir. Ambalajı yırtılmış, ıslanmış veya tarihi geçmiş malzemeler steril kabul edilmez.</li>
+                        <li><strong>Sterilite Şüphesi:</strong> Steril olduğundan şüphelenilen her şey kontamine kabul edilmelidir.</li>
+                    </ul>
+                    <h3>Hemşirelikte Aseptik Yöntemler ve Uygulamalar:</h3>
+                    <h4>El Hijyeni:</h4>
+                    <ul>
+                        <li><strong>Sosyal El Yıkama:</strong> Sabun ve su ile en az 20 saniye.</li>
+                        <li><strong>Hijyenik El Yıkama:</strong> Alkol bazlı el antiseptikleri ile veya sabun ve su ile.</li>
+                        <li><strong>Cerrahi El Yıkama:</strong> Ameliyat öncesi, belirli bir süre ve özel antiseptik solüsyonlarla yapılan, dirsekleri de kapsayan detaylı yıkama.</li>
+                    </ul>
+                    <h4>Eldiven Kullanımı:</h4>
+                    <ul>
+                        <li><strong>Temiz Eldiven:</strong> Kan, vücut sıvıları ve bütünlüğü bozulmuş ciltle temasta kullanılır (örneğin, rutin enjeksiyon, non-steril yara bakımı).</li>
+                        <li><strong>Steril Eldiven:</strong> İnvaziv girişimler, cerrahi alanla temas, steril yara bakımı, kateterizasyon gibi durumlarda kullanılır.</li>
+                    </ul>
+                    <h4>Kişisel Koruyucu Ekipman (KKE):</h4>
+                    <ul>
+                        <li><strong>Maske:</strong> Solunum yolu salgılarının yayılımını önler.</li>
+                        <li><strong>Önlük:</strong> Vücut sıvıları ve mikroorganizmalarla teması engeller. Cerrahi önlükler steril olmalıdır.</li>
+                        <li><strong>Bone/Şapka:</strong> Saç ve kafa derisindeki mikroorganizmaların yayılımını engeller.</li>
+                        <li><strong>Gözlük/Siper:</strong> Göz ve yüze sıçrayabilecek sıvı ve partiküllerden korunma.</li>
+                    </ul>
+                    <h4>Yara Bakımında Aseptik Teknikler:</h4>
+                    <ul>
+                        <li>Pansuman değişimi öncesi ve sonrası el hijyeni.</li>
+                        <li>Steril pansuman setleri ve malzemelerinin kullanılması.</li>
+                        <li>Yara çevresini kontamine etmeden temiz yaranın ortasından dışa doğru tek yönlü temizlik.</li>
+                        <li>Steril eldiven ve gerekli durumlarda steril önlük kullanımı.</li>
+                        <li>Kullanılan malzemelerin uygun şekilde atılması.</li>
+                    </ul>
+                    <h4>Kateter Bakımında Asepsi:</h4>
+                    <ul>
+                        <li>Üriner kateter, santral venöz kateter gibi invaziv cihazların takılması ve bakımı sırasında steril tekniklere titizlikle uyulması.</li>
+                        <li>Kateter giriş yerlerinin düzenli olarak antiseptik solüsyonlarla temizlenmesi ve steril pansumanla kapatılması.</li>
+                        <li>Kateterlerin gereksiz yere tutulmasından kaçınılması ve endikasyon kalkar kalkmaz çıkarılması.</li>
+                    </ul>
+                    <h4>Ortam Dezenfeksiyonu ve Sterilizasyon:</h4>
+                    <ul>
+                        <li>Yüzeylerin düzenli olarak uygun dezenfektanlarla temizlenmesi.</li>
+                        <li>Cerrahi aletlerin ve malzemelerin sterilizasyon (mikroorganizmaların tamamen yok edilmesi) veya yüksek düzey dezenfeksiyon (patojen mikroorganizmaların çoğunun yok edilmesi) işlemlerine tabi tutulması.</li>
+                    </ul>
+                    <p>Asepsi ve aseptik yöntemler, cerrahi hemşireliğinin temelini oluşturur. Bu prensiplere titizlikle uyulması, hastane enfeksiyonlarını önlemede ve hasta güvenliğini sağlamada anahtar rol oynar. Her hemşirenin bu konudaki bilgi ve becerilerini güncel tutması ve uygulamada göstermesi esastır.</p>
+                </div>
+
+                <div class="content-section" id="perioperatif-bakim-content"> <h2>Perioperatif Hemşirelik Bakımı</h2>
+                    <p>Perioperatif hemşirelik bakımı, cerrahi sürecin tüm aşamalarını kapsayan (ameliyat öncesi, sırası ve sonrası) kapsamlı bir bakım modelidir. Bu bütüncül yaklaşım, hastanın güvenliğini, konforunu ve optimal iyileşmesini sağlamayı hedefler. Hemşireler, bu üç fazda da hastanın fizyolojik ve psikolojik ihtiyaçlarını karşılamak üzere kilit bir rol oynar.</p>
+                    <h3>Perioperatif Dönemler ve Hemşirelik Yaklaşımları:</h3>
+                    <h4>1. Preoperatif Dönem (Ameliyat Öncesi):</h4>
+                    <p>Hastanın ameliyata hazırlanma aşamasıdır. Amaç, hastayı hem fiziksel hem de psikolojik olarak ameliyata ve sonrası döneme hazırlamaktır.</p>
+                    <ul>
+                        <li><strong>Hasta Değerlendirmesi:</strong>
+                            <ul>
+                                <li><strong>Öykü Alma:</strong> Geçmiş hastalıklar, cerrahiler, alerjiler, kullandığı ilaçlar (özellikle antikoagülanlar, diyabet ilaçları), sigara/alkol kullanımı, beslenme durumu.</li>
+                                <li><strong>Fizik Muayene:</strong> Vital bulgular, sistemik muayene, risk faktörlerinin belirlenmesi.</li>
+                                <li><strong>Psikososyal Değerlendirme:</strong> Anksiyete, korkular, beklentiler, destek sistemleri.</li>
+                            </ul>
+                        </li>
+                        <li><strong>Hasta Eğitimi:</strong>
+                            <ul>
+                                <li>Ameliyat süreci ve sonrası beklentiler hakkında bilgi (açlık, ağrı, drenler, kateterler vb.).</li>
+                                <li>Derin nefes alma ve öksürme egzersizleri (pulmoner komplikasyonları önlemek için).</li>
+                                <li>Erken mobilizasyonun önemi ve bacak egzersizleri (venöz tromboemboli önlenmesi için).</li>
+                                <li>Ağrı yönetimi yöntemleri.</li>
+                            </ul>
+                        </li>
+                        <li><strong>Fiziksel Hazırlıklar:</strong>
+                            <ul>
+                                <li>Açlık durumu kontrolü.</li>
+                                <li>Barsak ve cilt hazırlığı (gerekliyse).</li>
+                                <li>Kişisel eşyaların güvenliği (protez, takı vb.).</li>
+                                <li>Preoperatif ilaçların uygulanması (sedatifler, antibiyotik profilaksisi).</li>
+                                <li>Onam formlarının kontrolü.</li>
+                            </ul>
+                        </li>
+                    </ul>
+                    <h4>2. İntraoperatif Dönem (Ameliyat Sırası):</h4>
+                    <p>Hastanın ameliyathaneye kabulünden, anestezinin verilmesi, cerrahi girişimin yapılması ve hastanın derlenmeye alınmasına kadar olan süreçtir. Amaç, steril bir ortamda güvenli ve etkili cerrahi bakımı sağlamaktır.</p>
+                    <ul>
+                        <li><strong>Hasta Kabulü ve Güvenliği:</strong>
+                            <ul>
+                                <li>Hasta kimlik doğrulaması (doğru hasta, doğru taraf, doğru prosedür).</li>
+                                <li>Cerrahi pozisyonun verilmesi ve güvenliğin sağlanması.</li>
+                                <li>Isı kaybını önleyici önlemler (battaniye, ısıtıcı).</li>
+                            </ul>
+                        </li>
+                        <li><strong>Asepsi ve Steril Teknik:</strong>
+                            <ul>
+                                <li>Steril alanın korunması ve tüm aseptik prensiplere uyum.</li>
+                                <li>Cerrahi ekibin steril giyinme ve el yıkama kurallarına riayeti.</li>
+                            </ul>
+                        </li>
+                        <li><strong>Monitorizasyon ve İzlem:</strong>
+                            <ul>
+                                <li>Vital bulguların, kan kaybının, sıvı dengesinin sürekli takibi.</li>
+                                <li>Anestezi ekibine destek ve hastanın fizyolojik yanıtlarının izlenmesi.</li>
+                            </ul>
+                        </li>
+                        <li><strong>Cerrahi Ekibe Destek:</strong>
+                            <ul>
+                                <li>Cerrahi aletlerin hazırlanması ve doğru sayımı.</li>
+                                <li>Cerrahi alanın hazırlanması.</li>
+                                <li>Doku örneklerinin toplanması ve doğru etiketlenmesi.</li>
+                                <li>Gereksiz ses ve hareketten kaçınma.</li>
+                            </ul>
+                        </li>
+                    </ul>
+                    <h4>3. Postoperatif Dönem (Ameliyat Sonrası):</h4>
+                    <p>Ameliyatın bitiminden, hastanın derlenme ünitesinden (uyanma odası) taburcu olmasına ve evde veya serviste iyileşme sürecinin devamına kadar olan süreci kapsar. Amaç, hastanın cerrahiden güvenli bir şekilde uyanmasını sağlamak, komplikasyonları önlemek ve iyileşmeyi desteklemektir.</p>
+                    <ul>
+                        <li><strong>Derlenme Ünitesi (PACU) Bakımı:</strong>
+                            <ul>
+                                <li><strong>Hava Yolu ve Solunum:</strong> Hava yolunun açık kalması, solunumun etkinliğini değerlendirme.</li>
+                                <li><strong>Dolaşım:</strong> Vital bulguların, kan basıncının, nabzın düzenli takibi, kanama kontrolü.</li>
+                                <li><strong>Bilinç Durumu:</strong> Oryantasyon, uyanıklık düzeyi.</li>
+                                <li><strong>Ağrı Yönetimi:</strong> Ağrının değerlendirilmesi ve etkin ağrı kesici uygulamaları.</li>
+                                <li><strong>Bulantı/Kusma Kontrolü:</strong> Antiemetiklerin uygulanması.</li>
+                                <li><strong>Vücut Sıcaklığı:</strong> Hipoterminin önlenmesi ve tedavisi.</li>
+                                <li><strong>Drenaj ve Yara Kontrolü:</strong> Cerrahi alandan gelen drenajın takibi, yara pansumanının kontrolü.</li>
+                            </ul>
+                        </li>
+                        <li><strong>Servis Bakımı:</strong>
+                            <ul>
+                                <li>Vital bulgu, bilinç durumu, sıvı-elektrolit dengesi, yara durumu ve ağrı takibinin devamı.</li>
+                                <li>Mobilizasyonun teşviki.</li>
+                                <li>Beslenme desteği ve barsak fonksiyonlarının takibi.</li>
+                                <li>Komplikasyonların (enfeksiyon, kanama, DVT, pulmoner komplikasyonlar) erken tanınması ve müdahalesi.</li>
+                                <li>Hasta ve aileye taburculuk eğitimi (ilaçlar, yara bakımı, aktivite kısıtlamaları, dikkat edilmesi gereken belirtiler).</li>
+                            </ul>
+                        </li>
+                    </ul>
+                    <p>Perioperatif hemşirelik, sürekli bir değerlendirme, planlama, uygulama ve değerlendirme döngüsüdür. Hemşirelerin multidisipliner ekiple yakın iş birliği, hasta odaklı yaklaşımı ve kanıta dayalı uygulamaları benimsemesi, cerrahi sonuçlarını doğrudan etkileyen faktörlerdir.</p>
+                </div>
+
+                <div class="content-section" id="solunum-cerrahisi-content"> <h2>Solunum Sisteminin Cerrahi Hastalıkları ve Hemşirelik Bakımı</h2>
+                    <p>Solunum sisteminin cerrahi hastalıkları, akciğerler, plevra, mediasten ve toraks duvarını etkileyen durumları kapsar. Bu tür cerrahiler, solunum fonksiyonlarını doğrudan etkilediği için kapsamlı hemşirelik bakımı gerektirir. Bu bölümde yaygın solunum cerrahileri ve hemşirelik yaklaşımları ele alınacaktır.</p>
+                    <h3>Yaygın Cerrahi Durumlar:</h3>
+                    <ul>
+                        <li><strong>Akciğer Kanseri Cerrahisi:</strong> Lobektomi (bir lobun çıkarılması), pnömonektomi (tüm akciğerin çıkarılması), segmentektomi (bir segmentin çıkarılması).</li>
+                        <li><strong>Plevral Efizyon (Sıvı Birikimi) ve Pnömotoraks (Akciğer Sönmesi) Tedavisi:</strong> Tüp torakostomi (göğüs tüpü takılması), plörodez (plevral boşluğun kapatılması).</li>
+                        <li><strong>Ampiyem (Plevral Enfeksiyon):</strong> Drenaj ve dekürtikasyon.</li>
+                        <li><strong>Bronşektazi Cerrahisi:</strong> Hasarlı akciğer bölgelerinin çıkarılması.</li>
+                        <li><strong>Akciğer Biyopsisi:</strong> Tanı amaçlı cerrahi girişimler.</li>
+                        <li><strong>Toraks Travmaları:</strong> Kostal kırıklar, hemotoraks (kan birikimi), pnömotoraks.</li>
+                    </ul>
+                    <h3>Cerrahi Öncesi (Preoperatif) Hemşirelik Bakımı:</h3>
+                    <ul>
+                        <li><strong>Solunum Fonksiyonunun Değerlendirilmesi:</strong> Solunum hızı, ritmi, derinliği, oksijen satürasyonu, solunum sesleri, dispne varlığı.</li>
+                        <li><strong>Öksürük ve Balgam Değerlendirmesi:</strong> Miktar, renk, kıvam.</li>
+                        <li><strong>Pulmoner Hijyen Eğitimi:</strong> Derin nefes alma egzersizleri (inspiratuar spirometre kullanımı), öksürük teknikleri (kontrollü ve etkili öksürük), pozisyonlama.</li>
+                        <li><strong>Sigara Bırakma Teşviki:</strong> Ameliyattan en az birkaç hafta önce bırakılması komplikasyon riskini azaltır.</li>
+                        <li><strong>Anksiyete Yönetimi:</strong> Hasta ve ailesine cerrahi süreç hakkında bilgi verme, sorularını yanıtlama.</li>
+                        <li><strong>Beslenme Durumunun Değerlendirilmesi:</strong> Yetersiz beslenme iyileşmeyi olumsuz etkileyebilir.</li>
+                    </ul>
+                    <h3>Cerrahi Sonrası (Postoperatif) Hemşirelik Bakımı:</h3>
+                    <ul>
+                        <li><strong>Hava Yolu ve Solunum Yönetimi:</strong>
+                            <ul>
+                                <li><strong>Sık Vital Bulgu ve Solunum Değerlendirmesi:</strong> Özellikle ilk 24-48 saatte.</li>
+                                <li><strong>Etkili Ağrı Yönetimi:</strong> Göğüs ağrısı, derin nefes alma ve öksürmeyi engelleyebilir. Analjeziklerin düzenli uygulanması.</li>
+                                <li><strong>Derin Nefes Alma ve Öksürme Egzersizleri:</strong> Düzenli ve teşvik edici uygulama.</li>
+                                <li><strong>Pozisyonlama:</strong> Hastayı yarı Fowler veya Fowler pozisyonunda tutarak solunumu kolaylaştırma. Lobektomi/segmentektomi sonrası iyi akciğerin aşağıda kalmasını sağlama (doktor istemine göre).</li>
+                                <li><strong>Oksijen Tedavisi:</strong> Oksijen satürasyonunu normal aralıkta tutmak için.</li>
+                                <li><strong>Balıkçık Atımı:</strong> Yatakbaşı aspiratörün hazır bulundurulması, gerektiğinde aspirasyon yapılması.</li>
+                            </ul>
+                        </li>
+                        <li><strong>Göğüs Tüpü (Toraks Dreni) Bakımı:</strong>
+                            <ul>
+                                <li>Drenaj miktarını, rengini ve karakterini düzenli olarak takip etme ve kaydetme.</li>
+                                <li>Sualtı drenaj sisteminin çalışır durumda olduğundan (su seviyesi, hava kaçağı, dalgalanma) emin olma.</li>
+                                <li>Drenaj tüpünün bükülmediğini veya tıkanmadığını kontrol etme.</li>
+                                <li>Pansumanın steril, kuru ve sağlam olduğundan emin olma.</li>
+                                <li>Gerektiğinde ve doktor istemine göre drenaj tüpünü "milking" veya "stripping" etme (güncel protokoller genellikle önermez, sadece sıkışma durumunda).</li>
+                            </ul>
+                        </li>
+                        <li><strong>Komplikasyonların İzlenmesi:</strong>
+                            <ul>
+                                <li><strong>Pnömotoraks/Hemotoraks:</strong> Solunum güçlüğü, artan göğüs ağrısı, hipotansiyon.</li>
+                                <li><strong>Enfeksiyon (Pnömoni, Ampiyem):</strong> Ateş, titreme, balgam artışı, lökositoz.</li>
+                                <li><strong>Atelektazi:</strong> Azalmış solunum sesleri, ateş.</li>
+                                <li><strong>Kardiyak Aritmiler:</strong> Özellikle yaşlı hastalarda.</li>
+                            </ul>
+                        </li>
+                        <li><strong>Mobilizasyon:</strong> Erken mobilizasyonun teşviki (oturma, yürüme) derin ven trombozu ve pulmoner komplikasyon riskini azaltır.</li>
+                        <li><strong>Sıvı ve Beslenme:</strong> Yeterli hidrasyon, beslenme desteği.</li>
+                        <li><strong>Hasta Eğitimi:</strong> Taburculuk sonrası dikkat edilmesi gerekenler, ilaç kullanımı, egzersizler, semptom takibi.</li>
+                    </ul>
+                    <p>Solunum sisteminin cerrahi hastalıklarında hemşirelik bakımı, hastanın solunum fonksiyonlarının korunması ve iyileştirilmesine odaklanır. Kapsamlı değerlendirme, etkili müdahaleler ve hasta eğitimi, hastaların başarılı bir iyileşme süreci geçirmesi için temeldir.</p>
+                </div>
+
+                <div class="content-section" id="sindirim-cerrahisi-content"> <h2>Sindirim Sisteminin Cerrahi Hastalıkları ve Hemşirelik Bakımı</h2>
+                    <p>Sindirim sistemi cerrahisi, özofagus, mide, ince ve kalın bağırsaklar, karaciğer, pankreas ve safra kesesi gibi organları etkileyen durumların tedavisini kapsar. Bu cerrahiler, beslenme, sıvı-elektrolit dengesi ve eliminasyon gibi temel fizyolojik süreçleri etkileyebilir, bu nedenle kapsamlı hemşirelik bakımı hayati önem taşır.</p>
+                    <h3>Yaygın Cerrahi Durumlar:</h3>
+                    <ul>
+                        <li><strong>Özofagus Cerrahisi:</strong> Özofajektomi (özofagus kanseri, striktürler için).</li>
+                        <li><strong>Mide Cerrahisi:</strong> Gastrektomi (mide kanseri, ülserler için), fundoplikasyon (GERD için).</li>
+                        <li><strong>İnce Bağırsak Cerrahisi:</strong> Rezeksiyonlar (Crohn hastalığı, tümörler, obstrüksiyonlar), apendektomi.</li>
+                        <li><strong>Kalın Bağırsak Cerrahisi:</strong> Kolektomi (kolon kanseri, divertikülit, inflamatuar bağırsak hastalıkları), ostomi (kolostomi, ileostomi) oluşturulması.</li>
+                        <li><strong>Karaciğer Cerrahisi:</strong> Hepatektomi (karaciğer tümörleri, kistler), karaciğer transplantasyonu.</li>
+                        <li><strong>Pankreas Cerrahisi:</strong> Pankreatektomi (pankreas kanseri, kistler), Whipple prosedürü.</li>
+                        <li><strong>Safra Kesesi ve Safra Yolları Cerrahisi:</strong> Kolesistektomi (safra kesesi taşları, kolesistit), koledokostomi.</li>
+                        <li><strong>Herni Onarımı:</strong> Fıtıkların cerrahi düzeltilmesi.</li>
+                    </ul>
+                    <h3>Cerrahi Öncesi (Preoperatif) Hemşirelik Bakımı:</h3>
+                    <ul>
+                        <li><strong>Beslenme Durumunun Değerlendirilmesi:</strong> Malnütrisyon riski, kilo kaybı, anemi. Gerekirse beslenme desteği (enteral/parenteral).</li>
+                        <li><strong>Sıvı-Elektrolit Dengesinin Düzeltilmesi:</strong> Dehidrasyon veya elektrolit dengesizlikleri için IV sıvı tedavisi.</li>
+                        <li><strong>Barsak Hazırlığı:</strong> Doktor istemine göre lavman veya oral barsak temizleyicileri (özellikle kolon cerrahisi öncesi).</li>
+                        <li><strong>İlaç Yönetimi:</strong> Kronik hastalık ilaçları (diyabet, kalp vb.) ve kan sulandırıcıların düzenlenmesi.</li>
+                        <li><strong>Stoma Eğitimi (Gerekliyse):</strong> Ostomi yapılacak hastalara stoma bakımı, adaptasyon ve yaşam tarzı değişiklikleri hakkında bilgi.</li>
+                        <li><strong>Anksiyete ve Korku Yönetimi:</strong> Ameliyat süreci ve sonrası hakkında bilgilendirme, soruları yanıtlama.</li>
+                    </ul>
+                    <h3>Cerrahi Sonrası (Postoperatif) Hemşirelik Bakımı:</h3>
+                    <ul>
+                        <li><strong>Vital Bulgu Takibi:</strong> Kanama, şok, enfeksiyon belirtileri açısından düzenli izlem.</li>
+                        <li><strong>Ağrı Yönetimi:</strong> Cerrahi alandan kaynaklanan ağrının etkin yönetimi, hareketliliği ve derin nefes almayı kolaylaştırmak için.</li>
+                        <li><strong>Sıvı ve Elektrolit Dengesi:</strong>
+                            <ul>
+                                <li>IV sıvı replasmanının takibi.</li>
+                                <li>Nazogastrik (NG) drenajın miktarı, rengi, karakteri.</li>
+                                <li>Drenaj miktarlarının takibi (cerrahi drenler, T-tüp drenajı vb.).</li>
+                                <li>İdrar çıkışının izlenmesi.</li>
+                                <li>Laboratuvar testlerinin (elektrolitler, BUN, kreatinin, albümin) takibi.</li>
+                            </ul>
+                        </li>
+                        <li><strong>Gastrointestinal Fonksiyonların İzlenmesi:</strong>
+                            <ul>
+                                <li>Barsak seslerinin dinlenmesi, gaz ve defekasyon varlığı.</li>
+                                <li>Bulantı, kusma ve abdominal distansiyon (karın şişliği) belirtileri.</li>
+                                <li>NG tüpün açıklığı ve drenajı.</li>
+                                <li>Oral alıma geçişin kademeli olarak yapılması (doktor istemine göre).</li>
+                            </ul>
+                        </li>
+                        <li><strong>Yara Bakımı:</strong> Cerrahi insizyonun enfeksiyon belirtileri açısından düzenli kontrolü, steril pansuman değişimleri.</li>
+                        <li><strong>Stoma Bakımı (Gerekliyse):</strong>
+                            <ul>
+                                <li>Stomanın rengi, şekli ve boyutu (pembe-kırmızı, nemli olmalı).</li>
+                                <li>Cilt bütünlüğünün korunması.</li>
+                                <li>Uygun torba sisteminin seçimi ve uygulanması.</li>
+                                <li>Hasta ve ailesine stoma bakımı konusunda pratik eğitim ve psikolojik destek.</li>
+                            </ul>
+                        </li>
+                        <li><strong>Erken Mobilizasyon:</strong> Barsak motilitesini artırır ve venöz tromboemboli riskini azaltır.</li>
+                        <li><strong>Beslenme Desteği:</strong> Yeterli kalori, protein ve vitamin alımını sağlamak için beslenme uzmanıyla işbirliği.</li>
+                        <li><strong>Komplikasyonların İzlenmesi:</strong>
+                            <ul>
+                                <li>Kanama, enfeksiyon, anastomoz kaçağı, ileus (barsak tıkanıklığı), derin ven trombozu (DVT), pulmoner komplikasyonlar.</li>
+                            </ul>
+                        </li>
+                        <li><strong>Hasta Eğitimi ve Taburculuk Planlaması:</strong> Diyet kısıtlamaları, ilaç yönetimi, yara/stoma bakımı, aktivite kısıtlamaları, dikkat edilmesi gereken belirtiler, takip randevuları.</li>
+                    </ul>
+                    <p>Sindirim sistemi cerrahisi geçiren hastaların hemşirelik bakımı, kapsamlı değerlendirme, yakın takip ve bireyselleştirilmiş planlama gerektirir. Hemşireler, bu hastaların komplikasyonlardan korunması ve yaşam kalitelerinin artırılmasında kritik bir rol oynar.</p>
+                </div>
+
+                <div class="content-section" id="ortopedi-content"> <h2>Ortopedi Hastalıkları ve Hemşirelik Bakımı</h2>
+                    <p>Ortopedi, kas-iskelet sistemi hastalıkları ve yaralanmalarıyla ilgilenen tıp dalıdır. Ortopedik cerrahi geçiren hastalar, ağrı, hareket kısıtlılığı, kanama ve enfeksiyon gibi çeşitli komplikasyon riskleri taşırlar. Hemşirelik bakımı, hastaların fonksiyonel bağımsızlıklarını geri kazanmalarını sağlamaya odaklanır.</p>
+                    <h3>Yaygın Ortopedik Hastalıklar ve Cerrahiler:</h3>
+                    <ul>
+                        <li><strong>Kırıklar:</strong> Açık veya kapalı redüksiyon, internal fiksasyon (plak, vida, çivi), eksternal fiksasyon.</li>
+                        <li><strong>Eklem Dejeneratif Hastalıkları (Osteoartrit):</strong> Artroplasti (eklem protezi değişimi - kalça, diz), artroskopi.</li>
+                        <li><strong>Yumuşak Doku Yaralanmaları:</strong> Tendon onarımı (rotator manşet, aşil tendonu), ligaman rekonstrüksiyonu (ön çapraz bağ).</li>
+                        <li><strong>Spinal Durumlar:</strong> Disk hernileri (laminektomi, diskektomi), omurga füzyonu, skolyoz cerrahisi.</li>
+                        <li><strong>Osteomiyelit (Kemik Enfeksiyonu):</strong> Debridman, antibiyotik tedavisi.</li>
+                        <li><strong>Tümörler:</strong> Kemik tümörlerinin çıkarılması.</li>
+                    </ul>
+                    <h3>Cerrahi Öncesi (Preoperatif) Hemşirelik Bakımı:</h3>
+                    <ul>
+                        <li><strong>Ağrı Değerlendirmesi ve Yönetimi:</strong> Ameliyat öncesi ağrının kontrol altına alınması.</li>
+                        <li><strong>Kas-İskelet Sistemi Değerlendirmesi:</strong> Hareket açıklığı, kas gücü, nörovasküler durum (dolaşım, his, hareket).</li>
+                        <li><strong>Fonksiyonel Durumun Değerlendirilmesi:</strong> Hastanın günlük yaşam aktivitelerindeki bağımsızlık düzeyi.</li>
+                        <li><strong>Eğitim:</strong> Ameliyat sonrası pozisyonlama, mobilize olma teknikleri (koltuk değneği, yürüteç kullanımı), yük verme kısıtlamaları, ağrı yönetimi ve olası komplikasyonlar hakkında bilgilendirme.</li>
+                        <li><strong>Psikososyal Destek:</strong> Hastanın kaygılarını dinleme ve destek olma.</li>
+                        <li><strong>Cilt Bütünlüğü:</strong> Ameliyat bölgesindeki cilt bütünlüğünün değerlendirilmesi, enfeksiyon riskini azaltmak için hijyen.</li>
+                    </ul>
+                    <h3>Cerrahi Sonrası (Postoperatif) Hemşirelik Bakımı:</h3>
+                    <ul>
+                        <li><strong>Ağrı Yönetimi:</strong> Şiddetli ağrının en önemli sorunlardan biri olduğu ortopedik cerrahilerde, multimodal analjezi (PCA, epidural, oral/IV ilaçlar) ile etkin ağrı kontrolü.</li>
+                        <li><strong>Nörovasküler Değerlendirme (5P):</strong>
+                            <ul>
+                                <li><strong>Pallor (Solukluk):</strong> Cilt rengi.</li>
+                                <li><strong>Pulselessness (Nabızsızlık):</strong> Bölgesel nabızların palpasyonu.</li>
+                                <li><strong>Paresthesia (Uyuşma/Karıncalanma):</strong> His kaybı.</li>
+                                <li><strong>Paralysis (Felç):</strong> Hareket edememe.</li>
+                                <li><strong>Pain (Ağrı):</strong> Şiddetli ve kontrol edilemeyen ağrı (özellikle kompartman sendromu belirtisi olabilir).</li>
+                                <li>Ek olarak: Poikilothermia (Vücut ısısı değişiklikleri - etkilenen uzuvda soğukluk).</li>
+                            </ul>
+                        </li>
+                        <li><strong>Kanama ve Drenaj Kontrolü:</strong> Cerrahi drenlerin takibi (miktar, renk), kanama belirtileri açısından yara pansumanının kontrolü.</li>
+                        <li><strong>Enfeksiyon Önleme:</strong> Aseptik yara bakımı, vital bulgu takibi (ateş), laboratuvar değerleri (lökosit).</li>
+                        <li><strong>Komplikasyonların İzlenmesi:</strong>
+                            <ul>
+                                <li><strong>Derin Ven Trombozu (DVT) ve Pulmoner Emboli (PE):</strong> Erken mobilizasyon, bacak egzersizleri, antikoagülan profilaksisi (doktor istemine göre), kompresyon çorapları.</li>
+                                <li><strong>Kompartman Sendromu:</strong> Şiddetli, dayanılmaz ağrı, uyuşma, solukluk. Acil tıbbi müdahale gerektirir.</li>
+                                <li><strong>Protez Çıkığı (Artroplasti Sonrası):</strong> Belirli pozisyon kısıtlamalarına uyumun sağlanması (kalça artroplastisi sonrası kalça fleksiyonu >90° ve iç rotasyondan kaçınma).</li>
+                                <li><strong>Yağ Embolisi Sendromu:</strong> Uzun kemik kırıklarında riskli. Dispne, taşikardi, peteşiyal döküntü.</li>
+                            </ul>
+                        </li>
+                        <li><strong>Mobilizasyon ve Rehabilitasyon:</strong>
+                            <ul>
+                                <li>Fizik tedavi programına erken başlama ve hastayı teşvik etme.</li>
+                                <li>Yardımcı cihazların (yürüteç, koltuk değneği, baston) doğru kullanımını öğretme.</li>
+                                <li>Yük verme kısıtlamalarına uyulduğundan emin olma.</li>
+                            </ul>
+                        </li>
+                        <li><strong>Beslenme:</strong> Yara iyileşmesi ve kemik sağlığı için yeterli protein, kalsiyum ve D vitamini alımı.</li>
+                        <li><strong>Hasta Eğitimi:</strong> Taburculuk sonrası evde egzersizler, ilaç yönetimi, ağrı kontrolü, enfeksiyon belirtileri ve takip randevuları hakkında detaylı bilgi.</li>
+                    </ul>
+                    <p>Ortopedik cerrahi hastalarının bakımı, kapsamlı değerlendirme, ağrı kontrolü, komplikasyonların önlenmesi ve rehabilitasyonun teşviki üzerine kuruludur. Hemşireler, hastaların fonksiyonel bağımsızlıklarını en üst düzeye çıkarmak için multidisipliner bir yaklaşımla çalışır.</p>
+                </div>
+
+                <div class="content-section" id="sinir-cerrahisi-content"> <h2>Sinir Sisteminin Cerrahi Hastalıkları ve Hemşirelik Bakımı</h2>
+                    <p>Sinir sistemi cerrahisi (Nöroşirürji), beyin, omurilik, periferik sinirler ve bunların dolaşım sistemindeki hastalıkların tedavisini kapsar. Nörolojik cerrahi geçiren hastaların bakımı, çok dikkatli bir nörolojik değerlendirme ve olası komplikasyonlara karşı sürekli uyanıklık gerektirir. Bu bölümde yaygın nöroşirürjik durumlar ve hemşirelik yaklaşımları ele alınacaktır.</p>
+                    <h3>Yaygın Nöroşirürjik Durumlar ve Cerrahiler:</h3>
+                    <ul>
+                        <li><strong>Beyin Tümörleri:</strong> Kraniyotomi ile tümör eksizyonu, biyopsi.</li>
+                        <li><strong>Serebral Anevrizmalar:</strong> Kliplenme veya koilleme.</li>
+                        <li><strong>Hidrosefali:</strong> Ventriküloperitoneal (VP) şant veya ventriküloatriyal (VA) şant yerleştirilmesi.</li>
+                        <li><strong>Kafa Travmaları:</strong> Epidural/subdural hematom drenajı.</li>
+                        <li><strong>Spinal Kord Yaralanmaları:</strong> Stabilizasyon cerrahisi, dekompresyon.</li>
+                        <li><strong>Disk Hernileri:</strong> Laminektomi, mikrodiskektomi.</li>
+                        <li><strong>Periferik Sinir Kompresyonları:</strong> Karpal tünel sendromu cerrahisi.</li>
+                        <li><strong>Epilepsi Cerrahisi:</strong> Epileptik odağın çıkarılması.</li>
+                    </ul>
+                    <h3>Cerrahi Öncesi (Preoperatif) Hemşirelik Bakımı:</h3>
+                    <ul>
+                        <li><strong>Detaylı Nörolojik Değerlendirme:</strong> Bilinç düzeyi (Glasgow Koma Skalası - GKS), pupil reaksiyonları, kraniyal sinir fonksiyonları, motor ve duyusal fonksiyonlar, refleksler.</li>
+                        <li><strong>Temel Belirtilerin Değerlendirilmesi:</strong> Baş ağrısı, bulantı, kusma, nöbet öyküsü, konuşma/yutma güçlüğü.</li>
+                        <li><strong>İlaç Yönetimi:</strong> Antiepileptikler, steroidler, kan sulandırıcılar gibi ilaçların yönetimi.</li>
+                        <li><strong>Hasta ve Aile Eğitimi:</strong> Ameliyat süreci, olası nörolojik değişiklikler, ameliyat sonrası beklentiler hakkında bilgi verme.</li>
+                        <li><strong>Anksiyete Yönetimi:</strong> Psikolojik destek ve korkuların giderilmesi.</li>
+                    </ul>
+                    <h3>Cerrahi Sonrası (Postoperatif) Hemşirelik Bakımı:</h3>
+                    <ul>
+                        <li><strong>Nörolojik Durumun Sürekli İzlenmesi:</strong>
+                            <ul>
+                                <li><strong>GKS:</strong> Bilinç düzeyindeki en küçük değişiklikler için saatlik veya daha sıkı takip.</li>
+                                <li><strong>Pupil Değerlendirmesi:</strong> Büyüklük, eşitlik, ışık refleksi. Beyin içi basınç artışının önemli bir göstergesi olabilir.</li>
+                                <li><strong>Motor ve Duyusal Fonksiyonlar:</strong> Her iki tarafta eşit güç, hareket ve his.</li>
+                                <li><strong>Konuşma ve Yutma:</strong> Disfazi veya disfaji varlığı.</li>
+                            </ul>
+                        </li>
+                        <li><strong>Vital Bulgu Takibi:</strong> Özellikle kan basıncı, kalp hızı ve solunumdaki ani değişiklikler. Bradikardi ve hipertansiyon (Cushing üçlüsü) artan kafa içi basıncının işareti olabilir.</li>
+                        <li><strong>Kafa İçi Basıncı (KİB) Yönetimi (Gerekliyse):</strong>
+                            <ul>
+                                <li>KİB monitorizasyonu varsa değerlerin takibi.</li>
+                                <li>Başın yükseltilmesi (30-45 derece), boynun orta hatta tutulması.</li>
+                                <li>Valsalva manevrasından kaçınma (ıkınma, öksürme).</li>
+                                <li>Aşırı uyarılmadan kaçınma.</li>
+                            </ul>
+                        </li>
+                        <li><strong>Sıvı ve Elektrolit Dengesi:</strong>
+                            <ul>
+                                <li>IV sıvı alımının kontrolü (beyin ödemini önlemek için hipotonik solüsyonlardan kaçınma).</li>
+                                <li>Elektrolit dengesizliklerinin (özellikle sodyum) takibi (SIADH veya Dİ riski).</li>
+                                <li>İdrar çıkışının yakından izlenmesi.</li>
+                            </ul>
+                        </li>
+                        <li><strong>Yara ve Drenaj Bakımı:</strong>
+                            <ul>
+                                <li>Cerrahi insizyonun enfeksiyon ve BOS (beyin omurilik sıvısı) kaçağı belirtileri açısından kontrolü.</li>
+                                <li>Drenaj miktarı ve karakteri.</li>
+                            </ul>
+                        </li>
+                        <li><strong>Ağrı Yönetimi:</strong> Baş ağrısı ve cerrahi alana bağlı ağrının kontrolü.</li>
+                        <li><strong>Nöbet Önlemleri:</strong> Antiepileptik ilaçların düzenli uygulanması, yatak kenarlıklarının yükseltilmesi.</li>
+                        <li><strong>Cilt Bütünlüğü:</strong> Basınç ülserlerini önlemek için pozisyon değişiklikleri.</li>
+                        <li><strong>Mobilizasyon ve Rehabilitasyon:</strong> Fizik tedavi ve rehabilitasyon programlarına erken başlama.</li>
+                        <li><strong>Komplikasyonların İzlenmesi:</strong>
+                            <ul>
+                                <li><strong>Beyin Ödemi:</strong> KİB artışı, kötüleşen nörolojik durum.</li>
+                                <li><strong>Kanama (Hematom):</strong> Yeni nörolojik defisitler.</li>
+                                <li><strong>Enfeksiyon (Menenjit, Ventrikülit):</strong> Ateş, ense sertliği, bilinç değişikliği.</li>
+                                <li><strong>BOS Kaçağı:</strong> Burundan veya kulaktan sıvı gelmesi, yara yerinde sızıntı.</li>
+                                <li><strong>Diabetes İnsipidus (Dİ) veya Uygunsuz ADH Sendromu (SIADH):</strong> Sıvı-elektrolit dengesizlikleri.</li>
+                            </ul>
+                        </li>
+                        <li><strong>Hasta ve Aile Eğitimi:</strong> Taburculuk sonrası ilaç yönetimi, nöbetler için önlemler, takip edilmesi gereken belirtiler, rehabilitasyon programı.</li>
+                    </ul>
+                    <p>Sinir sistemi cerrahisi geçiren hastaların hemşirelik bakımı, yüksek düzeyde uzmanlık, gözlem yeteneği ve hızlı karar verme becerisi gerektirir. Erken müdahale ve sürekli izlem, hastaların yaşam kalitesini ve nörolojik sonuçlarını doğrudan etkiler.</p>
+                </div>
+
+                <div class="content-section" id="kalp-damar-cerrahisi-content"> <h2>Kalp-Damar Sisteminin Cerrahi Hastalıkları ve Hemşirelik Bakımı</h2>
+                    <p>Kalp-damar cerrahisi, kalbin, büyük damarların ve periferik damarların hastalıklarının cerrahi tedavisini kapsar. Bu cerrahiler genellikle yaşamı tehdit eden durumlarda uygulanır ve ameliyat sonrası yoğun bakım ve özel hemşirelik bakımı gerektirir. Bu bölümde yaygın kalp-damar cerrahileri ve hemşirelik yaklaşımları ele alınacaktır.</p>
+                    <h3>Yaygın Kalp-Damar Cerrahi Durumları:</h3>
+                    <ul>
+                        <li><strong>Koroner Arter Hastalığı:</strong> Koroner Arter Bypass Greft (CABG) ameliyatı.</li>
+                        <li><strong>Kapak Hastalıkları:</strong> Kalp kapağı değişimi (MVR, AVR) veya onarımı (valvüloplasti).</li>
+                        <li><strong>Aort Anevrizmaları:</strong> Anevrizma onarımı (açık cerrahi veya endovasküler onarım - EVAR/TEVAR).</li>
+                        <li><strong>Periferik Arter Hastalığı:</strong> Bypass greftleme, anjiyoplasti, endarterektomi.</li>
+                        <li><strong>Konjenital Kalp Hastalıkları:</strong> Çocukluk çağı kalp defektlerinin onarımı.</li>
+                        <li><strong>Kalp Yetmezliği:</strong> Kalp transplantasyonu, ventriküler destek cihazları (VAD) yerleştirilmesi.</li>
+                    </ul>
+                    <h3>Cerrahi Öncesi (Preoperatif) Hemşirelik Bakımı:</h3>
+                    <ul>
+                        <li><strong>Kapsamlı Değerlendirme:</strong> Kardiyak öykü, fizik muayene (kalp sesleri, nabızlar, ödem), solunum durumu (solunum sesleri, dispne), böbrek fonksiyonları.</li>
+                        <li><strong>Laboratuvar ve Diagnostik Testler:</strong> EKG, EKO, akciğer grafisi, kan sayımı, elektrolitler, böbrek fonksiyon testleri, koagülasyon parametreleri.</li>
+                        <li><strong>Hasta Eğitimi:</strong> Ameliyat süreci (anestezi, bypass makinesi, göğüs tüpleri, invaziv kateterler), ameliyat sonrası yoğun bakım ünitesi ortamı, ağrı yönetimi, derin nefes alma ve öksürme egzersizleri, erken mobilizasyonun önemi.</li>
+                        <li><strong>Psikolojik Destek:</strong> Anksiyete ve korkuların yönetimi, moral destek.</li>
+                        <li><strong>İlaç Yönetimi:</strong> Antikoagülanlar, antihipertansifler, diyabet ilaçları gibi kronik ilaçların ameliyat öncesi düzenlenmesi.</li>
+                    </ul>
+                    <h3>Cerrahi Sonrası (Postoperatif) Yoğun Bakım ve Servis Hemşirelik Bakımı:</h3>
+                    <ul>
+                        <li><strong>Kardiyak İzlem:</strong>
+                            <ul>
+                                <li><strong>Sürekli EKG Monitorizasyonu:</strong> Aritmilerin erken tanınması ve tedavisi.</li>
+                                <li><strong>Hemodinamik İzlem:</strong> Kan basıncı (arteriyel kateter), santral venöz basınç (CVP), pulmoner arter basıncı (PAP) takibi. Kardiyak debinin değerlendirilmesi.</li>
+                                <li><strong>İnotrop ve Vazoaktif İlaçların Yönetimi:</strong> Kalp debisini ve kan basıncını stabilize etmek için ilaçların titrasyonu.</li>
+                                <li><strong>Kanama Kontrolü:</strong> Göğüs tüpü drenajının miktarı, rengi. Hematom oluşumu açısından yara yeri kontrolü.</li>
+                            </ul>
+                        </li>
+                        <li><strong>Solunum Yönetimi:</strong>
+                            <ul>
+                                <li><strong>Ventilatör Desteği:</strong> Hastanın solunum cihazından ayrılması (weaning) süreci.</li>
+                                <li><strong>Pulmoner Hijyen:</strong> Derin nefes alma ve öksürme egzersizleri, gerekirse aspirasyon.</li>
+                                <li><strong>Göğüs Tüpü Bakımı:</strong> Drenaj, hava kaçağı ve sistem bütünlüğü.</li>
+                            </ul>
+                        </li>
+                        <li><strong>Sıvı ve Elektrolit Dengesi:</strong>
+                            <ul>
+                                <li>IV sıvıların titizlikle yönetimi (aşırı yüklenmeyi önlemek).</li>
+                                <li>Elektrolit dengesizliklerinin (özellikle potasyum, magnezyum, kalsiyum) düzeltilmesi.</li>
+                                <li>İdrar çıkışının saatlik takibi (böbrek fonksiyonları ve sıvı dengesi için).</li>
+                            </ul>
+                        </li>
+                        <li><strong>Ağrı Yönetimi:</strong> Sternotomi ağrısının ve diğer cerrahi ağrıların etkin kontrolü (epidural, IV infüzyonlar, oral analjezikler).</li>
+                        <li><strong>Nörolojik Değerlendirme:</strong> Bilinç düzeyi, motor fonksiyonlar, inme belirtileri açısından düzenli izlem.</li>
+                        <li><strong>Sıcaklık Yönetimi:</strong> Hipotermiden kaçınma ve normotermiyi sürdürme.</li>
+                        <li><strong>Enfeksiyon Önleme:</strong> Aseptik tekniklere uyum, yara ve kateter bakımı.</li>
+                        <li><strong>Mobilizasyon ve Rehabilitasyon:</strong>
+                            <ul>
+                                <li>Erken mobilizasyonun teşviki (kardiyak rehabilitasyon programına uygun olarak).</li>
+                                <li>Yürüyüş ve aktivite toleransının artırılması.</li>
+                            </ul>
+                        </li>
+                        <li><strong>Beslenme:</strong> Oral alıma geçiş, kardiyak diyete uyum.</li>
+                        <li><strong>Komplikasyonların İzlenmesi:</strong>
+                            <ul>
+                                <li>Kardiyak tamponad, aritmi, kanama, inme, böbrek yetmezliği, enfeksiyon, pulmoner komplikasyonlar (pnömoni, atelektazi).</li>
+                            </ul>
+                        </li>
+                        <li><strong>Hasta ve Aile Eğitimi:</strong> Taburculuk sonrası ilaç yönetimi (antikoagülanlar, antihipertansifler), diyet, aktivite kısıtlamaları, yara bakımı, dikkat edilmesi gereken belirtiler, kardiyak rehabilitasyon programı ve takip randevuları.</li>
+                    </ul>
+                    <p>Kalp-damar cerrahisi geçiren hastaların hemşirelik bakımı, yüksek düzeyde uzmanlık, kritik düşünme ve hızlı müdahale becerisi gerektirir. Hemşireler, multidisipliner bir ekibin parçası olarak hastaların güvenliğini sağlamak, komplikasyonları önlemek ve optimal iyileşmeyi desteklemek için hayati bir rol oynarlar.</p>
+                </div>
+
+                <div class="content-section" id="urogenital-cerrahisi-content"> <h2>Ürogenital Sistem Hastalıkları Cerrahisi ve Hemşirelik Bakımı</h2>
+                    <p>Ürogenital sistem cerrahisi, böbrekler, üreterler, mesane, üretra ve erkek üreme organlarını etkileyen hastalıkların tedavisini kapsar. Bu cerrahiler, idrar atılımı, sıvı-elektrolit dengesi ve cinsel fonksiyonlar üzerinde önemli etkilere sahip olabilir. Hemşirelik bakımı, bu fonksiyonların korunması ve hastaların yaşam kalitesinin artırılmasına odaklanır.</p>
+                    <h3>Yaygın Ürogenital Cerrahi Durumlar:</h3>
+                    <ul>
+                        <li><strong>Böbrek Cerrahisi:</strong> Nefrektomi (böbrek kanseri, hidronefroz), böbrek transplantasyonu.</li>
+                        <li><strong>Üreter Cerrahisi:</strong> Üreterolitotomi (üreter taşı çıkarma), üreter rekonstrüksiyonu.</li>
+                        <li><strong>Mesane Cerrahisi:</strong> Sistoskopi (mesane tümörleri, taşlar), sistektomi (mesane kanseri), mesane augmentasyonu.</li>
+                        <li><strong>Prostat Cerrahisi:</strong> Transüretral Prostat Rezeksiyonu (TURP - BPH için), Radikal Prostatektomi (prostat kanseri için).</li>
+                        <li><strong>Üretra Cerrahisi:</strong> Üretroplasti (üretra striktürleri).</li>
+                        <li><strong>Testis Cerrahisi:</strong> Orşiektomi (testis kanseri), orşiyopeksi (inmemiş testis).</li>
+                        <li><strong>Üriner Diversiyonlar:</strong> İleal kanal (ürostomi), nefrektomi sonrası perkütan nefrostomi tüpü.</li>
+                    </ul>
+                    <h3>Cerrahi Öncesi (Preoperatif) Hemşirelik Bakımı:</h3>
+                    <ul>
+                        <li><strong>Böbrek Fonksiyonlarının Değerlendirilmesi:</strong> BUN, kreatinin, GFR, elektrolitler.</li>
+                        <li><strong>İdrar Analizi:</strong> Enfeksiyon veya hematüri açısından.</li>
+                        <li><strong>Sıvı ve Elektrolit Dengesi:</strong> Dehidrasyon veya aşırı sıvı yüklenmesi, elektrolit dengesizlikleri.</li>
+                        <li><strong>Barsak Hazırlığı:</strong> Bazı operasyonlar (pelvik cerrahiler) için gerekebilir.</li>
+                        <li><strong>Hasta Eğitimi:</strong> Cerrahi prosedür, beklentiler (sonda, drenler, idrar rengi), ağrı yönetimi, erken mobilizasyon, stoma bakımı (eğer üriner diversiyon yapılacaksa).</li>
+                        <li><strong>Psikososyal Destek:</strong> Cinsel fonksiyonlar, vücut imajı, idrar kontrolü ile ilgili kaygıları ele alma.</li>
+                    </ul>
+                    <h3>Cerrahi Sonrası (Postoperatif) Hemşirelik Bakımı:</h3>
+                    <ul>
+                        <li><strong>Vital Bulgu Takibi:</strong> Kanama, enfeksiyon, şok belirtileri açısından düzenli izlem.</li>
+                        <li><strong>İdrar Çıkışının Yakın Takibi:</strong> Saatlik idrar çıkışı, rengi, miktarı, karakteri. İdrar yolları tıkanıklığı veya böbrek yetmezliği belirtileri açısından dikkat.</li>
+                        <li><strong>Sıvı ve Elektrolit Dengesi:</strong> IV sıvıların titizlikle yönetimi, elektrolit dengesizliklerinin düzeltilmesi.</li>
+                        <li><strong>Ağrı Yönetimi:</strong> Cerrahi alandan kaynaklanan ağrının etkin kontrolü. Mesane spazmları için antispazmodik ilaçlar.</li>
+                        <li><strong>Üriner Kateter ve Drenaj Sistemleri Bakımı:</strong>
+                            <ul>
+                                <li>Foley sonda, suprapubik kateter, nefrostomi tüpleri, üreteral stentler, drenler (örneğin JP dren).</li>
+                                <li>Sistemlerin kapalı, steril ve açık olduğundan emin olma.</li>
+                                <li>Drenaj miktarını, rengini ve karakterini düzenli olarak kaydetme.</li>
+                                <li>Enfeksiyon belirtileri açısından kateter giriş yerlerinin izlenmesi.</li>
+                            </ul>
+                        </li>
+                        <li><strong>Kanama Kontrolü:</strong> İdrarın rengi (hematüri), yara drenajı. Mesane veya prostat cerrahisi sonrası sürekli mesane irrigasyonu gerekebilir.</li>
+                        <li><strong>Enfeksiyon Önleme:</strong> Aseptik tekniklere uyum, uygun kateter bakımı, idrar yolları enfeksiyonu belirtileri açısından izlem.</li>
+                        <li><strong>Mobilizasyon:</strong> Erken mobilizasyonun teşviki, DVT riskini azaltır.</li>
+                        <li><strong>Barsak Fonksiyonları:</strong> Postoperatif ileus riskine karşı barsak seslerinin takibi.</li>
+                        <li><strong>Komplikasyonların İzlenmesi:</strong>
+                            <ul>
+                                <li>Kanama, enfeksiyon, idrar kaçağı, üreteral obstrüksiyon, böbrek yetmezliği, üriner fistül.</li>
+                                <li>Prostatektomi sonrası inkontinans veya erektil disfonksiyon.</li>
+                            </ul>
+                        </li>
+                        <li><strong>Hasta Eğitimi ve Taburculuk Planlaması:</strong> İdrar kontrol egzersizleri (Kegel), kateter/stoma bakımı, ilaç yönetimi, sıvı alımı önerileri, dikkat edilmesi gereken belirtiler, cinsel fonksiyon değişiklikleri hakkında danışmanlık, takip randevuları.</li>
+                    </ul>
+                    <p>Ürogenital sistem cerrahisi geçiren hastaların hemşirelik bakımı, spesifik üriner fonksiyon bozukluklarını anlamayı ve yönetmeyi gerektirir. Kapsamlı izlem, uygun kateter ve dren bakımı, komplikasyonların erken tanınması ve hasta eğitimi, hastaların başarılı bir iyileşme süreci geçirmesi ve yaşam kalitelerinin korunması için esastır.</p>
+                </div>
+
+                <div class="content-section" id="kbb-content"> <h2>Kulak-Burun-Boğaz Hastalıkları ve Hemşirelik Bakımı</h2>
+                    <p>Kulak-Burun-Boğaz (KBB) cerrahisi, baş ve boyun bölgesindeki kulaklar, burun, sinüsler, boğaz, larenks, tiroid bezi ve boyun lenf düğümleri gibi yapıların hastalıklarının tedavisini kapsar. Bu cerrahiler, solunum, beslenme, iletişim ve duyu fonksiyonlarını etkileyebilir. Hemşirelik bakımı, hastaların fonksiyonel iyileşmesini, konforunu ve komplikasyonların önlenmesini sağlamaya odaklanır.</p>
+                    <h3>Yaygın KBB Cerrahi Durumları:</h3>
+                    <ul>
+                        <li><strong>Kulak Cerrahisi:</strong> Miringoplasti (kulak zarı onarımı), timpanoplasti (orta kulak cerrahisi), stapedektomi (otoskleroz için), koklear implant.</li>
+                        <li><strong>Burun ve Sinüs Cerrahisi:</strong> Septoplasti (burun eğriliği), rinoplasti (burun estetiği), Endoskopik Sinüs Cerrahisi (ESS - sinüzit, polipler).</li>
+                        <li><strong>Boğaz ve Bademcik Cerrahisi:</strong> Tonsillektomi (bademcik ameliyatı), adenoidektomi (geniz eti ameliyatı), uvulopalatofaringoplasti (UPPP - uyku apnesi için).</li>
+                        <li><strong>Larenks (Gırtlak) Cerrahisi:</strong> Larenjektomi (gırtlak kanseri), trakeostomi.</li>
+                        <li><strong>Boyun Cerrahisi:</strong> Boyun diseksiyonu (baş-boyun kanserlerinde lenf düğümü çıkarılması), tiroidektomi (tiroid kanseri, guatr).</li>
+                        <li><strong>Çene Cerrahisi:</strong> Temporomandibular Eklem (TME) cerrahisi, çene kırıkları.</li>
+                    </ul>
+                    <h3>Cerrahi Öncesi (Preoperatif) Hemşirelik Bakımı:</h3>
+                    <ul>
+                        <li><strong>Solunum ve Hava Yolu Değerlendirmesi:</strong> Burun tıkanıklığı, horlama, solunum güçlüğü.</li>
+                        <li><strong>Yutma Fonksiyonunun Değerlendirilmesi:</strong> Disfaji (yutma güçlüğü) varlığı.</li>
+                        <li><strong>İletişim Becerilerinin Değerlendirilmesi:</strong> Ses kalitesi, konuşma yeteneği.</li>
+                        <li><strong>Beslenme Durumu:</strong> Ağız ve boğaz ağrısına bağlı beslenme sorunları.</li>
+                        <li><strong>Hasta Eğitimi:</strong> Ameliyat sonrası beklentiler (nazal tampon, şişlik, ağrı, ses kısıklığı), beslenme ve sıvı alımı, pozisyonlama, drenaj, trakeostomi bakımı (eğer yapılacaksa) hakkında bilgi verme.</li>
+                        <li><strong>Psikososyal Destek:</strong> Vücut imajı, iletişim, solunum ve beslenme ile ilgili olası değişiklikler hakkında kaygıların yönetimi.</li>
+                    </ul>
+                    <h3>Cerrahi Sonrası (Postoperatif) Hemşirelik Bakımı:</h3>
+                    <ul>
+                        <li><strong>Hava Yolu Yönetimi:</strong>
+                            <ul>
+                                <li><strong>Açık Hava Yolunu Koruma:</strong> Ödem, kanama veya sekresyonlara bağlı hava yolu obstrüksiyonu riski.</li>
+                                <li><strong>Pozisyonlama:</strong> Başın yüksekte (yarı Fowler) tutulması, ödemi azaltır ve solunumu kolaylaştırır.</li>
+                                <li><strong>Trakeostomi Bakımı (Gerekliyse):</strong> Trakeostomi kanülünün açıklığı, temizliği, nemlendirme, sekresyon aspirasyonu.</li>
+                                <li><strong>Nazal Tampon Bakımı:</strong> Burun ameliyatları sonrası nazal tamponların takibi, hastanın ağızdan nefes almasını teşvik etme.</li>
+                            </ul>
+                        </li>
+                        <li><strong>Kanama Kontrolü:</strong>
+                            <ul>
+                                <li><strong>Yakın İzlem:</strong> Özellikle tonsillektomi ve rinoplasti sonrası kanama riski yüksektir. Yutkunma sayısında artış, taze kan kusma kanamanın belirtisi olabilir.</li>
+                                <li><strong>Drenaj Takibi:</strong> Boyun diseksiyonu veya tiroidektomi sonrası drenaj miktarı ve karakteri.</li>
+                            </ul>
+                        </li>
+                        <li><strong>Ağrı Yönetimi:</strong> Ağız, boğaz ve boyun bölgesindeki ağrının etkin kontrolü (buz kompresleri, oral/IV analjezikler).</li>
+                        <li><strong>Sıvı ve Beslenme:</strong>
+                            <ul>
+                                <li><strong>Oral Alımın Değerlendirilmesi:</strong> Yutma güçlüğü varsa IV sıvı ile başlama, sonra yumuşak, soğuk diyetlere kademeli geçiş.</li>
+                                <li><strong>Dehidrasyonun Önlenmesi:</strong> Yeterli sıvı alımının sağlanması.</li>
+                            </ul>
+                        </li>
+                        <li><strong>Enfeksiyon Önleme:</strong> Aseptik tekniklere uyum, yara ve dren bakımı, oral hijyen.</li>
+                        <li><strong>İletişim Desteği:</strong> Larenjektomi veya ses kısıklığı olan hastalara alternatif iletişim yöntemleri (yazı tahtası, zil) sağlama.</li>
+                        <li><strong>Komplikasyonların İzlenmesi:</strong>
+                            <ul>
+                                <li>Kanama, enfeksiyon, hava yolu obstrüksiyonu, aspirasyon, sinir hasarı (örneğin, yüz siniri veya laringeal sinir hasarı), fistül oluşumu (özellikle baş-boyun kanseri cerrahisi sonrası).</li>
+                            </ul>
+                        </li>
+                        <li><strong>Hasta Eğitimi ve Taburculuk Planlaması:</strong> Yara/trakeostomi/stoma bakımı, beslenme önerileri, ses hijyeni, egzersizler, dikkat edilmesi gereken belirtiler, takip randevuları.</li>
+                    </ul>
+                    <p>KBB cerrahisi geçiren hastaların hemşirelik bakımı, solunum yolu güvenliği, ağrı yönetimi, iletişim desteği ve beslenmeye odaklanmayı gerektirir. Multidisipliner bir yaklaşımla, hemşireler hastaların fonksiyonel iyileşmelerine ve yaşam kalitelerinin artırılmasına önemli katkı sağlarlar.</p>
+                </div>
+
+                <div class="content-section" id="endokrin-cerrahisi-content"> <h2>Endokrin Sistemin Cerrahi Hastalıkları ve Hemşirelik Bakımı</h2>
+                    <p>Endokrin sistem cerrahisi, hormon üreten bezlerin (tiroid, paratiroid, adrenal bezler, pankreasın endokrin kısmı) hastalıklarının tedavisini kapsar. Bu cerrahiler, hormon dengesinde önemli değişikliklere yol açabilir, bu nedenle hastaların yakın izlemi ve hormon dengesinin yönetimi hayati önem taşır. Bu bölümde yaygın endokrin cerrahileri ve hemşirelik yaklaşımları ele alınacaktır.</p>
+                    <h3>Yaygın Endokrin Cerrahi Durumlar:</h3>
+                    <ul>
+                        <li><strong>Tiroid Cerrahisi:</strong> Tiroidektomi (total/subtotal - guatr, tiroid nodülleri, tiroid kanseri, hipertiroidi).</li>
+                        <li><strong>Paratiroid Cerrahisi:</strong> Paratiroidektomi (hiperparatiroidizm).</li>
+                        <li><strong>Adrenal (Böbrek Üstü Bezi) Cerrahisi:</strong> Adrenalektomi (tümörler - feokromositoma, Cushing sendromu, Addison sendromu).</li>
+                        <li><strong>Pankreas Cerrahisi (Endokrin Kısmı):</strong> İnsülinoma, glukagonoma gibi endokrin tümörlerin çıkarılması (örn: Whipple prosedürü).</li>
+                    </ul>
+                    <h3>Cerrahi Öncesi (Preoperatif) Hemşirelik Bakımı:</h3>
+                    <ul>
+                        <li><strong>Hormonal Durumun Değerlendirilmesi ve Stabilizasyonu:</strong>
+                            <ul>
+                                <li><strong>Tiroid:</strong> Hipertiroidi veya hipotiroidi belirtileri. Hipertiroidi durumunda ameliyat öncesi antitiroid ilaçlarla ötiroid duruma getirilmesi önemlidir.</li>
+                                <li><strong>Paratiroid:</strong> Kalsiyum ve fosfor seviyeleri, hiperkalsemi belirtileri.</li>
+                                <li><strong>Adrenal:</strong> Kan basıncı, glukoz seviyesi, elektrolitler. Feokromositoma için tansiyonun alfa blokerlerle kontrol altına alınması hayati önem taşır. Cushing sendromu için kan şekeri ve sıvı dengesi.</li>
+                            </ul>
+                        </li>
+                        <li><strong>Vital Bulgu Takibi:</strong> Özellikle kan basıncı ve nabız (hormonal dalgalanmalar nedeniyle).</li>
+                        <li><strong>Hasta Eğitimi:</strong> Ameliyat süreci, olası postoperatif hormonal değişiklikler, ilaç tedavisi (ömür boyu hormon replasmanı), boyun hareket kısıtlamaları (tiroid cerrahisi sonrası), ses kısıklığı riski hakkında bilgi.</li>
+                        <li><strong>Psikososyal Destek:</strong> Hormonal dengesizliklerin neden olabileceği duygu durum değişiklikleri ve endişelerle başa çıkmaya yardımcı olma.</li>
+                    </ul>
+                    <h3>Cerrahi Sonrası (Postoperatif) Hemşirelik Bakımı:</h3>
+                    <h4>Tiroid Cerrahisi Sonrası (Tiroidektomi):</h4>
+                    <ul>
+                        <li><strong>Hava Yolu Yönetimi:</strong> Boyun ödemi, hematom veya rekürren larengeal sinir hasarına bağlı hava yolu obstrüksiyonu riski. Trakeostomi seti ve aspiratör yatak başında hazır bulundurulmalı.</li>
+                        <li><strong>Kanama Kontrolü:</strong> Boyun bölgesinde hematom oluşumu hava yolu basısı yapabilir. Drenaj takibi.</li>
+                        <li><strong>Hipokalsemi İzlemi:</strong> Paratiroid bezlerinin istem dışı çıkarılması veya travması sonucu (genellikle geçicidir).
+                            <ul>
+                                <li>Belirtiler: Tetani (kas seğirmesi, kramplar), uyuşma, karıncalanma (özellikle parmak uçları, ağız çevresi), pozitif Chvostek (yüz kasının kasılması) ve Trousseau (el ve ayak spazmı) belirtileri.</li>
+                                <li>Hemşirelik Yaklaşımı: Serum kalsiyum seviyelerinin takibi, doktor istemine göre kalsiyum glukonat veya oral kalsiyum takviyesi.</li>
+                            </ul>
+                        </li>
+                        <li><strong>Ses Kısıklığı/Değişikliği:</strong> Rekürren larengeal sinir hasarına bağlı olabilir (geçici veya kalıcı). Konuşmayı zorlamama, fısıltıdan kaçınma önerisi.</li>
+                        <li><strong>Boyun Pozisyonu:</strong> Boynun aşırı gerilmesini önlemek için başın desteklenmesi.</li>
+                        <li><strong>Ağrı Yönetimi:</strong> Boyun ağrısı kontrolü.</li>
+                        <li><strong>Tiroid Krizi (Tiroid Fırtınası):</strong> Hipertiroidi nedeniyle ameliyat olan hastalarda nadir ama hayatı tehdit edici bir komplikasyon. Ateş, taşikardi, ajitasyon, deliryum.</li>
+                    </ul>
+                    <h4>Paratiroid Cerrahisi Sonrası (Paratiroidektomi):</h4>
+                    <ul>
+                        <li><strong>Hipokalsemi İzlemi:</strong> Tiroid cerrahisine benzer şekilde en önemli komplikasyondur. Serum kalsiyum ve PTH düzeylerinin takibi.</li>
+                        <li><strong>Chvostek ve Trousseau Belirtileri:</strong> Yakından izlem.</li>
+                        <li><strong>Kalsiyum Replasmanı:</strong> Oral veya IV kalsiyum takviyesi.</li>
+                    </ul>
+                    <h4>Adrenal Cerrahisi Sonrası (Adrenalektomi):</h4>
+                    <ul>
+                        <li><strong>Vital Bulgu ve Sıvı-Elektrolit Dengesi:</strong> Hormonal dalgalanmalar nedeniyle kan basıncı, kalp hızı, kan şekeri ve elektrolitlerde (özellikle sodyum, potasyum) büyük değişiklikler olabilir. Yakın monitorizasyon.</li>
+                        <li><strong>Hormon Replasmanı:</strong> Kortikosteroid replasman tedavisi (Cushing sendromu için) veya mineralokortikoid/glukokortikoid replasmanı (Addison için). İlaçların düzenli uygulanması ve yanıtın değerlendirilmesi.</li>
+                        <li><strong>Hiperglisemi/Hipoglisemi İzlemi:</strong> Kan şekeri dalgalanmaları için yakın takip.</li>
+                        <li><strong>Feokromositoma Sonrası:</strong> Ani kan basıncı düşüşleri veya yükselmeleri için dikkatli izlem.</li>
+                    </ul>
+                    <h3>Genel Hemşirelik Yaklaşımları:</h3>
+                    <ul>
+                        <li>Vital bulguların, bilinç durumunun, sıvı-elektrolit dengesinin yakın takibi.</li>
+                        <li>Yara yeri ve drenaj takibi.</li>
+                        <li>Ağrı yönetimi.</li>
+                        <li>Erken mobilizasyonun teşviki.</li>
+                        <li>Komplikasyonların erken tanınması ve müdahalesi.</li>
+                        <li>Hasta ve ailesine kapsamlı taburculuk eğitimi: İlaç yönetimi (özellikle yaşam boyu hormon replasmanı), olası semptomlar, dikkat edilmesi gereken durumlar, takip randevuları.</li>
+                        <li>Psikolojik ve duygusal destek.</li>
+                    </ul>
+                    <p>Endokrin sistemin cerrahi hastalıklarında hemşirelik bakımı, hormonal dengesizliklerin karmaşıklığını anlamayı ve bu değişikliklerin hasta üzerindeki etkilerini yönetmeyi gerektirir. Yakın takip, doğru ilaç yönetimi ve hasta eğitimi, başarılı bir iyileşme süreci ve yaşam kalitesinin korunması için hayati öneme sahiptir.</p>
+                </div>
+
+                <div class="content-section" id="goz-hastaliklari-content"> <h2>Göz Hastalıkları ve Hemşirelik Bakımı</h2>
+                    <p>Göz hastalıkları cerrahisi, görme yeteneğini etkileyen veya göz sağlığını tehdit eden durumların tedavisini kapsar. Bu cerrahiler genellikle hassas ve mikrocerrahi tekniklerle yapılır. Hemşirelik bakımı, görmenin korunması, komplikasyonların önlenmesi ve hastanın konforunun sağlanmasına odaklanır.</p>
+                    <h3>Yaygın Göz Cerrahi Durumları:</h3>
+                    <ul>
+                        <li><strong>Katarakt Cerrahisi:</strong> Bulanıklaşmış lensin çıkarılması ve yerine intraoküler lens (mercek) yerleştirilmesi.</li>
+                        <li><strong>Glokom Cerrahisi:</strong> Göz içi basıncını düşürmek için (trabekülektomi, şant yerleştirme).</li>
+                        <li><strong>Retina Dekolmanı Onarımı:</strong> Retinanın yerine sabitlenmesi (vitrektomi, skleral çökertme).</li>
+                        <li><strong>Strabismus (Şaşılık) Cerrahisi:</strong> Göz kaslarının dengesizliğini düzeltmek.</li>
+                        <li><strong>Kornea Transplantasyonu (Keratoplasti):</strong> Hasarlı korneanın sağlıklı bir kornea ile değiştirilmesi.</li>
+                        <li><strong>Göz Travmaları:</strong> Yabancı cisim çıkarılması, yara onarımı.</li>
+                        <li><strong>Oküloplastik Cerrahiler:</strong> Göz kapağı, lakrimal sistem, orbita cerrahileri.</li>
+                    </ul>
+                    <h3>Cerrahi Öncesi (Preoperatif) Hemşirelik Bakımı:</h3>
+                    <ul>
+                        <li><strong>Görme Keskinliğinin Değerlendirilmesi:</strong> Hastanın ameliyat öncesi görme düzeyi.</li>
+                        <li><strong>Göz Damlalarının Uygulanması:</strong> Doktor istemine göre pupilleri genişleten veya enfeksiyonu önleyen damlaların uygulanması.</li>
+                        <li><strong>Hasta Eğitimi:</strong>
+                            <ul>
+                                <li>Ameliyat süreci: Genellikle lokal anestezi ile yapılır, hasta uyanık kalabilir.</li>
+                                <li>Ameliyat sonrası beklentiler: Göz bandı, hafif ağrı, bulanık görme, kızarıklık.</li>
+                                <li>Pozisyonlama: Bazı cerrahiler sonrası belirli pozisyonlarda yatma gerekliliği.</li>
+                                <li>Göz damlalarının doğru kullanımı.</li>
+                                <li>Öksürme, ıkınma, eğilme gibi göz içi basıncını artırabilecek hareketlerden kaçınma.</li>
+                                <li>Gözü ovuşturmama veya kaşımama.</li>
+                            </ul>
+                        </li>
+                        <li><strong>Psikososyal Destek:</strong> Görme kaybı veya cerrahiye bağlı kaygıları giderme.</li>
+                    </ul>
+                    <h3>Cerrahi Sonrası (Postoperatif) Hemşirelik Bakımı:</h3>
+                    <ul>
+                        <li><strong>Göz Koruması ve Bandajı:</strong> Ameliyat sonrası göz bandının veya kalkanının korunması, hasta eğitiminin tekrarlanması.</li>
+                        <li><strong>Ağrı Yönetimi:</strong> Genellikle hafif ağrı veya rahatsızlık olur. Oral analjeziklerle kontrol altına alınır. Şiddetli ağrı komplikasyon (örneğin göz içi basıncında artış, kanama) belirtisi olabilir.</li>
+                        <li><strong>Göz Damlalarının Uygulanması:</strong> Antibiyotik ve anti-enflamatuar göz damlalarının steril teknikle, doğru zaman ve dozda uygulanması.</li>
+                        <li><strong>Görsel Durumun İzlenmesi:</strong> Görme keskinliği, gözde kızarıklık, şişlik, akıntı, aşırı yırtılma, ışığa karşı hassasiyet, "sinek uçuşması" veya "ışık çakması" gibi yeni semptomların takibi.</li>
+                        <li><strong>Pozisyonlama:</strong> Belirli cerrahilerde (örneğin retina dekolmanı sonrası gaz/silikon yağı enjekte edilmişse) hastanın yüzüstü veya yan yatması gerekebilir.</li>
+                        <li><strong>Komplikasyonların İzlenmesi:</strong>
+                            <ul>
+                                <li><strong>Enfeksiyon (Endoftalmi):</strong> Şiddetli ağrı, kızarıklık, şişlik, görme kaybı, pürülan akıntı. Acil durumdur.</li>
+                                <li><strong>Kanama:</strong> Gözde kanlanma, ağrı, görmede ani bozulma.</li>
+                                <li><strong>Göz İçi Basıncı Artışı (Glokom Krizi):</strong> Şiddetli ağrı, bulanık/halkalı görme, bulantı, kusma.</li>
+                                <li><strong>Retina Dekolmanı Belirtileri:</strong> Flaş ışıklar, uçuşan noktalar, görme alanında perde hissi.</li>
+                            </ul>
+                        </li>
+                        <li><strong>Hareket Kısıtlamaları:</strong> Doktor istemine göre ağır kaldırmama, eğilmeme, ıkınmama gibi aktivitelerden kaçınma.</li>
+                        <li><strong>Hijyen:</strong> Göz çevresi temizliği, banyo yaparken gözü koruma.</li>
+                        <li><strong>Hasta Eğitimi ve Taburculuk Planlaması:</strong> İlaçların kullanımı, gözü koruma yöntemleri, belirti ve semptom takibi, takip randevuları, araç kullanma ve işe dönüş ile ilgili kısıtlamalar.</li>
+                    </ul>
+                    <p>Göz cerrahisi hastalarının hemşirelik bakımı, hastaların görme yeteneğini korumak ve iyileştirmek için hassas gözlem, dikkatli uygulama ve kapsamlı hasta eğitimi gerektirir. Hemşireler, hastaların bu özel süreçte kendilerini güvende ve bilgili hissetmelerini sağlamada kilit bir rol oynarlar.</p>
+                </div>
+
+                <div class="content-section" id="transplantasyon-content"> <h2>Transplantasyon ve Hemşirelik Bakımı</h2>
+                    <p>Organ ve doku transplantasyonu, geri dönüşü olmayan organ yetmezliği olan hastalarda yaşam kalitesini ve süresini artıran önemli bir tedavi yöntemidir. Transplantasyon hemşireliği, vericinin ve alıcının bakımı, immünosüpresif tedavi yönetimi, komplikasyonların izlenmesi ve yaşam boyu eğitim gibi kompleks süreçleri kapsar. Bu bölümde yaygın organ transplantasyonları ve hemşirelik bakımı ele alınacaktır.</p>
+                    <h3>Yaygın Organ Transplantasyonları:</h3>
+                    <ul>
+                        <li><strong>Böbrek Transplantasyonu:</strong> Kronik böbrek yetmezliğinde en sık yapılan nakil. Canlı vericiden veya kadavradan yapılabilir.</li>
+                        <li><strong>Karaciğer Transplantasyonu:</strong> Siroz, karaciğer kanseri gibi son dönem karaciğer hastalıklarında. Canlı veya kadavradan.</li>
+                        <li><strong>Kalp Transplantasyonu:</strong> Son dönem kalp yetmezliğinde.</li>
+                        <li><strong>Akciğer Transplantasyonu:</strong> KOAH, kistik fibrozis gibi son dönem akciğer hastalıklarında.</li>
+                        <li><strong>Pankreas Transplantasyonu:</strong> Genellikle tip 1 diyabet ve böbrek yetmezliği olan hastalarda.</li>
+                        <li><strong>Bağırsak Transplantasyonu:</strong> Kısa bağırsak sendromu gibi durumlarda.</li>
+                        <li><strong>Kemik İliği/Kök Hücre Transplantasyonu:</strong> Lösemi, lenfoma, aplastik anemi gibi hematolojik hastalıklarda.</li>
+                    </ul>
+                    <h3>Hemşirelik Bakımı:</h3>
+                    <h4>1. Pre-transplantasyon Dönemi (Nakil Öncesi):</h4>
+                    <ul>
+                        <li><strong>Aday Değerlendirmesi ve Hazırlık:</strong> Hastanın transplantasyon için uygunluğunun değerlendirilmesi (fiziksel, psikolojik, sosyal).</li>
+                        <li><strong>Hasta ve Aile Eğitimi:</strong> Nakil süreci, immünosüpresif ilaçlar, olası komplikasyonlar, yeni organın bakımı, yaşam tarzı değişiklikleri, bekleme listesi süreci hakkında kapsamlı eğitim.</li>
+                        <li><strong>Psikososyal Destek:</strong> Nakil öncesi stres, belirsizlik ve umutlarla başa çıkmaya yardımcı olma.</li>
+                        <li><strong>Diyaliz Yönetimi (Böbrek Nakli İçin):</strong> Nakil öncesi diyaliz tedavisinin sürdürülmesi.</li>
+                        <li><strong>Enfeksiyon Taraması ve Kontrolü:</strong> Gizli enfeksiyon odaklarının tespiti ve tedavisi.</li>
+                    </ul>
+                    <h4>2. Peritransplantasyon Dönemi (Nakil Sırası ve Hemen Sonrası):</h4>
+                    <ul>
+                        <li><strong>Ameliyathane Bakımı:</strong> Steril tekniklere mutlak uyum, hastanın vital bulgularının ve sıvı dengesinin yakından izlenmesi.</li>
+                        <li><strong>Yoğun Bakım Ünitesi (YBÜ) Bakımı:</strong>
+                            <ul>
+                                <li><strong>Yakın Monitorizasyon:</strong> Vital bulgular, hemodinamik parametreler, KİB (böbrek naklinde), solunum durumu.</li>
+                                <li><strong>Sıvı ve Elektrolit Yönetimi:</strong> Yeni organın fonksiyonuna göre titizlikle yönetme. Böbrek naklinde idrar çıkışının aniden artması veya azalışı.</li>
+                                <li><strong>İmmünosüpresif İlaçların Yönetimi:</strong> İlk dozların zamanında ve doğru şekilde uygulanması, ilaç seviyelerinin takibi.</li>
+                                <li><strong>Enfeksiyon Kontrolü:</strong> Aseptik teknikler, el hijyeni, invaziv kateter bakımı.</li>
+                                <li><strong>Kanama Kontrolü:</strong> Drenajlar ve cerrahi alanın takibi.</li>
+                                <li><strong>Ağrı Yönetimi:</strong> Postoperatif ağrının etkin kontrolü.</li>
+                            </ul>
+                        </li>
+                    </ul>
+                    <h4>3. Post-transplantasyon Dönemi (Uzun Dönem Bakım):</h4>
+                    <ul>
+                        <li><strong>İmmünosüpresif Tedavi Yönetimi:</strong> Hayat boyu kullanılması gereken ilaçların (siklosporin, takrolimus, mikofenolat, prednizolon vb.) dozlarının takibi, yan etkilerin izlenmesi (nefrotoksisite, hepatotoksisite, kemik iliği süpresyonu, hipertansiyon, diyabet).</li>
+                        <li><strong>Red Yanıtının İzlenmesi:</strong>
+                            <ul>
+                                <li><strong>Belirtiler:</strong> Ateş, organ disfonksiyonu (böbrek için kreatinin artışı, karaciğer için transaminaz artışı, kalp için kalp yetmezliği belirtileri), ağrı, halsizlik.</li>
+                                <li><strong>Hemşirelik Yaklaşımı:</strong> Erken tanı için semptomların takibi, biyopsi gibi tanısal işlemlerin hazırlanması, antirejeksiyon tedavilerinin uygulanması.</li>
+                            </ul>
+                        </li>
+                        <li><strong>Enfeksiyon Kontrolü:</strong> İmmünosüpresyon nedeniyle artan enfeksiyon riski (bakteriyel, viral, fungal, paraziter).
+                            <ul>
+                                <li><strong>Belirtiler:</strong> Ateş, titreme, halsizlik, öksürük, yara enfeksiyonu.</li>
+                                <li><strong>Hemşirelik Yaklaşımı:</strong> Hijyen, ziyaretçi kısıtlamaları, koruyucu izolasyon (gerekliyse), enfeksiyon belirtileri için yakın izlem, profilaktik antibiyotik/antiviral/antifungal tedavilerin uygulanması.</li>
+                            </ul>
+                        </li>
+                        <li><strong>Komplikasyonların İzlenmesi:</strong>
+                            <ul>
+                                <li><strong>Kardiyovasküler Riskler:</strong> Hipertansiyon, hiperlipidemi, diyabet.</li>
+                                <li><strong>Böbrek Disfonksiyonu:</strong> Özellikle immünosüpresif ilaçlara bağlı.</li>
+                                <li><strong>Malignite:</strong> İmmünosüpresyon kanser riskini artırabilir.</li>
+                                <li><strong>Kemik Hastalıkları:</strong> Kortikosteroid kullanımına bağlı osteoporoz.</li>
+                            </ul>
+                        </li>
+                        <li><strong>Psikososyal Destek:</strong> Hastaların yeni yaşamlarına adaptasyonlarına yardımcı olma, depresyon, anksiyete, ilaç uyumu sorunları.</li>
+                        <li><strong>Yaşam Boyu Eğitim:</strong> İlaç kullanımı, yan etkileri, enfeksiyonlardan korunma, belirti takibi, diyet, aktivite, düzenli kontrol randevularının önemi hakkında sürekli eğitim.</li>
+                    </ul>
+                    <p>Transplantasyon hemşireliği, multidisipliner bir ekip çalışmasının en yoğun olduğu alanlardan biridir. Hemşireler, karmaşık organ nakli sürecinde hastaların fiziksel ve psikolojik sağlığını korumada, immünosüpresif tedaviyi yönetmede ve uzun vadeli iyileşmeyi sağlamada vazgeçilmez bir rol oynarlar. Bu, hasta ve ailesiyle kurulan güçlü bir ilişkinin ve sürekli eğitimin temel alındığı bir alandır.</p>
+                </div>
+
+                <div class="content-section" id="plastik-rekonstrüktif-content"> <h2>Plastik ve Rekonstrüktif Cerrahi Geçiren Hastanın Hemşirelik Bakımı</h2>
+                    <p>Plastik ve Rekonstrüktif Cerrahi, vücudun herhangi bir yerindeki doku kayıpları, şekil bozuklukları, travmalar veya doğuştan gelen anomalilerin onarımını ve fonksiyonel ile estetik görünümün düzeltilmesini amaçlar. Bu cerrahiler, hastaların fiziksel iyileşmesinin yanı sıra psikososyal iyi oluşları üzerinde de derin etkilere sahiptir. Hemşirelik bakımı, yara iyileşmesi, enfeksiyon kontrolü, ağrı yönetimi ve psikolojik desteğe odaklanır.</p>
+                    <h3>Yaygın Plastik ve Rekonstrüktif Cerrahi Durumlar:</h3>
+                    <ul>
+                        <li><strong>Yanıklar:</strong> Yanık sonrası debridman, greftleme (deri nakli) ve flep cerrahileri.</li>
+                        <li><strong>Travmatik Yaralanmalar:</strong> Yüz travmaları, el yaralanmaları, yumuşak doku kayıplarının onarımı.</li>
+                        <li><strong>Konjenital Anomaliler:</strong> Yarık dudak/damak onarımı, sindaktili (parmak yapışıklığı), polidaktili (fazla parmak).</li>
+                        <li><strong>Kanser Sonrası Rekonstrüksiyon:</strong> Meme kanseri sonrası meme rekonstrüksiyonu, baş-boyun kanseri sonrası doku nakilleri.</li>
+                        <li><strong>Kronik Yaralar:</strong> Basınç ülserleri, diyabetik ayak ülserleri için debridman ve greft/flep uygulamaları.</li>
+                        <li><strong>Estetik Cerrahiler:</strong> Rinoplasti (burun estetiği), blefaroplasti (göz kapağı estetiği), liposuction, karın germe.</li>
+                    </ul>
+                    <h3>Cerrahi Öncesi (Preoperatif) Hemşirelik Bakımı:</h3>
+                    <ul>
+                        <li><strong>Detaylı Değerlendirme:</strong> Yara veya hasarlı bölgenin durumu, cilt bütünlüğü, vaskülarizasyon, enfeksiyon belirtileri. Hastanın genel sağlık durumu.</li>
+                        <li><strong>Psikososyal Değerlendirme:</strong> Hastanın cerrahiden beklentileri, vücut imajı ile ilgili kaygıları, psikolojik durumu. Özellikle estetik cerrahi geçiren hastalarda beklentilerin gerçekçi olup olmadığı değerlendirilmelidir.</li>
+                        <li><strong>Hasta Eğitimi:</strong>
+                            <ul>
+                                <li>Cerrahi prosedür, beklentiler (ödem, morluk, ağrı, drenler, pansumanlar).</li>
+                                <li>Yara bakımı, pansuman değişimleri.</li>
+                                <li>Hareket kısıtlamaları ve pozisyonlama.</li>
+                                <li>İyileşme süreci ve nihai sonucun ne kadar sürede görüleceği.</li>
+                                <li>Sigara bırakmanın önemi (yara iyileşmesini olumsuz etkiler).</li>
+                            </ul>
+                        </li>
+                        <li><strong>Fotoğraf Çekimi:</strong> Ameliyat öncesi ve sonrası karşılaştırma için (hastanın onayı ile).</li>
+                    </ul>
+                    <h3>Cerrahi Sonrası (Postoperatif) Hemşirelik Bakımı:</h3>
+                    <ul>
+                        <li><strong>Ağrı Yönetimi:</strong> Cerrahi alandan kaynaklanan ağrının etkin kontrolü. Buz kompresleri ödem ve ağrıyı azaltabilir.</li>
+                        <li><strong>Yara ve Pansuman Bakımı:</strong>
+                            <ul>
+                                <li><strong>Yakın Takip:</strong> Yara yerinde kanama, ödem, hematom, seroma, enfeksiyon belirtileri (kızarıklık, ısı artışı, ağrı, akıntı).</li>
+                                <li><strong>Greft ve Flep Yaşamının Korunması:</strong> Greft veya flebin dolaşımının yakından izlenmesi (renk, sıcaklık, kapiller geri dolum, nabız). Basıdan kaçınma.</li>
+                                <li><strong>Pansuman Değişimi:</strong> Steril teknikle, nazikçe ve doktor istemine göre. Gereksiz basıdan kaçınarak greft/flep bütünlüğünü koruma.</li>
+                                <li><strong>Drenaj Takibi:</strong> Varsa cerrahi drenlerin miktarı, rengi, karakteri.</li>
+                            </ul>
+                        </li>
+                        <li><strong>Enfeksiyon Önleme:</strong> Aseptik tekniklere uyum, yara temizliği, profilaktik antibiyotik uygulaması.</li>
+                        <li><strong>Ödem Yönetimi:</strong> Başın veya etkilenen uzvun yükseltilmesi, soğuk kompres uygulaması, kompresyon giysileri (gerekliyse).</li>
+                        <li><strong>Cilt Bütünlüğünün Korunması:</strong> Ameliyat bölgesinin çevresindeki cildin korunması.</li>
+                        <li><strong>Mobilizasyon ve Pozisyonlama:</strong> Cerrahi alana bası yapmayacak ve flep/greft dolaşımını tehlikeye atmayacak şekilde pozisyonlama. Erken mobilizasyon (mümkünse).</li>
+                        <li><strong>Psikososyal Destek:</strong> Hastanın yeni görünümüne adaptasyonuna yardımcı olma, vücut imajı kaygıları, depresyon belirtileri açısından izlem. Gerekirse psikolojik danışmanlık.</li>
+                        <li><strong>Komplikasyonların İzlenmesi:</strong>
+                            <ul>
+                                <li>Kanama, hematom, seroma, enfeksiyon, flep/greft kaybı (dolaşım bozukluğu nedeniyle), yara açılması (dehisens).</li>
+                                <li>Sinir hasarı (duyu kaybı veya motor fonksiyon kaybı).</li>
+                            </ul>
+                        </li>
+                        <li><strong>Hasta Eğitimi ve Taburculuk Planlaması:</strong> Evde yara/pansuman bakımı, ağrı yönetimi, aktivite kısıtlamaları, dikkat edilmesi gereken belirtiler, güneşten korunma (skar dokusu için), takip randevuları. Gerekirse rehabilitasyon programına yönlendirme.</li>
+                    </ul>
+                    <p>Plastik ve rekonstrüktif cerrahi geçiren hastaların hemşirelik bakımı, sadece fiziksel iyileşmeye değil, aynı zamanda hastaların estetik ve psikolojik iyiliğine de odaklanan bütünsel bir yaklaşımdır. Hemşireler, titiz yara bakımı, komplikasyonların erken tanınması ve empatik destekle hastaların başarılı bir iyileşme süreci geçirmesinde kilit bir rol oynarlar.</p>
+                </div>
+
+                <div class="content-section" id="yanik-content"> <h2>Yanık ve Hemşirelik Bakımı</h2>
+                    <p>Yanıklar, ısı, kimyasal maddeler, elektrik veya radyasyon gibi etkenlere maruz kalma sonucu deri ve altındaki dokuların hasar görmesidir. Yanıklar, şiddetine, derinliğine ve etkilenen vücut yüzey alanına göre değişen derecelerde ciddi ve yaşamı tehdit edici olabilir. Yanık hastalarının hemşirelik bakımı, acil müdahaleden uzun süreli rehabilitasyona kadar multidisipliner ve kapsamlı bir yaklaşım gerektirir.</p>
+                    <h3>Yanık Tipleri ve Dereceleri:</h3>
+                    <ul>
+                        <li><strong>Termal Yanıklar:</strong> Sıcak sıvılar, alev, buhar gibi ısı kaynakları.</li>
+                        <li><strong>Kimyasal Yanıklar:</strong> Asitler, bazlar gibi kimyasal maddeler.</li>
+                        <li><strong>Elektrik Yanıkları:</strong> Elektrik akımı.</li>
+                        <li><strong>Radyasyon Yanıkları:</strong> Güneş yanığı veya radyoterapiye bağlı.</li>
+                    </ul>
+                    <h4>Derinliğe Göre Derecelendirme:</h4>
+                    <ul>
+                        <li><strong>Birinci Derece Yanık (Yüzeyel):</strong> Sadece epidermisi etkiler. Kızarıklık, ağrı, ödem. İz bırakmadan iyileşir (örn: güneş yanığı).</li>
+                        <li><strong>İkinci Derece Yanık (Kısmi Kalınlık):</strong>
+                            <ul>
+                                <li><strong>Yüzeyel İkinci Derece:</strong> Epidermis ve dermisin üst kısmını etkiler. Kızarıklık, şiddetli ağrı, bül (su toplama), nemli görünüm. Genellikle iz bırakmadan iyileşir.</li>
+                                <li><strong>Derin İkinci Derece:</strong> Epidermis ve dermisin derin katmanlarını etkiler. Beyaz veya sarı renkte, daha az ağrılı (sinir uçları hasarlı), büller olabilir. İz bırakarak iyileşir, skar oluşabilir.</li>
+                            </ul>
+                        </li>
+                        <li><strong>Üçüncü Derece Yanık (Tam Kat):</strong> Epidermis, dermis ve cilt altı dokuyu etkiler. Beyaz, kahverengi, kömürleşmiş görünüm. Ağrısız (sinir uçları tamamen hasarlı). Kuru, derimsi bir dokudur (eskar). Spontan iyileşmez, greftleme gerektirir.</li>
+                        <li><strong>Dördüncü Derece Yanık:</strong> Kas, kemik, tendon gibi derin dokuları etkiler. Kömürleşmiş, geniş doku kaybı. Amputasyon veya rekonstrüktif cerrahi gerektirebilir.</li>
+                    </ul>
+                    <h4>Etkilenen Vücut Yüzey Alanının Hesaplanması (EYÜA):</h4>
+                    <ul>
+                        <li><strong>Dokuzlar Kuralı (Yetişkinler İçin):</strong> Vücut bölgelerine %9 veya katları verilir (örn: kol %9, bacak %18, gövde %36).</li>
+                        <li><strong>Lund-Browder Şeması (Çocuklar İçin):</strong> Yaşa göre vücut yüzey alanının değiştiği daha doğru bir yöntem.</li>
+                    </ul>
+                    <h3>Acil Durum (Akut Faz) Hemşirelik Bakımı:</h3>
+                    <ul>
+                        <li><strong>Hava Yolu Yönetimi:</strong> Solunum yolu yanığı şüphesinde (yüz yanığı, burun kıllarında yanık, kapalı alanda yanık, balgamda karbon partikülleri) acil entübasyon hazırlığı. Oksijen tedavisi.</li>
+                        <li><strong>Dolaşım ve Sıvı Replasmanı:</strong> Büyük yanıklarda kapiller sızıntı nedeniyle massive sıvı kaybı.
+                            <ul>
+                                <li>Parkland Formülü ile sıvı replasmanı (ilk 8 saatte yarısı, sonraki 16 saatte kalanı).</li>
+                                <li>İki geniş lümenli IV yol açma.</li>
+                                <li>Saatlik idrar çıkışı takibi (hedeflenen 0.5-1 ml/kg/saat).</li>
+                                <li>Vital bulgular, CVP, laboratuvar (hematokrit, elektrolitler) takibi.</li>
+                            </ul>
+                        </li>
+                        <li><strong>Ağrı Yönetimi:</strong> Yanık ağrısı çok şiddetlidir. IV opioidler tercih edilir.</li>
+                        <li><strong>Vücut Isısı Yönetimi:</strong> Isı kaybını önlemek için ortamın ısıtılması, örtülerle kapatma.</li>
+                        <li><strong>Yara Bakımı:</strong>
+                            <ul>
+                                <li>Steril örtülerle yanık alanın kapatılması (enfeksiyon ve ısı kaybını önlemek için).</li>
+                                <li>Büllerin yönetimi (patlatma kararı doktor istemine göre).</li>
+                                <li>Ölü dokuların (eskar) debridmanı.</li>
+                                <li>Antibiyotik kremlerin uygulanması (gümüş sülfadiazin).</li>
+                            </ul>
+                        </li>
+                        <li><strong>Tetanus Profilaksisi:</strong> Yanık yaraları tetanus riski taşır.</li>
+                        <li><strong>Gastrointestinal Yönetim:</strong> Geniş yanıklarda ileus riski. Nazogastrik sonda takibi. Stres ülseri profilaksisi.</li>
+                        <li><strong>Psikososyal Destek:</strong> Hastanın ve ailesinin şok ve travma ile başa çıkmasına yardımcı olma.</li>
+                    </ul>
+                    <h3>Orta ve Uzun Dönem Hemşirelik Bakımı:</h3>
+                    <ul>
+                        <li><strong>Yara Bakımı ve Pansumanlar:</strong>
+                            <ul>
+                                <li>Günlük pansuman değişimleri, debridman.</li>
+                                <li>Greftleme öncesi ve sonrası bakım, donör alan bakımı.</li>
+                                <li>Enfeksiyon belirtileri açısından yaranın yakın takibi ve kültür alınması.</li>
+                            </ul>
+                        </li>
+                        <li><strong>Beslenme Desteği:</strong> Hipermetabolik durum nedeniyle yüksek proteinli, yüksek kalorili beslenme. Oral, enteral veya parenteral yol.</li>
+                        <li><strong>Ağrı ve Kaşıntı Yönetimi:</strong> Uzun süreli ağrı ve iyileşme sürecindeki kaşıntı için uygun ilaçlar ve non-farmakolojik yöntemler.</li>
+                        <li><strong>Fonksiyonel Hareketlilik ve Rehabilitasyon:</strong>
+                            <ul>
+                                <li>Eklem hareket açıklığını korumak için erken mobilizasyon, pozisyonlama, ateller.</li>
+                                <li>Fizik tedavi ve iş uğraşı terapisi ile işbirliği.</li>
+                                <li>Skar kontraktürlerini önlemek için bası giysileri ve masaj.</li>
+                            </ul>
+                        </li>
+                        <li><strong>Psikososyal Destek ve Vücut İmajı:</strong> Uzun iyileşme süreci, ağrı, deformite ve vücut imajı sorunları ile başa çıkma. Psikolojik danışmanlık ve destek gruplarına yönlendirme.</li>
+                        <li><strong>Hasta ve Aile Eğitimi:</strong> Yara bakımı, skar yönetimi, beslenme, aktivite kısıtlamaları, ilaç kullanımı, semptom takibi ve düzenli takip randevularının önemi.</li>
+                        <li><strong>Komplikasyonların İzlenmesi:</strong> Enfeksiyon, sepsiz, yara iyileşme problemleri, kontraktürler, keloid/hipertrofik skar oluşumu, organ yetmezlikleri.</li>
+                    </ul>
+                    <p>Yanık hastalarının bakımı, hemşirelik mesleğinin en zorlu ve ödüllendirici alanlarından biridir. Yaşamı kurtarmaktan, hastanın fonksiyonel ve psikososyal iyileşmesine kadar geniş bir yelpazeyi kapsar. Hemşireler, multidisipliner bir ekiple yakın işbirliği içinde çalışarak yanık hastalarına bütünsel ve şefkatli bir bakım sunarlar.</p>
+                </div>
+
+                <div class="content-section" id="meme-hastaliklari-content"> <h2>Meme Hastalıkları Cerrahisi ve Hemşirelik Bakımı</h2>
+                    <p>Meme hastalıkları cerrahisi, genellikle meme kanseri olmak üzere, memenin iyi huylu (benign) ve kötü huylu (malign) durumlarının tanı ve tedavisini kapsar. Meme cerrahisi geçiren hastaların bakımı, fiziksel iyileşmenin yanı sıra, vücut imajı, psikososyal destek ve rehabilitasyon gibi hassas konuları içerir. Hemşireler, bu süreçte hastalara bütüncül ve destekleyici bir bakım sunar.</p>
+                    <h3>Yaygın Meme Cerrahi Durumları:</h3>
+                    <ul>
+                        <li><strong>Meme Biyopsisi:</strong> Tanı amaçlı (iğne biyopsisi, eksizyonel biyopsi).</li>
+                        <li><strong>Lumpektomi (Kitle Çıkarılması):</strong> Meme koruyucu cerrahi, sadece tümörün ve çevresindeki küçük bir sağlam doku alanının çıkarılması.</li>
+                        <li><strong>Mastektomi:</strong> Memenin tamamının çıkarılması.
+                            <ul>
+                                <li><strong>Total/Basit Mastektomi:</strong> Tüm memenin çıkarılması.</li>
+                                <li><strong>Modifiye Radikal Mastektomi (MRM):</strong> Memenin tamamı ve koltuk altındaki lenf düğümlerinin çıkarılması.</li>
+                                <li><strong>Cilt Koruyucu Mastektomi:</strong> Meme derisinin korunarak meme dokusunun çıkarılması.</li>
+                                <li><strong>Nipel Koruyucu Mastektomi:</strong> Meme başı ve areolanın da korunarak meme dokusunun çıkarılması.</li>
+                            </ul>
+                        </li>
+                        <li><strong>Lenf Nodu Diseksiyonu:</strong>
+                            <ul>
+                                <li><strong>Sentinel Lenf Nodu Biyopsisi:</strong> Kanserin yayıldığı ilk lenf düğümlerinin belirlenmesi ve çıkarılması.</li>
+                                <li><strong>Aksiller Lenf Nodu Diseksiyonu:</strong> Koltuk altındaki birden fazla lenf düğümünün çıkarılması.</li>
+                            </ul>
+                        </li>
+                        <li><strong>Meme Rekonstrüksiyonu:</strong> Mastektomi sonrası memenin yeniden oluşturulması (implant veya flep cerrahisi ile).</li>
+                    </ul>
+                    <h3>Cerrahi Öncesi (Preoperatif) Hemşirelik Bakımı:</h3>
+                    <ul>
+                        <li><strong>Hasta Eğitimi:</strong> Cerrahi prosedür, anestezi, ameliyat sonrası ağrı, drenler (Jackson-Pratt), pansumanlar, kol hareket kısıtlamaları, hastanede kalış süresi hakkında bilgi verme.</li>
+                        <li><strong>Psikososyal Destek:</strong> Kanser tanısının şoku, ameliyatın etkileri, vücut imajı değişiklikleri ve gelecekle ilgili kaygılarla başa çıkmaya yardımcı olma. Duygusal destek sağlama ve soruları yanıtlama.</li>
+                        <li><strong>Kol Egzersizlerinin Öğretilmesi:</strong> Ameliyat sonrası lenfödem riskini azaltmak için kol ve omuz egzersizlerinin gösterilmesi.</li>
+                        <li><strong>Kol Ölçümleri:</strong> Lenfödem riskini değerlendirmek için ameliyat öncesi kol çevresi ölçümleri yapılabilir.</li>
+                        <li><strong>Onam Formlarının Kontrolü:</strong> Hasta onamının eksiksiz olduğundan emin olma.</li>
+                    </ul>
+                    <h3>Cerrahi Sonrası (Postoperatif) Hemşirelik Bakımı:</h3>
+                    <ul>
+                        <li><strong>Ağrı Yönetimi:</strong> Cerrahi alandan kaynaklanan ağrının etkin kontrolü (oral/IV analjezikler).</li>
+                        <li><strong>Yara ve Drenaj Bakımı:</strong>
+                            <ul>
+                                <li><strong>İnsizyonun İzlenmesi:</strong> Kızarıklık, şişlik, ısı artışı, akıntı, enfeksiyon belirtileri açısından düzenli kontrol.</li>
+                                <li><strong>Drenaj Takibi:</strong> Jackson-Pratt (JP) drenin miktarı, rengi ve karakteri. Drenin etkin çalıştığından emin olma. Genellikle drenaj günde 25-30 ml'nin altına düştüğünde çıkarılır.</li>
+                                <li><strong>Pansuman Değişimi:</strong> Steril teknikle ve nazikçe.</li>
+                            </ul>
+                        </li>
+                        <li><strong>Lenfödem Önlenmesi ve Yönetimi:</strong>
+                            <ul>
+                                <li><strong>Riskli Koldan Kaçınma:</strong> Kan basıncı ölçümü, kan alma, IV enjeksiyon yapılmaması.</li>
+                                <li><strong>Kol Egzersizleri:</strong> Düzenli olarak kol ve omuz egzersizlerinin yapılması (doktor/fizyoterapist tarafından önerilen program).</li>
+                                <li><strong>Erken Mobilizasyon:</strong> Hastanın ayağa kalkması ve yürümesi teşvik edilir.</li>
+                                <li><strong>Ödem İzlemi:</strong> Kolda şişlik, ağırlık hissi, gerginlik, ağrı açısından izlem.</li>
+                                <li><strong>Cilt Bütünlüğü:</strong> Riskli kolda cilt travmasından ve enfeksiyonlardan kaçınma.</li>
+                            </ul>
+                        </li>
+                        <li><strong>Vücut İmajı ve Psikososyal Destek:</strong>
+                            <ul>
+                                <li>Hastanın vücut imajındaki değişikliklere uyumuna yardımcı olma.</li>
+                                <li>Konuşma, dinleme, empati gösterme.</li>
+                                <li>Destek gruplarına veya psikolojik danışmanlığa yönlendirme.</li>
+                                <li>Protez kullanma veya rekonstrüksiyon seçenekleri hakkında bilgi verme.</li>
+                            </ul>
+                        </li>
+                        <li><strong>Komplikasyonların İzlenmesi:</strong>
+                            <ul>
+                                <li>Kanama, hematom, seroma (sıvı birikimi), enfeksiyon, sinir hasarı (kolda uyuşma/karıncalanma), lenfödem.</li>
+                            </ul>
+                        </li>
+                        <li><strong>Hasta Eğitimi ve Taburculuk Planlaması:</strong>
+                            <ul>
+                                <li>Yara ve dren bakımı (evde drenajı kendisi boşaltma ve kaydetme).</li>
+                                <li>Lenfödem riskini azaltıcı önlemler ve kol egzersizleri.</li>
+                                <li>Ağrı yönetimi, ilaç kullanımı.</li>
+                                <li>Olası kemoterapi/radyoterapi/hormon tedavisi hakkında bilgilendirme.</li>
+                                <li>Meme kendi kendine muayenesinin önemi (diğer meme için).</li>
+                                <li>Psikolojik destek kaynakları.</li>
+                                <li>Takip randevuları.</li>
+                            </ul>
+                        </li>
+                    </ul>
+                    <p>Meme hastalıkları cerrahisi geçiren hastaların hemşirelik bakımı, fiziksel iyileşmenin ötesinde, hastaların duygusal ve psikolojik sağlığını da kapsayan bütünsel bir yaklaşımdır. Hemşireler, şefkatli destek, kapsamlı eğitim ve komplikasyonların etkin yönetimi ile hastaların bu zorlu süreçte güçlenmelerine yardımcı olurlar.</p>
+                </div>
+
+                <div class="content-section" id="cerrahide-agri-content"> <h2>Cerrahide Ağrı ve Hemşirelik Bakımı</h2>
+                    <p>Ağrı, hoş olmayan duyusal ve emosyonel bir deneyimdir ve cerrahi hastalarında en yaygın ve rahatsız edici semptomlardan biridir. Etkin ağrı yönetimi, hastaların konforunu artırmak, erken mobilizasyonu sağlamak, komplikasyonları azaltmak ve iyileşme sürecini hızlandırmak için kritik öneme sahiptir. Hemşireler, perioperatif ağrı yönetiminde kilit bir rol oynarlar.</p>
+                    <h3>Cerrahi Ağrı Tipleri:</h3>
+                    <ul>
+                        <li><strong>Akut Ağrı:</strong> Cerrahinin hemen sonrası ortaya çıkan, genellikle kısa süreli ve şiddetli ağrıdır. Dokudaki hasara bağlıdır ve genellikle cerrahi alanla sınırlıdır.</li>
+                        <li><strong>Kronik Postoperatif Ağrı:</strong> Ameliyat sonrası en az 2-3 ay devam eden, cerrahi alanla ilgili veya ilgisiz olabilen ağrıdır. Nöropatik bileşenleri olabilir.</li>
+                        <li><strong>Nosiseptif Ağrı:</strong> Doku hasarına bağlı olarak ortaya çıkan ağrı tipidir. Somatik (keskin, batıcı, lokalize) veya visseral (künt, kramp tarzı, yaygın) olabilir.</li>
+                        <li><strong>Nöropatik Ağrı:</strong> Sinir hasarına bağlı olarak ortaya çıkan ağrı tipidir. Yanma, batma, elektrik çarpması gibi hissedilebilir.</li>
+                    </ul>
+                    <h3>Ağrının Değerlendirilmesi:</h3>
+                    <p>Ağrı öznel bir deneyimdir ve hastanın kendi ifadesi esastır. Değerlendirme şunları içermelidir:</p>
+                    <ul>
+                        <li><strong>Ağrının Yeri:</strong> Neresi ağrıyor?</li>
+                        <li><strong>Şiddeti:</strong> Ağrı skalaları kullanılarak (VAS - Görsel Analog Skala, NRS - Nümerik Derecelendirme Skalası: 0-10 arası).</li>
+                        <li><strong>Karakteri:</strong> Keskin, künt, yanıcı, batıcı, baskılayıcı?</li>
+                        <li><strong>Başlangıcı ve Süresi:</strong> Ne zaman başladı, ne kadar sürer?</li>
+                        <li><strong>Ağrıyı Artıran/Azaltan Faktörler:</strong> Hareket, pozisyon, ilaçlar?</li>
+                        <li><strong>Ağrının Fonksiyonel Duruma Etkisi:</strong> Uyku, aktivite, beslenme üzerindeki etkisi.</li>
+                        <li><strong>Hastanın Ağrıya Verdiği Yanıt:</strong> Yüz ifadesi, vücut duruşu.</li>
+                    </ul>
+                    <h3>Ağrı Yönetimi Yaklaşımları (Multimodal Analjezi):</h3>
+                    <p>Farklı etki mekanizmalarına sahip birden fazla yöntemin bir arada kullanılması en etkili yöntemdir.</p>
+                    <h4>Farmakolojik Yöntemler:</h4>
+                    <ul>
+                        <li><strong>Opioid Analjezikler:</strong> Morfin, fentanil, hidromorfon, oksikodon. Şiddetli ağrıda etkilidir.
+                            <ul>
+                                <li><strong>Yan Etkiler:</strong> Solunum depresyonu, bulantı/kusma, konstipasyon, sedasyon, kaşıntı.</li>
+                                <li><strong>Hemşirelik Yaklaşımı:</strong> Solunum izlemi, konstipasyon yönetimi, antiemetikler, nalokson (antidot) hazır bulundurma.</li>
+                            </ul>
+                        </li>
+                        <li><strong>Non-Opioid Analjezikler:</strong> Parasetamol, NSAİİ (non-steroidal anti-inflamatuar ilaçlar - ibuprofen, diklofenak). Hafif-orta şiddetli ağrıda etkilidir.</li>
+                        <li><strong>Adjuvan Analjezikler:</strong> Nöropatik ağrıda kullanılan antikonvülzanlar (gabapentin, pregabalin), antidepresanlar.</li>
+                        <li><strong>Hasta Kontrollü Analjezi (PCA):</strong> Hastanın kendi kendine IV yolla belirli dozda analjezik almasını sağlar. Hastaya kontrol hissi verir.</li>
+                        <li><strong>Epidural/Spinal Analjezi:</strong> Cerrahi öncesi veya sırasında spinal/epidural boşluğa lokal anestezik ve/veya opioid verilmesi. Büyük cerrahilerde etkin ağrı kontrolü sağlar.</li>
+                        <li><strong>Periferik Sinir Blokları:</strong> Lokal anesteziklerin belirli sinirlerin etrafına enjekte edilmesi.</li>
+                    </ul>
+                    <h4>Non-Farmakolojik Yöntemler:</h4>
+                    <ul>
+                        <li><strong>Pozisyon Değişikliği ve Destekleme:</strong> Ağrılı bölgeyi destekleme (yastıklarla), rahat pozisyon verme.</li>
+                        <li><strong>Soğuk/Sıcak Uygulamalar:</strong> Ödemi ve ağrıyı azaltabilir.</li>
+                        <li><strong>Distraksiyon:</strong> Müzik dinleme, TV izleme, sohbet etme.</li>
+                        <li><strong>Gevşeme Teknikleri:</strong> Derin nefes alma, progresif kas gevşemesi.</li>
+                        <li><strong>Görsel İmgeleme:</strong> Rahatlatıcı görüntüler hayal etme.</li>
+                        <li><strong>Masaj:</strong> Ağrılı bölgenin etrafına nazik masaj.</li>
+                        <li><strong>Transkutanöz Elektriksel Sinir Stimülasyonu (TENS):</strong> Ağrı liflerini bloke ederek ağrıyı azaltır.</li>
+                    </ul>
+                    <h3>Hemşirelik Girişimleri:</h3>
+                    <ul>
+                        <li><strong>Ağrı Değerlendirmesi:</strong> Rutin olarak ve her ilaç uygulamasından önce/sonra ağrı düzeyini değerlendirme.</li>
+                        <li><strong>Bireyselleştirilmiş Ağrı Planı:</strong> Her hastanın ağrıya yanıtı farklı olduğundan, kişiselleştirilmiş bir ağrı yönetim planı oluşturma.</li>
+                        <li><strong>İlaç Uygulaması:</strong> Doğru ilaç, doğru doz, doğru yol, doğru zaman, doğru hasta prensiplerine uyarak analjezikleri uygulama.</li>
+                        <li><strong>Yan Etki İzlemi:</strong> Uygulanan ilaçların yan etkilerini (özellikle opioidlerin solunum depresyonu) yakından takip etme.</li>
+                        <li><strong>Non-Farmakolojik Yöntemleri Uygulama ve Teşvik Etme:</strong> Hastaya bu yöntemleri öğretme ve kullanımını destekleme.</li>
+                        <li><strong>Erken Mobilizasyon Teşviki:</strong> Yeterli ağrı kontrolü sağlandıktan sonra hastanın hareket etmesini destekleme.</li>
+                        <li><strong>Hasta ve Aile Eğitimi:</strong> Ağrının normal bir cerrahi sonrası süreç olduğu, ağrılarını bildirmeleri gerektiği, ağrı kesici ilaçların bağımlılık yapmayacağı, ağrı yönetimi teknikleri hakkında bilgilendirme.</li>
+                        <li><strong>Dokümantasyon:</strong> Ağrı düzeyi, yapılan müdahaleler ve hastanın yanıtının detaylı olarak kaydedilmesi.</li>
+                        <li><strong>Multidisipliner İşbirliği:</strong> Doktor, anestezi uzmanı, fizyoterapist, ağrı hemşiresi gibi ekiple işbirliği yapma.</li>
+                    </ul>
+                    <p>Cerrahide ağrı yönetimi, hemşirelik bakımının vazgeçilmez bir parçasıdır. Etkin ağrı kontrolü sağlamak, hastanın konforunu artırmakla kalmaz, aynı zamanda iyileşme sürecini hızlandırır ve postoperatif komplikasyon riskini azaltır. Hemşireler, hastaların ağrısını en aza indirmek ve kaliteli bir iyileşme deneyimi sunmak için sürekli olarak çaba göstermelidir.</p>
+                </div>
+            </div>
+        </main>
+    </div>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+<script src="script.js"></script>
+</body>
+</html>

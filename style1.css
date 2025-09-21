@@ -1,0 +1,317 @@
+ /* Temel Stiller */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: #F8FAFC;
+    color: #333;
+    line-height: 1.6;
+    overflow-x: hidden;
+}
+
+.container {
+    display: flex;
+    min-height: 100vh;
+}
+
+/* Sol Menü - Karışık Tema */
+.sidebar {
+    width: 300px;
+    background: linear-gradient(135deg, #1A2E44 0%, #2980B9 30%, #14532D 60%, #8B5CF6 85%, #FFFFFF 100%);
+    color: white;
+    box-shadow: 5px 0 15px rgba(0, 0, 0, 0.2);
+    border-right: 3px solid #152033;
+    position: fixed;
+    height: 100vh;
+    overflow-y: auto;
+    z-index: 100;
+    transition: transform 0.3s ease;
+}
+
+.sidebar-header {
+    padding: 20px;
+    text-align: center;
+    border-bottom: 2px solid rgba(255, 255, 255, 0.1);
+    margin-bottom: 20px;
+    position: sticky;
+    top: 0;
+    background: inherit;
+    z-index: 101;
+}
+
+.sidebar-header h2 {
+    font-size: 1.5rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    color: white;
+}
+
+.menu-section {
+    margin-bottom: 10px;
+}
+
+.menu-title {
+    padding: 15px 20px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    cursor: pointer;
+    font-weight: 600;
+    font-size: 1.1rem;
+    transition: all 0.3s ease;
+    border-left: 4px solid transparent;
+    color: rgba(255, 255, 255, 0.8);
+}
+
+.menu-title:hover {
+    background-color: rgba(255, 255, 255, 0.15);
+    border-left: 4px solid #8B880C;
+    color: white;
+}
+
+.menu-title i:first-child {
+    margin-right: 10px;
+    width: 20px;
+    text-align: center;
+}
+
+.menu-title i.fa-chevron-down,
+.menu-title i.fa-chevron-up {
+    transition: transform 0.3s ease;
+}
+
+.submenu {
+    max-height: 0;
+    overflow: hidden;
+    transition: max-height 0.4s ease-out;
+    background-color: rgba(0, 0, 0, 0.1);
+}
+
+.submenu.active {
+    max-height: 2000px;
+}
+
+.submenu-item {
+    padding: 12px 20px 12px 50px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    border-left: 4px solid transparent;
+    font-size: 0.95rem;
+    color: rgba(255, 255, 255, 0.7);
+}
+
+.submenu-item:hover {
+    background-color: rgba(255, 255, 255, 0.15);
+    border-left: 4px solid #8B880C;
+    color: white;
+}
+
+.content {
+    flex: 1;
+    padding: 30px;
+    background-color: #F8FAFC;
+    margin-left: 300px;
+    min-height: 200vh;
+    transition: margin-left 0.3s ease;
+}
+
+.content-header {
+    margin-bottom: 30px;
+    padding-bottom: 20px;
+    border-bottom: 1px solid #E2E8F0;
+}
+
+.content-header h1 {
+    color: #1A2E44;
+    font-size: 2rem;
+    margin-bottom: 10px;
+}
+
+.content-header p {
+    color: #64748B;
+}
+
+.content-body {
+    background-color: white;
+    border-radius: 10px;
+    padding: 30px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05);
+    min-height: calc(200vh - 400px);
+}
+
+.welcome-message {
+    text-align: center;
+    padding: 40px 20px;
+}
+
+.welcome-message img {
+    margin-bottom: 20px;
+    width: 80px;
+    height: 80px;
+}
+
+.welcome-message h2 {
+    color: #1A2E44;
+    margin-bottom: 15px;
+    font-size: 1.8rem;
+}
+
+.welcome-message p {
+    color: #64748B;
+    font-size: 1.1rem;
+    line-height: 1.6;
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+.content-section {
+    display: none;
+    animation: fadeIn 0.5s ease;
+}
+
+.content-section.active {
+    display: block;
+}
+
+.content-section h2 {
+    color: #1A2E44;
+    margin-bottom: 20px;
+    padding-bottom: 10px;
+    border-bottom: 2px solid #E2E8F0;
+}
+
+.content-section h3 {
+    color: #334155;
+    margin: 20px 0 15px;
+    font-size: 1.3rem;
+}
+
+.content-section h4 {
+    color: #334155;
+    margin: 15px 0 10px;
+    font-size: 1.1rem;
+}
+
+.content-section p {
+    margin-bottom: 15px;
+    line-height: 1.7;
+    color: #475569;
+    font-size: 1rem;
+}
+
+.content-section ul,
+.content-section ol {
+    margin-bottom: 20px;
+    padding-left: 25px;
+}
+
+.content-section li {
+    margin-bottom: 10px;
+    color: #475569;
+    line-height: 1.6;
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(10px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.mobile-menu-btn {
+    display: none;
+    position: fixed;
+    top: 15px;
+    left: 15px;
+    background: #1A2E44;
+    color: white;
+    border: none;
+    border-radius: 50%;
+    width: 50px;
+    height: 50px;
+    font-size: 20px;
+    z-index: 1000;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.2);
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.overlay {
+    display: none;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.5);
+    z-index: 99;
+    transition: opacity 0.3s ease;
+    opacity: 0;
+}
+
+.overlay.active {
+    display: block;
+    opacity: 1;
+}
+
+body.no-scroll {
+    overflow: hidden;
+}
+
+@media (max-width: 992px) {
+    .sidebar {
+        transform: translateX(-100%);
+        width: 280px;
+    }
+    .sidebar.active {
+        transform: translateX(0);
+    }
+    .content {
+        margin-left: 0;
+        padding: 20px;
+        padding-top: 80px;
+    }
+    .mobile-menu-btn {
+        display: flex;
+    }
+    .overlay {
+        display: block;
+    }
+}
+
+@media (max-width: 576px) {
+    .content-section h2 {
+        font-size: 1.4rem;
+    }
+    .content-section h3 {
+        font-size: 1.2rem;
+    }
+    .content-header {
+        margin-bottom: 20px;
+    }
+    .content {
+        padding: 15px;
+        padding-top: 70px;
+    }
+    .mobile-menu-btn {
+        width: 45px;
+        height: 45px;
+        font-size: 18px;
+    }
+}
+#overlay {
+  display: none !important;
+  pointer-events: none !important;
+}

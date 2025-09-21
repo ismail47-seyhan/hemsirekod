@@ -1,0 +1,573 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Veri Analizi Portalı (Sağlık Profesyonelleri İçin)</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style1.css">
+</head>
+<body>
+    <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Menüyü Aç">
+        <i class="fas fa-bars"></i>
+    </button>
+
+    <div class="overlay" id="overlay" aria-hidden="true"></div>
+
+    <div class="container">
+        <aside class="sidebar" id="sidebar">
+            <div class="sidebar-header">
+                <h2><i class="fas fa-chart-line"></i> VERİ ANALİZİ PORTALI</h2>
+            </div>
+            
+            <div class="menu-section">
+                <div class="menu-title" onclick="toggleMenu('konular')">
+                    <i class="fas fa-book-medical"></i>
+                    <span>Konular</span>
+                    <i class="fas fa-chevron-down"></i>
+                </div>
+                <div class="submenu" id="konular-menu">
+                    <div class="submenu-item" onclick="showContent('veri-analizi-giris')">Veri Analizine Giriş</div>
+                    <div class="submenu-item" onclick="showContent('numpy')">NumPy ile Bilimsel Hesaplama</div>
+                    <div class="submenu-item" onclick="showContent('pandas')">Pandas ile Veri Manipülasyonu</div>
+                    <div class="submenu-item" onclick="showContent('istatistiksel-analiz')">İstatistiksel Analiz</div>
+                    <div class="submenu-item" onclick="showContent('veri-gorsellestirme')">Veri Görselleştirme (Matplotlib & Seaborn)</div>
+                    <div class="submenu-item" onclick="showContent('gui-tasarimi')">GUI Tasarımı (Tkinter)</div>
+                    <div class="submenu-item" onclick="showContent('makine-ogrenmesi')">Makine Öğrenmesine Giriş</div>
+                    <div class="submenu-item" onclick="showContent('derin-ogrenme')">TensorFlow ile Derin Öğrenme</div>
+                    <div class="submenu-item" onclick="showContent('veri-tabani-baglantilari')">Veri Tabanı Bağlantıları</div>
+                    <div class="submenu-item" onclick="showContent('otomasyon-bot')">Otomasyon ve Bot Yapımı</div>
+                </div>
+            </div>
+        </aside>
+
+        <main class="content">
+            <div class="content-header">
+                <h1>Veri Analizi Portalı: Sağlık Profesyonelleri İçin</h1>
+                <p>Sol menüden bir konu seçerek sağlık alanındaki veri analizi uygulamalarına ve Python kod örneklerine ulaşabilirsiniz.</p><br>
+                <a href="giriş.html" class="btn btn-primary mt-3">Detaylı ders içeriklerine(PDF) ve videolara ulaşabilirsiniz<br>(Ücretli)</a>
+                           
+
+            </div>
+            
+            <div class="content-body" id="content-display">
+                <div class="welcome-message" id="welcome-content">
+                    <h2>Veri Analizi Portalına Hoş Geldiniz!</h2>
+                    <p>Bu portal, sağlık profesyonelleri için Python ile veri analizinin temellerini ve ileri düzey konularını kapsayan kapsamlı bir kaynaktır. Anlaşılır açıklamalar, sağlık verileriyle ilgili örnek kodlar ve görselleştirmelerle bilgilerinizi pekiştirin.</p>
+                </div>
+
+                <div class="content-section" id="veri-analizi-giris-content">
+                    <h2>Veri Analizine Giriş</h2>
+                    <p>Veri analizi, ham verileri anlamlı bilgilere dönüştürme sürecidir. Sağlık alanında karar alma süreçlerini destekler, tedavi etkinliğini artırır ve hastalık yayılımlarını öngörmeye yardımcı olur. Python, bu süreçte esnekliği ve zengin kütüphane desteği ile öne çıkar.</p>
+                    <h3>Neden Sağlıkta Veri Analizi?</h3>
+                    <ul>
+                        <li><i class="fas fa-check-circle" style="color: #28a745;"></i> **Hastalık Eğilimlerini Belirleme:** Salgın hastalıkların yayılımını ve mevsimsel değişimlerini takip etme.</li>
+                        <li><i class="fas fa-check-circle" style="color: #28a745;"></i> **Tedavi Başarısını Değerlendirme:** Farklı tedavi yöntemlerinin hasta sonuçları üzerindeki etkilerini analiz etme.</li>
+                        <li><i class="fas fa-check-circle" style="color: #28a745;"></i> **Kaynak Planlaması:** Hastane yatak doluluğu, personel ihtiyacı gibi operasyonel kararlar için tahminler yapma.</li>
+                        <li><i class="fas fa-check-circle" style="color: #28a745;"></i> **Kişiselleştirilmiş Tıp:** Hasta verilerine dayalı kişiselleştirilmiş tedavi yaklaşımları geliştirme.</li>
+                    </ul>
+                    <h3>Temel Kavramlar</h3>
+                    <p>Veri analizi, veriyi toplama, temizleme, dönüştürme, modelleme ve yorumlama aşamalarını içerir. Bu portalda, bu aşamaların her birinde Python'ın gücünü keşfedeceksiniz.</p>
+                    <p>Aşağıda basit bir Python değişken tanımlama örneği bulabilirsiniz:</p>
+<pre><code class="code-comment"># Bir hastanın yaşını tanımlama</code>
+<span class="code-variable">hasta_yasi</span> <span class="code-operator">=</span> <span class="code-number">45</span>
+
+<span class="code-comment"># Hastanın cinsiyetini tanımlama</span>
+<span class="code-variable">cinsiyet</span> <span class="code-operator">=</span> <span class="code-string">"Kadın"</span>
+
+<span class="code-comment"># Bilgileri ekrana yazdırma</span>
+<span class="code-builtin">print</span>(<span class="code-string">f"Hasta Yaşı: {hasta_yasi}, Cinsiyet: {cinsiyet}"</span>)</code></pre>
+                </div>
+
+                <div class="content-section" id="numpy-content">
+                    <h2>NumPy ile Bilimsel Hesaplama</h2>
+                    <p>NumPy (Numerical Python), sayısal verilerle hızlı ve etkili işlemler yapmak için tasarlanmış bir Python kütüphanesidir. Özellikle büyük veri setleriyle çalışırken performansıyla öne çıkar. Sağlık verileri genellikle sayısal olduğu için NumPy, bu verileri işlemek ve analiz etmek için vazgeçilmezdir.</p>
+                    <h3>NumPy Dizileri (Arrays)</h3>
+                    <p>NumPy'ın temel veri yapısı, çok boyutlu dizilerdir (ndarrays). Bu diziler, standart Python listelerine göre çok daha hızlı işlem yapabilir.</p>
+                    <p>Örneğin, bir grup hastanın kan basıncı değerlerini bir NumPy dizisi olarak saklayabilir ve üzerinde matematiksel işlemler yapabilirsiniz:</p>
+<pre><code class="code-comment">import numpy as np
+
+# Bir grup hastanın sistolik kan basıncı değerleri (mmHg)
+<span class="code-variable">sistolik_basinc</span> <span class="code-operator">=</span> <span class="code-function">np.array</span>([<span class="code-number">120</span>, <span class="code-number">135</span>, <span class="code-number">140</span>, <span class="code-number">118</span>, <span class="code-number">150</span>])
+
+<span class="code-comment"># Ortalama kan basıncı hesaplama</span>
+<span class="code-variable">ortalama_basinc</span> <span class="code-operator">=</span> <span class="code-function">np.mean</span>(<span class="code-variable">sistolik_basinc</span>)
+
+<span class="code-comment"># Maksimum kan basıncı değeri</span>
+<span class="code-variable">maks_basinc</span> <span class="code-operator">=</span> <span class="code-function">np.max</span>(<span class="code-variable">sistolik_basinc</span>)
+
+<span class="code-builtin">print</span>(<span class="code-string">f"Sistolik Basınç Değerleri: {sistolik_basinc}"</span>)
+<span class="code-builtin">print</span>(<span class="code-string">f"Ortalama Sistolik Basınç: {ortalama_basinc:.2f}"</span>)
+<span class="code-builtin">print</span>(<span class="code-string">f"En Yüksek Sistolik Basınç: {maks_basinc}"</span>)</code></pre>
+                </div>
+
+                <div class="content-section" id="pandas-content">
+                    <h2>Pandas ile Veri Manipülasyonu</h2>
+                    <p>Pandas, yapılandırılmış verilerle çalışmak için tasarlanmış, kullanımı kolay ve çok güçlü bir Python kütüphanesidir. Özellikle elektronik tablolar (Excel), CSV dosyaları veya veri tabanlarından alınan verilerle çalışırken DataFrames adı verilen tablo benzeri yapısıyla veri temizleme, dönüştürme ve analiz etme işlemlerini basitleştirir.</p>
+                    <h3>DataFrame Nedir?</h3>
+                    <p>Bir DataFrame, satır ve sütunlardan oluşan, tıpkı bir Excel tablosu gibi düşünebileceğiniz iki boyutlu bir veri yapısıdır. Her sütun farklı bir veri türüne (sayı, metin, tarih vb.) sahip olabilir.</p>
+                    <p>Sağlık kayıtlarını bir DataFrame'e yükleyip temel istatistikleri nasıl alabileceğinize dair bir örnek:</p>
+<pre><code class="code-comment">import pandas as pd
+
+# Örnek hasta verileri
+<span class="code-variable">data</span> <span class="code-operator">=</span> {
+    <span class="code-string">'Hasta_ID'</span>: [<span class="code-number">101</span>, <span class="code-number">102</span>, <span class="code-number">103</span>, <span class="code-number">104</span>, <span class="code-number">105</span>],
+    <span class="code-string">'Yaş'</span>: [<span class="code-number">30</span>, <span class="code-number">45</span>, <span class="code-number">22</span>, <span class="code-number">60</span>, <span class="code-number">35</span>],
+    <span class="code-string">'Cinsiyet'</span>: [<span class="code-string">'Kadın'</span>, <span class="code-string">'Erkek'</span>, <span class="code-string">'Kadın'</span>, <span class="code-string">'Erkek'</span>, <span class="code-string">'Kadın'</span>],
+    <span class="code-string">'Kan_Grubu'</span>: [<span class="code-string">'A+'</span>, <span class="code-string">'B-'</span>, <span class="code-string">'AB+'</span>, <span class="code-string">'0+'</span>, <span class="code-string">'A+'</span>],
+    <span class="code-string">'Tedavi_Süresi_Gün'</span>: [<span class="code-number">5</span>, <span class="code-number">12</span>, <span class="code-number">3</span>, <span class="code-number">8</span>, <span class="code-number">7</span>]
+}
+
+<span class="code-comment"># DataFrame oluşturma</span>
+<span class="code-variable">df_hastalar</span> <span class="code-operator">=</span> <span class="code-function">pd.DataFrame</span>(<span class="code-variable">data</span>)
+
+<span class="code-comment"># İlk 5 satırı görüntüleme</span>
+<span class="code-builtin">print</span>(<span class="code-string">"DataFrame'in ilk 5 satırı:"</span>)
+<span class="code-builtin">print</span>(<span class="code-variable">df_hastalar</span>.<span class="code-function">head</span>())
+
+<span class="code-comment"># Yaş sütununun ortalamasını hesaplama</span>
+<span class="code-variable">ortalama_yas</span> <span class="code-operator">=</span> <span class="code-variable">df_hastalar</span>[<span class="code-string">'Yaş'</span>].<span class="code-function">mean</span>()
+<span class="code-builtin">print</span>(<span class="code-string">f"\nOrtalama Hasta Yaşı: {ortalama_yas:.2f}"</span>)
+
+<span class="code-comment"># Cinsiyete göre gruplama ve tedavi süresi ortalamasını bulma</span>
+<span class="code-variable">tedavi_suresi_cinsiyet</span> <span class="code-operator">=</span> <span class="code-variable">df_hastalar</span>.<span class="code-function">groupby</span>(<span class="code-string">'Cinsiyet'</span>)[<span class="code-string">'Tedavi_Süresi_Gün'</span>].<span class="code-function">mean</span>()
+<span class="code-builtin">print</span>(<span class="code-string">f"\nCinsiyete Göre Ortalama Tedavi Süresi:\n{tedavi_suresi_cinsiyet}"</span>)</code></pre>
+                </div>
+
+                <div class="content-section" id="istatistiksel-analiz-content">
+                    <h2>İstatistiksel Analiz</h2>
+                    <p>İstatistiksel analiz, verilerden anlamlı sonuçlar çıkarmak, eğilimleri belirlemek ve gelecekteki olayları tahmin etmek için matematiksel yöntemlerin uygulanmasıdır. Sağlık bilimlerinde istatistik, klinik araştırmaların tasarlanmasından sonuçların yorumlanmasına kadar kritik bir rol oynar.</p>
+                    <h3>Yaygın İstatistiksel Yöntemler</h3>
+                    <ul>
+                        <li><i class="fas fa-chart-bar" style="color: #007bff;"></i> **Betimsel İstatistikler:** Ortalamalar, medyan, mod, standart sapma gibi verilerin özetlenmesi.</li>
+                        <li><i class="fas fa-flask" style="color: #007bff;"></i> **Çıkarımsal İstatistikler:** Hipotez testleri (t-testi, ANOVA, ki-kare), korelasyon ve regresyon analizleri ile örneklemden daha büyük popülasyon hakkında çıkarım yapma.</li>
+                    </ul>
+                    <p>Python'da <code>scipy.stats</code> ve <code>statsmodels</code> gibi kütüphaneler istatistiksel analiz için güçlü araçlar sunar.</p>
+                    <p>Örnek olarak, iki farklı ilaç grubunun etkisini karşılaştırmak için basit bir T-testi yapalım:</p>
+<pre><code class="code-comment">from scipy import stats
+import numpy as np
+
+# İlaç A alan hastaların iyileşme süreleri (gün)
+<span class="code-variable">ilac_a_suresi</span> <span class="code-operator">=</span> <span class="code-function">np.array</span>([<span class="code-number">10</span>, <span class="code-number">12</span>, <span class="code-number">11</span>, <span class="code-number">13</span>, <span class="code-number">10</span>, <span class="code-number">14</span>, <span class="code-number">9</span>, <span class="code-number">12</span>])
+
+# İlaç B alan hastaların iyileşme süreleri (gün)
+<span class="code-variable">ilac_b_suresi</span> <span class="code-operator">=</span> <span class="code-function">np.array</span>([<span class="code-number">8</span>, <span class="code-number">9</span>, <span class="code-number">7</span>, <span class="code-number">10</span>, <span class="code-number">8</span>, <span class="code-number">11</span>, <span class="code-number">9</span>, <span class="code-number">7</span>])
+
+<span class="code-comment"># Bağımsız iki örneklem T-testi uygulama</span>
+<span class="code-variable">t_stat</span>, <span class="code-variable">p_value</span> <span class="code-operator">=</span> <span class="code-function">stats.ttest_ind</span>(<span class="code-variable">ilac_a_suresi</span>, <span class="code-variable">ilac_b_suresi</span>)
+
+<span class="code-builtin">print</span>(<span class="code-string">f"İlaç A Ortalama İyileşme Süresi: {np.mean(ilac_a_suresi):.2f} gün"</span>)
+<span class="code-builtin">print</span>(<span class="code-string">f"İlaç B Ortalama İyileşme Süresi: {np.mean(ilac_b_suresi):.2f} gün"</span>)
+<span class="code-builtin">print</span>(<span class="code-string">f"T-İstatistik: {t_stat:.2f}"</span>)
+<span class="code-builtin">print</span>(<span class="code-string">f"P-Değeri: {p_value:.3f}"</span>)
+
+<span class="code-comment"># Sonucu yorumlama</span>
+<span class="code-keyword">if</span> <span class="code-variable">p_value</span> <span class="code-operator">&lt;</span> <span class="code-number">0.05</span>:
+    <span class="code-builtin">print</span>(<span class="code-string">"P-değeri 0.05'ten küçük olduğu için, iki ilaç grubu arasında iyileşme süresi açısından istatistiksel olarak anlamlı bir fark vardır."</span>)
+<span class="code-keyword">else</span>:
+    <span class="code-builtin">print</span>(<span class="code-string">"P-değeri 0.05'ten büyük olduğu için, iki ilaç grubu arasında iyileşme süresi açısından istatistiksel olarak anlamlı bir fark yoktur."</span>)
+</code></pre>
+                </div>
+
+                <div class="content-section" id="veri-gorsellestirme-content">
+                    <h2>Veri Görselleştirme (Matplotlib & Seaborn)</h2>
+                    <p>Veri görselleştirme, karmaşık verileri grafikler, tablolar ve diğer görsel öğeler aracılığıyla anlaşılır hale getirme sanatıdır. Sağlık verilerini görselleştirmek, eğilimleri hızlıca fark etmeyi, aykırı değerleri tespit etmeyi ve önemli ilişkileri ortaya çıkarmayı sağlar. Python'da Matplotlib ve Seaborn, bu alanda en çok kullanılan kütüphanelerdir.</p>
+                    <h3>Matplotlib: Temel Grafik Oluşturma</h3>
+                    <p>Matplotlib, temel grafik türlerini (çizgi, çubuk, dağılım grafikleri) oluşturmak için çok yönlü bir kütüphanedir. Grafiklerinizin her ayrıntısını kontrol etmenizi sağlar.</p>
+                    <p>Örnek olarak, bir hastane servisindeki hasta sayılarının günlük değişimini gösteren bir çizgi grafiği oluşturalım:</p>
+<pre><code class="code-comment">import matplotlib.pyplot as plt
+import numpy as np
+
+# Günler
+<span class="code-variable">gunler</span> <span class="code-operator">=</span> [<span class="code-string">'Pzt'</span>, <span class="code-string">'Sal'</span>, <span class="code-string">'Çar'</span>, <span class="code-string">'Per'</span>, <span class="code-string">'Cum'</span>, <span class="code-string">'Cmt'</span>, <span class="code-string">'Paz'</span>]
+# Günlük hasta sayıları
+<span class="code-variable">hasta_sayilari</span> <span class="code-operator">=</span> [<span class="code-number">25</span>, <span class="code-number">28</span>, <span class="code-number">32</span>, <span class="code-number">30</span>, <span class="code-number">27</span>, <span class="code-number">20</span>, <span class="code-number">18</span>]
+
+<span class="code-comment"># Çizgi grafik oluşturma</span>
+<span class="code-function">plt.figure</span>(<span class="code-variable">figsize</span><span class="code-operator">=</span>(<span class="code-number">8</span>, <span class="code-number">5</span>))
+<span class="code-function">plt.plot</span>(<span class="code-variable">gunler</span>, <span class="code-variable">hasta_sayilari</span>, <span class="code-string">'o-'</span>, <span class="code-variable">color</span><span class="code-operator">=</span><span class="code-string">'#1A2E44'</span>, <span class="code-variable">linewidth</span><span class="code-operator">=</span><span class="code-number">2</span>)
+<span class="code-function">plt.title</span>(<span class="code-string">'Haftalık Hasta Sayıları Değişimi'</span>, <span class="code-variable">fontsize</span><span class="code-operator">=</span><span class="code-number">14</span>)
+<span class="code-function">plt.xlabel</span>(<span class="code-string">'Gün'</span>, <span class="code-variable">fontsize</span><span class="code-operator">=</span><span class="code-number">12</span>)
+<span class="code-function">plt.ylabel</span>(<span class="code-string">'Hasta Sayısı'</span>, <span class="code-variable">fontsize</span><span class="code-operator">=</span><span class="code-number">12</span>)
+<span class="code-function">plt.grid</span>(<span class="code-variable">True</span>, <span class="code-variable">linestyle</span><span class="code-operator">=</span><span class="code-string">'--'</span>, <span class="code-variable">alpha</span><span class="code-operator">=</span><span class="code-number">0.7</span>)
+<span class="code-function">plt.tight_layout</span>()
+<span class="code-function">plt.show</span>()
+</code></pre>
+                    <h3>Seaborn: Estetik ve İstatistiksel Grafikler</h3>
+                    <p>Seaborn, Matplotlib üzerine kurulu, daha az kodla daha estetik ve istatistiksel grafikler oluşturmanızı sağlayan bir kütüphanedir. Özellikle karmaşık veri ilişkilerini keşfetmek için idealdir.</p>
+                    <p>Aşağıda, hastaların yaş dağılımını ve cinsiyet gruplarına göre boy-kilo ilişkisini gösteren daha gelişmiş bir görselleştirme örneği bulabilirsiniz (bu tür grafiklerin doğrudan HTML içinde gösterilmesi, grafik çıktısını bir resim olarak kaydetmenizi ve buraya eklemenizi gerektirir. Örnek olarak, bir resim etiketi eklenmiştir):</p>
+<pre><code class="code-comment">import seaborn as sns
+import matplotlib.pyplot as plt
+import pandas as pd
+import numpy as np
+
+<span class="code-comment"># Örnek hasta verileri oluşturma</span>
+<span class="code-variable">np.random.seed</span>(<span class="code-number">42</span>)
+<span class="code-variable">num_patients</span> <span class="code-operator">=</span> <span class="code-number">100</span>
+<span class="code-variable">data</span> <span class="code-operator">=</span> {
+    <span class="code-string">'Yaş'</span>: <span class="code-function">np.random.randint</span>(<span class="code-number">18</span>, <span class="code-number">80</span>, <span class="code-variable">num_patients</span>),
+    <span class="code-string">'Cinsiyet'</span>: <span class="code-function">np.random.choice</span>([<span class="code-string">'Erkek'</span>, <span class="code-string">'Kadın'</span>], <span class="code-variable">num_patients</span>),
+    <span class="code-string">'Boy_cm'</span>: <span class="code-function">np.random.normal</span>(<span class="code-number">170</span>, <span class="code-number">10</span>, <span class="code-variable">num_patients</span>).<span class="code-function">astype</span>(<span class="code-function">int</span>),
+    <span class="code-string">'Kilo_kg'</span>: <span class="code-function">np.random.normal</span>(<span class="code-number">70</span>, <span class="code-number">15</span>, <span class="code-variable">num_patients</span>).<span class="code-function">astype</span>(<span class="code-function">int</span>)
+}
+<span class="code-variable">df_saglik</span> <span class="code-operator">=</span> <span class="code-function">pd.DataFrame</span>(<span class="code-variable">data</span>)
+
+<span class="code-comment"># Kutu grafiği ile cinsiyet ve kilo ilişkisi</span>
+<span class="code-function">plt.figure</span>(<span class="code-variable">figsize</span><span class="code-operator">=</span>(<span class="code-number">7</span>, <span class="code-number">5</span>))
+<span class="code-function">sns.boxplot</span>(<span class="code-variable">x</span><span class="code-operator">=</span><span class="code-string">'Cinsiyet'</span>, <span class="code-variable">y</span><span class="code-operator">=</span><span class="code-string">'Kilo_kg'</span>, <span class="code-variable">data</span><span class="code-operator">=</span><span class="code-variable">df_saglik</span>, <span class="code-variable">palette</span><span class="code-operator">=</span><span class="code-string">'viridis'</span>)
+<span class="code-function">plt.title</span>(<span class="code-string">'Cinsiyete Göre Kilo Dağılımı'</span>)
+<span class="code-function">plt.xlabel</span>(<span class="code-string">'Cinsiyet'</span>)
+<span class="code-function">plt.ylabel</span>(<span class="code-string">'Kilo (kg)'</span>)
+<span class="code-function">plt.grid</span>(<span class="code-variable">axis</span><span class="code-operator">=</span><span class="code-string">'y'</span>, <span class="code-variable">linestyle</span><span class="code-operator">=</span><span class="code-string">'--'</span>, <span class="code-variable">alpha</span><span class="code-operator">=</span><span class="code-number">0.7</span>)
+<span class="code-function">plt.tight_layout</span>()
+<span class="code-function">plt.show</span>()
+<span class="code-comment"># Grafiği bir dosyaya kaydedelim (webde göstermek için)</span>
+<span class="code-function">plt.savefig</span>(<span class="code-string">'cinsiyet_kilo_dagilimi.png'</span>) 
+<span class="code-function">plt.close</span>()
+
+<span class="code-comment"># Scatter plot (Dağılım grafiği) ile boy ve kilo arasındaki ilişki</span>
+<span class="code-function">plt.figure</span>(<span class="code-variable">figsize</span><span class="code-operator">=</span>(<span class="code-number">8</span>, <span class="code-number">6</span>))
+<span class="code-function">sns.scatterplot</span>(<span class="code-variable">x</span><span class="code-operator">=</span><span class="code-string">'Boy_cm'</span>, <span class="code-variable">y</span><span class="code-operator">=</span><span class="code-string">'Kilo_kg'</span>, <span class="code-variable">hue</span><span class="code-operator">=</span><span class="code-string">'Cinsiyet'</span>, <span class="code-variable">data</span><span class="code-operator">=</span><span class="code-variable">df_saglik</span>, <span class="code-variable">s</span><span class="code-operator">=</span><span class="code-number">100</span>, <span class="code-variable">alpha</span><span class="code-operator">=</span><span class="code-number">0.7</span>)
+<span class="code-function">plt.title</span>(<span class="code-string">'Hasta Boy ve Kilo İlişkisi (Cinsiyete Göre)'</span>)
+<span class="code-function">plt.xlabel</span>(<span class="code-string">'Boy (cm)'</span>)
+<span class="code-function">plt.ylabel</span>(<span class="code-string">'Kilo (kg)'</span>)
+<span class="code-function">plt.grid</span>(<span class="code-variable">True</span>, <span class="code-variable">linestyle</span><span class="code-operator">=</span><span class="code-string">'--'</span>, <span class="code-variable">alpha</span><span class="code-operator">=</span><span class="code-number">0.7</span>)
+<span class="code-function">plt.tight_layout</span>()
+<span class="code-function">plt.show</span>()
+<span class="code-function">plt.savefig</span>(<span class="code-string">'boy_kilo_iliskisi.png'</span>)
+<span class="code-function">plt.close</span>()
+</code></pre>
+                    <div class="chart-container">
+                        <h4>Cinsiyete Göre Kilo Dağılımı</h4>
+                        <img src="cinsiyet_kilo_dagilimi.png" alt="Cinsiyete Göre Kilo Dağılımı Kutusu Grafiği">
+                        <p>Yukarıdaki kutu grafiği, kadın ve erkek hastaların kilo dağılımını gösterir. Ortanca değer, çeyreklikler ve aykırı değerler hakkında bilgi verir.</p>
+                    </div>
+                    <div class="chart-container">
+                        <h4>Hasta Boy ve Kilo İlişkisi (Cinsiyete Göre)</h4>
+                        <img src="boy_kilo_iliskisi.png" alt="Hasta Boy ve Kilo İlişkisi Dağılım Grafiği">
+                        <p>Bu dağılım grafiği, her bir noktanın bir hastayı temsil ettiği boy ve kilo arasındaki ilişkiyi gösterir. Renkler cinsiyete göre ayrım yapar, bu da gruplar arasındaki potansiyel farklılıkları görmenizi sağlar.</p>
+                    </div>
+                </div>
+
+                <div class="content-section" id="gui-tasarimi-content">
+                    <h2>GUI Tasarımı (Tkinter)</h2>
+                    <p>GUI (Graphical User Interface - Grafik Kullanıcı Arayüzü) tasarımı, kullanıcıların yazılımlarınızla görsel öğeler (düğmeler, metin kutuları, listeler) aracılığıyla etkileşim kurmasını sağlar. Python'da Tkinter, basit ve hızlı masaüstü uygulamaları geliştirmek için standart olarak gelen bir kütüphanedir. Sağlıkta, hasta bilgilerini girmek, veri görselleştirmelerini görüntülemek veya basit hesaplamalar yapmak için kullanılabilir.</p>
+                    <h3>Tkinter Temelleri</h3>
+                    <p>Tkinter ile bir pencere oluşturabilir, içine çeşitli widget'lar (bileşenler) ekleyebilir ve bu widget'lara fonksiyonlar atayabilirsiniz.</p>
+                    <p>Örnek olarak, bir "Hasta Kayıt Uygulaması" için basit bir pencere ve giriş alanları oluşturalım:</p>
+<pre><code class="code-comment">import tkinter as tk
+from tkinter import messagebox
+
+<span class="code-comment">def hasta_kaydet():</span>
+    <span class="code-variable">ad_soyad</span> <span class="code-operator">=</span> <span class="code-variable">entry_ad_soyad</span>.<span class="code-function">get</span>()
+    <span class="code-variable">yas</span> <span class="code-operator">=</span> <span class="code-variable">entry_yas</span>.<span class="code-function">get</span>()
+    <span class="code-variable">teshis</span> <span class="code-operator">=</span> <span class="code-variable">entry_teshis</span>.<span class="code-function">get</span>()
+    
+    <span class="code-keyword">if</span> <span class="code-variable">ad_soyad</span> <span class="code-keyword">and</span> <span class="code-variable">yas</span> <span class="code-keyword">and</span> <span class="code-variable">teshis</span>:
+        <span class="code-function">messagebox.showinfo</span>(<span class="code-string">"Kayıt Başarılı"</span>, <span class="code-string">f"Hasta: {ad_soyad}\nYaş: {yas}\nTeşhis: {teshis}\nKaydedildi!"</span>)
+        <span class="code-comment"># Burada veritabanına kaydetme veya başka bir işlem yapılabilir</span>
+    <span class="code-keyword">else</span>:
+        <span class="code-function">messagebox.showwarning</span>(<span class="code-string">"Hata"</span>, <span class="code-string">"Lütfen tüm alanları doldurun."</span>)
+
+<span class="code-comment"># Ana pencere oluşturma</span>
+<span class="code-variable">root</span> <span class="code-operator">=</span> <span class="code-function">tk.Tk</span>()
+<span class="code-variable">root</span>.<span class="code-function">title</span>(<span class="code-string">"Hasta Kayıt Uygulaması"</span>)
+<span class="code-variable">root</span>.<span class="code-function">geometry</span>(<span class="code-string">"400x300"</span>)
+<span class="code-variable">root</span>.<span class="code-function">config</span>(<span class="code-variable">bg</span><span class="code-operator">=</span><span class="code-string">'#F8FAFC'</span>)
+
+<span class="code-comment"># Etiketler ve Giriş Alanları</span>
+<span class="code-function">tk.Label</span>(<span class="code-variable">root</span>, <span class="code-variable">text</span><span class="code-operator">=</span><span class="code-string">"Ad Soyad:"</span>, <span class="code-variable">bg</span><span class="code-operator">=</span><span class="code-string">'#F8FAFC'</span>, <span class="code-variable">font</span><span class="code-operator">=</span>(<span class="code-string">'Segoe UI'</span>, <span class="code-number">11</span>)).<span class="code-function">pack</span>(<span class="code-variable">pady</span><span class="code-operator">=</span><span class="code-number">5</span>)
+<span class="code-variable">entry_ad_soyad</span> <span class="code-operator">=</span> <span class="code-function">tk.Entry</span>(<span class="code-variable">root</span>, <span class="code-variable">width</span><span class="code-operator">=</span><span class="code-number">40</span>, <span class="code-variable">bd</span><span class="code-operator">=</span><span class="code-number">2</span>, <span class="code-variable">relief</span><span class="code-operator">=</span><span class="code-string">'groove'</span>)
+<span class="code-variable">entry_ad_soyad</span>.<span class="code-function">pack</span>(<span class="code-variable">pady</span><span class="code-operator">=</span><span class="code-number">5</span>)
+
+<span class="code-function">tk.Label</span>(<span class="code-variable">root</span>, <span class="code-variable">text</span><span class="code-operator">=</span><span class="code-string">"Yaş:"</span>, <span class="code-variable">bg</span><span class="code-operator">=</span><span class="code-string">'#F8FAFC'</span>, <span class="code-variable">font</span><span class="code-operator">=</span>(<span class="code-string">'Segoe UI'</span>, <span class="code-number">11</span>)).<span class="code-function">pack</span>(<span class="code-variable">pady</span><span class="code-operator">=</span><span class="code-number">5</span>)
+<span class="code-variable">entry_yas</span> <span class="code-operator">=</span> <span class="code-function">tk.Entry</span>(<span class="code-variable">root</span>, <span class="code-variable">width</span><span class="code-operator">=</span><span class="code-number">40</span>, <span class="code-variable">bd</span><span class="code-operator">=</span><span class="code-number">2</span>, <span class="code-variable">relief</span><span class="code-operator">=</span><span class="code-string">'groove'</span>)
+<span class="code-variable">entry_yas</span>.<span class="code-function">pack</span>(<span class="code-variable">pady</span><span class="code-operator">=</span><span class="code-number">5</span>)
+
+<span class="code-function">tk.Label</span>(<span class="code-variable">root</span>, <span class="code-variable">text</span><span class="code-operator">=</span><span class="code-string">"Teşhis:"</span>, <span class="code-variable">bg</span><span class="code-operator">=</span><span class="code-string">'#F8FAFC'</span>, <span class="code-variable">font</span><span class="code-operator">=</span>(<span class="code-string">'Segoe UI'</span>, <span class="code-number">11</span>)).<span class="code-function">pack</span>(<span class="code-variable">pady</span><span class="code-operator">=</span><span class="code-number">5</span>)
+<span class="code-variable">entry_teshis</span> <span class="code-operator">=</span> <span class="code-function">tk.Entry</span>(<span class="code-variable">root</span>, <span class="code-variable">width</span><span class="code-operator">=</span><span class="code-number">40</span>, <span class="code-variable">bd</span><span class="code-operator">=</span><span class="code-number">2</span>, <span class="code-variable">relief</span><span class="code-operator">=</span><span class="code-string">'groove'</span>)
+<span class="code-variable">entry_teshis</span>.<span class="code-function">pack</span>(<span class="code-variable">pady</span><span class="code-operator">=</span><span class="code-number">5</span>)
+
+<span class="code-comment"># Kaydet butonu</span>
+<span class="code-variable">kaydet_btn</span> <span class="code-operator">=</span> <span class="code-function">tk.Button</span>(<span class="code-variable">root</span>, <span class="code-variable">text</span><span class="code-operator">=</span><span class="code-string">"Kaydet"</span>, <span class="code-variable">command</span><span class="code-operator">=</span><span class="code-variable">hasta_kaydet</span>, 
+                            <span class="code-variable">bg</span><span class="code-operator">=</span><span class="code-string">'#28a745'</span>, <span class="code-variable">fg</span><span class="code-operator">=</span><span class="code-string">'white'</span>, <span class="code-variable">font</span><span class="code-operator">=</span>(<span class="code-string">'Segoe UI'</span>, <span class="code-number">12</span>, <span class="code-string">'bold'</span>))
+<span class="code-variable">kaydet_btn</span>.<span class="code-function">pack</span>(<span class="code-variable">pady</span><span class="code-operator">=</span><span class="code-number">20</span>)
+
+<span class="code-comment"># Uygulamayı başlatma</span>
+<span class="code-variable">root</span>.<span class="code-function">mainloop</span>()
+</code></pre>
+                    <p>Bu kod, basit bir hasta kayıt formu oluşturur. "Kaydet" butonuna tıklandığında girilen bilgileri bir mesaj kutusunda gösterir. Gerçek bir uygulamada, bu bilgiler bir veri tabanına veya dosyaya kaydedilebilir.</p>
+                </div>
+
+                <div class="content-section" id="makine-ogrenmesi-content">
+                    <h2>Makine Öğrenmesine Giriş (scikit-learn)</h2>
+                    <p>Makine öğrenmesi, bilgisayarların explicit programlama olmadan verilerden öğrenmesini sağlayan bir yapay zeka dalıdır. Sağlıkta, hastalık teşhisinden tedavi yanıtlarını tahmin etmeye kadar birçok alanda devrim niteliğinde uygulamalar sunar. Scikit-learn, Python'da makine öğrenmesi için en popüler ve kullanımı kolay kütüphanelerden biridir.</p>
+                    <h3>Temel Makine Öğrenmesi Türleri</h3>
+                    <ul>
+                        <li><i class="fas fa-brain" style="color: #6f42c1;"></i> **Denetimli Öğrenme:** Etiketli verilerle (giriş ve çıktı çiftleri) modellerin eğitilmesi. Örneğin, hasta özelliklerine göre bir hastalığın olup olmadığını tahmin etme (sınıflandırma) veya kan şekeri seviyesini tahmin etme (regresyon).</li>
+                        <li><i class="fas fa-cube" style="color: #6f42c1;"></i> **Denetimsiz Öğrenme:** Etiketsiz verilerdeki gizli desenleri veya yapıları keşfetme. Örneğin, hasta gruplarını benzer özelliklere göre kümeleme.</li>
+                    </ul>
+                    <p>Aşağıda, hastaların belirli özelliklerine (yaş, kan basıncı) göre kalp hastalığı riskini tahmin eden basit bir sınıflandırma modeli örneği bulabilirsiniz:</p>
+<pre><code class="code-comment">from sklearn.model_selection import train_test_split
+from sklearn.linear_model import LogisticRegression
+from sklearn.metrics import accuracy_score
+import pandas as pd
+import numpy as np
+
+<span class="code-comment"># Örnek sentetik sağlık verileri oluşturma</span>
+<span class="code-variable">np.random.seed</span>(<span class="code-number">0</span>)
+<span class="code-variable">data</span> <span class="code-operator">=</span> {
+    <span class="code-string">'Yaş'</span>: <span class="code-function">np.random.randint</span>(<span class="code-number">20</span>, <span class="code-number">70</span>, <span class="code-number">100</span>),
+    <span class="code-string">'Kan_Basıncı'</span>: <span class="code-function">np.random.randint</span>(<span class="code-number">100</span>, <span class="code-number">180</span>, <span class="code-number">100</span>),
+    <span class="code-string">'Kolesterol'</span>: <span class="code-function">np.random.randint</span>(<span class="code-number">150</span>, <span class="code-number">250</span>, <span class="code-number">100</span>),
+    <span class="code-string">'Kalp_Hastalığı'</span>: <span class="code-function">np.random.choice</span>([<span class="code-number">0</span>, <span class="code-number">1</span>], <span class="code-number">100</span>, <span class="code-variable">p</span><span class="code-operator">=</span>[<span class="code-number">0.7</span>, <span class="code-number">0.3</span>]) <span class="code-comment"># 0: Yok, 1: Var</span>
+}
+<span class="code-variable">df_kalp</span> <span class="code-operator">=</span> <span class="code-function">pd.DataFrame</span>(<span class="code-variable">data</span>)
+
+<span class="code-comment"># Özellikler (X) ve Hedef (y) belirleme</span>
+<span class="code-variable">X</span> <span class="code-operator">=</span> <span class="code-variable">df_kalp</span>[[<span class="code-string">'Yaş'</span>, <span class="code-string">'Kan_Basıncı'</span>, <span class="code-string">'Kolesterol'</span>]]
+<span class="code-variable">y</span> <span class="code-operator">=</span> <span class="code-variable">df_kalp</span>[<span class="code-string">'Kalp_Hastalığı'</span>]
+
+<span class="code-comment"># Veriyi eğitim ve test setlerine ayırma</span>
+<span class="code-variable">X_train</span>, <span class="code-variable">X_test</span>, <span class="code-variable">y_train</span>, <span class="code-variable">y_test</span> <span class="code-operator">=</span> <span class="code-function">train_test_split</span>(<span class="code-variable">X</span>, <span class="code-variable">y</span>, <span class="code-variable">test_size</span><span class="code-operator">=</span><span class="code-number">0.2</span>, <span class="code-variable">random_state</span><span class="code-operator">=</span><span class="code-number">42</span>)
+
+<span class="code-comment"># Lojistik Regresyon modeli oluşturma ve eğitme</span>
+<span class="code-variable">model</span> <span class="code-operator">=</span> <span class="code-function">LogisticRegression</span>(<span class="code-variable">solver</span><span class="code-operator">=</span><span class="code-string">'liblinear'</span>, <span class="code-variable">random_state</span><span class="code-operator">=</span><span class="code-number">42</span>)
+<span class="code-variable">model</span>.<span class="code-function">fit</span>(<span class="code-variable">X_train</span>, <span class="code-variable">y_train</span>)
+
+<span class="code-comment"># Test seti üzerinde tahmin yapma</span>
+<span class="code-variable">y_pred</span> <span class="code-operator">=</span> <span class="code-variable">model</span>.<span class="code-function">predict</span>(<span class="code-variable">X_test</span>)
+
+<span class="code-comment"># Modelin doğruluğunu değerlendirme</span>
+<span class="code-variable">accuracy</span> <span class="code-operator">=</span> <span class="code-function">accuracy_score</span>(<span class="code-variable">y_test</span>, <span class="code-variable">y_pred</span>)
+<span class="code-builtin">print</span>(<span class="code-string">f"Model Doğruluğu: {accuracy:.2f}"</span>)
+
+<span class="code-comment"># Yeni bir hasta için tahmin yapma</span>
+<span class="code-variable">yeni_hasta</span> <span class="code-operator">=</span> <span class="code-function">pd.DataFrame</span>({<span class="code-string">'Yaş'</span>: [<span class="code-number">55</span>], <span class="code-string">'Kan_Basıncı'</span>: [<span class="code-number">160</span>], <span class="code-string">'Kolesterol'</span>: [<span class="code-number">230</span>]})
+<span class="code-variable">tahmin</span> <span class="code-operator">=</span> <span class="code-variable">model</span>.<span class="code-function">predict</span>(<span class="code-variable">yeni_hasta</span>)
+
+<span class="code-keyword">if</span> <span class="code-variable">tahmin</span>[<span class="code-number">0</span>] <span class="code-operator">==</span> <span class="code-number">1</span>:
+    <span class="code-builtin">print</span>(<span class="code-string">"Yeni hasta için Kalp Hastalığı riski YÜKSEK olarak tahmin edildi."</span>)
+<span class="code-keyword">else</span>:
+    <span class="code-builtin">print</span>(<span class="code-string">"Yeni hasta için Kalp Hastalığı riski DÜŞÜK olarak tahmin edildi."</span>)
+</code></pre>
+                    <p>Bu kod, basit bir lojistik regresyon modeli kullanarak hasta özelliklerine göre kalp hastalığı riskini tahmin etme sürecini gösterir. Gerçek dünya uygulamalarında, daha karmaşık modeller ve daha büyük veri setleri kullanılır.</p>
+                </div>
+
+                <div class="content-section" id="derin-ogrenme-content">
+                    <h2>TensorFlow ile Derin Öğrenmeye Giriş</h2>
+                    <p>Derin öğrenme, makine öğrenmesinin bir alt dalı olup, insan beyninin çalışma prensibinden esinlenen yapay sinir ağları kullanır. Özellikle görüntü tanıma, doğal dil işleme ve karmaşık tıbbi verilerin analizi gibi alanlarda çığır açan sonuçlar vermiştir. TensorFlow, Google tarafından geliştirilen, derin öğrenme modelleri oluşturmak ve eğitmek için en popüler açık kaynak kütüphanelerden biridir.</p>
+                    <h3>Derin Öğrenmenin Sağlık Alanındaki Uygulamaları</h3>
+                    <ul>
+                        <li><i class="fas fa-x-ray" style="color: #fd7e14;"></i> **Görüntü Teşhisi:** Röntgen, MR, BT gibi tıbbi görüntülerden hastalıkları (örneğin, tümörler, zatürre) tespit etme.</li>
+                        <li><i class="fas fa-dna" style="color: #fd7e14;"></i> **İlaç Keşfi:** Potansiyel ilaç adaylarını belirleme ve etkinliklerini tahmin etme.</li>
+                        <li><i class="fas fa-file-medical" style="color: #fd7e14;"></i> **Elektronik Sağlık Kayıtları (ESK) Analizi:** Büyük ESK verilerinden desenleri ve öngörüleri çıkarma.</li>
+                    </ul>
+                    <p>TensorFlow ile basit bir yapay sinir ağı (yapay öğrenme için bir başlangıç noktası) oluşturalım:</p>
+<pre><code class="code-comment">import tensorflow as tf
+from sklearn.model_selection import train_test_split
+from sklearn.preprocessing import StandardScaler
+import numpy as np
+import pandas as pd
+
+<span class="code-comment"># Örnek sentetik veri: Hastaların yaş, tansiyon ve diyabet durumu (0: yok, 1: var)</span>
+<span class="code-variable">np.random.seed</span>(<span class="code-number">42</span>)
+<span class="code-variable">num_samples</span> <span class="code-operator">=</span> <span class="code-number">500</span>
+<span class="code-variable">data</span> <span class="code-operator">=</span> {
+    <span class="code-string">'Yaş'</span>: <span class="code-function">np.random.randint</span>(<span class="code-number">20</span>, <span class="code-number">80</span>, <span class="code-variable">num_samples</span>),
+    <span class="code-string">'Tansiyon'</span>: <span class="code-function">np.random.randint</span>(<span class="code-number">90</span>, <span class="code-number">180</span>, <span class="code-variable">num_samples</span>),
+    <span class="code-string">'Diyabet'</span>: <span class="code-function">np.random.choice</span>([<span class="code-number">0</span>, <span class="code-number">1</span>], <span class="code-variable">num_samples</span>, <span class="code-variable">p</span><span class="code-operator">=</span>[<span class="code-number">0.7</span>, <span class="code-number">0.3</span>])
+}
+<span class="code-variable">df_hastalik</span> <span class="code-operator">=</span> <span class="code-function">pd.DataFrame</span>(<span class="code-variable">data</span>)
+
+<span class="code-comment"># Özellikler (X) ve Hedef (y)</span>
+<span class="code-variable">X</span> <span class="code-operator">=</span> <span class="code-variable">df_hastalik</span>[[<span class="code-string">'Yaş'</span>, <span class="code-string">'Tansiyon'</span>]]
+<span class="code-variable">y</span> <span class="code-operator">=</span> <span class="code-variable">df_hastalik</span>[<span class="code-string">'Diyabet'</span>]
+
+<span class="code-comment"># Veriyi ölçeklendirme (sinir ağları için önemli)</span>
+<span class="code-variable">scaler</span> <span class="code-operator">=</span> <span class="code-function">StandardScaler</span>()
+<span class="code-variable">X_scaled</span> <span class="code-operator">=</span> <span class="code-variable">scaler</span>.<span class="code-function">fit_transform</span>(<span class="code-variable">X</span>)
+
+<span class="code-comment"># Eğitim ve test setlerine ayırma</span>
+<span class="code-variable">X_train</span>, <span class="code-variable">X_test</span>, <span class="code-variable">y_train</span>, <span class="code-variable">y_test</span> <span class="code-operator">=</span> <span class="code-function">train_test_split</span>(<span class="code-variable">X_scaled</span>, <span class="code-variable">y</span>, <span class="code-variable">test_size</span><span class="code-operator">=</span><span class="code-number">0.2</span>, <span class="code-variable">random_state</span><span class="code-operator">=</span><span class="code-number">42</span>)
+
+<span class="code-comment"># Derin öğrenme modeli oluşturma (Basit Yapay Sinir Ağı)</span>
+<span class="code-variable">model</span> <span class="code-operator">=</span> <span class="code-function">tf.keras.Sequential</span>([
+    <span class="code-function">tf.keras.layers.Dense</span>(<span class="code-number">10</span>, <span class="code-variable">activation</span><span class="code-operator">=</span><span class="code-string">'relu'</span>, <span class="code-variable">input_shape</span><span class="code-operator">=</span>(<span class="code-variable">X_train</span>.<span class="code-function">shape</span>[<span class="code-number">1</span>],)),
+    <span class="code-function">tf.keras.layers.Dense</span>(<span class="code-number">1</span>, <span class="code-variable">activation</span><span class="code-operator">=</span><span class="code-string">'sigmoid'</span>) <span class="code-comment"># Binary sınıflandırma için sigmoid</span>
+])
+
+<span class="code-comment"># Modeli derleme</span>
+<span class="code-variable">model</span>.<span class="code-function">compile</span>(<span class="code-variable">optimizer</span><span class="code-operator">=</span><span class="code-string">'adam'</span>,
+              <span class="code-variable">loss</span><span class="code-operator">=</span><span class="code-string">'binary_crossentropy'</span>,
+              <span class="code-variable">metrics</span><span class="code-operator">=</span>[<span class="code-string">'accuracy'</span>])
+
+<span class="code-comment"># Modeli eğitme</span>
+<span class="code-function">print</span>(<span class="code-string">"\nModel Eğitimi Başlıyor..."</span>)
+<span class="code-variable">history</span> <span class="code-operator">=</span> <span class="code-variable">model</span>.<span class="code-function">fit</span>(<span class="code-variable">X_train</span>, <span class="code-variable">y_train</span>, <span class="code-variable">epochs</span><span class="code-operator">=</span><span class="code-number">10</span>, <span class="code-variable">batch_size</span><span class="code-operator">=</span><span class="code-number">32</span>, <span class="code-variable">verbose</span><span class="code-operator">=</span><span class="code-number">0</span>) <span class="code-comment"># verbose=0 ile çıktıları gizle</span>
+<span class="code-function">print</span>(<span class="code-string">"Model Eğitimi Tamamlandı."</span>)
+
+<span class="code-comment"># Modelin performansını değerlendirme</span>
+<span class="code-variable">loss</span>, <span class="code-variable">accuracy</span> <span class="code-operator">=</span> <span class="code-variable">model</span>.<span class="code-function">evaluate</span>(<span class="code-variable">X_test</span>, <span class="code-variable">y_test</span>, <span class="code-variable">verbose</span><span class="code-operator">=</span><span class="code-number">0</span>)
+<span class="code-builtin">print</span>(<span class="code-string">f"\nTest Doğruluğu: {accuracy:.2f}"</span>)
+
+<span class="code-comment"># Yeni bir hasta için tahmin yapma</span>
+<span class="code-variable">yeni_hasta_ozellikleri</span> <span class="code-operator">=</span> <span class="code-function">np.array</span>([[<span class="code-number">60</span>, <span class="code-number">150</span>]]) <span class="code-comment"># Örnek yaş ve tansiyon</span>
+<span class="code-variable">yeni_hasta_scaled</span> <span class="code-operator">=</span> <span class="code-variable">scaler</span>.<span class="code-function">transform</span>(<span class="code-variable">yeni_hasta_ozellikleri</span>)
+<span class="code-variable">tahmin_olasiligi</span> <span class="code-operator">=</span> <span class="code-variable">model</span>.<span class="code-function">predict</span>(<span class="code-variable">yeni_hasta_scaled</span>)[<span class="code-number">0</span>][<span class="code-number">0</span>]
+
+<span class="code-builtin">print</span>(<span class="code-string">f"\nYeni hastanın diyabet riski olasılığı: {tahmin_olasiligi:.2f}"</span>)
+<span class="code-keyword">if</span> <span class="code-variable">tahmin_olasiligi</span> <span class="code-operator">&gt;</span> <span class="code-number">0.5</span>:
+    <span class="code-builtin">print</span>(<span class="code-string">"Yeni hasta için Diyabet riski YÜKSEK olarak tahmin edildi."</span>)
+<span class="code-keyword">else</span>:
+    <span class="code-builtin">print</span>(<span class="code-string">"Yeni hasta için Diyabet riski DÜŞÜK olarak tahmin edildi."</span>)
+</code></pre>
+                </div>
+
+                <div class="content-section" id="veri-tabani-baglantilari-content">
+                    <h2>Veri Tabanı Bağlantıları (SQLite, MySQL)</h2>
+                    <p>Sağlık verileri genellikle veri tabanlarında saklanır. Python, farklı veri tabanı sistemleriyle (SQLite, MySQL, PostgreSQL vb.) kolayca bağlantı kurmanızı ve veri alışverişi yapmanızı sağlayan kütüphanelere sahiptir. Bu, gerçek dünya sağlık verilerini analiz sürecinize dahil etmeniz için kritik bir adımdır.</p>
+                    <h3>SQLite ile Çalışma</h3>
+                    <p>SQLite, ayrı bir sunucuya ihtiyaç duymayan, dosya tabanlı hafif bir veri tabanıdır. Özellikle küçük ve orta ölçekli uygulamalar için veya deneme amaçlı idealdir. Python'da varsayılan olarak gelen <code>sqlite3</code> modülü ile çalışır.</p>
+                    <p>Örnek olarak, bir hasta kayıt veri tabanı oluşturup içine veri ekleyelim ve sorgulayalım:</p>
+<pre><code class="code-comment">import sqlite3
+import pandas as pd
+
+<span class="code-comment"># Veri tabanı bağlantısı oluşturma (eğer yoksa oluşturur)</span>
+<span class="code-variable">conn</span> <span class="code-operator">=</span> <span class="code-function">sqlite3.connect</span>(<span class="code-string">'saglik_verileri.db'</span>)
+<span class="code-variable">cursor</span> <span class="code-operator">=</span> <span class="code-variable">conn</span>.<span class="code-function">cursor</span>()
+
+<span class="code-comment"># Tablo oluşturma</span>
+<span class="code-variable">cursor</span>.<span class="code-function">execute</span>(<span class="code-string">"""
+CREATE TABLE IF NOT EXISTS hastalar (
+    id INTEGER PRIMARY KEY AUTOINCREMENT,
+    ad_soyad TEXT NOT NULL,
+    yas INTEGER,
+    cinsiyet TEXT,
+    teshis TEXT
+);
+"""</span>)
+<span class="code-variable">conn</span>.<span class="code-function">commit</span>()
+
+<span class="code-comment"># Veri ekleme</span>
+<span class="code-variable">hastalar_listesi</span> <span class="code-operator">=</span> [
+    (<span class="code-string">'Ayşe Yılmaz'</span>, <span class="code-number">45</span>, <span class="code-string">'Kadın'</span>, <span class="code-string">'Hipertansiyon'</span>),
+    (<span class="code-string">'Can Demir'</span>, <span class="code-number">62</span>, <span class="code-string">'Erkek'</span>, <span class="code-string">'Diyabet'</span>),
+    (<span class="code-string">'Elif Kaya'</span>, <span class="code-number">30</span>, <span class="code-string">'Kadın'</span>, <span class="code-string">'Anemi'</span>)
+]
+<span class="code-variable">cursor</span>.<span class="code-function">executemany</span>(<span class="code-string">"INSERT INTO hastalar (ad_soyad, yas, cinsiyet, teshis) VALUES (?, ?, ?, ?)"</span>, <span class="code-variable">hastalar_listesi</span>)
+<span class="code-variable">conn</span>.<span class="code-function">commit</span>()
+<span class="code-builtin">print</span>(<span class="code-string">"Veriler başarıyla eklendi."</span>)
+
+<span class="code-comment"># Veri sorgulama ve Pandas DataFrame'e aktarma</span>
+<span class="code-variable">df_hastalar_db</span> <span class="code-operator">=</span> <span class="code-function">pd.read_sql_query</span>(<span class="code-string">"SELECT * FROM hastalar"</span>, <span class="code-variable">conn</span>)
+<span class="code-builtin">print</span>(<span class="code-string">"\nVeritabanından Çekilen Hasta Verileri:"</span>)
+<span class="code-builtin">print</span>(<span class="code-variable">df_hastalar_db</span>)
+
+<span class="code-comment"># Bağlantıyı kapatma</span>
+<span class="code-variable">conn</span>.<span class="code-function">close</span>()
+</code></pre>
+                    <h3>MySQL ile Çalışma (Gerekli Kütüphane Kurulumu)</h3>
+                    <p>MySQL, büyük ölçekli ve çok kullanıcılı uygulamalar için popüler bir ilişkisel veri tabanı yönetim sistemidir. Python'da MySQL ile çalışmak için <code>mysql-connector-python</code> gibi bir kütüphane kurmanız gerekir:</p>
+<pre><code class="code-comment"># MySQL bağlantısı için kütüphane kurulumu (Terminalde çalıştırılmalı)
+<span class="code-builtin">pip</span> <span class="code-keyword">install</span> <span class="code-function">mysql-connector-python</span></code></pre>
+                    <p>MySQL bağlantısı ve veri çekme örneği (gerçek bir MySQL sunucusu kurulu ve yapılandırılmış olmalıdır):</p>
+<pre><code class="code-comment">import mysql.connector
+
+<span class="code-comment"># MySQL bağlantı bilgileri</span>
+<span class="code-variable">config</span> <span class="code-operator">=</span> {
+  <span class="code-string">'user'</span>: <span class="code-string">'sizin_kullaniciniz'</span>,
+  <span class="code-string">'password'</span>: <span class="code-string">'sizin_sifreniz'</span>,
+  <span class="code-string">'host'</span>: <span class="code-string">'127.0.0.1'</span>,
+  <span class="code-string">'database'</span>: <span class="code-string">'sizin_veritabaniniz'</span>
+}
+
+<span class="code-keyword">try</span>:
+    <span class="code-variable">cnx</span> <span class="code-operator">=</span> <span class="code-function">mysql.connector.connect</span>(**<span class="code-variable">config</span>)
+    <span class="code-variable">cursor</span> <span class="code-operator">=</span> <span class="code-variable">cnx</span>.<span class="code-function">cursor</span>()
+
+    <span class="code-comment"># Örnek sorgu</span>
+    <span class="code-variable">cursor</span>.<span class="code-function">execute</span>(<span class="code-string">"SELECT id, patient_name, age FROM patients LIMIT 5"</span>)
+
+    <span class="code-builtin">print</span>(<span class="code-string">"\nMySQL Veritabanından İlk 5 Hasta:"</span>)
+    <span class="code-keyword">for</span> (<span class="code-variable">id</span>, <span class="code-variable">patient_name</span>, <span class="code-variable">age</span>) <span class="code-keyword">in</span> <span class="code-variable">cursor</span>:
+        <span class="code-builtin">print</span>(<span class="code-string">f"ID: {id}, İsim: {patient_name}, Yaş: {age}"</span>)
+
+<span class="code-keyword">except</span> <span class="code-variable">mysql.connector.Error</span> <span class="code-keyword">as</span> <span class="code-variable">err</span>:
+    <span class="code-builtin">print</span>(<span class="code-string">f"MySQL Bağlantı Hatası: {err}"</span>)
+<span class="code-keyword">finally</span>:
+    <span class="code-keyword">if</span> <span class="code-string">'cnx'</span> <span class="code-keyword">in</span> <span class="code-builtin">locals</span>() <span class="code-keyword">and</span> <span class="code-variable">cnx</span>.<span class="code-function">is_connected</span>():
+        <span class="code-variable">cursor</span>.<span class="code-function">close</span>()
+        <span class="code-variable">cnx</span>.<span class="code-function">close</span>()
+        <span class="code-builtin">print</span>(<span class="code-string">"MySQL bağlantısı kapatıldı."</span>)
+</code></pre>
+                </div>
+
+                <div class="content-section" id="otomasyon-bot-content">
+                    <h2>Otomasyon ve Bot Yapımı (Selenium, PyAutoGUI)</h2>
+                    <p>Otomasyon, tekrarlayan görevleri veya süreçleri bilgisayar programları aracılığıyla otomatik hale getirme pratiğidir. Sağlık alanında, veri girişi, rapor oluşturma, randevu takibi veya belirli web sitelerinden bilgi çekme gibi manuel görevlerin otomasyonu, zaman tasarrufu sağlayarak verimliliği artırabilir.</p>
+                    <h3>Selenium: Web Otomasyonu</h3>
+                    <p>Selenium, web tarayıcılarını otomatik olarak kontrol etmek için kullanılan güçlü bir araçtır. Web sitelerinden veri kazıma (web scraping), otomatik form doldurma veya web tabanlı uygulamaların test edilmesi gibi görevlerde kullanılır.</p>
+                    <p>Örnek olarak, bir web sayfasını açalım ve bir elementi bulup metnini çekelim:</p>
+<pre><code class="code-comment"># Selenium kurulumu (Terminalde çalıştırılmalı)
+<span class="code-builtin">pip</span> <span class="code-keyword">install</span> <span class="code-function">selenium</span>
+<span class="code-comment"># WebDriver'ı indirmeniz ve PATH'inize eklemeniz gerekebilir (örn. ChromeDriver)</span>
+
+<span class="code-keyword">from</span> <span class="code-function">selenium</span> <span class="code-keyword">import</span> <span class="code-variable">webdriver</span>
+<span class="code-keyword">from</span> <span class="code-function">selenium.webdriver.common.by</span> <span class="code-keyword">import</span> <span class="code-variable">By</span>
+<span class="code-keyword">from</span> <span class="code-function">selenium.webdriver.chrome.service</span> <span class="code-keyword">import</span> <span class="code-variable">Service</span>
+<span class="code-keyword">from</span> <span class="code-function">selenium.webdriver.chrome.options</span> <span class="code-keyword">import</span> <span class="code-variable">Options</span>
+<span class="code-keyword">import</span> <span class="code-variable">time</span>
+
+<span class="code-comment"># Chrome options (isteğe bağlı, arka planda çalıştırmak için)</span>
+<span class="code-variable">chrome_options</span> <span class="code-operator">=</span> <span class="code-function">Options</span>()
+<span class="code-comment"># chrome_options.add_argument("--headless") # Tarayıcıyı görünmez modda çalıştır</span>
+<span class="code-options">chrome_options.add_argument("--disable-gpu")</span>
+<span class="code-options">chrome_options.add_argument("--no-sandbox")</span>
+
+<span class="code-comment"># ChromeDriver'ın yolu (kendi sisteminize göre ayarlayın)</span>
+<span class="code-variable">service</span> <span class="code-operator">=</span> <span class="code-function">Service</span>(<span class="code-string">'/path/to/chromedriver'</span>) 
+
+<span class="code-variable">driver</span> <span class="code-operator">=</span> <span class="code-function">webdriver.Chrome</span>(<span class="code-variable">service</span><span class="code-operator">=</span><span class="code-variable">service</span>, <span class="code-variable">options</span><span class="code-operator">=</span><span class="code-variable">chrome_options</span>)
+
+<span class="code-keyword">try</span>:
+    <span class="code-comment"># Web sitesini açma</span>
+    <span class="code-variable">driver</span>.<span class="code-function">get</span>(<span class="code-string">"https://www.example.com"</span>) <span class="code-comment"># Örnek bir web sitesi</span>
+    <span class="code-function">time.sleep</span>(<span class="code-number">2</span>) <span class="code-comment"># Sayfanın yüklenmesini bekle</span>
+
+    <span class="code-comment"># Bir başlık elementini bulma ve metnini çekme</span>
+    <span class="code-variable">heading</span> <span class="code-operator">=</span> <span class="code-variable">driver</span>.<span class="code-function">find_element</span>(<span class="code-variable">By.TAG_NAME</span>, <span class="code-string">'h1'</span>)
+    <span class="code-builtin">print</span>(<span class="code-string">f"Web sayfasındaki Başlık: {heading.text}"</span>)
+
+<span class="code-keyword">except</span> <span class="code-variable">Exception</span> <span class="code-keyword">as</span> <span class="code-variable">e</span>:
+    <span class="code-builtin">print</span>(<span class="code-string">f"Hata oluştu: {e}"</span>)
+<span class="code-keyword">finally</span>:
+    <span class="code-variable">driver</span>.<span class="code-function">quit</span>()
+</code></pre>
+                    <h3>PyAutoGUI: Masaüstü Otomasyonu</h3>
+                    <p>PyAutoGUI, klavye ve fare hareketlerini taklit ederek masaüstü uygulamalarını otomatikleştirmek için kullanılır. Bu, web tabanlı olmayan veya API'si bulunmayan sistemlerde tekrarlayan görevleri otomatikleştirmek için kullanışlıdır. Örneğin, belirli bir programı açmak, metin yazmak veya dosya taşımak.</p>
+                    <p>Örnek olarak, PyAutoGUI ile basit bir metin yazma işlemi:</p>
+<pre><code class="code-comment"># PyAutoGUI kurulumu (Terminalde çalıştırılmalı)
+<span class="code-builtin">pip</span> <span class="code-keyword">install</span> <span class="code-function">pyautogui</span>
+
+<span class="code-keyword">import</span> <span class="code-variable">pyautogui</span>
+<span class="code-keyword">import</span> <span class="code-variable">time</span>
+
+<span class="code-builtin">print</span>(<span class="code-string">"3 saniye içinde bir metin düzenleyici veya not defteri açın..."</span>)
+<span class="code-function">time.sleep</span>(<span class="code-number">3</span>) <span class="code-comment"># Kullanıcıya bir metin düzenleyici açması için zaman verin</span>
+
+<span class="code-variable">pyautogui</span>.<span class="code-function">write</span>(<span class="code-string">'Merhaba, bu Python ile otomatik yazılmış bir metin!'</span>)
+<span class="code-variable">pyautogui</span>.<span class="code-function">press</span>(<span class="code-string">'enter'</span>)
+<span class="code-variable">pyautogui</span>.<span class="code-function">write</span>(<span class="code-string">'Saglik verilerini otomatize etmek icin PyAutoGUI kullanabiliriz.'</span>)
+<span class="code-builtin">print</span>(<span class="code-string">"Metin yazma tamamlandı."</span>)
+</code></pre>
+                    <p>PyAutoGUI kullanırken dikkatli olun, çünkü bilgisayarınızın kontrolünü ele alır. Test ederken dikkatli olmak ve beklenmedik durumlara karşı hazırlıklı olmak önemlidir.</p>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+<script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Profesyonel Doz Hesaplayıcı</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+    <style>
+        /* CSS Kodları Buraya Gelecek */
+        body {
+            font-family: 'Roboto', sans-serif;
+            background-color: #f4f7f6;
+            color: #333;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            margin: 0;
+            padding: 20px;
+            box-sizing: border-box;
+        }
+
+        .calculator-container {
+            background-color: #ffffff;
+            border-radius: 12px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+            padding: 40px;
+            width: 100%;
+            max-width: 600px;
+            box-sizing: border-box;
+            border-top: 5px solid #28a745; /* Yeşil bir vurgu */
+        }
+
+        h1 {
+            text-align: center;
+            color: #28a745;
+            margin-bottom: 30px;
+            font-size: 2em;
+            font-weight: 700;
+        }
+
+        .form-group {
+            margin-bottom: 20px;
+        }
+
+        .form-group label {
+            display: block;
+            margin-bottom: 8px;
+            font-weight: 700;
+            color: #555;
+            font-size: 1.1em;
+        }
+
+        .form-group input[type="number"],
+        .form-group select {
+            width: calc(100% - 22px); /* Padding'i hesaba kat */
+            padding: 12px;
+            border: 1px solid #ced4da;
+            border-radius: 8px;
+            font-size: 1em;
+            box-sizing: border-box;
+            transition: border-color 0.3s ease;
+        }
+
+        .form-group input[type="number"]:focus,
+        .form-group select:focus {
+            border-color: #28a745;
+            outline: none;
+            box-shadow: 0 0 0 0.2rem rgba(40, 167, 69, 0.25);
+        }
+
+        .form-group select {
+            appearance: none; /* Varsayılan select stilini kaldır */
+            -webkit-appearance: none;
+            -moz-appearance: none;
+            background-image: url('data:image/svg+xml;utf8,<svg fill="%23333333" height="24" viewBox="0 0 24 24" width="24" xmlns="http://www.w3.org/2000/svg"><path d="M7 10l5 5 5-5z"/><path d="M0 0h24v24H0z" fill="none"/></svg>');
+            background-repeat: no-repeat;
+            background-position: right 10px center;
+            background-size: 20px;
+            cursor: pointer;
+        }
+
+        button {
+            width: 100%;
+            padding: 15px;
+            background-color: #28a745;
+            color: white;
+            border: none;
+            border-radius: 8px;
+            font-size: 1.2em;
+            cursor: pointer;
+            transition: background-color 0.3s ease, transform 0.2s ease;
+            font-weight: 700;
+        }
+
+        button:hover {
+            background-color: #218838;
+            transform: translateY(-2px);
+        }
+
+        #result {
+            margin-top: 30px;
+            padding: 20px;
+            background-color: #e9f7ef; /* Hafif yeşil arka plan */
+            border: 1px solid #c3e6cb;
+            border-radius: 8px;
+            font-size: 1.3em;
+            text-align: center;
+            color: #1a7a30;
+            min-height: 50px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: 700;
+        }
+
+        .error {
+            color: #dc3545;
+            font-size: 0.9em;
+            margin-top: 5px;
+            display: none; /* Başlangıçta gizli */
+        }
+    </style>
+</head>
+<body>
+    <div class="calculator-container">
+        <h1>Profesyonel Doz Hesaplayıcı</h1>
+
+        <div class="form-group">
+            <label for="drugAmount">İlaç Miktarı:</label>
+            <input type="number" id="drugAmount" placeholder="Örn: 250" required>
+            <span class="error" id="drugAmountError">Lütfen geçerli bir ilaç miktarı girin.</span>
+        </div>
+
+        <div class="form-group">
+            <label for="drugUnit">İlaç Birimi:</label>
+            <select id="drugUnit">
+                <option value="mg">mg</option>
+                <option value="g">g</option>
+                <option value="mcg">mcg</option>
+                <option value="units">Ünite</option>
+            </select>
+        </div>
+
+        <div class="form-group">
+            <label for="liquidVolume">Sıvı Hacmi:</label>
+            <input type="number" id="liquidVolume" placeholder="Örn: 5" required>
+            <span class="error" id="liquidVolumeError">Lütfen geçerli bir sıvı hacmi girin.</span>
+        </div>
+
+        <div class="form-group">
+            <label for="liquidUnit">Sıvı Birimi:</label>
+            <select id="liquidUnit">
+                <option value="ml">ml</option>
+                <option value="l">L</option>
+            </select>
+        </div>
+
+        <div class="form-group">
+            <label for="desiredDose">İstenen Doz:</label>
+            <input type="number" id="desiredDose" placeholder="Örn: 10" required>
+            <span class="error" id="desiredDoseError">Lütfen geçerli bir istenen doz girin.</span>
+        </div>
+
+        <div class="form-group">
+            <label for="desiredDoseUnit">İstenen Doz Birimi:</label>
+            <select id="desiredDoseUnit">
+                <option value="mg">mg</option>
+                <option value="g">g</option>
+                <option value="mcg">mcg</option>
+                <option value="units">Ünite</option>
+            </select>
+        </div>
+
+        <button onclick="calculateDose()">Dozu Hesapla</button>
+
+        <div id="result">
+            Hesaplama Sonucu Burada Görüntülenecektir.
+        </div>
+    </div>
+
+    <script>
+        /* JavaScript Kodları Buraya Gelecek */
+        function calculateDose() {
+            // Giriş alanlarını al
+            const drugAmount = parseFloat(document.getElementById('drugAmount').value);
+            const drugUnit = document.getElementById('drugUnit').value;
+            const liquidVolume = parseFloat(document.getElementById('liquidVolume').value);
+            const liquidUnit = document.getElementById('liquidUnit').value;
+            const desiredDose = parseFloat(document.getElementById('desiredDose').value);
+            const desiredDoseUnit = document.getElementById('desiredDoseUnit').value;
+            const resultDiv = document.getElementById('result');
+
+            // Hata mesajlarını sıfırla
+            document.getElementById('drugAmountError').style.display = 'none';
+            document.getElementById('liquidVolumeError').style.display = 'none';
+            document.getElementById('desiredDoseError').style.display = 'none';
+
+            let hasError = false;
+
+            // Giriş kontrolleri ve hata mesajları
+            if (isNaN(drugAmount) || drugAmount <= 0) {
+                document.getElementById('drugAmountError').style.display = 'block';
+                hasError = true;
+            }
+            if (isNaN(liquidVolume) || liquidVolume <= 0) {
+                document.getElementById('liquidVolumeError').style.display = 'block';
+                hasError = true;
+            }
+            if (isNaN(desiredDose) || desiredDose <= 0) {
+                document.getElementById('desiredDoseError').style.display = 'block';
+                hasError = true;
+            }
+
+            if (hasError) {
+                resultDiv.innerHTML = "Lütfen tüm alanları doğru ve pozitif değerlerle doldurun.";
+                resultDiv.style.backgroundColor = '#f8d7da'; // Kırmızımsı arka plan
+                resultDiv.style.borderColor = '#f5c6cb';     // Kırmızımsı kenarlık
+                resultDiv.style.color = '#721c24';            // Koyu kırmızı yazı
+                return; // Hata varsa hesaplamayı durdur
+            }
+
+            // Birim dönüşümleri için yardımcı fonksiyon
+            const convertToMg = (amount, unit) => {
+                switch (unit) {
+                    case 'mg': return amount;
+                    case 'g': return amount * 1000;
+                    case 'mcg': return amount / 1000;
+                    case 'units': return amount; // Üniteler için özel bir dönüşüm gerekirse buraya eklenecek
+                    default: return amount;
+                }
+            };
+
+            const convertToMl = (volume, unit) => {
+                switch (unit) {
+                    case 'ml': return volume;
+                    case 'l': return volume * 1000;
+                    default: return volume;
+                }
+            };
+
+            // Birimleri mg ve ml'ye dönüştür
+            const drugAmountInMg = convertToMg(drugAmount, drugUnit);
+            const desiredDoseInMg = convertToMg(desiredDose, desiredDoseUnit);
+            const liquidVolumeInMl = convertToMl(liquidVolume, liquidUnit);
+
+            // Konsantrasyon hesaplama (mg/ml)
+            const concentration = drugAmountInMg / liquidVolumeInMl;
+
+            // Verilecek hacmi hesaplama (ml)
+            let doseToAdminister = 0;
+            if (concentration > 0) {
+                doseToAdminister = desiredDoseInMg / concentration;
+            } else {
+                resultDiv.innerHTML = "Konsantrasyon sıfır olduğu için doz hesaplanamıyor. Lütfen ilaç miktarı ve sıvı hacmini kontrol edin.";
+                resultDiv.style.backgroundColor = '#f8d7da';
+                resultDiv.style.borderColor = '#f5c6cb';
+                resultDiv.style.color = '#721c24';
+                return;
+            }
+
+            // Sonucu yuvarlama ve gösterme
+            const roundedDose = doseToAdminister.toFixed(2); // 2 ondalık basamağa yuvarla
+
+            resultDiv.innerHTML = `Verilmesi Gereken Doz: <strong>${roundedDose} ml</strong>`;
+            resultDiv.style.backgroundColor = '#e9f7ef'; // Varsayılan yeşil arka plan
+            resultDiv.style.borderColor = '#c3e6cb';
+            resultDiv.style.color = '#1a7a30';
+        }
+    </script>
+</body>
+</html>

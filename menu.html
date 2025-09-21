@@ -1,0 +1,775 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HEMŞİREKOD - Hemşirelik ve Teknoloji Eğitimleri</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --primary-color: #1b1464;
+            --secondary-color: #20c997;
+            --python-color: #306998;
+            --ai-color: #6f42c1;
+            --primary-gradient: linear-gradient(135deg, #1b1464, #2a2e8f);
+            --nurse-gradient: linear-gradient(135deg, #342e88, #20c997);
+            --python-gradient: linear-gradient(135deg, #306998, #4B8BBE);
+            --ai-gradient: linear-gradient(135deg, #6f42c1, #b76eff);
+        }
+
+        body {
+            font-family: 'Poppins', sans-serif;
+            background-color: #f0f2f5;
+            color: #333;
+        }
+
+        /* --- Navbar --- */
+        .navbar {
+            background: var(--primary-gradient);
+            box-shadow: 0 4px 15px rgba(0,0,0,0.7);
+        }
+
+        .navbar-brand {
+            font-weight: 900;
+            font-size: 1.6rem;
+            color: white;
+            text-shadow: 2px 2px 3px rgba(0,0,0,0.6);
+            transition: transform 0.3s ease;
+        }
+
+        .navbar-brand:hover {
+            transform: scale(1.05);
+        }
+
+        .navbar-brand .fa-user-nurse {
+            font-size: 1.8rem;
+            color: white;
+            text-shadow: 2px 2px 3px rgba(0,0,0,0.6);
+        }
+
+        .nav-link {
+            color: white !important;
+            font-weight: 600;
+            margin: 0 10px;
+            transition: all 0.3s ease-in-out;
+            position: relative;
+        }
+
+        .nav-link:hover, .nav-link.active {
+            color: #9bb2ff !important;
+        }
+
+        .nav-link.active::after {
+            content: '';
+            position: absolute;
+            bottom: -5px;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 70%;
+            height: 2px;
+            background-color: #9bb2ff;
+            border-radius: 1px;
+        }
+
+        .dropdown-menu {
+            background: var(--primary-gradient); /* General dropdown background */
+            border: none;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+            border-radius: 0.5rem;
+        }
+
+        .dropdown-menu.nursing-menu {
+             background: var(--nurse-gradient) !important;
+        }
+        .dropdown-menu.python-menu {
+            background: var(--python-gradient) !important;
+        }
+        .dropdown-menu.ai-menu {
+            background: var(--ai-gradient) !important;
+        }
+
+
+        .dropdown-item {
+            color: white !important;
+            padding: 0.75rem 1.25rem;
+            transition: background-color 0.2s, color 0.2s;
+        }
+
+        .dropdown-item:hover {
+            background-color: rgba(255, 255, 255, 0.15);
+            color: white !important;
+        }
+
+        .btn-entry {
+            background-color: #f8f9fa;
+            color: var(--primary-color);
+            border: none;
+            padding: 8px 20px;
+            border-radius: 0.375rem;
+            font-weight: 600;
+            transition: all 0.3s ease;
+        }
+
+        .btn-entry:hover {
+            background-color: var(--secondary-color);
+            color: white;
+            transform: translateY(-2px);
+            box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+        }
+
+        /* --- Main Content --- */
+        .page-header {
+            background: var(--primary-gradient);
+            color: white;
+            padding: 60px 0;
+            text-align: center;
+            margin-bottom: 40px;
+            border-bottom-left-radius: 50px;
+            border-bottom-right-radius: 50px;
+            box-shadow: 0 8px 20px rgba(0,0,0,0.3);
+        }
+
+        .page-header h1 {
+            font-weight: 800;
+            font-size: 3rem;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.5);
+        }
+
+        .card-category {
+            background-color: white;
+            border-radius: 15px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+            overflow: hidden;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            margin-bottom: 30px;
+        }
+
+        .card-category:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 15px 40px rgba(0,0,0,0.15);
+        }
+
+        .card-header-custom {
+            padding: 20px;
+            color: white;
+            font-size: 1.8rem;
+            font-weight: 700;
+            border-top-left-radius: 15px;
+            border-top-right-radius: 15px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+        }
+
+        .card-header-nursing { background: var(--nurse-gradient); }
+        .card-header-python { background: var(--python-gradient); }
+        .card-header-ai { background: var(--ai-gradient); }
+
+
+        .card-body-custom {
+            padding: 25px;
+        }
+
+        .lesson-list {
+            list-style: none;
+            padding: 0;
+            margin: 0;
+        }
+
+        .lesson-item {
+            margin-bottom: 12px;
+        }
+
+        .lesson-link {
+            display: block;
+            padding: 12px 15px;
+            background-color: #e9ecef;
+            border-radius: 8px;
+            color: #495057;
+            text-decoration: none;
+            font-weight: 500;
+            transition: background-color 0.2s ease, color 0.2s ease, transform 0.1s ease;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .lesson-link:hover {
+            background-color: var(--secondary-color);
+            color: white;
+            transform: translateX(5px);
+            box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+        }
+
+        .lesson-link::before {
+            content: "\f054"; /* Font Awesome right arrow */
+            font-family: "Font Awesome 6 Free";
+            font-weight: 900;
+            position: absolute;
+            left: 15px;
+            color: var(--primary-color);
+            transition: color 0.2s ease;
+        }
+
+        .lesson-link:hover::before {
+            color: white;
+        }
+
+        .lesson-link span {
+            margin-left: 25px; /* Make space for the icon */
+        }
+
+        /* --- Modal Customization --- */
+        .modal-content {
+            border-radius: 15px;
+            border: none;
+            box-shadow: 0 10px 40px rgba(0,0,0,0.2);
+            background: linear-gradient(135deg, #f8f9fa, #e9ecef);
+        }
+
+        .modal-header {
+            background: var(--primary-gradient);
+            color: white;
+            border-top-left-radius: 15px;
+            border-top-right-radius: 15px;
+            border-bottom: none;
+            padding: 20px 25px;
+        }
+
+        .modal-header .btn-close {
+            filter: invert(1); /* Makes the close button white */
+            opacity: 0.8;
+            transition: opacity 0.2s ease;
+        }
+
+        .modal-header .btn-close:hover {
+            opacity: 1;
+        }
+
+        .modal-title {
+            font-weight: 700;
+            font-size: 1.7rem;
+        }
+
+        .modal-body {
+            padding: 30px;
+            font-size: 1.1rem;
+            line-height: 1.8;
+            color: #495057;
+            text-align: justify;
+        }
+
+        .modal-footer {
+            border-top: none;
+            padding: 15px 30px;
+        }
+
+        .modal-footer .btn-secondary {
+            background-color: #6c757d;
+            border-color: #6c757d;
+            transition: all 0.3s ease;
+        }
+        .modal-footer .btn-secondary:hover {
+            background-color: #5a6268;
+            border-color: #545b62;
+        }
+
+        /* Social Icons */
+        .social-icons a {
+            font-size: 1.5rem;
+            color: white;
+            transition: color 0.3s ease, transform 0.3s ease;
+        }
+
+        .social-icons a:hover {
+            color: #9bb2ff;
+            transform: scale(1.2);
+        }
+
+        /* Responsive Adjustments */
+        @media (max-width: 991.98px) {
+            .navbar-collapse {
+                background: var(--primary-gradient);
+                padding: 15px;
+                border-radius: 0.5rem;
+                margin-top: 10px;
+            }
+            .navbar-nav .nav-item {
+                margin-bottom: 8px;
+            }
+            .navbar-nav .nav-item:last-child {
+                margin-bottom: 0;
+            }
+            .navbar-nav.ms-auto {
+                align-items: flex-start;
+            }
+            .btn-entry {
+                width: 100%;
+                margin-top: 10px;
+            }
+            .social-icons {
+                margin-top: 15px;
+                text-align: center;
+                width: 100%;
+            }
+            .social-icons a {
+                margin: 0 8px;
+            }
+        }
+        @media (max-width: 767.98px) {
+            .page-header h1 {
+                font-size: 2.2rem;
+            }
+            .card-header-custom {
+                font-size: 1.5rem;
+                padding: 15px;
+            }
+            .lesson-link {
+                font-size: 0.95rem;
+                padding: 10px 12px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <nav class="navbar navbar-expand-lg navbar-dark sticky-top">
+      <div class="container">
+       <a class="navbar-brand d-flex align-items-center fw-bold" href="index.html" id="animated-logo">
+      <i class="fas fa-user-nurse me-2"></i>
+      <span class="logo-text">HEMŞİREKOD</span>
+    </a>
+        <button class="navbar-toggler border-0" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" 
+                aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNav">
+          <ul class="navbar-nav ms-auto fw-semibold">
+            <li class="nav-item">
+              <a class="nav-link active" aria-current="page" href="index.html">ANASAYFA</a>
+            </li>
+            <li class="nav-item dropdown">
+              <a class="nav-link dropdown-toggle text-white"  id="nursingDropdown" role="button" 
+                 data-bs-toggle="dropdown" aria-expanded="false">
+                HEMŞİRELİK
+              </a>
+              <ul class="dropdown-menu dropdown-menu-dark shadow-lg nursing-menu" aria-labelledby="nursingDropdown">
+                <li><a class="dropdown-item text-white" href="#" data-bs-toggle="modal" data-bs-target="#lessonModal" data-category="hemsirelik" data-lesson="esaslar">Hemşirelik Esasları</a></li>
+                <li><a class="dropdown-item text-white" href="#" data-bs-toggle="modal" data-bs-target="#lessonModal" data-category="hemsirelik" data-lesson="dahiliye">Dahiliye</a></li>
+                <li><a class="dropdown-item text-white" href="#" data-bs-toggle="modal" data-bs-target="#lessonModal" data-category="hemsirelik" data-lesson="cerrahi">Cerrahi</a></li>
+                <li><a class="dropdown-item text-white" href="#" data-bs-toggle="modal" data-bs-target="#lessonModal" data-category="hemsirelik" data-lesson="dogum">Doğum ve Kadın Sağlığı</a></li>
+                <li><a class="dropdown-item text-white" href="#" data-bs-toggle="modal" data-bs-target="#lessonModal" data-category="hemsirelik" data-lesson="pediatri">Pediatri</a></li>
+                <li><a class="dropdown-item text-white" href="#" data-bs-toggle="modal" data-bs-target="#lessonModal" data-category="hemsirelik" data-lesson="halk">Halk Sağlığı</a></li>
+                <li><a class="dropdown-item text-white" href="#" data-bs-toggle="modal" data-bs-target="#lessonModal" data-category="hemsirelik" data-lesson="psikiyatri">Psikiyatri</a></li>
+                <li><a class="dropdown-item text-white" href="#" data-bs-toggle="modal" data-bs-target="#lessonModal" data-category="hemsirelik" data-lesson="vakalar">Hemşirelik Vakaları</a></li>
+              </ul>
+            </li>
+
+            <li class="nav-item dropdown">
+              <a class="nav-link dropdown-toggle text-white"  id="pythonDropdown" role="button" 
+                 data-bs-toggle="dropdown" aria-expanded="false">
+                PYTHON
+              </a>
+              <ul class="dropdown-menu dropdown-menu-dark shadow-lg python-menu" aria-labelledby="pythonDropdown">
+                <li><a class="dropdown-item text-white" href="#" data-bs-toggle="modal" data-bs-target="#lessonModal" data-category="python" data-lesson="pythondersleri">Python Dersleri</a></li>
+                <li><a class="dropdown-item text-white" href="#" data-bs-toggle="modal" data-bs-target="#lessonModal" data-category="python" data-lesson="verianalizi">Veri Analizi</a></li>
+                <li><a class="dropdown-item text-white" href="#" data-bs-toggle="modal" data-bs-target="#lessonModal" data-category="python" data-lesson="pythonvaka">Hemşirelik Vakalarını Pythonla Analiz Etme</a></li>
+              </ul>
+            </li>
+
+            <li class="nav-item dropdown">
+              <a class="nav-link dropdown-toggle text-white" id="healthAIDropdown" role="button" 
+                 data-bs-toggle="dropdown" aria-expanded="false">
+                SAĞLIKTA YAPAY ZEKA
+              </a>
+              <ul class="dropdown-menu dropdown-menu-dark shadow-lg ai-menu" aria-labelledby="healthAIDropdown">
+                <li><a class="dropdown-item text-white" href="#" data-bs-toggle="modal" data-bs-target="#lessonModal" data-category="yapayzeka" data-lesson="alanlar">Sağlıkta Yapay Zeka Alanları</a></li>
+                <li><a class="dropdown-item text-white" href="#" data-bs-toggle="modal" data-bs-target="#lessonModal" data-category="yapayzeka" data-lesson="uygulamalar">Uygulamalar</a></li>
+              </ul>
+            </li>
+            
+            <li class="nav-item d-flex align-items-center ms-lg-3">
+              <a href="giriş.html" class="btn btn-entry">Giriş</a>
+            </li>
+            <li class="nav-item d-flex align-items-center ms-lg-3 social-icons">
+               <a href="https://instagram.com/syhnismail4774" target="_blank" class="text-light me-2"><i class="fab fa-instagram"></i></a>
+                <a href="https://x.com/smailSeyha28801?t=3aO3gjca2xuIje9OGS98Jw&s=09" target="_blank" class="text-light me-2"><i class="fab fa-twitter"></i></a>
+                <a href="https://youtube.com/" target="_blank" class="text-light me-2"><i class="fab fa-youtube"></i></a>
+                <a href="https://linkedin.com/" target="_blank" class="text-light"><i class="fab fa-linkedin"></i></a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+
+    <header class="page-header">
+        <div class="container">
+            <h1>HEMŞİREKOD'a Hoş Geldiniz!</h1>
+            <p class="lead">Hemşirelik bilgisini teknolojiyle birleştiren kapsamlı eğitim platformunuz.</p>
+        </div>
+    </header>
+
+    <main class="container py-5">
+        <div class="row">
+
+            <div class="col-md-6 col-lg-4">
+                <div class="card-category">
+                    <div class="card-header-custom card-header-nursing">
+                        <i class="fas fa-stethoscope me-3"></i> Hemşirelik Esasları
+                    </div>
+                    <div class="card-body-custom">
+                        <ul class="lesson-list">
+                            <li class="lesson-item"><a href="#" class="lesson-link" data-bs-toggle="modal" data-bs-target="#lessonModal" data-category="hemsirelik-esaslari" data-lesson="temel-kavramlar"><span>1. Hemşirelikte Temel Kavramlar</span></a></li>
+                            <li class="lesson-item"><a href="#" class="lesson-link" data-bs-toggle="modal" data-bs-target="#lessonModal" data-category="hemsirelik-esaslari" data-lesson="iletisim-becerileri"><span>2. Etkili İletişim Becerileri</span></a></li>
+                            <li class="lesson-item"><a href="#" class="lesson-link" data-bs-toggle="modal" data-bs-target="#lessonModal" data-category="hemsirelik-esaslari" data-lesson="hasta-guvenligi"><span>3. Hasta Güvenliği İlkeleri</span></a></li>
+                            <li class="lesson-item"><a href="#" class="lesson-link" data-bs-toggle="modal" data-bs-target="#lessonModal" data-category="hemsirelik-esaslari" data-lesson="asepsi-enfeksiyon"><span>4. Asepsi ve Enfeksiyon Kontrolü</span></a></li>
+                            <li class="lesson-item"><a href="#" class="lesson-link" data-bs-toggle="modal" data-bs-target="#lessonModal" data-category="hemsirelik-esaslari" data-lesson="ilac-uygulama"><span>5. İlaç Uygulama Yolları</span></a></li>
+                            <li class="lesson-item"><a href="#" class="lesson-link" data-bs-toggle="modal" data-bs-target="#lessonModal" data-category="hemsirelik-esaslari" data-lesson="vucut-sivrilari"><span>6. Vücut Sıvıları ve Elektrolit Dengesi</span></a></li>
+                            <li class="lesson-item"><a href="#" class="lesson-link" data-bs-toggle="modal" data-bs-target="#lessonModal" data-category="hemsirelik-esaslari" data-lesson="yara-bakimi"><span>7. Yara Bakımı ve İyileşme Süreci</span></a></li>
+                            <li class="lesson-item"><a href="#" class="lesson-link" data-bs-toggle="modal" data-bs-target="#lessonModal" data-category="hemsirelik-esaslari" data-lesson="agri-yonetimi"><span>8. Ağrı Yönetimi</span></a></li>
+                            <li class="lesson-item"><a href="#" class="lesson-link" data-bs-toggle="modal" data-bs-target="#lessonModal" data-category="hemsirelik-esaslari" data-lesson="beslenme"><span>9. Beslenme ve Hidrasyon</span></a></li>
+                            <li class="lesson-item"><a href="#" class="lesson-link" data-bs-toggle="modal" data-bs-target="#lessonModal" data-category="hemsirelik-esaslari" data-lesson="solunum-sistemi"><span>10. Solunum Sistemi Bakımı</span></a></li>
+                            <li class="lesson-item"><a href="#" class="lesson-link" data-bs-toggle="modal" data-bs-target="#lessonModal" data-category="hemsirelik-esaslari" data-lesson="kardiyovaskuler"><span>11. Kardiyovasküler Sistem Bakımı</span></a></li>
+                            <li class="lesson-item"><a href="#" class="lesson-link" data-bs-toggle="modal" data-bs-target="#lessonModal" data-category="hemsirelik-esaslari" data-lesson="idrar-bosaltim"><span>12. İdrar ve Boşaltım Sistemi Bakımı</span></a></li>
+                            <li class="lesson-item"><a href="#" class="lesson-link" data-bs-toggle="modal" data-bs-target="#lessonModal" data-category="hemsirelik-esaslari" data-lesson="hareket-aktivite"><span>13. Hareket ve Aktivite</span></a></li>
+                            <li class="lesson-item"><a href="#" class="lesson-link" data-bs-toggle="modal" data-bs-target="#lessonModal" data-category="hemsirelik-esaslari" data-lesson="terminal-donem"><span>14. Terminal Dönem Bakımı</span></a></li>
+                            <li class="lesson-item"><a href="#" class="lesson-link" data-bs-toggle="modal" data-bs-target="#lessonModal" data-category="hemsirelik-esaslari" data-lesson="etikkurallar"><span>15. Hemşirelikte Etik ve Hukuksal Kurallar</span></a></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-6 col-lg-4">
+                <div class="card-category">
+                    <div class="card-header-custom card-header-nursing">
+                        <i class="fas fa-heartbeat me-3"></i> Dahiliye Hemşireliği
+                    </div>
+                    <div class="card-body-custom">
+                        <ul class="lesson-list">
+                            <li class="lesson-item"><a href="#" class="lesson-link" data-bs-toggle="modal" data-bs-target="#lessonModal" data-category="dahiliye" data-lesson="solunum-hastaliklari"><span>1. Solunum Sistemi Hastalıkları</span></a></li>
+                            <li class="lesson-item"><a href="#" class="lesson-link" data-bs-toggle="modal" data-bs-target="#lessonModal" data-category="dahiliye" data-lesson="kardiyoloji"><span>2. Kardiyoloji ve Kalp Hastalıkları</span></a></li>
+                            <li class="lesson-item"><a href="#" class="lesson-link" data-bs-toggle="modal" data-bs-target="#lessonModal" data-category="dahiliye" data-lesson="endokrin-hastaliklar"><span>3. Endokrin Sistem Hastalıkları</span></a></li>
+                            <li class="lesson-item"><a href="#" class="lesson-link" data-bs-toggle="modal" data-bs-target="#lessonModal" data-category="dahiliye" data-lesson="sindirim-hastaliklari"><span>4. Sindirim Sistemi Hastalıkları</span></a></li>
+                            <li class="lesson-item"><a href="#" class="lesson-link" data-bs-toggle="modal" data-bs-target="#lessonModal" data-category="dahiliye" data-lesson="bobrek-hastaliklari"><span>5. Böbrek Hastalıkları ve Diyaliz</span></a></li>
+                            <li class="lesson-item"><a href="#" class="lesson-link" data-bs-toggle="modal" data-bs-target="#lessonModal" data-category="dahiliye" data-lesson="hematoloji"><span>6. Hematolojik Hastalıklar</span></a></li>
+                            <li class="lesson-item"><a href="#" class="lesson-link" data-bs-toggle="modal" data-bs-target="#lessonModal" data-category="dahiliye" data-lesson="romatolojik"><span>7. Romatolojik Hastalıklar</span></a></li>
+                            <li class="lesson-item"><a href="#" class="lesson-link" data-bs-toggle="modal" data-bs-target="#lessonModal" data-category="dahiliye" data-lesson="enfeksiyoz"><span>8. Enfeksiyöz Hastalıklar</span></a></li>
+                            <li class="lesson-item"><a href="#" class="lesson-link" data-bs-toggle="modal" data-bs-target="#lessonModal" data-category="dahiliye" data-lesson="geriatri"><span>9. Geriatri Hemşireliği</span></a></li>
+                            <li class="lesson-item"><a href="#" class="lesson-link" data-bs-toggle="modal" data-bs-target="#lessonModal" data-category="dahiliye" data-lesson="immunsistem"><span>10. İmmün Sistem Hastalıkları</span></a></li>
+                            <li class="lesson-item"><a href="#" class="lesson-link" data-bs-toggle="modal" data-bs-target="#lessonModal" data-category="dahiliye" data-lesson="onkoloji"><span>11. Onkoloji Hemşireliği</span></a></li>
+                            <li class="lesson-item"><a href="#" class="lesson-link" data-bs-toggle="modal" data-bs-target="#lessonModal" data-category="dahiliye" data-lesson="metabolik"><span>12. Metabolik Sendrom</span></a></li>
+                            <li class="lesson-item"><a href="#" class="lesson-link" data-bs-toggle="modal" data-bs-target="#lessonModal" data-category="dahiliye" data-lesson="serebrovaskuler"><span>13. Serebrovasküler Olaylar</span></a></li>
+                            <li class="lesson-item"><a href="#" class="lesson-link" data-bs-toggle="modal" data-bs-target="#lessonModal" data-category="dahiliye" data-lesson="hipertansiyon"><span>14. Hipertansiyon Yönetimi</span></a></li>
+                            <li class="lesson-item"><a href="#" class="lesson-link" data-bs-toggle="modal" data-bs-target="#lessonModal" data-category="dahiliye" data-lesson="diyabet"><span>15. Diyabet Bakımı</span></a></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-6 col-lg-4">
+                <div class="card-category">
+                    <div class="card-header-custom card-header-nursing">
+                        <i class="fas fa-scalpel me-3"></i> Cerrahi Hemşireliği
+                    </div>
+                    <div class="card-body-custom">
+                        <ul class="lesson-list">
+                            <li class="lesson-item"><a href="#" class="lesson-link" data-bs-toggle="modal" data-bs-target="#lessonModal" data-category="cerrahi" data-lesson="ameliyat-oncesi"><span>1. Ameliyat Öncesi Bakım</span></a></li>
+                            <li class="lesson-item"><a href="#" class="lesson-link" data-bs-toggle="modal" data-bs-target="#lessonModal" data-category="cerrahi" data-lesson="ameliyat-sonrasi"><span>2. Ameliyat Sonrası Bakım</span></a></li>
+                            <li class="lesson-item"><a href="#" class="lesson-link" data-bs-toggle="modal" data-bs-target="#lessonModal" data-category="cerrahi" data-lesson="ortopedi-travma"><span>3. Ortopedi ve Travma</span></a></li>
+                            <li class="lesson-item"><a href="#" class="lesson-link" data-bs-toggle="modal" data-bs-target="#lessonModal" data-category="cerrahi" data-lesson="gogus-cerrahisi"><span>4. Göğüs Cerrahisi</span></a></li>
+                            <li class="lesson-item"><a href="#" class="lesson-link" data-bs-toggle="modal" data-bs-target="#lessonModal" data-category="cerrahi" data-lesson="kardiyak-cerrahi"><span>5. Kardiyak Cerrahi</span></a></li>
+                            <li class="lesson-item"><a href="#" class="lesson-link" data-bs-toggle="modal" data-bs-target="#lessonModal" data-category="cerrahi" data-lesson="beyin-sinir"><span>6. Beyin ve Sinir Cerrahisi</span></a></li>
+                            <li class="lesson-item"><a href="#" class="lesson-link" data-bs-toggle="modal" data-bs-target="#lessonModal" data-category="cerrahi" data-lesson="uroloji"><span>7. Üroloji Cerrahisi</span></a></li>
+                            <li class="lesson-item"><a href="#" class="lesson-link" data-bs-toggle="modal" data-bs-target="#lessonModal" data-category="cerrahi" data-lesson="plastik-cerrahi"><span>8. Plastik ve Rekonstrüktif Cerrahi</span></a></li>
+                            <li class="lesson-item"><a href="#" class="lesson-link" data-bs-toggle="modal" data-bs-target="#lessonModal" data-category="cerrahi" data-lesson="yanik-bakimi"><span>9. Yanık Bakımı</span></a></li>
+                            <li class="lesson-item"><a href="#" class="lesson-link" data-bs-toggle="modal" data-bs-target="#lessonModal" data-category="cerrahi" data-lesson="organ-nakli"><span>10. Organ Nakli Cerrahisi</span></a></li>
+                            <li class="lesson-item"><a href="#" class="lesson-link" data-bs-toggle="modal" data-bs-target="#lessonModal" data-category="cerrahi" data-lesson="kolorektal"><span>11. Kolorektal Cerrahi</span></a></li>
+                            <li class="lesson-item"><a href="#" class="lesson-link" data-bs-toggle="modal" data-bs-target="#lessonModal" data-category="cerrahi" data-lesson="goz-kulak"><span>12. Göz ve Kulak Cerrahisi</span></a></li>
+                            <li class="lesson-item"><a href="#" class="lesson-link" data-bs-toggle="modal" data-bs-target="#lessonModal" data-category="cerrahi" data-lesson="endoskopik"><span>13. Endoskopik Cerrahi</span></a></li>
+                            <li class="lesson-item"><a href="#" class="lesson-link" data-bs-toggle="modal" data-bs-target="#lessonModal" data-category="cerrahi" data-lesson="travma-yonetimi"><span>14. Cerrahi Travma Yönetimi</span></a></li>
+                            <li class="lesson-item"><a href="#" class="lesson-link" data-bs-toggle="modal" data-bs-target="#lessonModal" data-category="cerrahi" data-lesson="stoma-bakimi"><span>15. Stoma Bakımı</span></a></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-6 col-lg-4">
+                <div class="card-category">
+                    <div class="card-header-custom card-header-nursing">
+                        <i class="fas fa-baby me-3"></i> Doğum ve Kadın Sağlığı
+                    </div>
+                    <div class="card-body-custom">
+                        <ul class="lesson-list">
+                            <li class="lesson-item"><a href="#" class="lesson-link" data-bs-toggle="modal" data-bs-target="#lessonModal" data-category="dogum" data-lesson="gebelik-takibi"><span>1. Gebelik Öncesi ve Takibi</span></a></li>
+                            <li class="lesson-item"><a href="#" class="lesson-link" data-bs-toggle="modal" data-bs-target="#lessonModal" data-category="dogum" data-lesson="dogum-sureci"><span>2. Doğum Süreci ve Evreleri</span></a></li>
+                            <li class="lesson-item"><a href="#" class="lesson-link" data-bs-toggle="modal" data-bs-target="#lessonModal" data-category="dogum" data-lesson="lohusalik"><span>3. Lohusalık Dönemi Bakımı</span></a></li>
+                            <li class="lesson-item"><a href="#" class="lesson-link" data-bs-toggle="modal" data-bs-target="#lessonModal" data-category="dogum" data-lesson="yenidogan"><span>4. Yenidoğan Bakımı</span></a></li>
+                            <li class="lesson-item"><a href="#" class="lesson-link" data-bs-toggle="modal" data-bs-target="#lessonModal" data-category="dogum" data-lesson="aile-planlamasi"><span>5. Aile Planlaması Yöntemleri</span></a></li>
+                            <li class="lesson-item"><a href="#" class="lesson-link" data-bs-toggle="modal" data-bs-target="#lessonModal" data-category="dogum" data-lesson="jinekolojik-hastaliklar"><span>6. Jinekolojik Hastalıklar</span></a></li>
+                            <li class="lesson-item"><a href="#" class="lesson-link" data-bs-toggle="modal" data-bs-target="#lessonModal" data-category="dogum" data-lesson="emzirme"><span>7. Emzirme Danışmanlığı</span></a></li>
+                            <li class="lesson-item"><a href="#" class="lesson-link" data-bs-toggle="modal" data-bs-target="#lessonModal" data-category="dogum" data-lesson="menopoz"><span>8. Menopoz Dönemi Sağlığı</span></a></li>
+                            <li class="lesson-item"><a href="#" class="lesson-link" data-bs-toggle="modal" data-bs-target="#lessonModal" data-category="dogum" data-lesson="riskli-gebelikler"><span>9. Riskli Gebelikler ve Yönetimi</span></a></li>
+                            <li class="lesson-item"><a href="#" class="lesson-link" data-bs-toggle="modal" data-bs-target="#lessonModal" data-category="dogum" data-lesson="sezaryen"><span>10. Sezaryen Doğum Bakımı</span></a></li>
+                            <li class="lesson-item"><a href="#" class="lesson-link" data-bs-toggle="modal" data-bs-target="#lessonModal" data-category="dogum" data-lesson="dogum-sonu-kanama"><span>11. Doğum Sonu Kanama Yönetimi</span></a></li>
+                            <li class="lesson-item"><a href="#" class="lesson-link" data-bs-toggle="modal" data-bs-target="#lessonModal" data-category="dogum" data-lesson="gebelik-diyabeti"><span>12. Gebelik Diyabeti Yönetimi</span></a></li>
+                            <li class="lesson-item"><a href="#" class="lesson-link" data-bs-toggle="modal" data-bs-target="#lessonModal" data-category="dogum" data-lesson="prematur"><span>13. Prematüre Bebek Bakımı</span></a></li>
+                            <li class="lesson-item"><a href="#" class="lesson-link" data-bs-toggle="modal" data-bs-target="#lessonModal" data-category="dogum" data-lesson="dogum-psikolojisi"><span>14. Doğum Psikolojisi ve Destek</span></a></li>
+                            <li class="lesson-item"><a href="#" class="lesson-link" data-bs-toggle="modal" data-bs-target="#lessonModal" data-category="dogum" data-lesson="dogum-egitimleri"><span>15. Doğum Öncesi Eğitimleri</span></a></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-6 col-lg-4">
+                <div class="card-category">
+                    <div class="card-header-custom card-header-nursing">
+                        <i class="fas fa-child me-3"></i> Pediatri Hemşireliği
+                    </div>
+                    <div class="card-body-custom">
+                        <ul class="lesson-list">
+                            <li class="lesson-item"><a href="#" class="lesson-link" data-bs-toggle="modal" data-bs-target="#lessonModal" data-category="pediatri" data-lesson="cocuk-gelisimi"><span>1. Çocuk Gelişimi ve Büyüme</span></a></li>
+                            <li class="lesson-item"><a href="#" class="lesson-link" data-bs-toggle="modal" data-bs-target="#lessonModal" data-category="pediatri" data-lesson="cocuk-asi"><span>2. Çocukluk Çağı Aşıları</span></a></li>
+                            <li class="lesson-item"><a href="#" class="lesson-link" data-bs-toggle="modal" data-bs-target="#lessonModal" data-category="pediatri" data-lesson="beslenme-cocuk"><span>3. Çocukluk Çağı Beslenmesi</span></a></li>
+                            <li class="lesson-item"><a href="#" class="lesson-link" data-bs-toggle="modal" data-bs-target="#lessonModal" data-category="pediatri" data-lesson="cocuk-enfeksiyon"><span>4. Çocukluk Çağı Enfeksiyonları</span></a></li>
+                            <li class="lesson-item"><a href="#" class="lesson-link" data-bs-toggle="modal" data-bs-target="#lessonModal" data-category="pediatri" data-lesson="solunum-cocuk"><span>5. Çocuklarda Solunum Hastalıkları</span></a></li>
+                            <li class="lesson-item"><a href="#" class="lesson-link" data-bs-toggle="modal" data-bs-target="#lessonModal" data-category="pediatri" data-lesson="gastrointestinal-cocuk"><span>6. Çocuklarda Gastrointestinal Problemler</span></a></li>
+                            <li class="lesson-item"><a href="#" class="lesson-link" data-bs-toggle="modal" data-bs-target="#lessonModal" data-category="pediatri" data-lesson="norolojik-cocuk"><span>7. Çocuklarda Nörolojik Hastalıklar</span></a></li>
+                            <li class="lesson-item"><a href="#" class="lesson-link" data-bs-toggle="modal" data-bs-target="#lessonModal" data-category="pediatri" data-lesson="pediatrik-acil"><span>8. Pediatrik Acil Durumlar</span></a></li>
+                            <li class="lesson-item"><a href="#" class="lesson-link" data-bs-toggle="modal" data-bs-target="#lessonModal" data-category="pediatri" data-lesson="diyabet-cocuk"><span>9. Çocukluk Çağı Diyabeti</span></a></li>
+                            <li class="lesson-item"><a href="#" class="lesson-link" data-bs-toggle="modal" data-bs-target="#lessonModal" data-category="pediatri" data-lesson="kanser-cocuk"><span>10. Çocukluk Çağı Kanserleri</span></a></li>
+                            <li class="lesson-item"><a href="#" class="lesson-link" data-bs-toggle="modal" data-bs-target="#lessonModal" data-category="pediatri" data-lesson="pediatrik-farmakoloji"><span>11. Pediatrik Farmakoloji</span></a></li>
+                            <li class="lesson-item"><a href="#" class="lesson-link" data-bs-toggle="modal" data-bs-target="#lessonModal" data-category="pediatri" data-lesson="istismar-ihmal"><span>12. Çocuk İstismarı ve İhmali</span></a></li>
+                            <li class="lesson-item"><a href="#" class="lesson-link" data-bs-toggle="modal" data-bs-target="#lessonModal" data-category="pediatri" data-lesson="ozel-gereksinimli"><span>13. Özel Gereksinimli Çocuklar</span></a></li>
+                            <li class="lesson-item"><a href="#" class="lesson-link" data-bs-toggle="modal" data-bs-target="#lessonModal" data-category="pediatri" data-lesson="okul-hemsireligi"><span>14. Okul Hemşireliği</span></a></li>
+                            <li class="lesson-item"><a href="#" class="lesson-link" data-bs-toggle="modal" data-bs-target="#lessonModal" data-category="pediatri" data-lesson="oyun-terapisi"><span>15. Çocuklarda Oyun Terapisi</span></a></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-6 col-lg-4">
+                <div class="card-category">
+                    <div class="card-header-custom card-header-python">
+                        <i class="fab fa-python me-3"></i> Python Dersleri
+                    </div>
+                    <div class="card-body-custom">
+                        <ul class="lesson-list">
+                            <li class="lesson-item"><a href="#" class="lesson-link" data-bs-toggle="modal" data-bs-target="#lessonModal" data-category="python-dersleri" data-lesson="giris-kurulum"><span>1. Python'a Giriş ve Kurulum</span></a></li>
+                            <li class="lesson-item"><a href="#" class="lesson-link" data-bs-toggle="modal" data-bs-target="#lessonModal" data-category="python-dersleri" data-lesson="degiskenler-veri-tipleri"><span>2. Değişkenler ve Veri Tipleri</span></a></li>
+                            <li class="lesson-item"><a href="#" class="lesson-link" data-bs-toggle="modal" data-bs-target="#lessonModal" data-category="python-dersleri" data-lesson="operatorler"><span>3. Operatörler ve İfadeler</span></a></li>
+                            <li class="lesson-item"><a href="#" class="lesson-link" data-bs-toggle="modal" data-bs-target="#lessonModal" data-category="python-dersleri" data-lesson="kosullu-ifadeler"><span>4. Koşullu İfadeler (if-else)</span></a></li>
+                            <li class="lesson-item"><a href="#" class="lesson-link" data-bs-toggle="modal" data-bs-target="#lessonModal" data-category="python-dersleri" data-lesson="donguler"><span>5. Döngüler (for, while)</span></a></li>
+                            <li class="lesson-item"><a href="#" class="lesson-link" data-bs-toggle="modal" data-bs-target="#lessonModal" data-category="python-dersleri" data-lesson="fonksiyonlar"><span>6. Fonksiyonlar</span></a></li>
+                            <li class="lesson-item"><a href="#" class="lesson-link" data-bs-toggle="modal" data-bs-target="#lessonModal" data-category="python-dersleri" data-lesson="listeler-tuplelar"><span>7. Listeler ve Tuple'lar</span></a></li>
+                            <li class="lesson-item"><a href="#" class="lesson-link" data-bs-toggle="modal" data-bs-target="#lessonModal" data-category="python-dersleri" data-lesson="sozlukler-kumeler"><span>8. Sözlükler ve Kümeler</span></a></li>
+                            <li class="lesson-item"><a href="#" class="lesson-link" data-bs-toggle="modal" data-bs-target="#lessonModal" data-category="python-dersleri" data-lesson="dosya-islemleri"><span>9. Dosya İşlemleri</span></a></li>
+                            <li class="lesson-item"><a href="#" class="lesson-link" data-bs-toggle="modal" data-bs-target="#lessonModal" data-category="python-dersleri" data-lesson="hata-yonetimi"><span>10. Hata Yönetimi (try-except)</span></a></li>
+                            <li class="lesson-item"><a href="#" class="lesson-link" data-bs-toggle="modal" data-bs-target="#lessonModal" data-category="python-dersleri" data-lesson="nesne-tabanli"><span>11. Nesne Tabanlı Programlama (OOP)</span></a></li>
+                            <li class="lesson-item"><a href="#" class="lesson-link" data-bs-toggle="modal" data-bs-target="#lessonModal" data-category="python-dersleri" data-lesson="moduller-paketler"><span>12. Modüller ve Paketler</span></a></li>
+                            <li class="lesson-item"><a href="#" class="lesson-link" data-bs-toggle="modal" data-bs-target="#lessonModal" data-category="python-dersleri" data-lesson="numpy-giris"><span>13. NumPy Kütüphanesine Giriş</span></a></li>
+                            <li class="lesson-item"><a href="#" class="lesson-link" data-bs-toggle="modal" data-bs-target="#lessonModal" data-category="python-dersleri" data-lesson="pandas-giris"><span>14. Pandas Kütüphanesine Giriş</span></a></li>
+                            <li class="lesson-item"><a href="#" class="lesson-link" data-bs-toggle="modal" data-bs-target="#lessonModal" data-category="python-dersleri" data-lesson="veri-gorsellestirme"><span>15. Veri Görselleştirme (Matplotlib, Seaborn)</span></a></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-6 col-lg-4">
+                <div class="card-category">
+                    <div class="card-header-custom card-header-ai">
+                        <i class="fas fa-robot me-3"></i> Sağlıkta Yapay Zeka
+                    </div>
+                    <div class="card-body-custom">
+                        <ul class="lesson-list">
+                            <li class="lesson-item"><a href="#" class="lesson-link" data-bs-toggle="modal" data-bs-target="#lessonModal" data-category="yapay-zeka" data-lesson="yz-temelleri"><span>1. Yapay Zeka Temelleri</span></a></li>
+                            <li class="lesson-item"><a href="#" class="lesson-link" data-bs-toggle="modal" data-bs-target="#lessonModal" data-category="yapay-zeka" data-lesson="makine-ogrenmesi"><span>2. Makine Öğrenmesine Giriş</span></a></li>
+                            <li class="lesson-item"><a href="#" class="lesson-link" data-bs-toggle="modal" data-bs-target="#lessonModal" data-category="yapay-zeka" data-lesson="derin-ogrenme"><span>3. Derin Öğrenme ve Sinir Ağları</span></a></li>
+                            <li class="lesson-item"><a href="#" class="lesson-link" data-bs-toggle="modal" data-bs-target="#lessonModal" data-category="yapay-zeka" data-lesson="tibbi-goruntuleme"><span>4. Tıbbi Görüntülemede Yapay Zeka</span></a></li>
+                            <li class="lesson-item"><a href="#" class="lesson-link" data-bs-toggle="modal" data-bs-target="#lessonModal" data-category="yapay-zeka" data-lesson="tani-destek"><span>5. Tanı ve Karar Destek Sistemleri</span></a></li>
+                            <li class="lesson-item"><a href="#" class="lesson-link" data-bs-toggle="modal" data-bs-target="#lessonModal" data-category="yapay-zeka" data-lesson="ilac-gelistirme"><span>6. İlaç Keşfi ve Geliştirme</span></a></li>
+                            <li class="lesson-item"><a href="#" class="lesson-link" data-bs-toggle="modal" data-bs-target="#lessonModal" data-category="yapay-zeka" data-lesson="uzaktan-saglik"><span>7. Uzaktan Sağlık Hizmetleri ve YZ</span></a></li>
+                            <li class="lesson-item"><a href="#" class="lesson-link" data-bs-toggle="modal" data-bs-target="#lessonModal" data-category="yapay-zeka" data-lesson="saglik-verisi"><span>8. Sağlık Verisi Analizi ve YZ</span></a></li>
+                            <li class="lesson-item"><a href="#" class="lesson-link" data-bs-toggle="modal" data-bs-target="#lessonModal" data-category="yapay-zeka" data-lesson="robotik-cerrahi"><span>9. Robotik Cerrahi ve YZ</span></a></li>
+                            <li class="lesson-item"><a href="#" class="lesson-link" data-bs-toggle="modal" data-bs-target="#lessonModal" data-category="yapay-zeka" data-lesson="tahminci-analiz"><span>10. Tahminci Analiz ve Önleyici Bakım</span></a></li>
+                            <li class="lesson-item"><a href="#" class="lesson-link" data-bs-toggle="modal" data-bs-target="#lessonModal" data-category="yapay-zeka" data-lesson="elektronik-kayit"><span>11. Elektronik Sağlık Kayıtlarında YZ</span></a></li>
+                            <li class="lesson-item"><a href="#" class="lesson-link" data-bs-toggle="modal" data-bs-target="#lessonModal" data-category="yapay-zeka" data-lesson="etik-hukuk"><span>12. Sağlıkta YZ Etiği ve Hukuku</span></a></li>
+                            <li class="lesson-item"><a href="#" class="lesson-link" data-bs-toggle="modal" data-bs-target="#lessonModal" data-category="yapay-zeka" data-lesson="personalize-tip"><span>13. Kişiselleştirilmiş Tıp ve YZ</span></a></li>
+                            <li class="lesson-item"><a href="#" class="lesson-link" data-bs-toggle="modal" data-bs-target="#lessonModal" data-category="yapay-zeka" data-lesson="saglik-yonetimi"><span>14. Sağlık Yönetiminde YZ Uygulamaları</span></a></li>
+                            <li class="lesson-item"><a href="#" class="lesson-link" data-bs-toggle="modal" data-bs-target="#lessonModal" data-category="yapay-zeka" data-lesson="veri-guvenligi"><span>15. Sağlık Veri Güvenliği ve Gizliliği</span></a></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </main>
+
+    <div class="modal fade" id="lessonModal" tabindex="-1" aria-labelledby="lessonModalLabel" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered modal-lg">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title" id="lessonModalLabel">Ders İçeriği</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+                    <p id="lessonContent"></p>
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Kapat</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            // Modal için dinamik içerik yükleme
+            const lessonModal = document.getElementById('lessonModal');
+            lessonModal.addEventListener('show.bs.modal', function (event) {
+                const button = event.relatedTarget; // Modalı tetikleyen buton
+                const category = button.getAttribute('data-category');
+                const lesson = button.getAttribute('data-lesson');
+                const lessonTitle = button.querySelector('span').textContent;
+
+                const modalTitle = lessonModal.querySelector('.modal-title');
+                const modalBodyInput = lessonModal.querySelector('#lessonContent');
+
+                modalTitle.textContent = lessonTitle;
+                
+                // Demo içerikler, gerçek bir uygulamada bu veriler bir API'den veya JSON dosyasından çekilebilir
+                const contentMap = {
+                    "hemsirelik-esaslari": {
+                        "temel-kavramlar": "Bu ders, hemşireliğin tarihçesi, felsefesi ve temel kavramlarını kapsamaktadır.",
+                        "iletisim-becerileri": "Hasta ve sağlık ekibiyle etkili iletişim stratejileri üzerinde durulacaktır.",
+                        "hasta-guvenligi": "Hasta güvenliğini sağlamaya yönelik temel ilkeler ve uygulamalar anlatılacaktır.",
+                        "asepsi-enfeksiyon": "Asepsi, antisepsi ve enfeksiyon kontrol yöntemleri detaylı incelenecektir.",
+                        "ilac-uygulama": "İlaçların güvenli ve doğru uygulama yolları, doz hesaplamaları ele alınacaktır.",
+                        "vucut-sivrilari": "Vücut sıvıları, elektrolit dengesi ve bozukluklarının hemşirelik yönetimi.",
+                        "yara-bakimi": "Farklı yara tipleri, yara iyileşme süreci ve modern yara bakım prensipleri.",
+                        "agri-yonetimi": "Akut ve kronik ağrı değerlendirmesi ve hemşirelik ağrı yönetimi yaklaşımları.",
+                        "beslenme": "Hastalara özel beslenme gereksinimleri, enteral ve parenteral beslenme.",
+                        "solunum-sistemi": "Solunum sistemi anatomisi, fizyolojisi ve solunum yolu açıklığının sağlanması.",
+                        "kardiyovaskuler": "Kardiyovasküler sistemin işleyişi ve kalp rahatsızlıklarında hemşirelik bakımı.",
+                        "idrar-bosaltim": "İdrar ve bağırsak boşaltım sistemi sorunları ve hemşirelik girişimleri.",
+                        "hareket-aktivite": "Hastaların hareket ve aktivite gereksinimleri, mobilizasyon teknikleri.",
+                        "terminal-donem": "Yaşam sonu dönemde hasta ve ailesine yönelik palyatif bakım ve destek.",
+                        "etikkurallar": "Hemşirelik mesleğinin etik ilkeleri, yasal sorumluluklar ve hasta hakları.",
+                    },
+                    "dahiliye": {
+                        "solunum-hastaliklari": "Astım, KOAH, pnömoni gibi solunum sistemi hastalıklarında hemşirelik bakımı.",
+                        "kardiyoloji": "Kalp yetmezliği, MI, aritmi gibi kardiyolojik durumlarda hemşirelik yaklaşımı.",
+                        "endokrin-hastaliklar": "Diyabet, tiroid hastalıkları gibi endokrin bozuklukların yönetimi.",
+                        "sindirim-hastaliklari": "Gastroenterit, ülser, karaciğer hastalıklarında hemşirelik bakımı.",
+                        "bobrek-hastaliklari": "Kronik böbrek yetmezliği, diyaliz hastalarına hemşirelik hizmetleri.",
+                        "hematoloji": "Anemi, lösemi gibi hematolojik hastalıklarda bakım prensipleri.",
+                        "romatolojik": "Romatoid artrit, lupus gibi otoimmün hastalıklarda hemşirelik rolü.",
+                        "enfeksiyoz": "HIV/AIDS, tüberküloz gibi enfeksiyöz hastalıklarda izolasyon ve bakım.",
+                        "geriatri": "Yaşlılık dönemi fizyolojik ve psikolojik değişiklikleri, yaşlı bakımının özellikleri.",
+                        "immunsistem": "İmmün sistem bozuklukları ve immünsüpresif tedavi gören hastaların bakımı.",
+                        "onkoloji": "Kanser hastalarında kemoterapi, radyoterapi yan etkileri ve palyatif bakım.",
+                        "metabolik": "Metabolik sendrom, obezite gibi metabolik rahatsızlıkların yönetimi.",
+                        "serebrovaskuler": "İnme, TIA gibi serebrovasküler olaylarda acil ve uzun dönem bakım.",
+                        "hipertansiyon": "Hipertansiyonun tanı, tedavi ve hemşirelik yönetimi yaklaşımları.",
+                        "diyabet": "Diyabet tipleri, kan şekeri yönetimi, komplikasyonlar ve hasta eğitimi."
+                    },
+                    "cerrahi": {
+                        "ameliyat-oncesi": "Preoperatif değerlendirme, hasta hazırlığı ve ameliyat öncesi eğitimler.",
+                        "ameliyat-sonrasi": "Postoperatif komplikasyonların önlenmesi, ağrı yönetimi, mobilizasyon.",
+                        "ortopedi-travma": "Kırıklar, çıkıklar, travmatik yaralanmalarda cerrahi sonrası bakım.",
+                        "gogus-cerrahisi": "Torasik cerrahi sonrası bakım, dren yönetimi, solunum egzersizleri.",
+                        "kardiyak-cerrahi": "Bypass ameliyatı, kalp kapakçığı değişiminde yoğun bakım ve servis bakımı.",
+                        "beyin-sinir": "Nörolojik cerrahi sonrası bilinç düzeyi takibi, intrakraniyal basınç izlemi.",
+                        "uroloji": "Ürolojik cerrahi girişimler sonrası üriner drenaj sistemleri ve komplikasyonlar.",
+                        "plastik-cerrahi": "Cilt greftleri, flepler ve rekonstrüktif cerrahi sonrası bakım.",
+                        "yanik-bakimi": "Yanık dereceleri, ilk yardım, yara bakımı ve rehabilitasyon süreçleri.",
+                        "organ-nakli": "Organ nakli öncesi ve sonrası hasta bakımı, immünsüpresif tedavi yönetimi.",
+                        "kolorektal": "Kolorektal cerrahi sonrası ostomi bakımı, beslenme ve yaşam kalitesi.",
+                        "goz-kulak": "Oftalmik ve otolojik cerrahi sonrası özel bakım gereksinimleri.",
+                        "endoskopik": "Minimal invaziv cerrahide hemşirenin rolü ve hasta takibi.",
+                        "travma-yonetimi": "Çoklu travmalı hastanın acil ve cerrahi sonrası bakımı.",
+                        "stoma-bakimi": "Kolostomi, ileostomi gibi stomaların açılması ve hasta eğitimi."
+                    },
+                     "dogum": {
+                        "gebelik-takibi": "Gebelik sürecinin takibi, risk faktörleri ve prenatal bakımın önemi.",
+                        "dogum-sureci": "Doğumun fizyolojisi, doğum ağrısı yönetimi ve doğum evreleri.",
+                        "lohusalik": "Postpartum dönemde anne sağlığı, olası komplikasyonlar ve bakım.",
+                        "yenidogan": "Yenidoğan fizyolojik özellikleri, temel bakım, tarama testleri.",
+                        "aile-planlamasi": "Çeşitli aile planlaması yöntemleri ve danışmanlık hizmetleri.",
+                        "jinekolojik-hastaliklar": "En sık görülen jinekolojik hastalıklar ve hemşirelik bakımı.",
+                        "emzirme": "Anne sütünün önemi, emzirme teknikleri ve karşılaşılan sorunlar.",
+                        "menopoz": "Menopozun fizyolojik ve psikolojik etkileri, yönetim stratejileri.",
+                        "riskli-gebelikler": "Gestasyonel diyabet, preeklampsi gibi riskli gebeliklerin yönetimi.",
+                        "sezaryen": "Sezaryen doğum öncesi, sırası ve sonrası hemşirelik bakımı.",
+                        "dogum-sonu-kanama": "Doğum sonrası kanamanın nedenleri, önlenmesi ve yönetimi.",
+                        "gebelik-diyabeti": "Gebelik diyabeti taraması, diyet ve insülin yönetimi.",
+                        "prematur": "Prematüre bebeklerin özel bakım gereksinimleri ve komplikasyonları.",
+                        "dogum-psikolojisi": "Gebelik ve doğum sürecinde annenin psikolojik durumu ve destek.",
+                        "dogum-egitimleri": "Anne adaylarına yönelik doğum öncesi hazırlık ve eğitim programları."
+                    },
+                     "pediatri": {
+                        "cocuk-gelisimi": "Çocukluk dönemleri ve her dönemin gelişimsel özellikleri.",
+                        "cocuk-asi": "Ulusal aşı takvimi, aşıların önemi ve aşı uygulama teknikleri.",
+                        "beslenme-cocuk": "Bebeklikten ergenliğe kadar çocuklarda sağlıklı beslenme ilkeleri.",
+                        "cocuk-enfeksiyon": "En sık görülen çocukluk çağı enfeksiyonları ve bakım.",
+                        "solunum-cocuk": "Astım, bronşiolit gibi çocuklarda solunum sistemi hastalıkları.",
+                        "gastrointestinal-cocuk": "Çocuklarda ishal, kabızlık, kusma gibi gastrointestinal problemler.",
+                        "norolojik-cocuk": "Epilepsi, menenjit gibi çocuklarda nörolojik hastalıklar.",
+                        "pediatrik-acil": "Çocuklarda acil durumlar, temel yaşam desteği ve travma yönetimi.",
+                        "diyabet-cocuk": "Tip 1 diyabetli çocuklarda insülin yönetimi ve yaşam tarzı değişiklikleri.",
+                        "kanser-cocuk": "Çocukluk çağı kanserleri, kemoterapi ve radyoterapi yan etkileri.",
+                        "pediatrik-farmakoloji": "Çocuklarda ilaç doz hesaplamaları ve güvenli ilaç uygulamaları.",
+                        "istismar-ihmal": "Çocuk istismarı ve ihmalinin belirtileri, bildirim yükümlülüğü ve destek.",
+                        "ozel-gereksinimli": "Otizm, down sendromu gibi özel gereksinimli çocukların bakımı.",
+                        "okul-hemsireligi": "Okul sağlığı programları, bulaşıcı hastalıkların önlenmesi.",
+                        "oyun-terapisi": "Çocuklarda oyunun terapötik kullanımı ve oyun terapisi teknikleri."
+                    },
+                    "python-dersleri": {
+                        "giris-kurulum": "Python programlama diline genel bakış, kurulumu ve ilk programınızı yazma.",
+                        "degiskenler-veri-tipleri": "Python'daki değişken tanımlamaları, sayısal, metinsel ve boolean veri tipleri.",
+                        "operatorler": "Aritmetik, karşılaştırma, mantıksal operatörler ve kullanımları.",
+                        "kosullu-ifadeler": "if, elif, else yapılarıyla program akışını kontrol etme.",
+                        "donguler": "for ve while döngüleri ile tekrarlayan işlemleri yapma.",
+                        "fonksiyonlar": "Kendi fonksiyonlarınızı tanımlama, parametreler ve geri dönüş değerleri.",
+                        "listeler-tuplelar": "Python'daki sıralı veri yapıları: listeler ve tuple'lar.",
+                        "sozlukler-kumeler": "Anahtar-değer çiftleri (sözlükler) ve benzersiz eleman koleksiyonları (kümeler).",
+                        "dosya-islemleri": "Metin ve ikili dosyaları okuma, yazma ve düzenleme.",
+                        "hata-yonetimi": "try-except blokları ile programdaki hataları yakalama ve yönetme.",
+                        "nesne-tabanli": "Sınıflar, objeler, miras alma gibi OOP prensipleri.",
+                        "moduller-paketler": "Python modüllerini ve paketlerini kullanarak kodu organize etme ve tekrar kullanma.",
+                        "numpy-giris": "Sayısal hesaplamalar için NumPy kütüphanesinin temel özellikleri ve dizi işlemleri.",
+                        "pandas-giris": "Veri analizi için Pandas kütüphanesi, DataFrame ve Series yapıları.",
+                        "veri-gorsellestirme": "Matplotlib ve Seaborn kütüphaneleri ile veri grafiklerini oluşturma."
+                    },
+                    "yapay-zeka": {
+                        "yz-temelleri": "Yapay zekanın tanımı, tarihçesi, alt dalları ve temel kavramları.",
+                        "makine-ogrenmesi": "Denetimli, denetimsiz ve pekiştirmeli öğrenme algoritmaları.",
+                        "derin-ogrenme": "Yapay sinir ağları, konvolüsyonel sinir ağları (CNN), tekrarlayan sinir ağları (RNN).",
+                        "tibbi-goruntuleme": "MR, BT, X-ray gibi tıbbi görüntülerde YZ uygulamaları (tanı, segmentasyon).",
+                        "tani-destek": "Hastalık teşhisinde YZ destekli sistemlerin geliştirilmesi.",
+                        "ilac-gelistirme": "Yeni ilaç moleküllerinin keşfi, ilaç tasarımında YZ'nin rolü.",
+                        "uzaktan-saglik": "Teletıp, mobil sağlık uygulamaları ve YZ ile entegrasyonu.",
+                        "saglik-verisi": "Sağlıkta büyük veri (Big Data) analizi, veri madenciliği ve öngörücü modeller.",
+                        "robotik-cerrahi": "Cerrahi operasyonlarda kullanılan robotlar ve yapay zeka entegrasyonu.",
+                        "tahminci-analiz": "Hastalık risk tahmini, salgın analizi ve tedavi sonuçlarının öngörülmesi.",
+                        "elektronik-kayit": "Elektronik sağlık kayıtlarından (EHR) anlamlı bilgi çıkarımı.",
+                        "etik-hukuk": "Sağlıkta YZ uygulamalarının etik ve yasal boyutları, veri gizliliği.",
+                        "personalize-tip": "Bireyselleştirilmiş tedavi planları oluşturmada YZ kullanımı.",
+                        "saglik-yonetimi": "Hastane otomasyonu, randevu sistemleri, personel optimizasyonu.",
+                        "veri-guvenligi": "Sağlık verilerinin güvenliği, siber güvenlik tehditleri ve korunma yöntemleri."
+                    }
+                };
+
+                // İçeriği ayarlama
+                if (contentMap[category] && contentMap[category][lesson]) {
+                    modalBodyInput.innerHTML = `<p>${contentMap[category][lesson]}</p>`;
+                } else {
+                    modalBodyInput.innerHTML = `<p>Üzgünüz, bu dersin içeriği henüz eklenmemiştir veya bulunamamıştır. Lütfen daha sonra tekrar deneyin.</p>`;
+                }
+            });
+        });
+    </script>
+</body>
+</html>

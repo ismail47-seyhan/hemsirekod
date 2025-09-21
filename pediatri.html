@@ -1,0 +1,1675 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pediatri Hemşireliği Portalı</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style1.css">
+</head>
+<body>
+    <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Menüyü Aç">
+        <i class="fas fa-bars"></i>
+    </button>
+
+    <div class="overlay" id="overlay" aria-hidden="true"></div>
+
+    <div class="container">
+        <aside class="sidebar" id="sidebar">
+            <div class="sidebar-header">
+                <h2><i class="fas fa-child"></i> PEDİATRİ</h2>
+            </div>
+            
+            <div class="menu-section">
+                <div class="menu-title" onclick="toggleMenu('konular')">
+                    <i class="fas fa-book-medical"></i>
+                    <span>Konular</span>
+                    <i class="fas fa-chevron-down"></i>
+                </div>
+                <div class="submenu" id="konular-menu">
+                    <div class="submenu-item" onclick="showContent('tarihsel-gelisim')">Pediatri Biliminin Tarihsel Gelişimi</div>
+                    <div class="submenu-item" onclick="showContent('temel-kavramlar')">Pediatri Hemşireliğinde Temel Kavramlar</div>
+                    <div class="submenu-item" onclick="showContent('buyume-gelisme')">Büyüme ve Gelişme Bozuklukları Hemşirelik Bakımı</div>
+                    <div class="submenu-item" onclick="showContent('yenidogan-tanilama')">Yenidoğan Tanılama ve Hemşirelik Bakımı</div>
+                    <div class="submenu-item" onclick="showContent('riskli-yenidogan')">Yenidoğan Hastalıkları ve Riskli Yenidoğan Hemşirelik Bakımı</div>
+                    <div class="submenu-item" onclick="showContent('sosyal-pediatri')">Sosyal Pediatri ve Çocuk Sağlığı Hizmetleri</div>
+                    <div class="submenu-item" onclick="showContent('psikososyal-gelisim')">Çocukların Psiko-Sosyal Gelişim Özellikleri ve Sorunları</div>
+                    <div class="submenu-item" onclick="showContent('beslenme')">Çocuklukta Beslenme ve Beslenme Bozuklukları</div>
+                    <div class="submenu-item" onclick="showContent('kalp-hastaliklari')">Konjenital Kalp Hastalıkları ve Hemşirelik Bakımı</div>
+                    <div class="submenu-item" onclick="showContent('solunum-sistemi')">Solunum Sistemi Hastalıkları ve Hemşirelik Bakımı</div>
+                    <div class="submenu-item" onclick="showContent('sindirim-sistemi')">Sindirim Sistemi Hastalıkları ve Hemşirelik Bakımı</div>
+                    <div class="submenu-item" onclick="showContent('sinir-sistemi')">Sinir Sistemi Hastalıkları ve Hemşirelik Bakımı</div>
+                    <div class="submenu-item" onclick="showContent('kan-hastaliklari')">Çocukluk Çağı Kan Hastalıkları</div>
+                    <div class="submenu-item" onclick="showContent('lösemi')">Lösemi ve Hemşirelik Bakımı</div>
+                    <div class="submenu-item" onclick="showContent('kanser')">Çocukluk Çağı Kanserleri ve Hemşirelik Bakımı</div>
+                    <div class="submenu-item" onclick="showContent('uriner-sistem')">Üriner Sistem Fonksiyon Değişiklikleri ve Pediatrik Tanılama</div>
+                </div>
+            </div>
+        </aside>
+
+        <main class="content">
+            <div class="content-header">
+                <h1>Pediatri Hemşireliği Portalı</h1>
+                <p>Sol menüden bir konu seçerek detaylı bilgilere ulaşabilirsiniz.</p><br>
+                 <a href="giriş.html" class="btn btn-primary mt-3">Detaylı ders içeriklerine(PDF) ve videolara ulaşabilirsiniz<br>(Ücretli)</a>
+            </div>
+            
+            <div class="content-body" id="content-display">
+                <div class="welcome-message" id="welcome-content">
+                    <h2>Pediatri Hemşireliğine Hoşgeldiniz</h2>
+                    <p>Bu portalda pediatri hemşireliği ile ilgili güncel bilgiler, bakım protokolleri ve vaka çalışmalarına ulaşabilirsiniz. Çocuk sağlığı ve gelişimi alanında bilgi ve becerilerinizi güncel tutmak için ideal bir kaynaktır.</p>
+                </div>
+
+               <div class="content-section" id="tarihsel-gelisim-content">
+    <h2>Pediatri Biliminin Tarihsel Gelişimi</h2>
+    <p>
+        **Pediatri**, çocuk sağlığı ve hastalıklarıyla ilgilenen, onlara özel bir bakış açısı sunan tıp dalıdır. 
+        Çocuklara yönelik tıbbi yaklaşım, tarih boyunca büyük değişiklikler göstermiştir. 
+        Geçmişte yüksek çocuk ölümleri ve çocukların "küçük yetişkinler" olarak görülmesi, 
+        pediatrinin ayrı bir uzmanlık alanı olarak gelişmesini geciktirmiştir. 
+        Ancak bilimsel gelişmeler, sosyal değişimler ve çocuk hakları bilincinin artmasıyla 
+        pediatri, günümüzdeki modern ve bütüncül yapısına kavuşmuştur.
+    </p>
+
+    ---
+
+    <h3>Önemli Dönüm Noktaları:</h3>
+    <ul>
+        <li>
+            Antik Dönem: Bu dönemde çocuk hastalıkları, yetişkin hastalıklarından ayrı olarak 
+            ele alınmazdı. Çocuklar, minyatür yetişkinler olarak kabul edilir ve hastalıkları 
+            da yetişkinlerinkiyle aynı çerçevede değerlendirilirdi. Çocuk ölümleri oldukça yaygındı 
+            ve bu duruma genelde kaderci bir yaklaşımla bakılırdı.
+        </li>
+        <li>
+            Orta Çağ: Çocuk ölümleri hâlâ yüksek seviyelerdeydi ve tıbbi yaklaşımlar oldukça sınırlıydı. 
+            Dini ve batıl inançlar, hastalıkların anlaşılmasında ve tedavisinde bilimsel yöntemlerin önüne geçerdi. 
+            Çocuklara yönelik özel bir tıp disiplininden söz etmek mümkün değildi.
+        </li>
+        <li>
+            18. Yüzyıl: Bu dönem, çocuk sağlığına yönelik ilk önemli adımların atıldığı zaman dilimidir. 
+            Avrupa'da **ilk çocuk hastaneleri ve klinikler** açılmaya başlandı. Bu, çocukların yetişkinlerden 
+            farklı fizyolojik ve patolojik özelliklere sahip olduğunun anlaşılmaya başlandığının bir göstergesiydi. 
+            Özellikle Fransa ve Almanya'da çocuklara özgü tedavi arayışları hız kazandı.
+        </li>
+        <li>
+            19. Yüzyıl: Modern pediatri biliminin temelleri bu yüzyılda atıldı. 
+            **Aşıların geliştirilmesi** (örneğin, çiçek aşısı), hijyen önlemlerinin önemi ve çocuk sağlığına 
+            yönelik bilimsel araştırmaların hızlanması, çocuk ölümlerinde belirgin düşüşlere yol açtı. 
+            Louis Pasteur ve Robert Koch gibi isimlerin mikrobiyoloji alanındaki keşifleri, 
+            enfeksiyon hastalıklarının anlaşılması ve kontrol altına alınmasında çığır açtı. 
+            Çocuk doktoru unvanı ve çocuk hastalıklarına özel kürsüler bu dönemde yaygınlaşmaya başladı.
+        </li>
+        <li>
+            20. Yüzyıl: Pediatri, bu yüzyılda büyük bir ivme kazandı. Çocuk sağlığı politikaları geliştirildi, 
+            bebek ölümlerini azaltmaya yönelik ulusal ve uluslararası programlar hayata geçirildi. 
+            Antibiyotiklerin keşfi, gelişmiş tanı ve tedavi yöntemleri, çocukluk çağı aşı programlarının yaygınlaşması, 
+            doğum öncesi ve sonrası bakımın iyileştirilmesi, pediatrik yoğun bakım ünitelerinin kurulması gibi gelişmeler, 
+            çocukların yaşam süresi ve kalitesini çarpıcı biçimde artırdı. Ayrıca, **çocuk hakları kavramının** gelişimi 
+            ve çocukların ayrı bireyler olarak tanınması, pediatri biliminin gelişimine önemli katkılar sağladı.
+        </li>
+    </ul>
+    <p>
+        Günümüzde pediatri, çocuğun sadece fiziksel sağlığına değil, aynı zamanda **ruhsal, sosyal ve bilişsel gelişimini** de kapsayan bütüncül bir yaklaşımla ele alınmaktadır. Çocuk doktorları, çocukların büyüme ve gelişmelerini takip ederek, 
+        hastalıkları tedavi ederek ve önleyici sağlık hizmetleri sunarak onların sağlıklı bireyler olarak yetişmesine katkıda bulunur.
+    </p>
+
+    ---
+
+    <p>Pediatri, dünden bugüne katettiği bu gelişimle, çocukların daha sağlıklı ve kaliteli bir yaşam sürmelerini sağlamıştır. Sizce pediatri alanında gelecekte ne gibi yenilikler bizleri bekliyor olabilir?</p>
+</div>
+                
+                <div class="content-section" id="temel-kavramlar-content">
+    <h2>Pediatri Hemşireliğinde Temel Kavramlar</h2>
+    <p>
+        **Pediatri hemşireliği**, doğumdan ergenliğe kadar olan çocukların sağlığının korunması, 
+        geliştirilmesi ve hastalık durumlarında kapsamlı bakımının sağlanmasını içeren özel bir hemşirelik alanıdır. 
+        Bu alanda çalışırken, çocukların benzersiz fizyolojik, psikolojik ve gelişimsel ihtiyaçlarını anlamak 
+        ve bu doğrultuda bakım sunmak esastır. Bu süreçte bazı temel kavramlar ön plana çıkar.
+    </p>
+
+    ---
+
+    <h3>Temel Kavramlar:</h3>
+    <ul>
+        <li>
+            Çocuk Merkezli Bakım: Bu yaklaşım, sadece çocuğun hastalığına odaklanmak yerine, 
+            onu bir birey olarak kabul etmeyi içerir. Çocuğun **gelişimsel düzeyine, yaşına uygun ihtiyaçlarına** ve ailesinin kültürel değerlerine saygı duyarak, onların da bakım sürecine **aktif katılımını** sağlayan bir felsefedir. Bu, çocuğun ve ailenin kendini değerli ve güvende hissetmesine yardımcı olur.
+        </li>
+        <li>
+            Büyüme ve Gelişme: Pediatri hemşireliğinin temel taşlarından biridir. 
+            **Büyüme**, çocuğun fiziksel boyutlarında (boy, kilo, baş çevresi) gözle görülür artışı; 
+            **gelişme** ise fonksiyonel olgunlaşmayı, yani çocuğun motor, bilişsel, sosyal ve duygusal 
+            becerilerindeki ilerlemeyi ifade eder. Pediatri hemşiresi, çocuğun bu süreçlerini yakından takip eder, 
+            normalden sapmaları erken dönemde fark eder ve gerekli müdahaleler için yönlendirme yapar.
+        </li>
+        <li>
+            Oyun: Çocuğun sadece eğlenmesi için değil, aynı zamanda fiziksel, sosyal, duygusal ve bilişsel 
+            gelişiminde kritik bir rol oynayan doğal bir aktivitedir. Pediatrik hemşirelik bakımında **oyun terapisi**, 
+            çocuğun hastane ortamına uyum sağlamasına, tedaviye direnci azaltmasına, kaygı ve korkularını ifade etmesine 
+            ve iyileşme sürecine katkıda bulunmasına yardımcı olan önemli bir yer tutar.
+        </li>
+        <li>
+            Aile Katılımı: Çocuk hastanın bakımında ailenin rolü temeldir ve vazgeçilmezdir. 
+            Hemşire, aileyi çocuğun durumu, tedavi planı ve olası yan etkiler hakkında **bilgilendirir**, 
+            duygusal olarak **destekler** ve karar alma süreçlerine **dahil eder**. 
+            Ailenin bilgi, deneyim ve kültürel inançları, bakım planının ayrılmaz bir parçasıdır.
+        </li>
+        <li>
+            Ateş: Çocukluk çağının en sık görülen semptomlarından biridir ve genellikle bir enfeksiyonun 
+            göstergesi olabilir. Ateşin doğru şekilde ölçülmesi, izlenmesi ve yaşa uygun yöntemlerle 
+            (ateş düşürücüler, fiziksel soğutma) **doğru yönetimi** hayati önem taşır, 
+            çünkü yüksek ateşin neden olabileceği komplikasyonlar engellenebilir.
+        </li>
+        <li>
+            Ağrı Yönetimi: Çocuklarda ağrının değerlendirilmesi ve giderilmesi, hemşirelikte özel bir beceri gerektirir. 
+            Çocuklar ağrılarını yetişkinler gibi ifade edemeyebilir, bu nedenle **yaşa uygun ağrı değerlendirme araçları** (yüz ifadeleri, davranışsal ölçekler) kullanılır. Ağrının etkin bir şekilde yönetilmesi, çocuğun konforunu artırır, 
+            iyileşme sürecini hızlandırır ve travmatik deneyimleri azaltır.
+        </li>
+        <li>
+            Enfeksiyon Kontrolü: Çocuklar, bağışıklık sistemleri henüz tam gelişmediği için enfeksiyonlara karşı 
+            daha hassastır. Hastane ortamında **enfeksiyonların önlenmesi**, pediatri hemşireliğinin en önemli 
+            sorumluluklarından biridir. **El hijyeni**, uygun izolasyon yöntemlerinin uygulanması ve aşılamanın 
+            teşvik edilmesi, enfeksiyon yayılımını kontrol altında tutmada kritik öneme sahiptir.
+        </li>
+        <li>
+            İlaç Uygulamaları: Çocuklarda ilaç dozları, yaş, kilo, vücut yüzey alanı ve metabolizma gibi faktörlere göre 
+            **titizlikle hesaplanır**. Yanlış dozlar ciddi sonuçlara yol açabilir. İlaç uygulama yöntemleri (oral, parenteral) 
+            çocuğun yaşına ve işbirliği düzeyine göre seçilir. Güvenli ilaç uygulamaları, pediatrik hemşirelikte temel bir yetkinliktir.
+        </li>
+    </ul>
+    <p>
+        Bu temel kavramlar, pediatri hemşirelerinin çocuklara en iyi bakımı sunarken göz önünde bulundurduğu 
+        rehber ilkeleri oluşturur.
+    </p>
+</div>
+               <div class="content-section" id="buyume-gelisme-content">
+    <h2>Büyüme ve Gelişme Bozuklukları ve Hemşirelik Bakımı</h2>
+    <p>
+        **Büyüme ve gelişme**, çocuk sağlığının en temel ve hassas göstergeleridir. Büyüme, çocuğun fiziksel boyutlarındaki (boy, kilo, baş çevresi) artışı ifade ederken; gelişme ise motor, bilişsel, dil ve sosyal-duygusal becerilerdeki ilerlemeyi kapsar. Bu süreçlerdeki herhangi bir sapma veya gerilik, altta yatan genetik, beslenmeyle ilgili, hormonal, çevresel veya kronik sağlık sorunlarına işaret edebilir. Pediatri hemşiresi, çocuğun büyüme ve gelişimini düzenli takiplerle değerlendirir, olası sorunları erken dönemde fark eder ve aileye rehberlik ederek uygun müdahalelerin yapılmasını sağlar.
+    </p>
+
+    ---
+
+    <h3>Yaygın Büyüme ve Gelişme Bozuklukları:</h3>
+    <p>Çocukluk çağında sıkça karşılaşılan büyüme ve gelişme bozuklukları şunlardır:</p>
+    <ul>
+        <li>
+            Gelişme Geriliği (Gelişimsel Gecikme): Çocuğun beklenen yaşından daha geride motor (yürüme, tutma), bilişsel (problem çözme, öğrenme), dil (konuşma, anlama) veya sosyal-duygusal beceriler göstermesidir. **Erken tanı ve müdahale**, çocuğun potansiyelini en üst düzeye çıkarması ve olumsuz etkilerin en aza indirilmesi için kritik önem taşır. Bu durum, genetik sendromlar, doğum travmaları, kronik hastalıklar veya çevresel yoksunluklar gibi çeşitli nedenlerden kaynaklanabilir.
+        </li>
+        <li>
+            Boy Kısalığı / Gelişme Yetersizliği (Büyüme Geriliği): Çocuğun boyunun yaşına ve cinsiyetine göre beklenen persentil eğrisinin altında kalmasıdır. Bu durum, genetik faktörler (ailesel boy kısalığı), **beslenme yetersizlikleri**, hormonal bozukluklar (büyüme hormonu eksikliği, tiroid problemleri), kromozomal anormallikler (Turner sendromu) veya kronik hastalıklar (çölyak hastalığı, böbrek hastalıkları) gibi çeşitli nedenlerden kaynaklanabilir.
+        </li>
+        <li>
+            Obezite: Çocuğun yaşına ve boyuna göre sağlıklı kabul edilenin üzerinde aşırı kilo alması veya vücut yağ oranının artmasıdır. Çocukluk obezitesi, sadece fiziksel sağlık sorunlarına (diyabet, kalp hastalığı, eklem problemleri) değil, aynı zamanda **psikososyal sorunlara** (düşük benlik saygısı, sosyal dışlanma) da yol açabilir. Genetik yatkınlık, yanlış beslenme alışkanlıkları ve yetersiz fiziksel aktivite obezitenin başlıca nedenleridir.
+        </li>
+        <li>
+            Davranışsal ve Duygusal Problemler: Çocukluk döneminde gözlemlenebilen ve gelişimlerini etkileyebilen durumlardır. Bu kategoride **Dikkat Eksikliği Hiperaktivite Bozukluğu (DEHB)** (dikkat dağınıklığı, hiperaktivite ve dürtüsellik), **Otizm Spektrum Bozukluğu (OSB)** (sosyal iletişim ve etkileşimde zorluklar, tekrarlayıcı davranışlar), **anksiyete bozuklukları**, depresyon ve öğrenme güçlükleri gibi durumlar yer alır. Bu tür problemler, çocuğun akademik başarısını, sosyal ilişkilerini ve genel yaşam kalitesini etkileyebilir.
+        </li>
+    </ul>
+
+    ---
+
+    <h3>Hemşirelik Bakımı:</h3>
+    <p>Büyüme ve gelişme bozuklukları olan çocuklara yönelik hemşirelik bakımı, kapsamlı ve bireyselleştirilmiş bir yaklaşım gerektirir:</p>
+    <ul>
+        <li>
+            Büyüme ve Gelişme Eğrilerinin Düzenli Takibi: Hemşire, çocuğun boyunu, kilosunu, baş çevresini düzenli olarak ölçer ve bunları standart büyüme eğrilerine işler. Bu eğrilerdeki sapmalar, olası sorunların erken tespitinde kilit rol oynar. Gelişimsel kilometre taşlarının (oturma, yürüme, konuşma) takibi de önemlidir.
+        </li>
+        <li>
+            Aileye Uygun Beslenme, Uyku ve Aktivite Önerileri:Çocuğun yaşına, gelişimsel düzeyine ve özel ihtiyaçlarına uygun **sağlıklı beslenme alışkanlıkları**, yeterli ve kaliteli **uyku düzeni** ile düzenli **fiziksel aktivite** konusunda aileye somut öneriler sunulur. Obezite veya büyüme geriliği durumunda diyetisyenle işbirliği yapılabilir.
+        </li>
+        <li>
+            Gelişimsel Gecikmelerde Erken Müdahale Programlarına Yönlendirme: Gelişimsel gerilik veya bozukluk şüphesi olan çocukların, erken müdahale programlarına (fizik tedavi, ergoterapi, dil ve konuşma terapisi, özel eğitim) yönlendirilmesi sağlanır. Hemşire, bu programlara erişim konusunda aileye rehberlik eder.
+        </li>
+        <li>
+            Psikososyal Destek ve Davranış Yönetimi Stratejileri: Gelişimsel ve davranışsal sorunları olan çocukların ailelerine duygusal destek sağlanır. Davranış yönetimi stratejileri (tutarlı sınırlar koyma, olumlu pekiştirme, rutin oluşturma) hakkında aileler bilgilendirilir.
+        </li>
+        <li>
+            İlaç Tedavisi Alan Çocuklarda İlaçların Yan Etkileri ve Takibi: DEHB gibi durumlarda ilaç tedavisi gerekiyorsa, hemşire ilaçların doğru kullanımını, olası yan etkilerini ve düzenli takibinin önemini aileye açıklar. İlaç dozları ve yanıtı yakından izlenir.
+        </li>
+        <li>
+            Eğitim ve Farkındalık Sağlama: Ailelere ve topluma, büyüme ve gelişme bozukluklarının belirtileri, nedenleri ve erken müdahalenin önemi hakkında eğitim ve farkındalık sağlama çalışmaları yürütülür. Bu sayede, potansiyel sorunların gözden kaçırılması önlenir ve çocuklar için en iyi sonuçlar hedeflenir.
+        </li>
+    </ul>
+    <p>
+        Pediatri hemşiresinin bu alandaki rolü, sadece bir hastalığı tedavi etmekten öte, çocuğun 
+        tüm potansiyeline ulaşabilmesi için kapsamlı bir destek ve rehberlik sağlamaktır.
+    </p>
+</div>
+
+                <div class="content-section" id="yenidogan-tanilama-content">
+    <h2>Yenidoğan Tanılama ve Hemşirelik Bakımı</h2>
+    <p>
+        **Yenidoğan dönemi**, bebeğin anne karnı dışındaki yaşama adaptasyon sürecidir ve genellikle doğumdan 
+        ilk 28 günü kapsar. Bu kritik dönemde bebeğin yaşamsal fonksiyonlarının değerlendirilmesi, olası sorunların 
+        erken tanınması ve doğru hemşirelik bakımı, sağlıklı bir başlangıç için hayati öneme sahiptir. 
+        Yenidoğan hemşireliği, bebeğin fizyolojik ve gelişimsel ihtiyaçlarını karşılayarak, aileye destek 
+        sağlayarak ve komplikasyonları önleyerek bu adaptasyon sürecini kolaylaştırır.
+    </p>
+
+    ---
+
+    <h3>Yenidoğan Tanılaması:</h3>
+    <p>Yenidoğan bebeğin sağlığını değerlendirmek için yapılan başlıca tanılama yöntemleri şunlardır:</p>
+    <ul>
+        <li>
+            APGAR Skoru: Doğumdan hemen sonra, **1. ve 5. dakikalarda** bebeğin genel durumunu hızlıca değerlendiren bir yöntemdir. Beş ana kriter üzerinden puanlanır:
+            <ul>
+                <li>Appearance (Görünüm/Renk)</li>
+                <li>Pulse (Nabız/Kalp Hızı)</li>
+                <li>Grimace (Refleks Uyarılabilirlik/Cevap)</li>
+                <li>Activity (Kas Tonusu/Hareketlilik)</li>
+                <li>Respiration (Solunum)</li>
+            </ul>
+            Toplam skor 7 ve üzeri ise bebek genellikle iyi durumdadır, düşük skorlar ise müdahale gerektirebilir.
+        </li>
+        <li>
+            Fiziksel Muayene: Doğum sonrası ilk saatlerde ve taburculuk öncesinde detaylı bir **baştan ayağa sistemik değerlendirme** yapılır. Bu muayenede bebeğin cildi, başı, yüzü, gözleri, kulakları, burnu, ağzı, boynu, göğsü, kalbi, akciğerleri, karın, genital organları, omurga, ekstremiteler ve refleksleri incelenir. Amacı, doğumsal anomalileri veya diğer sağlık sorunlarını tespit etmektir.
+        </li>
+        <li>
+            Antropometrik Ölçümler: Bebeğin doğumdaki fiziksel büyüklüğünü belirlemek için yapılır:
+            <ul>
+                <li>Doğum ağırlığı: Bebeğin beslenme durumu ve gebelik yaşı ile uyumu hakkında bilgi verir.</li>
+                <li>Boyu: Doğum haftasına göre normal sınırlarda olup olmadığına bakılır.</li>
+                <li>Baş çevresi:Beyin gelişiminin bir göstergesidir.</li>
+            </ul>
+            Bu ölçümler, büyüme eğrileri ile karşılaştırılarak persentil değerleri belirlenir.
+        </li>
+        <li>
+            Tarama Testleri:Doğuştan gelen ancak erken dönemde belirti vermeyen ciddi hastalıkların erken tanısı için yapılır.
+            <ul>
+                <li>Metabolik Hastalık Taraması (Topuk Kanı Testi): Doğumdan sonraki ilk günlerde topuktan alınan kan örneği ile **Fenilketonüri (PKU), konjenital hipotiroidi (doğuştan tiroid yetmezliği), kistik fibrozis, biyotinidaz eksikliği** gibi metabolik hastalıklar taranır. Erken tanı, kalıcı hasarları önler.</li>
+                <li>İşitme Taraması: Yenidoğanlarda işitme kaybının erken tespiti için zorunludur. Geç tanı, dil ve konuşma gelişimini olumsuz etkileyebilir.</li>
+                <li>Diğer taramalar: Bazı durumlarda konjenital kalp hastalıkları için pulse oksimetri taraması veya kalça displazisi için ultrason taraması da yapılabilir.</li>
+            </ul>
+        </li>
+        <li>
+            Vital Bulguların Takibi: Yenidoğanın adaptasyon sürecini izlemek için temel yaşamsal belirtiler düzenli olarak takip edilir:
+            <ul>
+                <li>Vücut ısısı: Hipotermi (vücut ısısının düşmesi) veya hipertermi (yükselmesi) riskine karşı önemlidir.</li>
+                <li>Solunum hızı ve karakteri: Normal solunum paterni ve olası solunum sıkıntısı belirtileri izlenir.</li>
+                <li>Kalp hızı: Normal aralıkta olup olmadığı takip edilir.</li>
+                <li>Kan basıncı: Özellikle riskli bebeklerde ve sorun görülen durumlarda ölçülebilir.</li>
+            </ul>
+        </li>
+    </ul>
+
+    ---
+
+    <h3>Hemşirelik Bakımı:</h3>
+    <p>Yenidoğana sağlanan hemşirelik bakımı, adaptasyon sürecini desteklemeye ve olası komplikasyonları önlemeye odaklanır:</p>
+    <ul>
+        <li>
+            Termoregülasyonun Sağlanması (Isı Kaybının Önlenmesi): Yenidoğanlar ısı kaybına yatkındır. Hemşire, bebeğin vücut ısısını stabil tutmak için doğumdan hemen sonra kurular, sıcak tutar, kanguru bakımı gibi yöntemleri teşvik eder.
+        </li>
+        <li>
+            Solunum Desteği ve Hava Yolu Açıklığının Sağlanması: Doğumdan sonra solunumun başlaması ve devamlılığı kritik öneme sahiptir. Hemşire, bebeğin hava yolunun açık olduğundan emin olur, gerekirse aspirasyon yapar ve solunum desteği (oksijen, CPAP) sağlar.
+        </li>
+        <li>
+            Göbek Kordonu Bakımı: Enfeksiyon riskini azaltmak için göbek kordonunun temiz ve kuru tutulması sağlanır, ebeveynlere uygun bakım teknikleri öğretilir.
+        </li>
+        <li>
+            Beslenmenin Desteklenmesi (Emzirme Eğitimi): Emzirme, yenidoğan sağlığı için en iyi beslenme yöntemidir. Hemşire, annelere doğru emzirme teknikleri konusunda eğitim verir, emzirme sorunlarında destek olur ve yeterli beslenmeyi teşvik eder.
+        </li>
+        <li>
+            Enfeksiyon Kontrol Önlemleri: Yenidoğanların bağışıklık sistemi henüz gelişmediği için enfeksiyonlara karşı savunmasızdırlar. Hemşireler, sıkı el hijyeni, aseptik teknikler ve uygun hastane ortamı yönetimi ile enfeksiyon riskini en aza indirir.
+        </li>
+        <li>
+            Sarılık Takibi ve Fototerapi Gereksinimleri: Yenidoğan sarılığı sık görülen bir durumdur. Hemşireler, bebeğin cildini sarılık açısından düzenli olarak değerlendirir, bilirubin düzeylerini takip eder ve gerektiğinde **fototerapi** (ışık tedavisi) uygular, aileyi bilgilendirir.
+        </li>
+        <li>
+            Ebeveyn Eğitimi ve Duygusal Destek: Yeni ebeveynler genellikle endişeli ve yorgun olabilirler. Hemşire, bebek bakımı (alt değiştirme, banyo, uyku pozisyonu), beslenme, ağlama nedenleri ve sakinleştirme yöntemleri hakkında kapsamlı eğitim verir. Ebeveynlerin duygusal ihtiyaçlarını karşılar ve bağlanmayı teşvik eder.
+        </li>
+        <li>
+            Yenidoğan Reflekslerinin Değerlendirilmesi: Emme, arama, Moro, yakalama gibi yenidoğan refleksleri, bebeğin nörolojik gelişiminin bir göstergesidir. Hemşire bu refleksleri değerlendirerek olası nörolojik sorunları belirleyebilir.
+        </li>
+        <li>
+            Aşı Uygulamaları: Doğumdan hemen sonra uygulanan hepatit B aşısı gibi ilk aşıların zamanında yapılmasını sağlar.
+        </li>
+    </ul>
+    <p>
+        Yenidoğan dönemi, yeni bir yaşamın başlangıcıdır ve hemşireler, bu hassas süreçte bebeğin ve ailenin sağlığı 
+        ve refahı için vazgeçilmez bir rol oynarlar.
+    </p>
+</div>
+
+                <div class="content-section" id="riskli-yenidogan-content">
+    <h2>Yenidoğan Hastalıkları ve Riskli Yenidoğan Hemşirelik Bakımı</h2>
+    <p>
+        **Riskli yenidoğanlar**, anne karnı dışındaki yaşama uyum sağlamakta zorlanan veya özel tıbbi ihtiyaçları olan bebeklerdir. Bu kategoride genellikle **prematüre doğanlar** (erken doğanlar), **düşük doğum ağırlıklı bebekler**, **doğumsal anomalisi** olanlar veya doğum sonrası ciddi sağlık sorunları (solunum sıkıntısı, enfeksiyonlar, nörolojik problemler) yaşayan bebekler yer alır. Bu hassas bebekler, hayatta kalmaları ve sağlıklı gelişmelerini sürdürebilmeleri için özel ve **yoğun hemşirelik bakımı** gerektirir.
+    </p>
+
+    ---
+
+    <h3>Yaygın Yenidoğan Hastalıkları ve Durumları:</h3>
+    <p>Riskli yenidoğanlarda sıkça karşılaşılan sağlık sorunları şunlardır:</p>
+    <ul>
+        <li>
+            Prematürite (Erken Doğum): Gebeliğin 37. haftasından önce doğan bebeklerdir. Vücut sistemlerinin (özellikle akciğerler, sindirim sistemi, bağışıklık sistemi) tam gelişmemesi nedeniyle **solunum problemleri (solunum sıkıntısı sendromu - RDS)**, beslenme güçlükleri, ısı regülasyonu sorunları, sarılık ve enfeksiyonlara karşı artan hassasiyet gibi durumlar yaşayabilirler.
+        </li>
+        <li>
+            Yenidoğan Sarılığı (Hiperbilirubinemi): Kanda **bilirubin seviyesinin yükselmesi** sonucu cilt ve göz aklarında sarılık oluşmasıdır. Fizyolojik sarılık çoğu bebekte görülse de, yüksek veya uzamış bilirubin seviyeleri beyin hasarına (kernikterus) yol açabileceğinden dikkatli takip ve tedavi (fototerapi) gerektirir.
+        </li>
+        <li>
+            Yenidoğan Enfeksiyonları (Sepsis): Yenidoğanlar, bağışıklık sistemleri zayıf olduğu için enfeksiyonlara çok açıktır. Enfeksiyonlar doğum öncesi, sırası veya sonrası bulaşabilir. **Erken başlangıçlı sepsis** (doğumdan sonraki ilk 72 saat içinde) veya **geç başlangıçlı sepsis** (72 saatten sonra) ciddi hayati tehdit oluşturur ve acil antibiyotik tedavisi gerektirir.
+        </li>
+        <li>
+            Doğum Asfiksisi: Doğum sırasında veya hemen sonrasında bebeğin yeterli oksijen alamaması durumudur. Bu durum, beyin ve diğer organlarda hasara yol açabilir. Asfiksiye bağlı sorunlar, bebeğin uzun dönemli nörolojik gelişimini etkileyebilir.
+        </li>
+        <li>
+            Hipoglisemi: Yenidoğanda **kan şekeri seviyesinin düşük olmasıdır**. Özellikle prematüre bebeklerde, düşük doğum ağırlıklı bebeklerde veya annesi diyabetli olan bebeklerde sık görülebilir. Tedavi edilmezse beyin hasarına neden olabilir.
+        </li>
+        <li>
+            Solunum Sıkıntısı Sendromu (RDS): Genellikle prematüre bebeklerde görülen, akciğerlerin tam gelişmemesi ve **sürfaktan** adı verilen maddenin yetersiz üretimi nedeniyle oluşan ciddi bir solunum problemidir. Sürfaktan, akciğerlerin kolayca şişip sönmesini sağlayan bir maddedir.
+        </li>
+        <li>
+            Konjenital Anomaliler (Doğumsal Kusurlar): Kalp defektleri (kalpte delik), nöral tüp defektleri (spina bifida gibi omurilik kusurları), gastrointestinal anomaliler veya kromozomal sendromlar (Down sendromu) gibi doğumda mevcut olan yapısal veya fonksiyonel bozukluklardır. Bu durumlar, özel cerrahi veya medikal müdahale gerektirebilir.
+        </li>
+    </ul>
+
+    ---
+
+    <h3>Riskli Yenidoğan Hemşirelik Bakımı:</h3>
+    <p>Riskli yenidoğanlara yönelik hemşirelik bakımı, genellikle **Yenidoğan Yoğun Bakım Ünitesi (YYBÜ)** ortamında titizlikle uygulanır:</p>
+    <ul>
+        <li>
+            Yoğun Bakım Ünitesinde (YYBÜ) Monitörizasyon ve Vital Bulguların Takibi: Bebeğin kalp hızı, solunum hızı, oksijen saturasyonu, kan basıncı ve vücut ısısı sürekli olarak elektronik monitörlerle izlenir. Herhangi bir değişiklikte hızlı müdahale için uyanık olunur.
+        </li>
+        <li>
+            Solunum Desteği: Solunum sıkıntısı yaşayan bebeklere **mekanik ventilasyon** (solunum cihazı desteği), **CPAP (sürekli pozitif havayolu basıncı)** veya oksijen tedavisi gibi solunum destek yöntemleri uygulanır. Hemşire, solunum cihazlarının ayarlarını takip eder ve hava yolunun açıklığını sağlar.
+        </li>
+        <li>
+            İntravenöz Sıvı ve Beslenme Yönetimi: Özellikle prematüre veya oral yoldan beslenemeyen bebeklerde, damar yoluyla **parenteral beslenme** (IV sıvı ve besinler) ve/veya nazogastrik/orogastrik tüple **enteral beslenme** (tüp yoluyla mama/anne sütü) sağlanır. Hemşire, sıvı dengesini, elektrolitleri ve beslenme toleransını yakından izler.
+        </li>
+        <li>
+            İlaç Uygulamaları ve Yan Etki Takibi: Bebeklere özel dozlarda ve yavaşça ilaçlar (antibiyotikler, sürfaktan, diğer destekleyici ilaçlar) uygulanır. Hemşire, ilaçların doğru zamanda, doğru yolla verilmesini ve olası yan etkilerinin dikkatle izlenmesini sağlar.
+        </li>
+        <li>
+            Termal Nötr Ortamın Sağlanması: Prematüre bebekler ısı kaybına çok yatkındır. Küvöz veya radyant ısıtıcılar kullanılarak bebeğin vücut ısısının stabil ve optimum düzeyde kalması sağlanır.
+        </li>
+        <li>
+            Cilt Bütünlüğünün Korunması: Riskli yenidoğanların cildi çok hassas ve incedir. Hemşire, cilt tahrişini, enfeksiyonu ve bası yaralarını önlemek için düzenli cilt bakımı yapar, uygun ürünler kullanır ve pozisyon değişikliklerini sağlar.
+        </li>
+        <li>
+            Enfeksiyon Kontrolü: Yenidoğan yoğun bakım ünitelerinde enfeksiyon riski yüksektir. Sıkı **el hijyeni**, steril tekniklerin uygulanması, cihazların ve çevrenin temizliği, enfeksiyon yayılımını önlemek için hayati öneme sahiptir.
+        </li>
+        <li>
+            Gelişimsel Destekleyici Bakım: Prematüre bebeklerin hassas sinir sistemlerini korumak için **minimum manipülasyon** (gereksiz dokunma ve uyaranlardan kaçınma), uygun pozisyonlama, gürültü ve ışık kontrolü gibi yaklaşımlar uygulanır. Bu, bebeğin gelişimini olumlu etkiler.
+        </li>
+        <li>
+            Aileye Psikolojik Destek ve Emzirme Danışmanlığı: Riskli yenidoğanı olan aileler büyük stres ve kaygı yaşar. Hemşire, aileye duygusal destek sağlar, bebeğin durumu hakkında bilgi verir, sorularını yanıtlar ve **kanguru bakımı** gibi bağlanmayı güçlendiren uygulamaları teşvik eder. Emzirmenin mümkün olduğu durumlarda emzirme danışmanlığı sunulur.
+        </li>
+        <li>
+            Taburculuk Eğitimi ve Evde Bakım Planlaması: Bebek taburcu olmadan önce, hemşire aileye evde bakım (ilaçlar, beslenme, yara bakımı, acil durum belirtileri) konusunda kapsamlı eğitim verir ve gerektiğinde evde bakım hizmetlerine veya takip randevularına yönlendirir.
+        </li>
+    </ul>
+    <p>
+        Riskli yenidoğanların bakımı, yüksek bilgi, beceri ve empati gerektiren özel bir alandır. Hemşireler, 
+        bu bebeklerin hayatta kalmaları ve en iyi sağlık sonuçlarına ulaşmaları için kritik bir rol oynarlar.
+    </p>
+</div>
+
+               <div class="content-section" id="sosyal-pediatri-content">
+    <h2>Sosyal Pediatri ve Çocuk Açısından Temel Sağlık Hizmetleri</h2>
+    <p>
+        **Sosyal pediatri**, çocuğun sağlığını ve gelişimini sadece biyolojik faktörlerle değil, aynı zamanda 
+        **sosyal, kültürel, ekonomik ve çevresel faktörlerle** birlikte değerlendiren geniş kapsamlı bir tıp 
+        alanıdır. Bu disiplin, çocukların sağlıklı büyüme ve gelişmelerini etkileyen dış etkenleri araştırır 
+        ve bu sorunlara yönelik çözüm yolları üretmeyi hedefler. **Temel sağlık hizmetleri** ise, çocukların 
+        genel sağlığını koruma, geliştirme, hastalıkları önleme ve erken dönemde tedavi etme odaklı sunulan 
+        hizmetler bütünüdür.
+    </p>
+
+    ---
+
+    <h3>Sosyal Pediatri Odak Alanları:</h3>
+    <p>Sosyal pediatri, çocukların yaşam kalitesini ve sağlık durumunu doğrudan etkileyen birçok önemli konuya odaklanır:</p>
+    <ul>
+        <li>
+            Çocuk İstismarı ve İhmali: Çocuğun fiziksel, duygusal, cinsel istismarı veya temel ihtiyaçlarının 
+            (beslenme, barınma, eğitim, tıbbi bakım) karşılanmaması (ihmal) durumlarının **tanılanması, 
+            müdahale edilmesi ve önlenmesi** sosyal pediatri için hayati bir alandır. Bu durumlar, çocuğun 
+            fiziksel ve ruhsal sağlığında derin izler bırakabilir.
+        </li>
+        <li>
+            Çocuk Hakları: Birleşmiş Milletler Çocuk Hakları Sözleşmesi'nde belirtilen **sağlık hakkı, 
+            eğitim hakkı, koruma hakkı, yaşama hakkı** gibi temel hakların her çocuğa sağlanması ve bu hakların 
+            ihlallerine karşı mücadele edilmesi sosyal pediatri alanının önemli bir parçasıdır.
+        </li>
+        <li>
+            Yoksulluk ve Sağlık: Yoksulluk, çocuk sağlığını çok yönlü etkileyen en önemli sosyal belirleyicilerden biridir. 
+            Beslenme yetersizliği, yetersiz sağlık hizmeti erişimi, kötü yaşam koşulları ve eğitim eksikliği gibi faktörler, 
+            yoksul çocukların hastalıklara daha yatkın olmasına ve gelişimlerinin olumsuz etkilenmesine yol açar.
+        </li>
+        <li>
+            Çevre Sağlığı: Hava kirliliği, su kirliliği, kurşun maruziyeti gibi çevresel faktörler, 
+            çocuklarda solunum yolu hastalıkları, alerjiler ve gelişimsel bozukluklar gibi çeşitli sağlık sorunlarına 
+            neden olabilir. Sosyal pediatri, bu riskleri azaltmaya yönelik politikaların geliştirilmesini destekler.
+        </li>
+        <li>
+            Göç ve Sağlık: Göçmen ve mülteci çocukların, yer değiştirmenin getirdiği travmalar, dil bariyerleri, 
+            kültürel adaptasyon sorunları, sağlık hizmetlerine erişim güçlükleri ve yetersiz beslenme gibi özel sağlık 
+            ihtiyaçları bulunur. Sosyal pediatri, bu çocukların sağlık durumlarını iyileştirmeye yönelik stratejiler geliştirir.
+        </li>
+        <li>
+            Erken Çocukluk Gelişimi: 0-6 yaş arası dönemde sağlıklı fiziksel, bilişsel, sosyal ve duygusal gelişimin 
+            sağlanması, çocuğun gelecekteki başarısı için temeldir. Sosyal pediatri, bu dönemde risk altındaki çocuklara 
+            yönelik destek programlarının (örneğin, erken eğitim, beslenme desteği) oluşturulmasını ve uygulanmasını teşvik eder.
+        </li>
+    </ul>
+
+    ---
+
+    <h3>Çocuk Açısından Temel Sağlık Hizmetleri:</h3>
+    <p>Çocukların sağlıklı büyüme ve gelişmeleri için sunulan temel sağlık hizmetleri, koruyucu, önleyici ve tedavi edici yaklaşımları içerir:</p>
+    <ul>
+        <li>
+            Bağışıklama (Aşılama): Çocukluk çağı hastalıklarının (kızamık, kabakulak, kızamıkçık, difteri, tetanoz, boğmaca, polio vb.) 
+            önlenmesinde en etkili yöntemdir. Ulusal aşı takvimine uygun şekilde yapılan aşılamalar, çocukların salgın hastalıklara karşı 
+            korunmasını sağlar ve toplum sağlığı için büyük önem taşır.
+        </li>
+        <li>
+            Sağlam Çocuk İzlemi: Doğumdan ergenliğe kadar çocuğun düzenli aralıklarla sağlık kuruluşlarında takip edilmesidir. 
+            Bu izlemler; düzenli **fizik muayeneler**, büyüme (boy, kilo, baş çevresi) ve gelişimsel (motor, bilişsel, sosyal) 
+            kilometre taşlarının takibi, **beslenme danışmanlığı**, aşılamaların kontrolü ve yaşa uygun sağlık taramalarını içerir.
+        </li>
+        <li>
+            Sağlık Eğitimi: Ailelere ve çocuklara yönelik hijyen (el yıkama), sağlıklı beslenme (dengeli beslenme, anne sütü önemi), 
+            kazalardan korunma (ev kazaları, trafik güvenliği), diş sağlığı ve diğer koruyucu sağlık uygulamaları hakkında 
+            kapsamlı eğitimler verilir. Bu eğitimler, hastalıkların önlenmesinde ve sağlıklı alışkanlıkların geliştirilmesinde önemlidir.
+        </li>
+        <li>
+            Hastalıkların Erken Tanı ve Tedavisi: Çocukluk çağında sık görülen enfeksiyonlar (üst solunum yolu enfeksiyonları, ishal), 
+            alerjiler, astım gibi kronik hastalıkların erken tanısı ve etkin tedavisi, komplikasyonları önlemek ve çocuğun iyileşmesini 
+            sağlamak için temel sağlık hizmetlerinin önemli bir parçasıdır.
+        </li>
+        <li>
+            Okul Sağlığı Hizmetleri:Okul çağı çocuklarının sağlık durumlarının takibi, periyodik sağlık muayeneleri, 
+            aşılamaların kontrolü, obezite ve skolyoz taramaları gibi hizmetler sunulur. Ayrıca, okullarda sağlık eğitimi 
+            programları düzenlenerek çocukların sağlık bilinci artırılır.
+        </li>
+        <li>
+            Engelli Çocuklara Yönelik Hizmetler: Gelişimsel gerilik, fiziksel veya zihinsel engeli olan çocukların 
+            ihtiyaçlarına yönelik özel sağlık hizmetlerinin sunulmasıdır. Bu hizmetler; erken tanı, rehabilitasyon 
+            programlarına (fizik tedavi, ergoterapi, konuşma terapisi) erişim, özel eğitim desteği ve ailelere 
+            psikososyal destek sağlamayı içerir.
+        </li>
+    </ul>
+    <p>
+        Sosyal pediatri ve temel sağlık hizmetleri, her çocuğun doğuştan gelen sağlıklı büyüme ve gelişme 
+        hakkını güvence altına almayı hedefler. Bu alanlardaki gelişmeler, toplumların geleceği için 
+        sağlıklı nesiller yetiştirilmesine katkıda bulunur.
+    </p>
+</div>
+               <div class="content-section" id="psikososyal-gelisim-content">
+    <h2>Çocukların Psiko-Sosyal Gelişim Özellikleri ve Çocuklarda Psiko-Sosyal Sorunlar ve Hemşirelik Bakımı</h2>
+    <p>
+        **Çocukların psikososyal gelişimi**, onların duygusal olgunluklarını, sosyal etkileşim becerilerini ve 
+        ilişki kurma yeteneklerini yaşa bağlı olarak ilerlemesini ifade eder. Bu gelişim süreci, çocuğun kimlik 
+        oluşumu, özgüveni, başkalarıyla sağlıklı ilişkiler kurabilmesi ve yaşamın zorluklarıyla başa çıkabilmesi 
+        için temel oluşturur. Bu gelişimdeki aksaklıklar veya sorunlar, çocuğun genel iyilik halini, akademik 
+        başarısını ve gelecekteki yaşam kalitesini olumsuz etkileyebilir. Pediatri hemşireleri, bu alanda kilit bir rol oynar.
+    </p>
+
+    ---
+
+    <h3>Psiko-Sosyal Gelişim Özellikleri (Yaş Gruplarına Göre - Erik Erikson'ın Psiko-Sosyal Gelişim Teorisi Esas Alınmıştır):</h3>
+    <ul>
+        <li>
+            Bebeklik (0-1 yaş): Bu dönemde temel psiko-sosyal kriz **Güven'e karşı Güvensizlik**tir. 
+            Bebeğin temel ihtiyaçlarının (beslenme, uyku, temizlik, şefkat) tutarlı ve sevgi dolu bir şekilde 
+            karşılanması, bebeğin çevreye ve bakıcısına karşı temel bir güven duygusu geliştirmesini sağlar. 
+            Bu dönemde sağlıklı **bağlanma** ilişkileri kurulması hayati öneme sahiptir.
+        </li>
+        <li>
+            Erken Çocukluk (1-3 yaş): Bu evrenin krizi **Özerklik'e karşı Utanç ve Kuşku**dur. Çocuklar, 
+            yürüme, konuşma, kendi kendine giyinme gibi becerilerle bağımsızlıklarını keşfetmeye başlar. 
+            **Tuvalet eğitimi** de bu dönemin önemli bir kilometre taşıdır. Desteklenen özerklik, çocuğun 
+            kendi yeteneklerine güvenmesini sağlarken, aşırı kısıtlama veya eleştiri utanç ve şüpheye yol açabilir. 
+            Bu dönemde benlik kavramının temelleri atılır.
+        </li>
+        <li>
+            Oyun Çağı (3-6 yaş): Bu dönemin krizi **Girişimcilik'e karşı Suçluluk**tur. Çocuklar, 
+            dünyayı keşfetmek için aktif olarak girişimde bulunur, oyunlar kurar, hayal güçlerini kullanır. 
+            **Oyun yoluyla öğrenme** ve **akran ilişkileri** bu dönemde önem kazanır. Girişimleri desteklenen 
+            çocuklar amaç duygusu geliştirirken, aşırı eleştirilen veya engellenen çocuklar suçluluk duyabilir.
+        </li>
+        <li>
+            Okul Çağı (6-12 yaş): Bu dönemin krizi **Çalışkanlık'a karşı Aşağılık**tır. Çocuklar, 
+            okulda akademik ve sosyal beceriler kazanmaya odaklanır. **Okul başarısı** ve akranlarıyla 
+            ilişkileri önemli hale gelir. Başarılı deneyimler çalışkanlık ve yetkinlik hissi yaratırken, 
+            başarısızlıklar veya olumsuz karşılaştırmalar aşağılık duygusuna yol açabilir. **Sosyal becerilerin 
+            gelişimi** bu yaş grubunda kritik rol oynar.
+        </li>
+        <li>
+            Ergenlik (12-18 yaş): Bu evrenin krizi **Kimlik'e karşı Rol Karmaşası**dır. Ergenler, 
+            kendi kimliklerini, değerlerini ve hayattaki yerlerini bulmaya çalışır. **Bağımsızlık arayışı** yoğunlaşır, ebeveynlerden ayrışma başlar ve **akran gruplarının etkisi** artar. Mesleki hedefler, 
+            cinsel kimlik ve kişisel değerler bu dönemde şekillenir.
+        </li>
+    </ul>
+
+    ---
+
+    <h3>Çocuklarda Psiko-Sosyal Sorunlar:</h3>
+    <p>Çocukların psikososyal gelişiminde görülebilecek yaygın sorunlar şunlardır:</p>
+    <ul>
+        <li>
+            Anksiyete Bozuklukları: Çocuklarda aşırı endişe, korku ve kaygı ile karakterizedir. 
+            **Ayrılık anksiyetesi** (ebeveynden ayrılma korkusu), **sosyal anksiyete** (sosyal durumlardan kaçınma), 
+            yaygın anksiyete bozukluğu veya fobiler şeklinde ortaya çıkabilir. Fiziksel belirtiler (karın ağrısı, 
+            baş ağrısı) de eşlik edebilir.
+        </li>
+        <li>
+            Depresyon: Çocuklarda depresyon, yetişkinlerden farklı belirtilerle ortaya çıkabilir. 
+            Huzursuzluk, irritabilite, okul başarısında düşüş, uyku veya iştah değişiklikleri, enerji düşüklüğü, 
+            sosyal geri çekilme veya sürekli üzüntü hali görülebilir.
+        </li>
+        <li>
+            Dikkat Eksikliği ve Hiperaktivite Bozukluğu (DEHB): Çocuklarda dikkat süresi kısalığı, 
+            aşırı hareketlilik (hiperaktivite) ve dürtüsellik sorunlarıyla kendini gösteren nörogelişimsel bir bozukluktur. 
+            Akademik başarıyı ve sosyal ilişkileri olumsuz etkileyebilir.
+        </li>
+        <li>
+            Otizm Spektrum Bozukluğu (OSB): Sosyal iletişim ve etkileşimde belirgin güçlükler, 
+            sınırlı, tekrarlayıcı davranışlar, ilgi alanları veya aktivitelerle karakterize bir nörogelişimsel durumdur. 
+            Spektrumda farklı şiddet derecelerinde görülebilir.
+        </li>
+        <li>
+            Davranış Bozuklukları: Yaşa ve gelişim düzeyine uygun olmayan, başkalarının haklarını ihlal eden veya 
+            toplum kurallarına uymayan kalıcı davranış kalıplarıdır. **Saldırganlık**, kurallara uymama, yalan söyleme, 
+            hırsızlık gibi davranışlar görülebilir.
+        </li>
+        <li>
+            Uyku Bozuklukları: Çocuklarda uykuya dalma güçlüğü, sık uyanma, **kabuslar**, uyku terörü, 
+            **uyurgezerlik** veya uyku apnesi gibi sorunlardır. Uyku sorunları, çocuğun gündüz davranışlarını, 
+            konsantrasyonunu ve ruh halini etkileyebilir.
+        </li>
+        <li>
+            Travma Sonrası Stres Bozukluğu (TSSB): Şiddetli bir travmatik olaya (kaza, istismar, doğal afet) 
+            maruz kalma sonrası gelişen anksiyete, kabuslar, tekrarlayıcı görüntüler (flashbackler), 
+            kaçınma davranışları ve aşırı uyarılma belirtileridir.
+        </li>
+    </ul>
+
+    ---
+
+    <h3>Hemşirelik Bakımı:</h3>
+    <p>Çocuklarda psikososyal gelişim sorunlarında hemşirelik bakımı, bütüncül bir yaklaşım gerektirir:</p>
+    <ul>
+        <li>
+            Çocuğun Gelişimsel Düzeyine Uygun İletişim Kurma: Hemşireler, çocuğun yaşına, bilişsel ve 
+            duygusal gelişimine uygun, basit ve anlaşılır bir dil kullanarak iletişim kurar. 
+            Görsel materyaller, oyun veya çizimler kullanılabilir. Çocuğun duygularını ifade etmesine olanak tanır.
+        </li>
+        <li>
+            Gelişimsel Değerlendirme Araçlarını Kullanma: Çocuğun psikososyal gelişimini değerlendirmek için 
+            standart testler, kontrol listeleri veya gözlem formları kullanılır. Bu araçlar, olası gecikmeleri 
+            veya sorunları erken tespit etmeye yardımcı olur.
+        </li>
+        <li>
+            Aileyi Bilgilendirme ve Destekleme: Aileler, çocuklarının psikososyal sorunları karşısında 
+            kaygılı veya çaresiz hissedebilir. Hemşire, aileye durum hakkında doğru ve anlaşılır bilgi verir, 
+            duygusal destek sağlar, başa çıkma stratejileri konusunda rehberlik eder ve onların bakım sürecine 
+            aktif katılımını teşvik eder.
+        </li>
+        <li>
+            Oyun Terapisi ve Diğer Terapötik Aktiviteleri Uygulama: Oyun, çocukların duygularını ifade etmeleri, 
+            travmatik deneyimlerle başa çıkmaları ve sosyal becerilerini geliştirmeleri için doğal bir araçtır. 
+            Hemşire, çocuklarla terapötik oyunlar oynayarak veya sanatsal aktiviteler düzenleyerek iyileşme sürecini destekler.
+        </li>
+        <li>
+            Gerektiğinde Uzmanlara Yönlendirme: Çocuğun durumu hemşirenin yetkinlik sınırlarını aştığında veya 
+            özel bir uzmanlık gerektirdiğinde, çocuk psikoloğu, çocuk psikiyatristi, pedagog veya özel eğitim uzmanı gibi 
+            ilgili profesyonellere yönlendirme yapılır. Multidisipliner işbirliği sağlanır.
+        </li>
+        <li>
+            Okul ve Aile Arasındaki İşbirliğini Teşvik Etme: Çocuğun psikososyal sorunlarının yönetiminde okul ve aile arasındaki 
+            iletişim ve işbirliği çok önemlidir. Hemşire, okul personeli ile ailenin düzenli iletişim kurmasını, 
+            çocuğun akademik ve sosyal ihtiyaçlarına yönelik ortak stratejiler geliştirmesini teşvik eder.
+        </li>
+        <li>
+            Stres Yönetimi ve Başa Çıkma Becerilerini Öğretme: Çocuğa ve aileye, stresle başa çıkma, problem çözme, 
+            duyguları ifade etme gibi beceriler öğretilir. Derin nefes egzersizleri, gevşeme teknikleri, 
+            olumlu düşünce kalıpları gibi yöntemler kullanılabilir.
+        </li>
+        <li>
+            İlaç Tedavisi Alan Çocuklarda İlaçların Takibi ve Yan Etkileri Konusunda Eğitim: Eğer çocuk psikiyatristi 
+            tarafından ilaç tedavisi başlanmışsa, hemşire ilaçların doğru dozda, doğru zamanda ve doğru yolla 
+            uygulanmasını takip eder. Aileye ilacın yan etkileri, faydaları ve tedaviye uyumun önemi hakkında 
+            ayrıntılı eğitim verir.
+        </li>
+    </ul>
+    <p>
+        Çocukların psikososyal gelişimlerini desteklemek ve sorunlarla başa çıkmalarına yardımcı olmak, 
+        onların gelecekte sağlıklı, mutlu ve uyumlu bireyler olmaları için temel bir yatırım niteliğindedir.
+    </p>
+</div>
+
+                <div class="content-section" id="beslenme-content">
+    <h2>Çocuklukta Beslenme ve Beslenme Bozuklukları</h2>
+    <p>
+        **Çocukluk çağı**, hızlı büyüme ve gelişmenin yaşandığı kritik bir dönemdir. Bu süreçte **yeterli ve dengeli beslenme**, çocuğun optimal fiziksel, zihinsel, sosyal ve duygusal gelişimi için temel bir unsurdur. Beslenme yetersizlikleri veya aşırı beslenme gibi **beslenme bozuklukları**, çocuğun sağlığını, öğrenme kapasitesini ve genel refahını olumsuz etkileyebilir. Pediatri hemşireleri, çocukların beslenme ihtiyaçlarını karşılamada ve beslenme bozukluklarını yönetmede önemli bir rol oynar.
+    </p>
+
+    ---
+
+    <h3>Sağlıklı Çocukluk Beslenmesi:</h3>
+    <p>Sağlıklı bir çocukluk dönemi için beslenmede dikkat edilmesi gereken temel ilkeler şunlardır:</p>
+    <ul>
+        <li>
+            Anne Sütü: Bebeğin yaşamının ilk ve en önemli besinidir. Sağlık otoriteleri, bebeklerin ilk **altı ay boyunca sadece anne sütüyle beslenmesini** önermektedir. Anne sütü, bebeğin bağışıklık sistemini güçlendirir, büyüme ve gelişimini destekler ve enfeksiyonlara karşı korur. Altıncı aydan sonra ise ek gıdalarla birlikte **iki yaş ve ötesine kadar anne sütünün devamlılığı** teşvik edilmelidir.
+        </li>
+        <li>
+            Ek Gıdalara Geçiş: Genellikle bebeğin altıncı ayından itibaren başlanır. Ek gıdalara geçişte **uygun zamanlama**, besin çeşitliliği, alerji riski ve bebeğin gelişimsel ihtiyaçları göz önünde bulundurulur. Tek tek başlanarak hangi gıdaların tolere edildiği gözlemlenir. **Doğru gıdaların seçimi** (püreler, tahıllar, sebzeler, meyveler, protein kaynakları) ve **porsiyon kontrolü** hayati öneme sahiptir.
+        </li>
+        <li>
+            Dengeli Beslenme: Büyüyen çocukların tüm besin gruplarından (karbonhidratlar, proteinler, yağlar, vitaminler ve mineraller) yeterli miktarda alması esastır. Bu, çocuğun enerji ihtiyacını karşılamanın yanı sıra, vücut fonksiyonlarının düzenli çalışması ve organ gelişimi için gereklidir. Tam tahıllar, yağsız proteinler, bol sebze ve meyve, sağlıklı yağlar beslenme düzeninin temelini oluşturmalıdır.
+        </li>
+        <li>
+            Su Tüketimi: Yeterli sıvı alımı, çocuğun metabolik süreçleri, vücut ısısı regülasyonu ve genel sağlığı için kritik öneme sahiptir. Özellikle hareketli çocuklarda ve sıcak havalarda dehidrasyonu önlemek için yeterli miktarda su içmeleri teşvik edilmelidir. Şekerli içeceklerden kaçınılmalıdır.
+        </li>
+    </ul>
+
+    ---
+
+    <h3>Beslenme Bozuklukları:</h3>
+    <p>Çocukluk çağında görülen yaygın beslenme bozuklukları, hem yetersiz hem de aşırı beslenmeyle ilgili olabilir:</p>
+    <ul>
+        <li>
+            Malnütrisyon (Beslenme Yetersizliği):Çocuğun yeterli kalori, protein veya diğer temel besin öğelerini alamaması sonucu ortaya çıkan durumdur. Büyüme geriliği, zayıflık, bağışıklık sisteminin zayıflaması gibi belirtilerle kendini gösterir. Ciddi formları arasında enerji eksikliğine bağlı **marasmus** (aşırı zayıflık, kas kaybı) ve protein eksikliğine bağlı **Kwashiorkor** (ödem, karın şişliği, saç renginde değişiklikler) bulunur.
+        </li>
+        <li>
+            Obezite: Çocuğun yaşına ve boyuna göre sağlıklı kabul edilenin üzerinde aşırı vücut yağı birikimi olmasıdır. Çocukluk çağı obezitesi, erişkinlikte **diyabet, kalp hastalıkları, hipertansiyon, eklem problemleri ve bazı kanser türleri** gibi kronik hastalıkların riskini önemli ölçüde artırır. Hareketsiz yaşam tarzı ve sağlıksız beslenme alışkanlıkları başlıca nedenleridir.
+        </li>
+        <li>
+          Vitamin ve Mineral Eksiklikleri: Özellikle gelişmekte olan ülkelerde veya yetersiz beslenen çocuklarda sıkça görülür. En yaygın olanları:
+            <ul>
+                <li>Demir eksikliği anemisi: Halsizlik, yorgunluk, solukluk, dikkat eksikliği.</li>
+                <li>D vitamini eksikliği (raşitizm): Kemik gelişim bozuklukları, kemik ağrıları.</li>
+                <li>A vitamini eksikliği:Gece körlüğü, bağışıklık sistemi zayıflığı.</li>
+            </ul>
+        </li>
+        <li>
+          Yeme Bozuklukları: Psikolojik temelli, yemek yeme davranışında ciddi bozukluklarla karakterize durumlardır. Çocuk ve ergenlerde görülebilir. **Anoreksiya nervoza** (aşırı kilo kaybı korkusuyla yeme reddi ve düşük vücut ağırlığı) ve **bulimiya nervoza** (aşırı yeme atakları ve ardından kusma/müshil kullanımı gibi telafi edici davranışlar) en bilinen formlarıdır.
+        </li>
+        <li>
+            Gıda Alerjileri ve İntoleransları: Bağışıklık sisteminin belirli bir gıdaya aşırı tepki vermesi (alerji) veya sindirim sisteminin bir gıdayı parçalamakta zorlanması (intolerans) durumlarıdır. **Süt alerjisi, yumurta alerjisi, fıstık alerjisi** ve gluten intoleransına bağlı **çölyak hastalığı** gibi durumlar, büyüme geriliği, sindirim sorunları ve alerjik reaksiyonlara yol açabilir.
+        </li>
+    </ul>
+
+    ---
+
+    <h3>Hemşirelik Bakımı:</h3>
+    <p>Çocuklarda beslenme ve beslenme bozukluklarına yönelik hemşirelik bakımı, kapsamlı ve eğitici bir yaklaşım gerektirir:</p>
+    <ul>
+        <li>
+            Büyüme ve Gelişim Takibi: Çocuğun düzenli olarak boy, kilo ve baş çevresi ölçümleri alınır ve büyüme eğrileri üzerinde izlenir. Bu, beslenme yetersizliği veya obezite gibi büyüme sapmalarının erken tespit edilmesini sağlar.
+        </li>
+        <li>
+            Beslenme Öyküsü Alma ve Beslenme Durumunu Değerlendirme: Çocuğun günlük beslenme alışkanlıkları, yiyecek tercihleri, alerjileri, kültürel beslenme alışkanlıkları detaylı olarak sorgulanır. Fiziksel muayene ile (cilt, saç, tırnaklar) beslenme eksikliklerinin belirtileri aranır.
+        </li>
+        <li>
+            Anne Sütü ile Beslenmeyi Teşvik Etme ve Emzirme Danışmanlığı: Emziren annelere doğru pozisyon ve kavrama teknikleri, sütün yeterliliği ve emzirme sırasında karşılaşılabilecek sorunlarla başa çıkma konusunda pratik bilgiler verilir.
+        </li>
+        <li>
+         Ek Gıdalara Geçişte Aileye Rehberlik: Ailelere, bebeğin ne zaman ve nasıl ek gıdalara başlanacağı, hangi gıdaların uygun olduğu, gıda alerjilerinden korunma ve sağlıklı beslenme alışkanlıklarının temelleri konusunda eğitim verilir.
+        </li>
+        <li>
+            Obezite İçin Diyet ve Yaşam Tarzı Değişiklikleri Konusunda Danışmanlık: Ailelere porsiyon kontrolü, sağlıklı yiyecek seçimi, fast food ve şekerli içeceklerden kaçınma, düzenli fiziksel aktivite (oyun, spor) teşviki gibi konularda bireyselleştirilmiş danışmanlık sağlanır.
+        </li>
+        <li>
+            Malnütrisyonlu Çocuklarda Beslenme Desteği Planlaması: Beslenme yetersizliği olan çocuklarda, doktor ve diyetisyenle işbirliği içinde, yüksek kalorili ve besleyici gıdaların yanı sıra oral takviyeler veya duruma göre tüple beslenme gibi yöntemlerle beslenme desteği planlanır.
+        </li>
+        <li>
+            Vitamin ve Mineral Takviyeleri Konusunda Eğitim: Demir, D vitamini gibi eksikliklerin önlenmesi veya tedavisi için gerekli takviyelerin doğru kullanımı ve önemi hakkında ailelere bilgi verilir.
+        </li>
+        <li>
+            Gıda Alerjileri/İntoleransları Olan Çocuklarda Diyet Yönetimi: Ailelere, alerjen gıdalardan kaçınma, etiket okuma, alerjik reaksiyon durumunda acil müdahale (epinefrin otoenjektörü kullanımı) ve güvenli beslenme konusunda eğitim verilir.
+        </li>
+        <li>
+            Ebeveynlere Sağlıklı Beslenme Alışkanlıkları Kazandırma Eğitimi: Çocukların beslenme alışkanlıkları büyük ölçüde aileden öğrenilir. Hemşire, ailelerin kendi beslenme alışkanlıklarını iyileştirmeleri ve çocuklarına olumlu bir beslenme modeli sunmaları için destek olur.
+        </li>
+    </ul>
+    <p>
+        Çocuklukta sağlıklı beslenme, sadece güncel sağlığı değil, aynı zamanda ileriki yaşlardaki sağlık durumunu 
+        da doğrudan etkileyen bir yatırımdır. Bu nedenle pediatri hemşirelerinin bu alandaki bilgi ve becerileri 
+        hayati önem taşır.
+    </p>
+</div>
+
+               <div class="content-section" id="kalp-hastaliklari-content">
+    <h2>Konjenital Kalp Hastalıkları ve Hemşirelik Bakımı</h2>
+    <p>
+        **Konjenital kalp hastalıkları (KKH)**, doğumda mevcut olan kalp veya büyük damarların yapısındaki anormalliklerdir. 
+        Çocukluk çağının en sık görülen doğumsal anomalileri arasında yer alırlar ve ciddiyetleri hafiften 
+        hayati tehdit ediciye kadar değişebilir. Bu hastalıklar, kalbin kanı vücuda ve akciğerlere pompalama 
+        şeklini etkileyerek çeşitli sağlık sorunlarına yol açabilir. KKH'lı çocukların tanı, tedavi ve 
+        takibinde pediatri hemşiresi önemli bir role sahiptir.
+    </p>
+
+    ---
+
+    <h3>Yaygın Konjenital Kalp Hastalıkları:</h3>
+    <p>KKH'lar arasında en sık karşılaşılan bazı durumlar şunlardır:</p>
+    <ul>
+        <li>
+            Ventriküler Septal Defekt (VSD):Kalbin alt odacıkları olan karıncıklar arasındaki duvarda (septum) 
+            bir delik bulunmasıdır. Bu delik, oksijenli kanın oksijensiz kanla karışmasına ve akciğerlere fazladan 
+            kan gitmesine neden olabilir. Boyutuna göre belirtiler ve tedavi değişir.
+        </li>
+        <li>
+            Atriyal Septal Defekt (ASD): Kalbin üst odacıkları olan kulakçıklar arasındaki duvarda (septum) 
+            bir delik bulunmasıdır. Benzer şekilde oksijenli kanın oksijensiz kanla karışmasına yol açar. 
+            Çoğu küçük ASD kendiliğinden kapanabilirken, büyük olanlar müdahale gerektirebilir.
+        </li>
+        <li>
+            Patent Duktus Arteriyozus (PDA): Anne karnında fetüsün akciğerlerinin henüz çalışmadığı dönemde 
+            kanın aort ile akciğer damarı arasında geçişini sağlayan duktus arteriyozus adlı damarın, 
+            doğumdan sonra normalde kapanması gerekirken açık kalması durumudur. Açık kalması, akciğerlere 
+            aşırı kan akışına ve kalp yetmezliğine neden olabilir.
+        </li>
+        <li>
+            Fallot Tetralojisi (ToF): Dört farklı kalp defektini içeren kompleks bir durumdur: 
+            pulmoner stenoz (akciğer atardamarında daralma), ventriküler septal defekt (VSD), 
+            aortun VSD'nin üzerine binmesi (dekstro-pozisyon) ve sağ karıncıkta büyüme (sağ ventrikül hipertrofisi). 
+            Bu durum, morarma (siyanoz) ile karakterizedir.
+        </li>
+        <li>
+            Transpozisyon Büyük Arterler (TGA): Kalpten çıkan ana damarların (aort ve pulmoner arter) 
+            yer değiştirmesi durumudur. Vücuda oksijensiz kan, akciğerlere ise oksijenli kan pompalanır, 
+            bu da yaşamı tehdit eden bir durumdur ve acil müdahale gerektirir.
+        </li>
+        <li>
+            Aort Koarktasyonu (CoAo): Kalpten çıkan ana atardamar olan aort damarının bir kısmında daralma olmasıdır. 
+            Bu daralma, kalbin daha fazla çalışmasına ve vücudun alt kısımlarına kan akışının azalmasına neden olur, 
+            yüksek tansiyon ve ekstremiteler arasında nabız ve tansiyon farkı görülebilir.
+        </li>
+    </ul>
+
+    ---
+
+    <h3>Belirtiler:</h3>
+    <p>KKH'ların belirtileri defektin türüne ve ciddiyetine göre değişir, ancak yaygın olarak görülenler şunlardır:</p>
+    <ul>
+        <li>
+            Siyanoz (Morarma): Özellikle cilt, tırnak yatakları ve dudaklarda görülen mavi veya mor renk değişikliği. 
+            Bu durum, kanın yeterince oksijenlenemediğini gösterir ve **beslenme veya ağlama gibi efor sırasında** daha belirgin hale gelebilir.
+        </li>
+        <li>
+            Nefes Darlığı, Hızlı Solunum (Taşipne): Kalbin etkilenen fonksiyonu nedeniyle akciğerlerde kan birikmesi veya yetersiz oksijenlenme sonucu solunum güçlüğü yaşanır.
+        </li>
+        <li>
+            Emmede Güçlük, Beslenme Yetersizliği: Kalbi etkilenen bebekler, beslenirken kolayca yorulur, 
+            terler ve yeterli kalori alamaz. Bu da **yetersiz kilo alımı** ile sonuçlanır.
+        </li>
+        <li>
+            Çarpıntı, Hızlı Kalp Atışı (Taşikardi): Kalbin normalden daha hızlı çalışarak yetersiz kan pompalama 
+            işlevini telafi etmeye çalışmasıdır.
+        </li>
+        <li>
+            Sık Solunum Yolu Enfeksiyonları: Akciğerlere aşırı kan akışı olan durumlarda, akciğerler daha hassas hale gelir ve 
+            enfeksiyonlara karşı direnç azalır (örneğin, pnömoni, bronşiyolit).
+        </li>
+        <li>
+            Egzersiz İntoleransı: Daha büyük çocuklarda, fiziksel aktivite sırasında kolay yorulma, nefes darlığı ve göğüs ağrısı gibi belirtiler görülebilir.
+        </li>
+        <li>
+            Ödem: Özellikle bacaklarda ve karında sıvı birikimi görülebilir.
+        </li>
+    </ul>
+
+    ---
+
+    <h3>Hemşirelik Bakımı:</h3>
+    <p>Konjenital kalp hastalığı olan çocukların hemşirelik bakımı, kapsamlı ve multidisipliner bir yaklaşım gerektirir:</p>
+    <ul>
+        <li>
+            Vital Bulguların Sürekli Takibi: Kalp hızı, solunum hızı, kan basıncı, özellikle **oksijen satürasyonu** (nabız oksimetresi ile) 
+            sürekli olarak izlenir. Herhangi bir değişiklik, potansiyel bir kötüleşmenin belirtisi olabilir.
+        </li>
+        <li>
+            Solunum Desteği ve Hava Yolu Yönetimi: Solunum sıkıntısı olan çocuklarda oksijen tedavisi, 
+            pozisyonlama, gerekirse mekanik ventilasyon veya CPAP gibi solunum destekleri sağlanır. Hava yolu açıklığı korunur.
+        </li>
+        <li>
+            Beslenme Desteği: Yetersiz kilo alımı riskini azaltmak ve kalori alımını artırmak için **yüksek kalorili, 
+            küçük ve sık beslenmeler** teşvik edilir. Emme güçlüğü olan bebeklerde **nazogastrik sonda veya gastrostomi** (cerrahi olarak mideye tüp yerleştirilmesi) 
+            gibi yöntemlerle beslenme sağlanabilir. Hemşire, beslenme toleransını ve kilo alımını yakından izler.
+        </li>
+        <li>
+            İlaç Tedavisi Uygulamaları ve Yan Etkileri Takibi: Kalp yetmezliği veya diğer komplikasyonlar için 
+            kullanılan **diüretikler** (idrar söktürücüler), **digoksin** (kalp kasının kasılma gücünü artıran), 
+            beta blokerler gibi ilaçlar doğru dozda ve zamanda uygulanır. Hemşire, ilaçların etkilerini ve olası yan etkilerini (örneğin, digoksin toksisitesi) dikkatle takip eder.
+        </li>
+        <li>
+            Sıvı Dengesi ve Elektrolit Takibi: Çocuğun aldığı ve çıkardığı sıvı miktarları titizlikle takip edilir (sıvı bilançosu). 
+            Özellikle diüretik kullanan hastalarda elektrolit (sodyum, potasyum) dengesi düzenli olarak kontrol edilir.
+        </li>
+        <li>
+            Enfeksiyon Riskinin Azaltılması:Kalp hastalığı olan çocuklar enfeksiyonlara karşı daha hassastır. 
+            Hijyenik uygulamalar, aşılamaların düzenli takibi ve enfeksiyon belirtilerinin erken tespiti önemlidir.
+        </li>
+        <li>
+            Ameliyat Öncesi ve Sonrası Bakım:KKH'lı birçok çocuk cerrahi müdahale gerektirir. 
+            Hemşire, ameliyat öncesi hazırlığı (ilaçlar, açlık, ailenin eğitimi) ve ameliyat sonrası yoğun bakım (yara bakımı, ağrı yönetimi, cihaz takibi, komplikasyonların izlenmesi) 
+            titizlikle yürütür.
+        </li>
+        <li>
+            Ağrı Yönetimi: Cerrahi sonrası veya diğer prosedürler sırasında çocuğun ağrısının etkin bir şekilde 
+            değerlendirilmesi ve yaşa uygun yöntemlerle (ilaçlar, non-farmakolojik yöntemler) giderilmesi sağlanır.
+        </li>
+        <li>
+            Ailenin Bilgilendirilmesi, Psikososyal Destek ve Evde Bakım Eğitimi: Aileler, çocuklarının hastalığı 
+            nedeniyle büyük stres yaşar. Hemşire, durumu açıkça anlatır, sorularını yanıtlar, duygusal destek sağlar. 
+            Taburculuk öncesi evde bakım (ilaç kullanımı, beslenme, aktivite kısıtlamaları, acil durum belirtileri) 
+            konusunda detaylı eğitim verir.
+        </li>
+        <li>
+            Çocuğun Büyüme ve Gelişiminin Düzenli Takibi:KKH, çocuğun büyüme ve gelişimini etkileyebilir. 
+            Hemşire, fiziksel büyümeyi ve gelişimsel kilometre taşlarını düzenli olarak izler ve gelişimsel destekleyici aktiviteler önerir.
+        </li>
+        <li>
+            Çocukta Aktivite Kısıtlamaları ve Yaşam Tarzı Önerileri Hakkında Eğitim: Hastalığın ciddiyetine göre 
+            çocuğun fiziksel aktivitelerinde kısıtlamalar olabilir. Hemşire, uygun aktivite düzeyleri, oyun önerileri 
+            ve sağlıklı yaşam tarzı alışkanlıkları hakkında aileye ve çocuğa bilgi verir.
+        </li>
+    </ul>
+    <p>
+        Konjenital kalp hastalıkları olan çocukların bakımı, hemşirelerden yüksek düzeyde bilgi, beceri ve 
+        empatinin yanı sıra aileyle güçlü bir işbirliği gerektiren özel bir alandır.
+    </p>
+</div>
+               <div class="content-section" id="solunum-sistemi-content">
+    <h2>Solunum Sistemi Hastalıkları ve Hemşirelik Bakımı</h2>
+    <p>
+        Çocuklarda **solunum sistemi hastalıkları**, en sık görülen ve bazen ciddi seyredebilen rahatsızlıklar arasındadır. 
+        Hem **üst solunum yolu enfeksiyonları** (grip, nezle, farenjit) hem de **alt solunum yolu enfeksiyonları** (bronşiyolit, pnömoni) çocuk sağlığını önemli ölçüde etkileyebilir. Çocukların solunum yolları yetişkinlere 
+        göre daha dar ve hassas olduğu için, küçük bir iltihaplanma bile önemli solunum güçlüklerine yol açabilir. 
+        Pediatri hemşiresi, bu hastalıkların yönetiminde, belirtilerin takibinde ve aileye eğitim verilmesinde kilit bir rol oynar.
+    </p>
+
+    ---
+
+    <h3>Yaygın Solunum Sistemi Hastalıkları:</h3>
+    <p>Çocuklarda sıkça karşılaşılan solunum sistemi hastalıkları şunlardır:</p>
+    <ul>
+        <li>
+            Astım: Hava yollarının kronik iltihaplanmasına bağlı olarak daralması ve aşırı duyarlılığı ile karakterize bir hastalıktır. 
+            Belirtileri arasında **nefes darlığı, hırıltılı solunum (wheezing), öksürük** (özellikle gece veya egzersiz sonrası) ve göğüste sıkışma hissi bulunur. 
+            Astım atakları tetikleyicilerle (alerjenler, soğuk hava, enfeksiyonlar) ortaya çıkabilir.
+        </li>
+        <li>
+            Bronşiyolit: Özellikle **bebeklerde ve küçük çocuklarda (genellikle 2 yaş altı)** sık görülen, küçük hava yollarının 
+            (bronşiyollerin) genellikle **Respiratuar Sinsityal Virüs (RSV)** gibi virüsler tarafından enfeksiyonu sonucu oluşan iltihaplanmasıdır. 
+            Nefes darlığı, hızlı solunum, hırıltı ve öksürük ile seyreder.
+        </li>
+        <li>
+            Pnömoni (Zatürre): Akciğer dokusunun (alveollerin) bakteriyel veya viral enfeksiyonu sonucunda oluşan iltihaplanmadır. 
+            Belirtileri arasında **yüksek ateş, öksürük (balgamlı olabilir), hızlı solunum (taşipne), nefes darlığı, göğüs ağrısı** ve iştahsızlık bulunur. 
+            Ciddi vakalarda hastaneye yatış gerekebilir.
+        </li>
+        <li>
+            Krup (Laringotrakeobronşit): Larenks (gırtlak) ve trakeanın (soluk borusu) genellikle viral enfeksiyonu sonucu oluşan bir durumdur. 
+            Özellikle geceleri artan, karakteristik **havlar tarzda öksürük**, ses kısıklığı ve inspiratuar stridor (nefes alırken duyulan hırıltılı ses) 
+            belirgindir. Hava yollarının şişmesi nedeniyle solunum güçlüğü gelişebilir.
+        </li>
+        <li>
+            Kistik Fibrozis: Genetik bir hastalıktır ve başta akciğerler olmak üzere pankreas, karaciğer ve bağırsaklar gibi birçok organı etkiler. 
+            Vücudun dış salgı bezleri, normalden daha **kalın ve yapışkan mukus** üretir. Bu kalın mukus, akciğerlerde hava yollarını tıkayarak 
+            kronik enfeksiyonlara ve solunum yetmezliğine yol açar. Sindirim sistemi sorunları da yaygındır.
+        </li>
+        <li>
+            Apne: Özellikle **prematüre bebeklerde** görülen, solunumun 15-20 saniyeden uzun süreli olarak duraklaması veya 
+            solunumla birlikte siyanoz (morarma) ve bradikardi (kalp hızında düşme) olması durumudur. Santral sinir sisteminin 
+            solunum kontrol mekanizmalarının immatüritesi nedeniyle ortaya çıkar.
+        </li>
+    </ul>
+
+    ---
+
+    <h3>Hemşirelik Bakımı:</h3>
+    <p>Çocuklarda solunum sistemi hastalıklarının hemşirelik bakımı, solunum fonksiyonunu desteklemeye, komplikasyonları önlemeye ve aileyi bilgilendirmeye odaklanır:</p>
+    <ul>
+        <li>
+            Solunum Hızının, Ritminin, Derinliğinin ve Oksijen Satürasyonunun Takibi: Hemşire, çocuğun solunum karakterini ve hızını düzenli olarak değerlendirir, 
+            oksijen satürasyonunu (nabız oksimetresi ile) izler. Gerekirse kan gazı analizleri yapılır. Bu veriler, solunum sıkıntısının derecesini belirlemede önemlidir.
+        </li>
+        <li>
+            Hava Yolu Açıklığının Sağlanması:Solunum yollarında biriken mukus veya sekresyonları temizlemek için **aspirasyon** (mukus emme) yapılabilir. 
+            Çocuğun doğru pozisyonda (yarı oturur veya yüzüstü, yan pozisyon) tutulması, solunum yollarının açık kalmasına yardımcı olur.
+        </li>
+        <li>
+            Oksijen Tedavisi Uygulaması:Oksijen satürasyonu düşük olan çocuklara, burun kanülü, maske veya oksijen çadırı gibi yöntemlerle ek oksijen desteği sağlanır. 
+            Oksijen akış hızı ve uygulama yöntemi çocuğun durumuna göre ayarlanır.
+        </li>
+        <li>
+            Nebulizatör veya İnhaler İlaç Uygulamaları ve Teknik Eğitimi: Astım veya bronşiyolit gibi durumlarda, ilaçlar (bronkodilatörler, steroidler) 
+            nebulizatör veya ölçülü doz inhaler (MDI) ile verilir. Hemşire, bu cihazların doğru kullanım tekniklerini aileye ve çocuğa öğretir, 
+            ilacın etkinliğini ve yan etkilerini takip eder.
+        </li>
+        <li>
+            Ateş Yönetimi: Ateş, enfeksiyonların yaygın bir belirtisidir ve solunum hızını artırabilir. Hemşire, çocuğun ateşini düşürmek için 
+            ateş düşürücü ilaçlar uygular ve fiziksel soğutma yöntemlerini (ılık duş, hafif giysiler) kullanır.
+        </li>
+        <li>
+            Sıvı ve Beslenme Desteği: Solunum güçlüğü çeken çocuklar, beslenmede zorlanabilir ve dehidrasyon riski taşıyabilir. 
+            Hemşire, yeterli sıvı alımını teşvik eder, küçük ve sık beslenmeler önerir ve gerektiğinde damar yoluyla sıvı desteği sağlar.
+        </li>
+        <li>
+        *Aileye Hastalık Belirtileri, İlaç Kullanımı ve Evde Bakım Konusunda Eğitim: Ailelere, çocuğun solunum sıkıntısının kötüleştiğini gösteren 
+            belirtiler (hızlı solunum, morarma, burun kanatlarının açılıp kapanması), ilaçların doğru kullanımı, nebulizatör bakımı ve evde alınabilecek 
+            önlemler (ortamın nemlendirilmesi, sigara dumanından uzak tutma) hakkında detaylı bilgi verilir.
+        </li>
+        <li>
+            Solunum Sıkıntısı Belirtilerinde Acil Müdahale: Çocuğun solunum durumu aniden kötüleştiğinde, hemşire hızlıca değerlendirme yapar ve 
+            gerekli acil müdahaleleri (oksijen artırımı, pozisyon değişikliği, acil ilaç uygulaması) gerçekleştirir.
+        </li>
+        <li>
+            Enfeksiyon Kontrol Önlemleri: Solunum yolu enfeksiyonlarının yayılmasını önlemek için el hijyeni, öksürük ve hapşırık görgü kuralları ve 
+            izolasyon önlemleri (gerekirse) titizlikle uygulanır.
+        </li>
+        <li>
+            Kistik Fibrozis gibi Kronik Hastalıklarda Uzun Dönemli Bakım Planlaması: Kronik solunum hastalığı olan çocuklarda, 
+            pulmoner fizyoterapi (göğüs fizyoterapisi), enzim takviyeleri, özel beslenme planları ve düzenli kontroller içeren 
+            uzun dönemli bakım planları oluşturulur ve aileye bu konuda destek sağlanır.
+        </li>
+    </ul>
+    <p>
+        Çocuklarda solunum sistemi hastalıklarının erken tanısı ve etkin hemşirelik bakımı, 
+        komplikasyonları önlemek ve çocuğun sağlıklı bir şekilde iyileşmesini sağlamak için hayati öneme sahiptir.
+    </p>
+</div>
+
+               <div class="content-section" id="sindirim-sistemi-content">
+    <h2>Sindirim Sistemi Hastalıkları ve Hemşirelik Bakımı</h2>
+    <p>
+        Çocuklarda **sindirim sistemi hastalıkları**, akut ve kronik olmak üzere geniş bir yelpazeyi kapsar. 
+        **İshal, kusma** gibi akut durumlar, özellikle küçük çocuklarda hızlıca **sıvı-elektrolit dengesizliklerine** ve dehidrasyona yol açabilirken, 
+        kronik bağırsak hastalıkları çocuğun büyüme ve gelişmesini, genel yaşam kalitesini uzun vadede etkileyebilir. 
+        Pediatri hemşiresi, bu hastalıkların tanı, tedavi ve takibinde, çocuğun konforunu sağlamada ve ailenin eğitiminde 
+        kritik bir role sahiptir.
+    </p>
+
+    ---
+
+    <h3>Yaygın Sindirim Sistemi Hastalıkları:</h3>
+    <p>Çocuklarda sıkça karşılaşılan sindirim sistemi rahatsızlıkları şunlardır:</p>
+    <ul>
+        <li>
+            Gastroenterit (İshal ve Kusma): Çocukluk çağının en yaygın sindirim sistemi hastalığıdır. 
+            Genellikle **viral (Rotavirüs gibi)** veya **bakteriyel enfeksiyonlara** bağlı olarak gelişir. 
+            Tekrarlayan ishal ve/veya kusma ile karakterizedir ve hızla **sıvı kaybına (dehidrasyon)** neden olabilir. 
+            Özellikle bebeklerde ve küçük çocuklarda hayati risk taşıyabilir.
+        </li>
+        <li>
+            Gastroözofageal Reflü (GÖR): Mide içeriğinin yemek borusuna geri kaçması (reflü) durumudur. 
+            Bebeklerde fizyolojik olarak sık görülür ve genellikle yaşla birlikte düzelir. Ancak şiddetli veya 
+            komplikasyonlu durumlarda (yetersiz kilo alımı, solunum problemleri) tedavi gerekebilir. 
+            **Bebeklerde kusma** ve huzursuzluk en belirgin belirtileridir.
+        </li>
+        <li>
+            Konstipasyon (Kabızlık): Sert, kuru ve seyrek dışkılama ile karakterizedir. 
+            Çocuklarda oldukça yaygındır ve genellikle **beslenme alışkanlıkları** (yetersiz lif alımı, yetersiz sıvı alımı), 
+            **yetersiz fiziksel aktivite** veya tuvalet eğitimindeki stres gibi **yaşam tarzı değişiklikleri** ile ilişkilidir. 
+            Uzun süreli kabızlık karın ağrısı ve anorektal sorunlara yol açabilir.
+        </li>
+        <li>
+            Çölyak Hastalığı: **Glütene (buğday, arpa, çavdar gibi tahıllarda bulunan bir protein)** karşı immünolojik bir tepki sonucu ince bağırsakta hasar oluşan kronik otoimmün bir hastalıktır. Belirtileri arasında karın ağrısı, şişkinlik, ishal, kabızlık, büyüme geriliği ve kilo kaybı bulunur. Tek tedavisi ömür boyu **glütensiz diyet** uygulamaktır.
+        </li>
+        <li>
+            İnflamatuar Bağırsak Hastalıkları (İBH): **Crohn Hastalığı** ve **Ülseratif Kolit** olmak üzere iki ana formu olan, 
+            sindirim sisteminin kronik iltihabi hastalıklarıdır. Otoimmün kökenli olduğu düşünülmektedir. 
+            Belirtileri arasında kronik ishal, karın ağrısı, kilo kaybı, büyüme geriliği, ateş ve rektal kanama bulunabilir. 
+            Uzun süreli tıbbi tedavi ve dikkatli takip gerektirir.
+        </li>
+        <li>
+            Apandisit: Apendiks adı verilen kör bağırsağın iltihaplanmasıdır. Çocuklarda karın ağrısının en sık görülen cerrahi nedenlerinden biridir. 
+            Başlangıçta göbek çevresinde hissedilen ağrı daha sonra sağ alt karın kadranına yerleşir. İştahsızlık, kusma, hafif ateş de eşlik edebilir. 
+            Acil cerrahi müdahale (apendektomi) gerektirir.
+        </li>
+        <li>
+            Paraziter Enfeksiyonlar:Kıl kurdu, giardia gibi parazitlerin neden olduğu enfeksiyonlar. Karın ağrısı, kaşıntı, ishal veya kabızlık gibi belirtilere yol açabilir.
+        </li>
+    </ul>
+
+    ---
+
+    <h3>Hemşirelik Bakımı:</h3>
+    <p>Çocuklarda sindirim sistemi hastalıklarında hemşirelik bakımı, semptomları yönetmeye, komplikasyonları önlemeye ve aileyi desteklemeye odaklanır:</p>
+    <ul>
+        <li>
+            Sıvı-Elektrolit Dengesi Takibi ve Rehidrasyon:Özellikle ishal ve kusmalı çocuklarda **dehidrasyonun erken belirtileri** (dudak kuruluğu, gözlerde çökme, idrar çıkışında azalma, cilt turgorunda azalma) yakından izlenir. 
+            Dehidrasyon durumunda **oral rehidrasyon sıvıları (ORS)** ile ağızdan veya şiddetli durumlarda **intravenöz (IV) sıvı tedavisi** ile rehidrasyon sağlanır. 
+            Sıvı bilançosu titizlikle takip edilir.
+        </li>
+        <li>
+            Beslenme Desteği ve Diyet Düzenlemeleri: Çocuğun yaşına ve hastalığına uygun beslenme planları oluşturulur. 
+            İshalde bağırsakları dinlendirme, kabızlıkta lifli gıda ve sıvı alımını artırma, çölyakta glütensiz diyet gibi **diyet düzenlemeleri** konusunda aileye eğitim verilir. 
+            İştahsız çocuklarda beslenmeyi teşvik edici yöntemler uygulanır.
+        </li>
+        <li>
+            Kusma ve İshalin Kontrolü: Kusmayı önleyici ilaçlar (antiemetikler) veya ishali azaltıcı tedaviler doktorun önerisiyle uygulanır. 
+            Hemşire, bu ilaçların etkinliğini ve olası yan etkilerini takip eder.
+        </li>
+        <li>
+            Karın Ağrısı Yönetimi: Çocuğun ağrısı yaşa uygun ağrı skalaları ile değerlendirilir ve ağrı kesici ilaçlar veya non-farmakolojik yöntemlerle (sıcak uygulama, dikkat dağıtma) giderilmeye çalışılır.
+        </li>
+        <li>
+            İlaç Uygulamaları: Hastalığın tipine göre **antibiyotikler** (bakteriyel enfeksiyonlar için), **antiemetikler** (kusma için), 
+            **laksatifler** (kabızlık için), **proton pompa inhibitörleri** (reflü için) veya **immünsüpresif ilaçlar** (İBH için) gibi ilaçlar doğru dozda ve yolla uygulanır. 
+            Hemşire, ilaçların etkilerini ve yan etkilerini yakından izler.
+        </li>
+        <li>
+            ilt Bakımı (Perine Bölgesinde Tahrişin Önlenmesi): Özellikle sık ishal olan bebeklerde perine bölgesinde tahriş ve pişik oluşumunu önlemek için sık alt değişimi, 
+            nazik temizlik ve bariyer kremleri kullanımı sağlanır.
+        </li>
+        <li>
+            Stoma Bakımı (Gerektiğinde): Kronik bağırsak hastalıklarında veya cerrahi müdahale sonrası geçici/kalıcı kolostomi veya ileostomi (stoma) açılmışsa, 
+            stoma çevresinin temizliği, cilt bütünlüğünün korunması ve stoma torbası değişimi gibi bakımlar hemşire tarafından yapılır ve aileye öğretilir.
+        </li>
+        <li>
+            Ebeveynlere Beslenme, Hijyen ve Belirti Takibi Konularında Eğitim: Ailelere, çocuğun hastalığına uygun beslenme planları, 
+            el hijyeninin önemi (enfeksiyonların yayılmasını önlemek için), dehidrasyon ve diğer komplikasyon belirtileri ile 
+            ne zaman tıbbi yardım almaları gerektiği hakkında kapsamlı eğitim verilir.
+        </li>
+        <li>
+            Kronik Hastalıklarda Uzun Dönemli Yönetim Planlaması ve Psikososyal Destek: Çölyak hastalığı veya İBH gibi kronik sindirim sistemi hastalıkları olan çocukların 
+            tedavisi uzun süreli olabilir. Hemşire, düzenli kontrollerin önemini vurgular, diyetisyen ve doktorla işbirliği içinde 
+            tedaviye uyumu destekler ve çocuğun ve ailenin yaşayabileceği psikososyal sorunlarda (okulda uyum, sosyal izolasyon) 
+            duygusal destek ve yönlendirme sağlar.
+        </li>
+        <li>
+            Enfeksiyon Kontrol Önlemleri: Gastroenterit gibi bulaşıcı hastalıkların yayılmasını önlemek için hastanede ve evde sıkı **el hijyeni**, 
+            hasta izolasyonu ve yüzey dezenfeksiyonu gibi enfeksiyon kontrol önlemleri uygulanır.
+        </li>
+    </ul>
+    <p>
+        Çocuklarda sindirim sistemi hastalıklarının etkili hemşirelik bakımı, onların hızlı iyileşmesini, 
+        komplikasyonların önlenmesini ve sağlıklı bir büyüme ve gelişme sürecini sürdürmelerini sağlar.
+    </p>
+</div>
+               <div class="content-section" id="sinir-sistemi-content">
+    <h2>Sinir Sistemi Hastalıkları ve Hemşirelik Bakımı</h2>
+    <p>
+        Çocuklarda **sinir sistemi hastalıkları**, gelişimsel gecikmelerden acil nörolojik durumlara kadar geniş bir yelpazede görülebilir. 
+        Bu hastalıklar, çocuğun bilişsel, motor, duyusal ve davranışsal gelişimini etkileyerek yaşam kalitesini ciddi şekilde düşürebilir. 
+        Pediatri hemşiresinin, detaylı **nörolojik değerlendirme** yapma, uygun bakımı sağlama, belirtileri izleme ve olası komplikasyonlara 
+        karşı hızlı müdahale etme becerisi, bu çocukların sonuçları açısından kritik öneme sahiptir.
+    </p>
+
+    ---
+
+    <h3>Yaygın Sinir Sistemi Hastalıkları:</h3>
+    <p>Çocuklarda sıkça karşılaşılan sinir sistemi rahatsızlıkları şunlardır:</p>
+    <ul>
+        <li>
+            Epilepsi (Sara): Beyindeki anormal ve aşırı elektriksel aktiviteye bağlı olarak tekrarlayan **nöbetlerle** karakterize kronik bir nörolojik bozukluktur. 
+            Nöbetler, bilinç kaybı, kasılmalar, duysal değişiklikler veya davranışsal farklılıklar şeklinde kendini gösterebilir. 
+            Kontrol altına alınması için uzun süreli ilaç tedavisi gerekebilir.
+        </li>
+        <li>
+            Menenjit: Beyin ve omuriliği saran koruyucu zarların (meninkslerin) genellikle bakteriyel veya viral enfeksiyonlara bağlı olarak gelişen iltihabıdır. 
+            Belirtileri arasında **yüksek ateş, şiddetli baş ağrısı, ense sertliği**, bulantı, kusma, fotofobi (ışık hassasiyeti) ve bilinç düzeyinde değişiklikler bulunur. 
+            Acil tıbbi müdahale gerektiren ciddi bir durumdur.
+        </li>
+        <li>
+            Hidrosefali: Beyin ventriküllerinde (boşluklarında) **beyin omurilik sıvısının (BOS)** aşırı miktarda birikmesi durumudur. 
+            Bu birikim, beyinde baskıya ve hasara yol açabilir. Bebeklerde baş çevresinde anormal büyüme, kusma, huzursuzluk ve gelişimsel gerilik görülebilir. 
+            Tedavisi genellikle cerrahi olarak şant yerleştirilmesidir.
+        </li>
+        <li>
+            Serebral Palsi (SP): Gelişmekte olan beynin doğum öncesi, sırası veya sonrası (genellikle ilk 2 yaş içinde) hasar görmesi sonucu ortaya çıkan, 
+            kas kontrolü, hareket ve duruşu etkileyen kalıcı bir motor fonksiyon bozukluğudur. Belirtileri hafif kas zayıflığından şiddetli spastisiteye kadar değişebilir. 
+            Tedaviye yönelik rehabilitasyon programları yaşam boyu devam eder.
+        </li>
+        <li>
+            Nöral Tüp Defektleri (Spina Bifida): Anne karnında omuriliğin veya beyinin oluşumu sırasında tam olarak kapanmaması sonucu ortaya çıkan doğumsal kusurlardır. 
+            **Spina bifida**, omuriliğin bir kısmının omurga içinde kapanmamasıdır ve bacaklarda felç, idrar ve dışkı kontrol sorunları gibi çeşitli derecelerde nörolojik problemlere yol açabilir.
+        </li>
+        <li>
+            Baş Ağrıları: Çocuklarda sık görülen nörolojik şikayetlerdendir. **Migren** (şiddetli, zonklayıcı baş ağrısı, ışık ve sese hassasiyet, bulantı) 
+            veya **gerilim tipi baş ağrıları** (başın her iki yanında hissedilen hafif ila orta şiddette ağrı) yaygın tipleridir. 
+            Nadiren daha ciddi bir altta yatan hastalığın belirtisi olabilir.
+        </li>
+        <li>
+            Ensefalit:Beyin dokusunun genellikle viral enfeksiyonlara bağlı olarak gelişen iltihabıdır. 
+            Belirtileri arasında yüksek ateş, baş ağrısı, bilinç değişikliği, nöbetler ve konuşma güçlükleri bulunabilir. Ciddi vakalarda kalıcı beyin hasarı veya ölüm riski taşır.
+        </li>
+        <li>
+            Reye Sendromu: Genellikle viral enfeksiyonlar sırasında aspirin kullanımıyla ilişkili, karaciğer ve beyin hasarına yol açan nadir ama ciddi bir durumdur.
+        </li>
+    </ul>
+
+    ---
+
+    <h3>Hemşirelik Bakımı:</h3>
+    <p>Çocuklarda sinir sistemi hastalıklarında hemşirelik bakımı, kapsamlı ve özel bir yaklaşım gerektirir:</p>
+    <ul>
+        <li>
+            Nörolojik Durumun Sürekli Değerlendirilmesi: Çocuğun **bilinç düzeyi** (Glasgow Koma Skalası ile), **pupillerin boyutu ve ışık refleksi**, 
+            **motor yanıtlar** (hareket, kas tonusu, kuvvet) ve **duyusal fonksiyonlar** düzenli olarak değerlendirilir. 
+            Bu, intrakraniyal basınç artışı veya nörolojik kötüleşmenin erken belirtilerini tespit etmeyi sağlar.
+        </li>
+        <li>
+            Nöbet Takibi ve Nöbet Sırasında Güvenliğin Sağlanması: Epilepsili çocuklarda nöbetin başlangıç zamanı, süresi, tipi, 
+            vücutta etkilenen bölgeler ve nöbet sonrası durum (postiktal dönem) detaylı olarak kaydedilir. 
+            Nöbet sırasında çocuğun yaralanmasını önlemek için uygun önlemler alınır (çevredeki tehlikeli nesnelerin kaldırılması, başın korunması).
+        </li>
+        <li>
+            Hava Yolu Yönetimi ve Solunum Desteği: Nörolojik durumu bozulmuş çocuklarda solunum depresyonu riski yüksektir. 
+            Hemşire, hava yolunun açık kalmasını sağlar, gerekirse oksijen tedavisi veya mekanik ventilasyon gibi solunum desteklerini uygular.
+        </li>
+        <li>
+            İlaç Uygulamaları ve Yan Etkileri Takibi: **Antiepileptikler** (nöbet ilaçları), **antibiyotikler** (enfeksiyonlar için), 
+            steroidler (iltihap için) gibi ilaçlar doğru dozda ve zamanda uygulanır. Hemşire, ilaçların etkilerini, 
+            yan etkilerini (sedasyon, döküntü) ve ilaç düzeylerini yakından takip eder.
+        </li>
+        <li>
+            Vücut Isısı Regülasyonu: Ateş, nörolojik hastalıkların bir belirtisi olabilir ve nöbet eşiğini düşürebilir. 
+            Hemşire, ateşi kontrol altına almak için ateş düşürücü ilaçlar ve fiziksel yöntemler kullanır.
+        </li>
+        <li>
+            Sıvı ve Beslenme Desteği: Nörolojik hastalığı olan çocuklar yutma güçlüğü çekebilir veya iştahsız olabilir. 
+            Oral yolla beslenemeyen çocuklarda nazogastrik sonda veya gastrostomi yoluyla beslenme sağlanır. 
+            Hemşire, hidrasyonu ve beslenme durumunu yakından izler.
+        </li>
+        <li>
+            Cilt Bütünlüğünün Korunması: Hareketsiz veya yatağa bağımlı çocuklarda **basınç yaraları** (yatak yaraları) riski yüksektir. 
+            Hemşire, düzenli pozisyon değişiklikleri, cilt bakımı ve uygun yatak malzemeleri kullanarak cilt bütünlüğünü korur.
+        </li>
+        <li>
+            Rehabilitasyon Egzersizleri ve Fizyoterapiye Destek:Serebral palsi veya nöral tüp defektleri gibi durumlarda, 
+            çocuğun motor fonksiyonlarını geliştirmek ve kas kontraktürlerini önlemek için fizyoterapi ve ergoterapi egzersizlerine aktif katılım teşvik edilir. 
+            Hemşire, bu egzersizlerin hastane ortamında uygulanmasına yardımcı olur.
+        </li>
+        <li>
+            Ağrı Yönetimi: Baş ağrısı, menenjit veya cerrahi sonrası ağrı gibi durumlarda, çocuğun ağrısı yaşa uygun skalalarla değerlendirilir ve 
+            etkili ağrı kesici tedaviler uygulanır.
+        </li>
+        <li>
+            Ailenin Bilgilendirilmesi, Hastalık Yönetimi ve Uzun Dönemli Bakım Konusunda Eğitim: Ailelere, çocuklarının hastalığı, 
+            belirtileri, ilaçların kullanımı, acil durumlar, evde bakım, beslenme ve fiziksel aktivite kısıtlamaları hakkında kapsamlı eğitim verilir. 
+            Uzun dönemli takip ve rehabilitasyonun önemi vurgulanır.
+        </li>
+        <li>
+            Psikososyal Destek ve Yaşam Kalitesinin Artırılması: Kronik nörolojik hastalığı olan çocuklar ve aileleri, 
+            sosyal izolasyon, eğitimde zorluklar ve duygusal sıkıntılar yaşayabilir. Hemşire, ailenin ve çocuğun psikososyal ihtiyaçlarını belirler, 
+            duygusal destek sağlar ve uygun destek gruplarına veya terapistlere yönlendirme yapar. 
+            Çocuğun mümkün olduğunca normal bir yaşam sürmesi için çaba gösterilir.
+        </li>
+    </ul>
+    <p>
+        Çocuklarda sinir sistemi hastalıklarının hemşirelik bakımı, çocuğun optimal gelişimini desteklemeyi, 
+        komplikasyonları önlemeyi ve aileye güçlendirici bir rol oynamayı hedefler.
+    </p>
+</div>
+
+               <div class="content-section" id="kan-hastaliklari-content">
+    <h2>Çocukluk Çağı Kan Hastalıkları</h2>
+    <p>
+        **Çocuklarda kan hastalıkları**, kanın bileşenleri olan kan hücrelerinin (kırmızı kan hücreleri, beyaz kan hücreleri, trombositler) 
+        veya kanın pıhtılaşmasını sağlayan faktörlerin üretiminde, yapısında veya fonksiyonunda meydana gelen bozukluklardır. 
+        Bu hastalıklar doğumsal olabileceği gibi sonradan da ortaya çıkabilir. Çocukluk çağında en sık görülen kan hastalığı **anemi (kansızlık)**'dir. 
+        Bu hastalıkların yönetimi, çocuğun büyüme ve gelişmesini desteklemek, komplikasyonları önlemek ve yaşam kalitesini artırmak için önemlidir.
+    </p>
+
+    ---
+
+    <h3>Yaygın Kan Hastalıkları:</h3>
+    <p>Çocukluk çağında sıkça karşılaşılan kan hastalıkları şunlardır:</p>
+    <ul>
+        <li>
+            Anemi (Kansızlık): Kanın, vücut dokularına yeterli oksijen taşıyacak kadar sağlıklı kırmızı kan hücresi veya hemoglobin taşımaması durumudur. 
+            Çocuklarda en sık görüleni, yetersiz demir alımına bağlı **Demir Eksikliği Anemisi**'dir. Belirtileri arasında solukluk, yorgunluk, halsizlik, 
+            iştahsızlık ve dikkat eksikliği bulunur.
+        </li>
+        <li>
+            Orak Hücreli Anemi: Kırmızı kan hücrelerinin normal disk şekli yerine, orak veya hilal şeklini aldığı **kalıtsal bir kan hastalığıdır**. 
+            Bu orak şekilli hücreler, kan damarlarını tıkayarak şiddetli ağrı krizlerine (orak hücre krizleri), organ hasarına ve anemiye neden olabilir. 
+            Genellikle Afrika, Akdeniz ve Güney Asya kökenli topluluklarda daha yaygındır.
+        </li>
+        <li>
+            Talasemi:Hemoglobinin (kırmızı kan hücrelerinde oksijen taşıyan protein) üretiminde sorunlara yol açan **kalıtsal bir kan hastalığıdır**. 
+            Hastalığın şiddetine göre farklı tipleri vardır (Alfa-Talasemi, Beta-Talasemi). Ağır formları düzenli kan transfüzyonu gerektirebilir ve 
+            demir birikimine yol açabilir. Akdeniz ülkeleri, Orta Doğu ve Asya'da yaygındır.
+        </li>
+        <li>
+            Hemofili: Kanın pıhtılaşma yeteneğini etkileyen **genetik bir kanama bozukluğudur**. 
+            Vücutta pıhtılaşmayı sağlayan faktörlerden birinin (genellikle Faktör VIII veya IX) eksikliği veya yetersizliği sonucu ortaya çıkar. 
+            Küçük yaralanmalarda bile uzun süreli kanama veya eklem ve kaslarda kendiliğinden kanamalar görülebilir.
+        </li>
+        <li>
+            İdiyopatik Trombositopenik Purpura (ITP): Vücudun kendi bağışıklık sisteminin trombositlere (kanın pıhtılaşmasına yardımcı olan hücreler) 
+            saldırarak onları yok etmesi sonucu **trombosit sayısının düşüklüğü** ile karakterize bir hastalıktır. 
+            Ciltte kolay morarma, küçük kırmızı lekeler (peteşi) ve kanama eğilimi başlıca belirtileridir. Genellikle viral bir enfeksiyon sonrası ortaya çıkabilir.
+        </li>
+        <li>
+            Lösemi: Kan kanseri türüdür. Kemik iliğinde normal kan hücreleri yerine kontrolsüz bir şekilde anormal beyaz kan hücrelerinin (blastlar) 
+            üretilmesiyle karakterizedir. Çocukluk çağının en sık görülen kanseridir. (Daha detaylı olarak ayrı bir başlıkta ele alınacaktır.)
+        </li>
+    </ul>
+
+    ---
+
+    <h3>Hemşirelik Bakımı:</h3>
+    <p>Çocukluk çağı kan hastalıklarında hemşirelik bakımı, hastalığın tipine ve şiddetine göre değişiklik gösterse de genel prensipleri şunlardır:</p>
+    <ul>
+        <li>
+            Kan Testlerinin Takibi: Çocuğun **tam kan sayımı (hemogram)**, demir seviyeleri, ferritin, vitamin B12, folik asit gibi 
+            kan değerleri düzenli olarak takip edilir. Bu testler, hastalığın seyrini izlemek ve tedavinin etkinliğini değerlendirmek için kritiktir.
+        </li>
+        <li>
+            Transfüzyon (Kan Nakli) Öncesi, Sırası ve Sonrası Bakım: Anemi veya pıhtılaşma bozukluklarında kan veya kan ürünleri transfüzyonu gerekebilir. 
+            Hemşire, transfüzyon öncesi kan uyumunu kontrol eder, alerjik reaksiyonlar ve diğer komplikasyonlar açısından **reaksiyon takibi** yapar, 
+            transfüzyon hızını ve hacmini düzenler.
+        </li>
+        <li>
+            İlaç Uygulamaları: Hastalığa özel ilaçlar (örneğin, demir eksikliği anemisinde **demir takviyeleri**, talasemide **folik asit**, 
+            aşırı demir birikiminde **desferal** gibi demir şelatörleri) doğru dozda ve zamanda uygulanır. 
+            Hemşire, ilacın yan etkilerini izler ve aileye ilaç kullanımı hakkında eğitim verir.
+        </li>
+        <li>
+            Kanama Riskinin Değerlendirilmesi ve Kanamayı Önleyici Önlemler: Özellikle hemofili veya ITP gibi pıhtılaşma bozukluğu olan çocuklarda kanama riski yüksektir. 
+            Hemşire, kanama belirtilerini (morarma, peteşi, kanlı idrar/dışkı) yakından takip eder. 
+            Çocuğun güvenliğini sağlamak için düşmeleri ve yaralanmaları önleyici önlemler (yumuşak diş fırçası kullanımı, kesici aletlerden uzak durma) hakkında aileye eğitim verir.
+        </li>
+        <li>
+            Enfeksiyon Riskinin Azaltılması: Özellikle lösemi veya kemik iliği baskılanması gibi durumlarda **beyaz küre düşüklüğü** (lökopeni) görülebilir, 
+            bu da enfeksiyon riskini artırır. Hemşire, sıkı el hijyeni, izolasyon önlemleri, kalabalık ortamlardan kaçınma gibi enfeksiyon kontrol önlemlerinin 
+            uygulanmasını sağlar ve enfeksiyon belirtilerini erken tespit eder.
+        </li>
+        <li>
+            Yorgunluk Yönetimi ve Aktivite Planlaması: Anemi veya kronik kan hastalığı olan çocuklar genellikle yorgunluk ve enerji düşüklüğü yaşar. 
+            Hemşire, çocuğun dinlenmesi için uygun ortamı sağlar, enerjiyi koruyacak aktiviteler önerir ve aşırı efordan kaçınması konusunda aileye bilgi verir.
+        </li>
+        <li>
+            Ağrı Yönetimi:Orak hücreli anemi krizleri gibi durumlarda şiddetli ağrı görülebilir. 
+            Hemşire, çocuğun ağrısını yaşa uygun ağrı skalaları ile değerlendirir ve uygun ağrı kesici ilaçlar uygular.
+        </li>
+        <li>
+            Beslenme Danışmanlığı: Özellikle demir eksikliği anemisi olan çocuklarda, **demir açısından zengin gıdaların** (kırmızı et, yeşil yapraklı sebzeler, kuru baklagiller) 
+            tüketimi teşvik edilir. Aileye, besin emilimini artırıcı (C vitamini) ve azaltıcı (çay, kahve) faktörler hakkında bilgi verilir.
+        </li>
+        <li>
+            Aileye Hastalık Hakkında Bilgi Verme, Psikososyal Destek ve Evde Bakım Eğitimi: Kronik kan hastalıkları olan çocukların aileleri, 
+            hastalıkla yaşamın getirdiği zorluklarla başa çıkmak zorunda kalır. Hemşire, hastalığın doğası, tedavi süreci, potansiyel komplikasyonlar 
+            ve evde uygulanacak bakımlar hakkında aileye ayrıntılı bilgi verir. Duygusal destek sağlar ve destek gruplarına yönlendirme yapar.
+        </li>
+        <li>
+            Kronik Kan Hastalıklarında Uzun Dönemli Takip ve Komplikasyonların Önlenmesi: Talasemi ve orak hücreli anemi gibi kronik durumlarda, 
+            düzenli kontrollerin, aşılamaların, ilaç uyumunun ve olası organ hasarı gibi komplikasyonların (örneğin demir birikimi) erken tespiti ve önlenmesi için sürekli takip önemlidir.
+        </li>
+    </ul>
+    <p>
+        Çocukluk çağı kan hastalıklarında sunulan kapsamlı hemşirelik bakımı, çocuğun yaşam kalitesini önemli ölçüde artırırken, 
+        hastalıkla ilgili olumsuz sonuçların en aza indirilmesine yardımcı olur.
+    </p>
+</div>
+
+                <div class="content-section" id="lösemi-content">
+    <h2>Lösemi ve Hemşirelik Bakımı</h2>
+    <p>
+        **Lösemi**, kemik iliğinde başlayan ve anormal beyaz kan hücrelerinin (blastlar) kontrolsüz ve aşırı çoğalmasıyla 
+        karakterize bir kan kanseri türüdür. Bu anormal hücreler, sağlıklı kan hücrelerinin (kırmızı kan hücreleri, normal beyaz kan hücreleri ve trombositler) 
+        üretimini engeller. Lösemi, **çocukluk çağının en sık görülen kanseri** olup, erken tanı ve agresif tedavi ile yüksek oranda iyileşme şansı sunar. 
+        Pediatri hemşiresi, lösemi tanısı alan çocukların uzun ve zorlu tedavi süreçlerinde, hem fiziksel hem de psikososyal bakımlarında vazgeçilmez bir role sahiptir.
+    </p>
+
+    ---
+
+    <h3>Lösemi Tipleri:</h3>
+    <p>Çocukluk çağında en sık görülen lösemi tipleri şunlardır:</p>
+    <ul>
+        <li>
+            Akut Lenfoblastik Lösemi (ALL): Çocukluk çağında görülen lösemilerin yaklaşık %75-80'ini oluşturan **en sık görülen tiptir**. 
+            Lenfoid kök hücrelerinden kaynaklanan anormal lenfoblastların kemik iliğinde hızla çoğalmasıyla karakterizedir. 
+            Tedavilere yanıt oranı genellikle yüksektir.
+        </li>
+        <li>
+            Akut Myeloid Lösemi (AML): Çocukluk çağı lösemilerinin yaklaşık %15-20'sini oluşturur. 
+            Myeloid kök hücrelerinden kaynaklanan anormal miyeloblastların kontrolsüz çoğalmasıyla karakterizedir. 
+            ALL'ye göre daha az yaygın olmakla birlikte, genellikle **daha agresif seyredebilir** ve daha yoğun tedavi gerektirebilir.
+        </li>
+    </ul>
+
+    ---
+
+    <h3>Belirtiler:</h3>
+    <p>Lösemi belirtileri, sağlıklı kan hücrelerinin üretimindeki bozulmaya bağlı olarak ortaya çıkar ve genellikle sinsidir:</p>
+    <ul>
+        <li>
+            Solukluk, Yorgunluk, Halsizlik: Kırmızı kan hücrelerinin ve hemoglobinin yetersiz üretimine bağlı olarak gelişen **anemi** (kansızlık) nedeniyle görülür.
+        </li>
+        <li>
+            Ateş, Sık Enfeksiyonlar: Vücudun enfeksiyonlara karşı savunmasında rol oynayan normal beyaz kan hücrelerinin (lökositler) yetersiz veya fonksiyonel olmayan üretimine bağlıdır. 
+            Çocuklar, özellikle **ateşli nötröpani** (beyaz küre düşüklüğü ile seyreden ateş) riski altındadır.
+        </li>
+        <li>
+            Kolay Morarma veya Kanama: Kanın pıhtılaşmasında görevli olan trombositlerin sayısındaki düşüklüğe (trombositopeni) bağlı olarak ciltte küçük kırmızı noktacıklar (**peteşi**), morluklar (**ekimoz**), burun kanamaları veya diş eti kanamaları görülebilir.
+        </li>
+        <li>
+            Eklem veya Kemik Ağrısı: Lösemi hücrelerinin kemik iliğinde birikmesi ve kemik zarını germesi sonucu, özellikle uzun kemiklerde ve eklemlerde ağrı hissedilebilir.
+        </li>
+        <li>
+            Lenf Bezlerinde Şişme (Lenfadenopati): Lösemik hücrelerin lenf bezlerinde birikmesiyle boyun, koltuk altı veya kasık gibi bölgelerdeki lenf bezlerinde ağrısız şişlikler oluşabilir.
+        </li>
+        <li>
+            Karaciğer ve Dalak Büyümesi (Hepatosplenomegali): Lösemi hücrelerinin bu organlarda birikmesi sonucu karın şişliği ve hassasiyet görülebilir.
+        </li>
+        <li>
+            İştahsızlık ve Kilo Kaybı: Genel halsizlik, bulantı, kusma veya hastalığın kendisi nedeniyle iştah azalması ve buna bağlı olarak kilo kaybı yaşanabilir.
+        </li>
+    </ul>
+
+    ---
+
+    <h3>Hemşirelik Bakımı:</h3>
+    <p>Lösemili çocukların hemşirelik bakımı, multidisipliner bir yaklaşım gerektiren yoğun ve karmaşık bir süreçtir:</p>
+    <ul>
+        <li>
+            Kemoterapi Yönetimi: Lösemi tedavisinin temelini oluşturan kemoterapötik ilaçların güvenli ve doğru bir şekilde uygulanması hemşirenin en önemli görevlerindendir. 
+            İlaçların dozları, uygulama yöntemleri ve programları titizlikle takip edilir. Kemoterapinin neden olduğu yan etkilerin (örn. **bulantı, kusma, saç dökülmesi, ağız içinde yaralar (mukozit), 
+            kan sayımlarında düşüş (nötropeni, trombositopeni, anemi), ishal/kabızlık**) takibi ve yönetimi için uygun önlemler (antiemetikler, ağız bakımı, kan ürünü desteği) sağlanır.
+        </li>
+        <li>
+            Enfeksiyon Kontrolü: Kemoterapi, kemik iliğini baskılayarak bağışıklık sistemini zayıflatır ve çocukları ciddi enfeksiyon riskine karşı savunmasız bırakır. 
+            Hemşire, enfeksiyon riskini en aza indirmek için **sıkı el hijyeni**, ters izolasyon önlemleri (gerekirse), ziyaretçi kısıtlamaları ve **aseptik tekniklere** (ilaç hazırlama ve uygulama) titizlikle uyar. Ateşli nötröpeni durumunda acil müdahale protokolleri uygulanır.
+        </li>
+        <li>
+            Kan Ürünü Transfüzyonları: Anemi için kırmızı kan hücresi transfüzyonları ve kanama riskini azaltmak için trombosit transfüzyonları gerekebilir. 
+            Hemşire, transfüzyon öncesi ve sonrası vital bulguları, olası **transfüzyon reaksiyonlarını** yakından takip eder.
+        </li>
+        <li>
+            Ağrı Yönetimi: Lösemili çocuklar, hastalıklarının veya tedavilerinin neden olduğu **kemik ağrısı**, **mukozit ağrısı** veya **prosedür ağrıları** (örneğin, kemik iliği aspirasyonu, lomber ponksiyon) yaşayabilirler. 
+            Hemşire, ağrıyı düzenli olarak değerlendirir ve farmakolojik (ağrı kesiciler) ve non-farmakolojik (oyun, dikkat dağıtma, gevşeme teknikleri) yöntemlerle ağrıyı giderir.
+        </li>
+        <li>
+            Beslenme Desteği: Kemoterapiye bağlı **iştahsızlık, bulantı, kusma** ve ağız mukozitleri nedeniyle çocuklar yeterli beslenemeyebilir. 
+            Hemşire, çocuğun beslenme durumunu takip eder, iştah açıcı yöntemler dener, gerekirse beslenme destek ürünleri kullanır veya nazogastrik sonda/gastrostomi yoluyla beslenmeyi sağlar.
+        </li>
+        <li>
+            Cilt Bütünlüğünün Korunması: Kemoterapinin yan etkileri ve uzun süreli yatak istirahati nedeniyle **mukozit** (ağız içi yaraları), cilt kuruluğu ve **basınç yaraları** riski artar. 
+            Hemşire, düzenli ağız bakımı, cilt kontrolü ve pozisyon değişiklikleri ile cilt bütünlüğünü korur.
+        </li>
+        <li>
+            Psikososyal Destek: Lösemi tanısı ve tedavi süreci, hem çocuk hem de aile için büyük bir psikososyal yüktür. 
+            Hemşire, çocuğa yaşına uygun şekilde durumu açıklar, duygularını ifade etmesine olanak tanır. 
+            **Oyun terapisi**, çocuğun duygusal yükünü hafifletmede ve stresle başa çıkmasında önemli bir araçtır. 
+            Ailenin **stres, anksiyete ve korkuyla** başa çıkmalarına yardımcı olur, onlara duygusal destek sağlar ve gerektiğinde psikolog veya sosyal hizmet uzmanına yönlendirir.
+        </li>
+        <li>
+            Eğitim: Aileye, çocuğun hastalığı, tedavi süreci, ilaçların yan etkileri, **evde bakım**, **enfeksiyon riskleri** ve belirtileri, beslenme gereksinimleri 
+            konusunda kapsamlı ve anlaşılır eğitim verilir. Ailenin sorularını yanıtlar ve endişelerini giderir.
+        </li>
+        <li>
+            Taburculuk Planlaması:Tedavinin aktif fazı tamamlandığında, hemşire taburculuk için detaylı bir plan hazırlar. 
+            Bu plan; evde ilaç yönetimi, potansiyel komplikasyon belirtileri, düzenli kontrollerin önemi ve **uzun dönemli izlem** konularını kapsar. 
+            Aileyi, hastaneden ayrıldıktan sonra da karşılaşılabilecek zorluklara karşı hazırlar ve destek kaynakları hakkında bilgi verir.
+        </li>
+    </ul>
+    <p>
+        Lösemili çocukların bakımı, sadece fiziksel sağlığa odaklanmakla kalmayıp, aynı zamanda onların ve ailelerinin 
+        duygusal ve sosyal iyilik hallerini de destekleyen bütüncül bir yaklaşımdır.
+    </p>
+</div>
+                <div class="content-section" id="kanser-content">
+    <h2>Çocukluk Çağı Kanserleri ve Hemşirelik Bakımı</h2>
+    <p>
+        **Çocukluk çağı kanserleri**, yetişkin kanserlerinden farklı karakteristik özelliklere sahiptir ve genellikle hızla büyüyen, hızlı seyreden tümörlerdir. 
+        Lösemi dışındaki çocukluk çağı kanserleri, çoğunlukla **solid tümörler** (organlarda veya dokularda kitle oluşturan) ve **beyin tümörleri** gibi farklı tipleri içerir. 
+        Bu çocukların tedavi süreçleri yoğun ve karmaşık olup, fiziksel, duygusal ve sosyal açıdan kapsamlı bir bakım gerektirir. 
+        **Pediatrik onkoloji hemşireliği**, çocukların ve ailelerinin bu zorlu yolculukta karşılaştıkları özel ihtiyaçlara yönelik **bütüncül ve şefkatli bir bakım** sunar.
+    </p>
+
+    ---
+
+    <h3>Yaygın Çocukluk Çağı Kanserleri (Lösemi Dışı):</h3>
+    <p>Lösemi dışında çocuklarda sık görülen kanser türleri şunlardır:</p>
+    <ul>
+        <li>
+            Beyin Tümörleri: Çocukluk çağının **en sık görülen solid tümörüdür**. Tümörün beyinde bulunduğu yere göre belirtiler değişir; 
+            baş ağrısı (özellikle sabahları artan), kusma (bulantısız fışkırır tarzda), görme sorunları (çift görme, bulanık görme), denge sorunları, 
+            yürüme bozuklukları, kişilik veya davranış değişiklikleri belirti olabilir. Tedavi genellikle cerrahi, radyoterapi ve/veya kemoterapiyi içerir.
+        </li>
+        <li>
+            Nöroblastom:Adrenal bezlerde (böbrek üstü bezleri) veya sinir sistemi boyunca (boyun, göğüs, karın, pelvis) gelişen, **genellikle bebeklik ve erken çocukluk döneminde görülen** bir tümördür. 
+            Karında kitle, ağrı, ateş, kilo kaybı ve göz çevresinde morarma (göz çevresi metastazı durumunda) gibi belirtilerle kendini gösterebilir.
+        </li>
+        <li>
+            Wilms Tümörü (Nefroblastom): Çocuklarda en sık görülen böbrek kanseridir. Genellikle 2-5 yaş arası çocuklarda teşhis edilir. 
+            Çoğu zaman karında ağrısız, şişlik veya **kitle** olarak fark edilir. Bazen ateş, karın ağrısı ve kanlı idrar eşlik edebilir. Tedavisi cerrahi, kemoterapi ve bazen radyoterapiyi içerir.
+        </li>
+        <li>
+            Rabdomiyosarkom: Çocuklarda en sık görülen **yumuşak doku sarkomu** türüdür. Vücudun herhangi bir yerindeki iskelet kaslarında gelişebilir 
+            (baş-boyun bölgesi, idrar yolları, cinsel organlar, ekstremiteler). Tümörün bulunduğu bölgeye ve boyutuna göre belirtiler farklılık gösterir.
+        </li>
+        <li>
+            Kemik Tümörleri (Osteosarkom ve Ewing Sarkomu): Çocukluk çağında görülen iki ana kemik kanseri türüdür. 
+            **Osteosarkom**, genellikle uzun kemiklerde (diz çevresi, omuz) ortaya çıkar ve ağrı ile şişlik yapar. 
+            **Ewing Sarkomu** ise uzun kemiklerin yanı sıra leğen kemiği, kaburgalar gibi düz kemiklerde de görülebilir. Her ikisi de ağrı, şişlik ve topallama gibi belirtilerle kendini gösterebilir.
+        </li>
+        <li>
+            Lenfoma (Hodgkin ve Non-Hodgkin): Lenf sistemini, yani bağışıklık sisteminin bir parçasını etkileyen kanserlerdir. 
+            **Hodgkin Lenfoma**, genellikle boyun, koltuk altı veya kasıkta büyümüş ve ağrısız lenf bezleriyle kendini gösterir. 
+            **Non-Hodgkin Lenfoma** ise daha hızlı büyüyebilir ve vücudun farklı yerlerinde ortaya çıkabilir, belirtileri de tümörün yerine göre değişir (örn. nefes darlığı, karın ağrısı).
+        </li>
+    </ul>
+
+    ---
+
+    <h3>Hemşirelik Bakımı Prensipleri (Lösemi ile benzerlik gösterir, ek vurgular):</h3>
+    <p>Çocukluk çağı kanserlerinde hemşirelik bakımı, lösemi bakımına benzer temel prensiplere sahiptir ancak solid tümörlere özgü ek vurgular içerir:</p>
+    <ul>
+        <li>
+            Tanı Sürecinde Destek: Kanser tanısı, aileler için yıkıcı olabilir. Hemşire, tanı konulma sürecinde, karmaşık tıbbi terimleri basitleştirerek 
+            aileye anlaşılır bilgiler sağlar. Onların duygusal tepkilerini kabul eder, korkularını ve endişelerini dinler, 
+            psikososyal destek sağlar ve destek gruplarına yönlendirir.
+        </li>
+        <li>
+            Kemoterapi Yönetimi: Kemoterapötik ilaçların güvenli ve doğru bir şekilde uygulanması, doz hesaplamaları, infüzyon hızı ve yan etkilerin (örn. **bulantı, kusma, nötropeni**, 
+            **yorgunluk, mukozit, saç dökülmesi**, ishal/kabızlık) yakından izlenmesi hemşirenin sorumluluğundadır. 
+            Yan etkileri hafifletmek için uygun önlemler (antiemetikler, ağız bakımı, enfeksiyon kontrolü) alınır.
+        </li>
+        <li>
+            Radyoterapi Bakımı: Radyoterapi alan çocuklarda cilt reaksiyonları (kızarıklık, soyulma), yorgunluk, iştahsızlık gibi yan etkiler görülebilir. 
+            Hemşire, **cilt bakımı** (nazik temizlik, nemlendirme, tahrişten koruma) konusunda aileye eğitim verir, 
+            çocuğun radyoterapi planına uyumunu destekler ve yan etkilerin yönetimini sağlar.
+        </li>
+        <li>
+            Cerrahi Sonrası Bakım:Solid tümörlerin tedavisinde genellikle cerrahi müdahale ilk adımdır. 
+            Hemşire, cerrahi sonrası **yara bakımı** (enfeksiyon belirtileri takibi, pansuman değişimi), **ağrı yönetimi** ve olası **komplikasyonların** (kanama, enfeksiyon, organ disfonksiyonu) 
+            yakından takibini yapar. Çocuğun mobilizasyonunu ve iyileşme sürecini destekler.
+        </li>
+        <li>
+            Enfeksiyon Kontrolü:Kanser tedavileri (özellikle kemoterapi) nedeniyle çocukların bağışıklık sistemi baskılanır, 
+            bu da onları yüksek **enfeksiyon riskine** karşı savunmasız bırakır. Hemşire, sıkı el hijyeni, izolasyon önlemleri, 
+            çevre temizliği ve ziyaretçi kısıtlamaları gibi enfeksiyon kontrol stratejilerini titizlikle uygular. Ateşli nötröpeni gibi acil durumlara hızlıca müdahale eder.
+        </li>
+        <li>
+            Ağrı Yönetimi: Kanser, tümörün büyümesine veya tedaviye (cerrahi, kemoterapi, radyoterapi) bağlı olarak şiddetli ağrıya neden olabilir. 
+            Hemşire, çocuğun ağrısını düzenli olarak değerlendirir (yaşa uygun skalalar kullanarak) ve farmakolojik (ağrı kesiciler) ve 
+            non-farmakolojik (oyun, gevşeme, dikkat dağıtma) yöntemlerle **etkin ağrı yönetimi** sağlar.
+        </li>
+        <li>
+            Beslenme Desteği: Kanser ve tedavileri (kemoterapi, radyoterapi, cerrahi) nedeniyle iştahsızlık, **bulantı/kusma**, 
+            **mukozit** ve yutma güçlükleri gibi beslenme sorunları ortaya çıkabilir. Hemşire, çocuğun beslenme durumunu yakından takip eder, 
+            yüksek kalorili, besleyici yiyecekler önerir, gerekirse beslenme destek ürünleri veya tüple beslenmeyi (nazogastrik sonda, gastrostomi) uygular.
+        </li>
+        <li>
+            Vücut İmajı ve Psikososyal Destek: Kanser ve tedavisi, çocuğun **saç dökülmesi**, kilo kaybı, yara izleri gibi fiziksel değişikliklere yol açabilir. 
+            Bu durumlar, çocuğun benlik saygısını ve vücut imajını olumsuz etkileyebilir. Hemşire, çocuğun ve ailenin bu değişikliklerle başa çıkmasına yardımcı olur, 
+            duygusal destek sağlar. **Oyun terapisi**, çocuğun duygularını ifade etmesi ve tedaviye uyum sağlaması için önemli bir araçtır. 
+            Grup desteği ve psikososyal danışmanlık hizmetlerine yönlendirme yapar.
+        </li>
+        <li>
+            Palyatif Bakım: İyileşme şansının azaldığı veya hastalığın ilerlediği durumlarda, palyatif bakım prensipleri uygulanır. 
+            Bu, çocuğun ve ailenin yaşam kalitesini artırmaya, semptomları kontrol altına almaya, ağrıyı gidermeye ve psikososyal destek sağlamaya odaklanır. 
+            Hemşire, çocuğun ve ailenin konforunu ve onurunu ön planda tutar.
+        </li>
+        <li>
+            Aile Danışmanlığı ve Eğitim: Aile, çocuğun tedavi sürecinin her aşamasında aktif bir katılımcıdır. 
+            Hemşire, onlara hastalığın doğası, tedavi süreci, ilaçların yan etkileri, **evde bakım** (ilaç yönetimi, beslenme, hijyen), 
+            olası **komplikasyonlar** ve **acil durumlar** hakkında kapsamlı eğitim verir. Aile üyelerinin (özellikle **kardeşlerin**) 
+            duygusal ihtiyaçlarını da göz önünde bulundurur ve onlara destek sunar.
+        </li>
+        <li>
+            Taburculuk ve Uzun Dönem Takip:Tedavinin tamamlanmasının ardından, hemşire taburculuk için detaylı bir plan hazırlar. 
+            Bu plan, hastalığın **nüks belirtileri**, kemoterapinin veya radyoterapinin **geç yan etkileri** (örneğin, büyüme geriliği, doğurganlık sorunları, ikincil kanserler) 
+            ve çocuğun genel **yaşam kalitesi** için düzenli izlemlerin önemini kapsar. Aileye, uzun dönemli takip randevuları ve potansiyel riskler hakkında bilgi verir.
+        </li>
+    </ul>
+    <p>
+        Çocukluk çağı kanserleriyle mücadele eden çocukların ve ailelerinin yanında durmak, pediatrik onkoloji hemşiresinin en temel görevlerinden biridir. 
+        Bu kapsamlı ve duyarlı bakım, onların iyileşme yolculuğunda önemli bir fark yaratır.
+    </p>
+</div>
+                <div class="content-section" id="uriner-sistem-content">
+    <h2>Üriner Sistem Fonksiyon Değişiklikleri ve Pediatrik Tanılama</h2>
+    <p>
+        Çocuklarda **üriner sistem**; böbrekler, üreterler, mesane ve üretradan oluşur. Bu sistem, vücuttaki atık maddelerin süzülerek idrarın üretimi, 
+        depolanması ve vücuttan atılmasından sorumludur. Üriner sistemin fonksiyonunda meydana gelen değişiklikler, 
+        çocuğun sağlığını önemli ölçüde etkileyebilen çeşitli sağlık sorunlarına yol açabilir. 
+        Bu sorunların erken tanılanması ve etkin yönetimi, uzun vadeli böbrek hasarını önlemek ve çocuğun yaşam kalitesini artırmak için hayati öneme sahiptir.
+    </p>
+
+    ---
+
+    <h3>Yaygın Üriner Sistem Sorunları:</h3>
+    <p>Çocukluk çağında sıkça karşılaşılan üriner sistem sorunları şunlardır:</p>
+    <ul>
+        <li>
+            İdrar Yolu Enfeksiyonları (İYE): Çocukluk çağının **en sık görülen bakteriyel enfeksiyonlarıdır**. 
+            Kız çocuklarında daha yaygındır. Ateş, ağrılı işeme (dizüri), sık idrara çıkma, acil işeme hissi, karın ağrısı, 
+            bulantı ve kusma gibi belirtilerle kendini gösterebilir. Tekrarlayan İYE'ler, böbreklerde kalıcı hasara (skarlaşma) yol açabilir.
+        </li>
+        <li>
+            Vezikoüreteral Reflü (VUR): İdrarın mesaneden üreterler aracılığıyla böbreklere geri kaçması durumudur. 
+            Bu durum, İYE riskini önemli ölçüde artırır ve uzun vadede böbreklerde enfeksiyonlara ve **böbrek hasarına** neden olabilir. 
+            VUR'un dereceleri vardır ve tedavi yaklaşımı bu dereceye göre değişir.
+        </li>
+        <li>
+            Glomerulonefrit: Böbreklerdeki küçük kan filtrelerinin (**glomerüllerin**) iltihabıdır. 
+            Genellikle enfeksiyonlar sonrası ortaya çıkar (örneğin, streptokok enfeksiyonu sonrası). 
+            Belirtileri arasında **idrarda kan (hematüri)**, **idrarda protein (proteinüri)**, **yüksek kan basıncı (hipertansiyon)**, 
+            yüzde ve göz kapaklarında şişlik (ödem) bulunur.
+        </li>
+        <li>
+            Nefrotik Sendrom: Böbreklerin aşırı miktarda protein sızdırmasıyla karakterize bir durumdur. 
+            Belirtileri arasında **yaygın ödem (şişlik)** (özellikle göz kapaklarında, yüzde, karında ve bacaklarda), 
+            ciddi proteinüri, kanda albümin düşüklüğü (hipoalbüminemi) ve yüksek kolesterol bulunur.
+        </li>
+        <li>
+            Akut Böbrek Yetmezliği (ABY): Böbrek fonksiyonlarının ani ve hızlı bir şekilde bozulması durumudur. 
+            Dehidrasyon, ciddi enfeksiyonlar, zehirlenmeler veya böbreklere kan akışının bozulması gibi çeşitli nedenlerle ortaya çıkabilir. 
+            İdrar çıkışında azalma (oligüri), vücutta sıvı birikimi ve elektrolit dengesizlikleri ile seyreder.
+        </li>
+        <li>
+            Kronik Böbrek Hastalığı (KBH): Böbrek fonksiyonlarının zamanla kademeli olarak bozulması ve kalıcı hasar görmesidir. 
+            Doğumsal böbrek ve üriner sistem anomalileri, tekrarlayan İYE'ler veya glomerüler hastalıklar KBH'ye yol açabilir. 
+            Büyüme geriliği, anemi, kemik problemleri ve ilerleyici böbrek yetmezliği belirtileridir. Son evre böbrek hastalığı diyaliz veya böbrek nakli gerektirebilir.
+        </li>
+        <li>
+            Enürezis (İdrar Kaçırma): Özellikle 5 yaşından büyük çocuklarda, gece (noktürnal enürezis) veya gündüz (diürnal enürezis) 
+            istemsiz idrar kaçırma durumudur. Genellikle altta yatan organik bir neden olmadan psikolojik veya gelişimsel faktörlerle ilişkilidir.
+        </li>
+    </ul>
+
+    ---
+
+    <h3>Pediatrik Tanılama Yöntemleri:</h3>
+    <p>Çocuklarda üriner sistem sorunlarının tanısında çeşitli yöntemler kullanılır:</p>
+    <ul>
+        <li>
+            İdrar Analizi ve Kültürü: İdrarda kan, protein, iltihap hücreleri (lökosit), bakteri gibi anormallikleri tespit etmek için yapılır. 
+            **İdrar kültürü**, enfeksiyona neden olan bakteriyi ve hangi antibiyotiklere duyarlı olduğunu belirler.
+        </li>
+        <li>
+            Kan Testleri: Böbrek fonksiyonlarını değerlendirmek için **üre ve kreatinin** seviyeleri, elektrolit dengesini (sodyum, potasyum) izlemek için 
+            **elektrolitler** ve anemi, iltihaplanma gibi genel sağlık göstergeleri için **tam kan sayımı** yapılır.
+        </li>
+        <li>
+            Ultrasonografi (USG): Böbreklerin, üreterlerin ve mesanenin boyutunu, şeklini ve iç yapısını görüntülemek için kullanılan invaziv olmayan bir yöntemdir. 
+            Hidronefroz (böbrekte şişlik), böbrek taşları veya yapısal anomalileri tespit etmeye yardımcı olur.
+        </li>
+        <li>
+            Voiding Sistoüretrografi (VSUG):Mesane ve üretranın X-ışını görüntülemesidir. 
+            Mesaneye bir kateter yerleştirilerek kontrast madde verilir ve idrar yapma sırasında mesaneden üreterlere **idrar geri akışı (VUR)** olup olmadığı değerlendirilir.
+        </li>
+        <li>
+            Sintigrafi (DMSA, MAG-3): Böbreklerin fonksiyonlarını, kan akışını ve olası skarlaşmaları (hasar görmüş bölgeleri) değerlendirmek için 
+            radyoaktif madde kullanılarak yapılan nükleer tıp görüntülemeleridir. **DMSA sintigrafisi** böbrek parankim hasarını, **MAG-3 sintigrafisi** ise böbrek kan akışını ve idrar drenajını gösterir.
+        </li>
+        <li>
+            Böbrek Biyopsisi: Bazı durumlarda, böbrek hastalığının kesin tanısını koymak veya şiddetini belirlemek için böbrek dokusundan küçük bir örnek alınarak mikroskop altında incelenir.
+        </li>
+    </ul>
+
+    ---
+
+    <h3>Hemşirelik Bakımı:</h3>
+    <p>Çocuklarda üriner sistem fonksiyon değişikliklerinde hemşirelik bakımı, semptomların yönetimi, komplikasyonların önlenmesi ve ailenin eğitimi üzerine odaklanır:</p>
+    <ul>
+        <li>
+            Sıvı Alımı ve İdrar Çıkışının Dikkatli Takibi:Çocuğun **aldığı sıvı miktarı** (oral, IV) ve **çıkardığı idrar miktarı** (saatlik veya günlük) 
+            titizlikle kaydedilir (**sıvı dengesi** takibi). Bu, dehidrasyonu, sıvı yüklenmesini veya böbrek fonksiyonundaki değişiklikleri tespit etmek için önemlidir.
+        </li>
+        <li>
+            Vital Bulguların Takibi: Özellikle **kan basıncı**, üriner sistem hastalıklarında sık görülen hipertansiyon riskine karşı düzenli olarak ölçülür. 
+            Ateş, kalp hızı ve solunum da yakından izlenir.
+        </li>
+        <li>
+            İlaç Uygulamaları: Hastalığa göre **antibiyotikler** (İYE için), **diüretikler** (sıvı atılımını artırmak için), 
+            **antihipertansifler** (yüksek tansiyon için) veya immünsüpresif ilaçlar (glomerulonefrit, nefrotik sendrom için) gibi ilaçlar doğru dozda ve zamanda uygulanır. 
+            Hemşire, ilaçların etkilerini ve olası yan etkilerini izler.
+        </li>
+        <li>
+            İdrar Yolu Enfeksiyonlarında Hijyen Eğitimi ve Tekrarı Önleyici Önlemler: Ailelere, çocuklarının genital bölgesinin doğru temizliği (kız çocuklarında önden arkaya silme), 
+            yeterli sıvı alımı, düzenli tuvalet alışkanlıkları ve pamuklu iç çamaşırı kullanımı gibi İYE tekrarını önleyici önlemler hakkında eğitim verilir.
+        </li>
+        <li>
+            Ödem Yönetimi: Nefrotik sendrom gibi durumlarda görülen **ödemin** yönetimi için diüretik uygulamaları, 
+            tuz kısıtlı diyet ve cilt bakımı (cilt bütünlüğünün korunması) önemlidir. Hemşire, ödemin yaygınlığını ve derecesini değerlendirir.
+        </li>
+        <li>
+            Diyet Düzenlemeleri: Böbrek hastalığının türüne ve derecesine göre diyet kısıtlamaları (örn. **tuz kısıtlaması**, **protein kısıtlaması**, potasyum/fosfor kısıtlaması) 
+            gerekebilir. Hemşire, diyetisyenle işbirliği içinde aileye uygun diyet planlaması konusunda danışmanlık yapar.
+        </li>
+        <li>
+            Böbrek Yetmezliğinde Diyaliz veya Böbrek Nakli Hazırlığı ve Bakımı: Kronik böbrek yetmezliğinin son evresinde diyaliz (periton diyalizi, hemodiyaliz) 
+            veya böbrek nakli gerekebilir. Hemşire, bu tedaviler öncesi ve sonrası çocuğun ve ailenin fiziksel ve psikolojik olarak hazırlanmasına destek olur, 
+            diyaliz kateteri/fistül bakımı, ilaç uygulamaları ve komplikasyonların izlenmesini sağlar.
+        </li>
+        <li>
+            Enürezis Durumunda Aileye Destek, Davranışsal Tedaviler ve Motivasyon: Enürezis, çocuk ve aile için stresli olabilir. 
+            Hemşire, aileyi bilgilendirir, suçlamadan ve cezalandırmadan kaçınmaları konusunda tavsiyede bulunur. 
+            **Davranışsal tedaviler** (sıvı kısıtlaması, yatmadan önce tuvalet, idrar alarm cihazları) hakkında eğitim verir ve çocuğu motivasyon programlarıyla destekler.
+        </li>
+        <li>
+            Ağrı Yönetimi: İYE, böbrek taşları veya cerrahi sonrası üriner sistemle ilgili ağrıları olan çocuklarda, 
+            yaşa uygun ağrı değerlendirmesi ve ağrı kesici uygulamaları ile ağrının etkin bir şekilde giderilmesi sağlanır.
+        </li>
+        <li>
+            Ailenin Bilgilendirilmesi ve Evde Bakım Eğitimi: Hastalığın doğası, belirtileri, tedavi süreci, ilaç kullanımı, 
+            diyet kısıtlamaları, hijyen önlemleri ve acil durum belirtileri hakkında aileye kapsamlı eğitim verilir. 
+            Ailenin soruları yanıtlanır ve endişeleri giderilir.
+        </li>
+        <li>
+            Kronik Böbrek Hastalığında Büyüme ve Gelişme Takibi ve Destekleyici Bakım: KBH'lı çocuklarda büyüme geriliği sık görülebilir. 
+            Hemşire, çocuğun boy ve kilo takibini yapar, beslenme durumunu değerlendirir ve büyüme hormonu tedavisi gibi destekleyici tedavilere uyumu sağlar. 
+            Çocuğun normal gelişimini destekleyici aktiviteler sunar.
+        </li>
+    </ul>
+    <p>
+        Çocuklarda üriner sistem hastalıklarının doğru ve zamanında tanısı ile kapsamlı hemşirelik bakımı, 
+        çocuğun sağlığını korumak ve uzun vadeli böbrek sağlığını desteklemek için kritik öneme sahiptir.
+    </p>
+</div>
+                
+                </div>
+        </main>
+    </div>
+ <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
